@@ -1,8 +1,6 @@
 import HTMLFlipBook from "react-pageflip";
 import React, { useState } from "react";
 import "../style/Mybook.css";
-import TwoImageModule from "../modules/TwoImageModule";
-import TwoImageModule2 from "../modules/TwoImageModule2";
 
 const PageCover = React.forwardRef((props, ref) => {
   return (
@@ -16,9 +14,9 @@ const PageCover = React.forwardRef((props, ref) => {
 
 const Page = React.forwardRef((props, ref) => {
   return (
-    <div className="page" ref={ref}>
-      <h1>Page Header</h1>
-      <p>{props.children}</p>
+    <div className="page " ref={ref}>
+      <h5>Page Header</h5>
+      {props.children}
       <p>{props.number}</p>
     </div>
   );
@@ -31,8 +29,8 @@ function MyBook(props) {
     <div className="bg-container">
       <div className="album-web">
         <HTMLFlipBook
-          width={400}
-          height={500}
+          width={450}
+          height={585}
           minWidth={315}
           maxWidth={1000}
           minHeight={420}
@@ -44,17 +42,59 @@ function MyBook(props) {
         >
           <PageCover>WELCOME TO INNERWHEEL</PageCover>
           <PageCover></PageCover>
-          <Page>
-            <TwoImageModule></TwoImageModule>
-          </Page>
 
-          <Page></Page>
-          <Page>
-            <hr></hr>
+          <Page number="1">
+            <Profileoneimage></Profileoneimage>
           </Page>
-          <Page>
-            <hr></hr>
-          </Page>
+          <Page number="2"></Page>
+          <Page number="3"></Page>
+          <Page number="4"></Page>
+          <Page number="5"></Page>
+          <Page number="6"></Page>
+          <Page number="7"></Page>
+          <Page number="8"></Page>
+          <Page number="9"></Page>
+          <Page number="10"></Page>
+          <Page number="11"></Page>
+          <Page number="12"></Page>
+          <Page number="13"></Page>
+          <Page number="14"></Page>
+          <Page number="15"></Page>
+          <Page number="16"></Page>
+          <Page number="17"></Page>
+          <Page number="18"></Page>
+          <Page number="19"></Page>
+          <Page number="20"></Page>
+          <Page number="21"></Page>
+          <Page number="22"></Page>
+          <Page number="23"></Page>
+          <Page number="24"></Page>
+          <Page number="25"></Page>
+          <Page number="26"></Page>
+          <Page number="27"></Page>
+          <Page number="28"></Page>
+          <Page number="29"></Page>
+          <Page number="30"></Page>
+          <Page number="31"></Page>
+          <Page number="32"></Page>
+          <Page number="33"></Page>
+          <Page number="34"></Page>
+          <Page number="35"></Page>
+          <Page number="36"></Page>
+          <Page number="37"></Page>
+          <Page number="38"></Page>
+          <Page number="39"></Page>
+          <Page number="40"></Page>
+          <Page number="41"></Page>
+          <Page number="42"></Page>
+          <Page number="43"></Page>
+          <Page number="44"></Page>
+          <Page number="45"></Page>
+          <Page number="46"></Page>
+          <Page number="47"></Page>
+          <Page number="48"></Page>
+          <Page number="49"></Page>
+          <Page number="50"></Page>
           <PageCover></PageCover>
           <PageCover>Thank You</PageCover>
         </HTMLFlipBook>

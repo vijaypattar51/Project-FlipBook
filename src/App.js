@@ -6,7 +6,7 @@ import MyBook from "./components/modules/Mybook";
 const App = () => {
   return (
     <div className="app">
-      <h1 style={{ textAlign: "center" }}>WELCOME to INNERWHEEL</h1>
+      {/* <h1 style={{ textAlign: "center" }}>WELCOME to INNERWHEEL</h1> */}
       <MyBook></MyBook>
     </div>
   );
