@@ -1,0 +1,27 @@
+@import "~bootstrap/scss/bootstrap";
+
+// $white: #ffffff;
+$body-bg: #e3dddd;
+$navbar-light-color: #f8f8f8;
+$font-size-base: 1.25rem;
+
+$theme-colors: (
+  "light": #d8f0e7,
+  "dark": #baaf5e,
+  "primary": #d3af68,
+  "secondary": #00496d,
+  "info": #508d0c,
+  "success": #069d56,
+  "warning": #e2c807,
+  "danger": #f10602,
+);
+
+// $font-family: "ui-monospace";
+// $font-family-sans-serif: "Playfair Display", sans-serif;
+$font-family: "Open Sans";
+$font-size: "13px";
+@import "../node_modules/bootstrap/scss/bootstrap.scss";
+// @import url("https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Eczar&family=Nunito+Sans:ital,opsz,wght@1,6..12,300&family=Open+Sans:ital,wght@0,500;1,400&family=Playfair+Display:wght@400;900&family=Roboto:wght@700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Open+Sans:ital,wght@0,500;1,400&family=Pacifico&display=swap");
+
+// @import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600&display=swap");
