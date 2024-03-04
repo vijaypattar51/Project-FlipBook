@@ -1,6 +1,8 @@
 import HTMLFlipBook from "react-pageflip";
 import React, { useState } from "react";
 import "../style/Mybook.css";
+import TwoImageModule from "../modules/TwoImageModule";
+import TwoImageModule2 from "../modules/TwoImageModule2";
 
 const PageCover = React.forwardRef((props, ref) => {
   return (
@@ -29,7 +31,7 @@ function MyBook(props) {
     <div className="bg-container">
       <div className="album-web">
         <HTMLFlipBook
-          width={350}
+          width={400}
           height={500}
           minWidth={315}
           maxWidth={1000}
@@ -42,18 +44,15 @@ function MyBook(props) {
         >
           <PageCover>WELCOME TO INNERWHEEL</PageCover>
           <PageCover></PageCover>
-          <Page number="1">
-            <hr></hr>
-            <p>{text}</p>
+          <Page>
+            <TwoImageModule></TwoImageModule>
           </Page>
-          <Page number="2">
-            <hr></hr>
-            <p>{text}</p>
-          </Page>
-          <Page number="3">
+
+          <Page></Page>
+          <Page>
             <hr></hr>
           </Page>
-          <Page number="4">
+          <Page>
             <hr></hr>
           </Page>
           <PageCover></PageCover>

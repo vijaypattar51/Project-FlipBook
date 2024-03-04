@@ -3,7 +3,7 @@ import "./App.css";
 import "./components/modules/Mybook";
 import MyBook from "./components/modules/Mybook";
 
-const App= () => {
+const App = () => {
   return (
     <div className="app">
       <h1 style={{ textAlign: "center" }}>WELCOME to INNERWHEEL</h1>
@@ -13,5 +13,3 @@ const App= () => {
 };
 
 export default App;
-
-    
