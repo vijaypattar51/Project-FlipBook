@@ -1,6 +1,6 @@
 import Card from "react-bootstrap/Card";
 
-function ImageAndTextExample() {
+function TwoImageGalary() {
   return (
     <>
       <Card className="TwoImageGalary">
@@ -30,4 +30,4 @@ function ImageAndTextExample() {
   );
 }
 
-export default ImageAndTextExample;
+export default TwoImageGalary;
