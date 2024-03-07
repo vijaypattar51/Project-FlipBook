@@ -1,7 +1,8 @@
 import HTMLFlipBook from "react-pageflip";
 import React, { useState } from "react";
 import "../style/Mybook.css";
-import Profileoneimage from "./ProfileOneimagetext";
+import SingleImageProfile from "./SingleImageProfile";
+import Gridbackground from "./Fourimagegrid";
 
 const PageCover = React.forwardRef((props, ref) => {
   return (
@@ -15,10 +16,14 @@ const PageCover = React.forwardRef((props, ref) => {
 
 const Page = React.forwardRef((props, ref) => {
   return (
-    <div className="page " ref={ref}>
-      <h5>Page Header</h5>
-      {props.children}
-      <p>{props.number}</p>
+    <div className="page" ref={ref}>
+      <div className="page-content">
+        <div className="page-header">
+          <h5>Page Header</h5>
+        </div>
+        <div className="page-main-content">{props.children}</div>
+      </div>
+      <p className="page-number">{props.number}</p>
     </div>
   );
 });
@@ -38,17 +43,24 @@ function MyBook(props) {
           maxHeight={1350}
           showCover={true}
           flippingTime={1000}
-          style={{ margin: "0 auto", marginTop: "20px" }}
+          style={{ margin: "0 auto" }}
           maxShadowOpacity={0.5}
+          maxOpacity={10}
         >
           <PageCover>WELCOME TO INNERWHEEL</PageCover>
           <PageCover></PageCover>
 
           <Page number="1">
-            <Profileoneimage></Profileoneimage>
+            <hr></hr>
+            <SingleImageProfile></SingleImageProfile>
           </Page>
-          <Page number="2"></Page>
-          <Page number="3"></Page>
+          <Page number="2">
+            <Gridbackground></Gridbackground>
+          </Page>
+          <Page number="3">
+            <hr></hr>
+            <Gridbackground></Gridbackground>
+          </Page>
           <Page number="4"></Page>
           <Page number="5"></Page>
           <Page number="6"></Page>
