@@ -1,14 +1,33 @@
 .album-web {
-  background: rgb(255, 251, 251);
+  background: rgb(255, 255, 255);
   text-align: center;
 }
 
 .page {
   box-shadow: 0 1.5em 3em -1em rgb(70, 69, 69);
+  position: relative;
+  height: 100%;
+  /* background: #8e1919; */
+  
+}
+
+.page-content{
+  height: calc(100% - 20px);
+}
+
+.page-header{
+  margin-bottom: 10px;
+}
+
+.page-number{
+  position: absolute;
+  bottom: 0px;
+  left: 50%;
+  transform: translateX(-50%);
 }
 
 .cover {
-  background-color: rgb(251, 225, 139);
-  box-shadow: 0 1.5em 3em -1em rgb(70, 69, 69);
+  background-color: rgb(4, 8, 246);
+  /* box-shadow: 0 1.5em 3em -1em rgb(70, 69, 69); */
 }
 
