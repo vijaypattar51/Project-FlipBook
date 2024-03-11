@@ -10,6 +10,7 @@
   left: 2.5%;
 }
 .card-container {
+  height: 125px;
   /* background-color: blue; */
   border-radius: 10px 10px 10px 10px;
 }
