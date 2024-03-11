@@ -1,6 +1,7 @@
 import HTMLFlipBook from "react-pageflip";
 import React, { useState } from "react";
 import "../style/Mybook.css";
+import Profileoneimage from "../modules/ProfileOneimagetext";
 
 const PageCover = React.forwardRef((props, ref) => {
   return (
