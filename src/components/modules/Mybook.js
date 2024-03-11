@@ -1,6 +1,9 @@
 import HTMLFlipBook from "react-pageflip";
 import React, { useState } from "react";
 import "../style/Mybook.css";
+import TwoImageGalary from "./TwoImageModule";
+import Profileoneimage from "./ProfileOneimagetext";
+import FourImageModule from "./FourImageModule";
 
 const PageCover = React.forwardRef((props, ref) => {
   return (
@@ -14,10 +17,10 @@ const PageCover = React.forwardRef((props, ref) => {
 
 const Page = React.forwardRef((props, ref) => {
   return (
-    <div className="page " ref={ref}>
+    <div className="page" ref={ref}>
       <h5>Page Header</h5>
       {props.children}
-      <p>{props.number}</p>
+      <p className="page-number">{props.number}</p>
     </div>
   );
 });
@@ -42,12 +45,13 @@ function MyBook(props) {
         >
           <PageCover>WELCOME TO INNERWHEEL</PageCover>
           <PageCover></PageCover>
-
-          <Page number="1">
-            <Profileoneimage></Profileoneimage>
+          <Page number="10">{/* <Profileoneimage></Profileoneimage> */}</Page>
+          <Page number="2">
+            <TwoImageGalary></TwoImageGalary>
           </Page>
-          <Page number="2"></Page>
-          <Page number="3"></Page>
+          <Page>
+            <FourImageModule></FourImageModule>
+          </Page>
           <Page number="4"></Page>
           <Page number="5"></Page>
           <Page number="6"></Page>
@@ -95,7 +99,9 @@ function MyBook(props) {
           <Page number="48"></Page>
           <Page number="49"></Page>
           <Page number="50"></Page>
+
           <PageCover></PageCover>
+
           <PageCover>Thank You</PageCover>
         </HTMLFlipBook>
         <br></br>
