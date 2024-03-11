@@ -1,9 +1,13 @@
 import HTMLFlipBook from "react-pageflip";
-import React, { useState } from "react";
+import React, { useState, useEffect } from "react";
 import "../style/Mybook.css";
-import TwoImageGalary from "./TwoImageModule";
-import Profileoneimage from "./ProfileOneimagetext";
-import FourImageModule from "./FourImageModule";
+<<<<<<< HEAD
+import Profileoneimage from "../modules/ProfileOneimagetext";
+=======
+import SingleImageProfile from "./SingleImageProfile";
+import flipbookData from "../data/innerWheel.json";
+import Gridbackground from "./Fourimagegrid";
+>>>>>>> 5680cd7b8c8451dd289a2a4ea5217909b4f7e1ee
 
 const PageCover = React.forwardRef((props, ref) => {
   return (
@@ -17,17 +21,23 @@ const PageCover = React.forwardRef((props, ref) => {
 
 const Page = React.forwardRef((props, ref) => {
   return (
-    <div className="page" ref={ref}>
+    <div className="page " ref={ref}>
       <h5>Page Header</h5>
       {props.children}
-      <p className="page-number">{props.number}</p>
+      <p>{props.number}</p>
     </div>
   );
 });
 
 function MyBook(props) {
   const [text, setText] = useState("Will be displayed here.");
+  const [pages, setPages] = useState([]);
 
+  useEffect(() => {
+    // Fetch data from JSON file
+    // Assuming flipbookData.json is an array of page objects
+    setPages(flipbookData);
+  }, []);
   return (
     <div className="bg-container">
       <div className="album-web">
@@ -40,17 +50,15 @@ function MyBook(props) {
           maxHeight={1350}
           showCover={true}
           flippingTime={1000}
-          style={{ margin: "0 auto", marginTop: "20px" }}
+          style={{ margin: "0 auto" }}
           maxShadowOpacity={0.5}
+          maxOpacity={10}
         >
           <PageCover>WELCOME TO INNERWHEEL</PageCover>
           <PageCover></PageCover>
-          <Page number="10">{/* <Profileoneimage></Profileoneimage> */}</Page>
-          <Page number="2">
-            <TwoImageGalary></TwoImageGalary>
-          </Page>
-          <Page>
-            <FourImageModule></FourImageModule>
+
+          <Page number="1">
+            <Profileoneimage></Profileoneimage>
           </Page>
           <Page number="4"></Page>
           <Page number="5"></Page>
@@ -99,7 +107,6 @@ function MyBook(props) {
           <Page number="48"></Page>
           <Page number="49"></Page>
           <Page number="50"></Page>
-
           <PageCover></PageCover>
 
           <PageCover>Thank You</PageCover>
