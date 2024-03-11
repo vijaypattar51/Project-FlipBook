@@ -1,13 +1,9 @@
 import HTMLFlipBook from "react-pageflip";
 import React, { useState, useEffect } from "react";
 import "../style/Mybook.css";
-<<<<<<< HEAD
-import Profileoneimage from "../modules/ProfileOneimagetext";
-=======
 import SingleImageProfile from "./SingleImageProfile";
 import flipbookData from "../data/innerWheel.json";
 import Gridbackground from "./Fourimagegrid";
->>>>>>> 5680cd7b8c8451dd289a2a4ea5217909b4f7e1ee
 
 const PageCover = React.forwardRef((props, ref) => {
   return (
@@ -57,9 +53,7 @@ function MyBook(props) {
           <PageCover>WELCOME TO INNERWHEEL</PageCover>
           <PageCover></PageCover>
 
-          <Page number="1">
-            <Profileoneimage></Profileoneimage>
-          </Page>
+          <Page number="1"></Page>
           <Page number="4"></Page>
           <Page number="5"></Page>
           <Page number="6"></Page>
