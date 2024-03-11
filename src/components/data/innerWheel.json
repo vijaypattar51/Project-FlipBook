@@ -1,0 +1,31 @@
+[
+  {
+    "component": "SingleImageProfile",
+    "data": {}
+  },
+  {
+    "component": "SingleImageProfile",
+    "data": {}
+  },
+  {
+    "component": "Profilecard",
+    "data": {
+      "imageSource": "/Images/Trish.jpg",
+      "profileTitle": "John Doe - SpecShyamial Title 1"
+    }
+  },
+  {
+    "component": "Profilecard",
+    "data": {
+      "imageSource": "/Images/Trish.jpg",
+      "profileTitle": "Test 2"
+    }
+  },
+  {
+    "component": "Profilecard",
+    "data": {
+      "imageSource": "/Images/Trish.jpg",
+      "profileTitle": "Test 4"
+    }
+  }
+]

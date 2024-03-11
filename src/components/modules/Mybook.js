@@ -1,7 +1,8 @@
 import HTMLFlipBook from "react-pageflip";
-import React, { useState } from "react";
+import React, { useState, useEffect } from "react";
 import "../style/Mybook.css";
 import SingleImageProfile from "./SingleImageProfile";
+import flipbookData from "../data/innerWheel.json";
 import Gridbackground from "./Fourimagegrid";
 
 const PageCover = React.forwardRef((props, ref) => {
@@ -30,7 +31,13 @@ const Page = React.forwardRef((props, ref) => {
 
 function MyBook(props) {
   const [text, setText] = useState("Will be displayed here.");
+  const [pages, setPages] = useState([]);
 
+  useEffect(() => {
+    // Fetch data from JSON file
+    // Assuming flipbookData.json is an array of page objects
+    setPages(flipbookData);
+  }, []);
   return (
     <div className="bg-container">
       <div className="album-web">
@@ -49,8 +56,16 @@ function MyBook(props) {
         >
           <PageCover>WELCOME TO INNERWHEEL</PageCover>
           <PageCover></PageCover>
+          {pages.map((page, index) => {
+            const Component = React.lazy(() => import(`./${page.component}`));
 
-          <Page number="1">
+            return (
+              <Page number={index}>
+                <Component key={index} {...page.data} />
+              </Page>
+            );
+          })}
+          {/* <Page number="1">
             <hr></hr>
             <SingleImageProfile></SingleImageProfile>
           </Page>
@@ -107,7 +122,7 @@ function MyBook(props) {
           <Page number="47"></Page>
           <Page number="48"></Page>
           <Page number="49"></Page>
-          <Page number="50"></Page>
+          <Page number="50"></Page> */}
           <PageCover></PageCover>
           <PageCover>Thank You</PageCover>
         </HTMLFlipBook>
