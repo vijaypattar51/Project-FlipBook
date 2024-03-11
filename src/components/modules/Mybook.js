@@ -3,6 +3,7 @@ import React, { useState } from "react";
 import "../style/Mybook.css";
 import SingleImageProfile from "./SingleImageProfile";
 import Gridbackground from "./Fourimagegrid";
+import Fourimagegrid from "./Fourimagegrid";
 
 const PageCover = React.forwardRef((props, ref) => {
   return (
@@ -13,6 +14,35 @@ const PageCover = React.forwardRef((props, ref) => {
     </div>
   );
 });
+
+const imageInfos = [
+  {
+    imageSource: "/Images/Trish.jpg",
+    profileTitle: "John Doe - Special Title 1",
+    cardWidth: "12rem",
+    cardHeight: "95%"
+  },
+  {
+    imageSource: "/Images/Trish.jpg",
+    profileTitle: "John Doe - Special Title 2",
+    cardWidth: "12rem",
+    cardHeight: "95%"
+  },
+  {
+    imageSource: "/Images/Trish.jpg",
+    profileTitle: "Jane Doe - Special Title 3",
+    cardWidth: "12rem",
+    cardHeight: "95%"
+  },
+  // {
+  //   imageSource: "/Images/Trish.jpg",
+  //   profileTitle: "Jane Doe - Special Title 3",
+  //   cardWidth: "12rem",
+  //   cardHeight: "95%"
+  // },
+ // Add more image info objects as needed
+];
+
 
 const Page = React.forwardRef((props, ref) => {
   return (
@@ -61,7 +91,9 @@ function MyBook(props) {
             <hr></hr>
             <Gridbackground></Gridbackground>
           </Page>
-          <Page number="4"></Page>
+          <Page number="4">
+          <Fourimagegrid imageInfos={imageInfos} />
+          </Page>
           <Page number="5"></Page>
           <Page number="6"></Page>
           <Page number="7"></Page>
