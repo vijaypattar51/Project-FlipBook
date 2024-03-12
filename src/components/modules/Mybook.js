@@ -58,7 +58,7 @@ function MyBook(props) {
           <PageCover></PageCover>
           {pages.map((page, index) => {
             const Component = React.lazy(() => import(`./${page.component}`));
-
+            console.log(page, Component);
             return (
               <Page number={index}>
                 <Component key={index} {...page.data} />

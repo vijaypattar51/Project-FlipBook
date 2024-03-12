@@ -36,7 +36,7 @@
     }
   },
   {
-    "component": "FourImageModule",
+    "component": "FourBy1Data",
     "data": {
       "pageTitle": "Association Executive Committee 2023-24",
       "fourby1data": [
