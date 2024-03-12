@@ -27,5 +27,44 @@
       "imageSource": "/Images/Trish.jpg",
       "profileTitle": "Test 4"
     }
+  },
+  {
+    "component": "Profilecard",
+    "data": {
+      "imageSource": "/Images/Trish.jpg",
+      "profileTitle": "Test 4"
+    }
+  },
+  {
+    "component": "FourImageModule",
+    "data": {
+      "pageTitle": "Association Executive Committee 2023-24",
+      "fourby1data": [
+        {
+          "imagesrc": "/flipbookimages/image1.jpg",
+          "line1": "Association Executive Committee 2023-24 Association President & National Representative",
+          "line2": " Mrs. PREETI GUGNANI (District 301)",
+          "line3": "399/19, Green Road, Rohtak-124001, Haryana 9991250000/7506200000 iwindiaPreetigugnani@gmail.com"
+        },
+        {
+          "imagesrc": "/flipbookimages/image1.jpg",
+          "line1": "Association vice president & deputy national representative",
+          "line2": "Mrs. SUNITA JAIN (District 305)",
+          "line3": " T-1 T-3, Parikalp Home A- 37/38, Harishankar Puram Gwalior-474002 (M.P.) 9425115-409 jainsunita.lwc@gmail.com"
+        },
+        {
+          "imagesrc": "/flipbookimages/image1.jpg",
+          "line1": "Immediate Past Association President",
+          "line2": " President DR. SURJIT KAUR (District 307)",
+          "line3": "Kapurthala Hospital & Nursing Home, Jalandhar Road, Kapurthala-144601, Punjab 9814063457 iwsurjitdr@gmail.com"
+        },
+        {
+          "imagesrc": "/flipbookimages/image1.jpg",
+          "line1": "Honorary Association Secretary",
+          "line2": "Mrs. VINUTHA HARISH (District 319)",
+          "line3": " Sriram, 364 19th F Main Road, 1st N Block Rajajinagar Bangalore 560010, Karnataka 9448088052 vinuthaharishas2324@gmail.com"
+        }
+      ]
+    }
   }
 ]
