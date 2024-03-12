@@ -1,10 +1,7 @@
 import HTMLFlipBook from "react-pageflip";
 import React, { useState, useEffect } from "react";
 import "../style/Mybook.css";
-import SingleImageProfile from "./SingleImageProfile";
-import flipbookData from "../data/innerWheel.json";
-import Gridbackground from "./Fourimagegrid";
-import Fourimagegrid from "./Fourimagegrid";
+import flipbookData from "../data/innerWheel.json"; 
 
 const PageCover = React.forwardRef((props, ref) => {
   return (
@@ -16,33 +13,33 @@ const PageCover = React.forwardRef((props, ref) => {
   );
 });
 
-const imageInfos = [
-  {
-    imageSource: "/Images/Trish.jpg",
-    profileTitle: "John Doe - Special Title 1",
-    cardWidth: "12rem",
-    cardHeight: "95%"
-  },
-  {
-    imageSource: "/Images/Trish.jpg",
-    profileTitle: "John Doe - Special Title 2",
-    cardWidth: "12rem",
-    cardHeight: "95%"
-  },
-  {
-    imageSource: "/Images/Trish.jpg",
-    profileTitle: "Jane Doe - Special Title 3",
-    cardWidth: "12rem",
-    cardHeight: "95%"
-  },
-  // {
-  //   imageSource: "/Images/Trish.jpg",
-  //   profileTitle: "Jane Doe - Special Title 3",
-  //   cardWidth: "12rem",
-  //   cardHeight: "95%"
-  // },
- // Add more image info objects as needed
-];
+// const imageInfos = [
+//   {
+//     imageSource: "/Images/Trish.jpg",
+//     profileTitle: "John Doe - Special Title 1",
+//     cardWidth: "12rem",
+//     cardHeight: "95%"
+//   },
+//   {
+//     imageSource: "/Images/Trish.jpg",
+//     profileTitle: "John Doe - Special Title 2",
+//     cardWidth: "12rem",
+//     cardHeight: "95%"
+//   },
+//   {
+//     imageSource: "/Images/Trish.jpg",
+//     profileTitle: "Jane Doe - Special Title 3",
+//     cardWidth: "12rem",
+//     cardHeight: "95%"
+//   },
+//   // {
+//   //   imageSource: "/Images/Trish.jpg",
+//   //   profileTitle: "Jane Doe - Special Title 3",
+//   //   cardWidth: "12rem",
+//   //   cardHeight: "95%"
+//   // },
+//  // Add more image info objects as needed
+// ];
 
 
 const Page = React.forwardRef((props, ref) => {

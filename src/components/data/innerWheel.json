@@ -27,5 +27,73 @@
       "imageSource": "/Images/Trish.jpg",
       "profileTitle": "Test 4"
     }
+  },
+  {
+    "component": "Fourimagegrid2BY2",
+    "data": {
+      "imageInfos": [
+        {
+          "imageSource": "/Images/Trish.jpg",
+          "profileTitle": "John Doe - Special Title 1",
+          "cardWidth": "11rem",
+          "cardHeight": "95%"
+        },
+        {
+          "imageSource": "/Images/Trish.jpg",
+          "profileTitle": "John Doe - Special Title 2",
+          "cardWidth": "11rem",
+          "cardHeight": "95%"
+        },
+        {
+          "imageSource": "/Images/Trish.jpg",
+          "profileTitle": "Jane Doe - Special Title 3",
+          "cardWidth": "11rem",
+          "cardHeight": "95%"
+        }
+      ],
+      "profileTitle":"District Events Of 2023-2024",
+      "profileSubTitle1":"PDC Meet",
+      "profileSubTitle2":"Ojaswini",
+      "profileSub1":"30th July 2023",
+      "profileSub2":"Host club:IWC Hubli Bling De Mid Town"
+    }
+  },
+  
+  {
+    "component": "Fourimagegrid2BY2",
+    "data": {
+      "imageInfos": [
+        {
+          "imageSource": "/Images/Trish.jpg",
+          "profileTitle": "John Doe - Special Title 1",
+          "cardWidth": "11rem",
+          "cardHeight": "95%"
+        },
+        {
+          "imageSource": "/Images/Trish.jpg",
+          "profileTitle": "John Doe - Special Title 2",
+          "cardWidth": "11rem",
+          "cardHeight": "95%"
+        },
+        {
+          "imageSource": "/Images/Trish.jpg",
+          "profileTitle": "Jane Doe - Special Title 3",
+          "cardWidth": "11rem",
+          "cardHeight": "95%"
+        },
+        {
+          "imageSource": "/Images/Trish.jpg",
+          "profileTitle": "Jane Doe - Special Title 3",
+          "cardWidth": "11rem",
+          "cardHeight": "95%"
+        }
+      ],
+      "profileTitle":"District Events Of 2023-2024",
+      "profileSubTitle1":"PDC Meet",
+      "profileSubTitle2":"Ojaswini",
+      "profileSub1":"30th July 2023",
+      "profileSub2":"Host club:IWC Hubli Bling De Mid Town"
+    }
   }
+  
 ]
