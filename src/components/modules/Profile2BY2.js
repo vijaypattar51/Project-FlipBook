@@ -2,14 +2,15 @@
 import React from "react";
 import { Container, Row, Col } from "react-bootstrap";
 import Profilecard from "./Profilecard";
+import "../style/Profile2BY2.css";
 
-const Fourimagegrid2BY2 = ({ imageInfos, profileTitle, profileSubTitle1, profileSubTitle2, profileSub1, profileSub2 }) => {
+const Profile2BY2 = ({ imageInfos, profileTitle, profileSubTitle1, profileSubTitle2, profileSub1, profileSub2 }) => {
   
   const totalImages = imageInfos.length;
   const isThreeImages = totalImages === 3;
 
   return (
-    <Container>
+    <Container className="imagePhoto">
       {profileTitle && (
         <h3 className="fb-title font-weight-bold text-primary">
           {profileTitle}
@@ -46,7 +47,7 @@ const Fourimagegrid2BY2 = ({ imageInfos, profileTitle, profileSubTitle1, profile
         )}
       </Row>
 
-      <Row style={{ marginTop: "-1rem" }}>
+      <Row style={{ marginTop: "-.1" }}>
         {imageInfos.slice(0, 2).map((info, index) => (
           <Col key={index} md={6}>
             <Profilecard
@@ -62,7 +63,7 @@ const Fourimagegrid2BY2 = ({ imageInfos, profileTitle, profileSubTitle1, profile
       </Row>
 
       {!isThreeImages && (
-        <Row style={{ marginTop: "-1rem" }}>
+        <Row style={{ marginTop: "-.1" }}>
           {imageInfos.slice(2).map((info, index) => (
             <Col key={index} md={6}>
               <Profilecard 
@@ -70,7 +71,6 @@ const Fourimagegrid2BY2 = ({ imageInfos, profileTitle, profileSubTitle1, profile
                 profileTitle={info.profileTitle}
                 cardWidth={info.cardWidth}
                 cardHeight={info.cardHeight}
-                classNameForImage="test123"
                 
 
                 
@@ -82,7 +82,7 @@ const Fourimagegrid2BY2 = ({ imageInfos, profileTitle, profileSubTitle1, profile
       )}
 
       {isThreeImages  && (
-        <Row style={{ marginTop: "-1rem" }}>
+        <Row style={{ marginTop: "-.1" }}>
           <Col md={{ span: 6, offset: 3 }}>
             <Profilecard 
               imageSource={imageInfos[2].imageSource}
@@ -99,5 +99,5 @@ const Fourimagegrid2BY2 = ({ imageInfos, profileTitle, profileSubTitle1, profile
   );
 };
 
-export default Fourimagegrid2BY2;
+export default Profile2BY2;
 
