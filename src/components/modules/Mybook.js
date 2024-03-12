@@ -17,10 +17,14 @@ const PageCover = React.forwardRef((props, ref) => {
 
 const Page = React.forwardRef((props, ref) => {
   return (
-    <div className="page " ref={ref}>
-      <h5>Page Header</h5>
-      {props.children}
-      <p>{props.number}</p>
+    <div className="page" ref={ref}>
+      <div className="page-content">
+        <div className="page-header">
+          <h5>Page Header</h5>
+        </div>
+        <div className="page-main-content">{props.children}</div>
+      </div>
+      <p className="page-number">{props.number}</p>
     </div>
   );
 });
@@ -52,57 +56,17 @@ function MyBook(props) {
         >
           <PageCover>WELCOME TO INNERWHEEL</PageCover>
           <PageCover></PageCover>
+          {pages.map((page, index) => {
+            const Component = React.lazy(() => import(`./${page.component}`));
 
-          <Page number="1"></Page>
-          <Page number="4"></Page>
-          <Page number="5"></Page>
-          <Page number="6"></Page>
-          <Page number="7"></Page>
-          <Page number="8"></Page>
-          <Page number="9"></Page>
-          <Page number="10"></Page>
-          <Page number="11"></Page>
-          <Page number="12"></Page>
-          <Page number="13"></Page>
-          <Page number="14"></Page>
-          <Page number="15"></Page>
-          <Page number="16"></Page>
-          <Page number="17"></Page>
-          <Page number="18"></Page>
-          <Page number="19"></Page>
-          <Page number="20"></Page>
-          <Page number="21"></Page>
-          <Page number="22"></Page>
-          <Page number="23"></Page>
-          <Page number="24"></Page>
-          <Page number="25"></Page>
-          <Page number="26"></Page>
-          <Page number="27"></Page>
-          <Page number="28"></Page>
-          <Page number="29"></Page>
-          <Page number="30"></Page>
-          <Page number="31"></Page>
-          <Page number="32"></Page>
-          <Page number="33"></Page>
-          <Page number="34"></Page>
-          <Page number="35"></Page>
-          <Page number="36"></Page>
-          <Page number="37"></Page>
-          <Page number="38"></Page>
-          <Page number="39"></Page>
-          <Page number="40"></Page>
-          <Page number="41"></Page>
-          <Page number="42"></Page>
-          <Page number="43"></Page>
-          <Page number="44"></Page>
-          <Page number="45"></Page>
-          <Page number="46"></Page>
-          <Page number="47"></Page>
-          <Page number="48"></Page>
-          <Page number="49"></Page>
-          <Page number="50"></Page>
+            return (
+              <Page number={index}>
+                <Component key={index} {...page.data} />
+              </Page>
+            );
+          })}
+
           <PageCover></PageCover>
-
           <PageCover>Thank You</PageCover>
         </HTMLFlipBook>
         <br></br>
