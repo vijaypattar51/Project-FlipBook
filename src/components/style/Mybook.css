@@ -7,6 +7,7 @@
   box-shadow: 0 1.5em 3em -1em rgb(70, 69, 69);
   position: relative;
   height: 100%;
+  background-size: cover;
   /* background: #8e1919; */
 }
 
@@ -20,15 +21,68 @@
 
 .page-number {
   position: absolute;
-  bottom: 0px;
+  bottom: -17px;
   left: 50%;
   transform: translateX(-50%);
+  color: #020202;
+  font-size: 15px;
 }
 
 .cover {
   background-color: rgb(4, 8, 246);
   /* box-shadow: 0 1.5em 3em -1em rgb(70, 69, 69); */
 }
-.page.page.p {
-  display: inline;
+
+.page-header {
+  /* Set your header background color */
+  color: #ffffff; /* Set your header text color */
+  padding: 10px;
+}
+
+.header-wave {
+  height: 4px; /* Adjust the height of the wave as needed */
+  /* Set the same background color as the header */
+  border-radius: 0 0 50% 50%; /* Creates a wave effect */
+}
+
+.page-main-content {
+  flex-grow: 1;
+  padding: 20px;
+}
+
+/* Mybook.css */
+
+/* ... (previous styles) */
+
+.page-footer {
+  position: absolute;
+  bottom: 0;
+  left: 10px;
+  right: 10px; /* Add this line to cut the right edge with a 20px margin */
+  width: calc(100% - 20px); /* Adjust the width to account for the margins */
+  background: #0cb9e4;
+  color: #000000;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  margin-bottom: 15px;
+}
+
+.page-number-container {
+  border-radius: 10px;
+  background: #fff;
+  color: #020202;
+  padding: 9px 20px;
+  /* font-size: 15px; */
+}
+
+.header-bar {
+  height: 40px; /* Adjust the height as needed */
+  background-color: #007bff; /* Example color, change it to your preferred color */
+}
+
+.profile-header {
+  margin-top: -30px;
 }

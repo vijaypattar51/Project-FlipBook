@@ -1,11 +1,29 @@
 [
   {
     "component": "SingleImageProfile",
-    "data": {}
+    "data": {
+      "imageSource": "/Images/Trish.jpg",
+      "profileTitle": "Trish Douglas - SpecShyamial Title 1",
+      "profileText": [
+        "Trish Douglas, Club: Montrose, District: 1, Country: GB&I, Approx. members 11900. As a successful hotelier for over 30 years, I would describe myself as a people person with a caring attitude. My 34 years membership of Inner Wheel have taught me how important these qualities are. I lead from the front yet firmly believe in teamwork in Inner Wheel as in business. Inner Wheel has given me many positive experiences, especially through my involvement in International Service - my absolute passion. I was delighted to be invited to join the Committee organizing the new IIW Covid 19 Charity, had the honor of serving as your Vice President, I would use all this experience for the advancement of Inner Wheel.",
+        "The unprecedented worldwide pandemic with its many restrictions has only served to underline how important our ideals of personal service are. Working together in friendship and with International Understanding we have, through the dedication, kindness and generosity of members proved that Together We Can. Indeed, our first virtual International Inner Wheel Convention demonstrated our commitment to Lead the Change, encouraging us to embrace the three-year social project for the empowerment of women and girls everywhere.",
+        "Strong Women, Stronger World.",
+        "In 1924, 27 forward-thinking, determined, dedicated ladies wishing to serve, were inspired to found our great organization. With that same determination, dedication, and ambition, I will be inspired to pick up the baton and move resolutely towards an inviting new century of Inner Wheel."
+      ]
+    }
   },
   {
     "component": "SingleImageProfile",
-    "data": {}
+    "data": {
+      "imageSource": "/Images/Trish.jpg",
+      "profileTitle": "Trish Douglas - SpecShyamial Title 1",
+      "profileText": [
+        "Trish Douglas, Club: Montrose, District: 1, Country: GB&I, Approx. members 11900. As a successful hotelier for over 30 years, I would describe myself as a people person with a caring attitude. My 34 years membership of Inner Wheel have taught me how important these qualities are. I lead from the front yet firmly believe in teamwork in Inner Wheel as in business. Inner Wheel has given me many positive experiences, especially through my involvement in International Service - my absolute passion. I was delighted to be invited to join the Committee organizing the new IIW Covid 19 Charity, had the honor of serving as your Vice President, I would use all this experience for the advancement of Inner Wheel.",
+        "The unprecedented worldwide pandemic with its many restrictions has only served to underline how important our ideals of personal service are. Working together in friendship and with International Understanding we have, through the dedication, kindness and generosity of members proved that Together We Can. Indeed, our first virtual International Inner Wheel Convention demonstrated our commitment to Lead the Change, encouraging us to embrace the three-year social project for the empowerment of women and girls everywhere.",
+        "Strong Women, Stronger World.",
+        "In 1924, 27 forward-thinking, determined, dedicated ladies wishing to serve, were inspired to found our great organization. With that same determination, dedication, and ambition, I will be inspired to pick up the baton and move resolutely towards an inviting new century of Inner Wheel."
+      ]
+    }
   },
   {
     "component": "Profilecard",
@@ -15,26 +33,21 @@
     }
   },
   {
-    "component": "Profilecard",
+    "component": "TwoBy1Data",
     "data": {
-      "imageSource": "/Images/Trish.jpg",
-      "profileTitle": "Test 2"
+      "twoby1data": [
+        {
+          "pageTitle": "With Association CCCC Azagu Annamali",
+          "imagesrc": "/Images/Trish.jpg"
+        },
+        {
+          "pageTitle": "With Past IIW President Zenidar Farcon",
+          "imagesrc": "/Images/Trish.jpg"
+        }
+      ]
     }
   },
-  {
-    "component": "Profilecard",
-    "data": {
-      "imageSource": "/Images/Trish.jpg",
-      "profileTitle": "Test 4"
-    }
-  },
-  {
-    "component": "Profilecard",
-    "data": {
-      "imageSource": "/Images/Trish.jpg",
-      "profileTitle": "Test 4"
-    }
-  },
+
   {
     "component": "FourBy1Data",
     "data": {
@@ -65,6 +78,13 @@
           "line3": " Sriram, 364 19th F Main Road, 1st N Block Rajajinagar Bangalore 560010, Karnataka 9448088052 vinuthaharishas2324@gmail.com"
         }
       ]
+    }
+  },
+  {
+    "component": "Profilecard",
+    "data": {
+      "imageSource": "/Images/Trish.jpg",
+      "profileTitle": "Test 2"
     }
   }
 ]

@@ -6,12 +6,11 @@
 }
 .flipbookimage {
   position: relative;
-  top: 20%;
+  top: 10%;
   left: 2.5%;
 }
 .card-container {
-  height: 125px;
-
+  height: 110px;
   border-radius: 10px 10px 10px 10px;
 }
 .flipbooktext {
