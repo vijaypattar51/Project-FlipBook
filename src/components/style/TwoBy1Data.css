@@ -1,0 +1,19 @@
+.resize {
+  font-size: 20px;
+  text-align: center;
+  text-decoration: underline;
+}
+.imageborder {
+  border-radius: 10px 10px 10px 10px;
+  box-shadow: -4px 3px 0px 1px rgb(0, 142, 212);
+}
+.dotpoint {
+  padding: 0px;
+  height: 12px;
+  width: 15px !important;
+  margin-left: 2px;
+  top: 130px;
+  border-radius: 50%;
+  position: relative;
+  background-color: blue;
+}

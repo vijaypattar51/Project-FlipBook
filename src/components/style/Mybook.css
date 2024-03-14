@@ -7,13 +7,13 @@
   position: relative;
   height: 100%;
   background-size: cover;
+  /* background: #8e1919; */
 }
 
 .page-content {
   height: 100%;
   width: 100%;
   background-image: url("/public/Images/pagebg1.png");
-
 }
 
 .page-number {
@@ -45,7 +45,7 @@
 
 .page-main-content {
   flex-grow: 1;
-  padding: 20px;
+  padding: 0px 20px;
 }
 
 .page-footer {
