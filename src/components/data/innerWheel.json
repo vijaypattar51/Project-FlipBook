@@ -2,34 +2,27 @@
   {
     "component": "SingleImageProfile",
     "data": {
+      "pageHeader": "Profile",
       "imageSource": "/Images/Trish.jpg",
       "profileTitle": "Trish Douglas - SpecShyamial Title 1",
-      "profileText": [
-        "Trish Douglas, Club: Montrose, District: 1, Country: GB&I, Approx. members 11900. As a successful hotelier for over 30 years, I would describe myself as a people person with a caring attitude. My 34 years membership of Inner Wheel have taught me how important these qualities are. I lead from the front yet firmly believe in teamwork in Inner Wheel as in business. Inner Wheel has given me many positive experiences, especially through my involvement in International Service - my absolute passion. I was delighted to be invited to join the Committee organizing the new IIW Covid 19 Charity, had the honor of serving as your Vice President, I would use all this experience for the advancement of Inner Wheel.",
-        "The unprecedented worldwide pandemic with its many restrictions has only served to underline how important our ideals of personal service are. Working together in friendship and with International Understanding we have, through the dedication, kindness and generosity of members proved that Together We Can. Indeed, our first virtual International Inner Wheel Convention demonstrated our commitment to Lead the Change, encouraging us to embrace the three-year social project for the empowerment of women and girls everywhere.",
-        "Strong Women, Stronger World.",
-        "In 1924, 27 forward-thinking, determined, dedicated ladies wishing to serve, were inspired to found our great organization. With that same determination, dedication, and ambition, I will be inspired to pick up the baton and move resolutely towards an inviting new century of Inner Wheel."
-      ]
+      "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p>Trish Douglas, Club: Montrose, District: 1, Country: GB&I, Approx. members 11900. As a successful hotelier for over 30 years, I would describe myself as a people person with a caring attitude. My 34 years membership of Inner Wheel have taught me how important these qualities are. I lead from the front yet firmly believe in teamwork in Inner Wheel as in business. Inner Wheel has given me many positive experiences, especially through my involvement in International Service - my absolute passion. I was delighted to be invited to join the Committee organizing the new IIW Covid 19 Charity, had the honor of serving as your Vice President, I would use all this experience for the advancement of Inner Wheel.</p><p>The unprecedented worldwide pandemic with its many restrictions has only served to underline how important our ideals of personal service are. Working together in friendship and with International Understanding we have, through the dedication, kindness and generosity of members proved that Together We Can. Indeed, our first virtual International Inner Wheel Convention demonstrated our commitment to Lead the Change, encouraging us to embrace the three-year social project for the empowerment of women and girls everywhere.</p><p>Strong Women, Stronger World.</p><p>In 1924, 27 forward-thinking, determined, dedicated ladies wishing to serve, were inspired to found our great organization. With that same determination, dedication, and ambition, I will be inspired to pick up the baton and move resolutely towards an inviting new century of Inner Wheel.</p>"
     }
   },
+
   {
     "component": "SingleImageProfile",
     "data": {
+      "pageHeader": "Profile",
       "imageSource": "/Images/Trish.jpg",
       "profileTitle": "Trish Douglas - SpecShyamial Title 1",
-      "profileText": [
-        "Trish Douglas, Club: Montrose, District: 1, Country: GB&I, Approx. members 11900. As a successful hotelier for over 30 years, I would describe myself as a people person with a caring attitude. My 34 years membership of Inner Wheel have taught me how important these qualities are. I lead from the front yet firmly believe in teamwork in Inner Wheel as in business. Inner Wheel has given me many positive experiences, especially through my involvement in International Service - my absolute passion. I was delighted to be invited to join the Committee organizing the new IIW Covid 19 Charity, had the honor of serving as your Vice President, I would use all this experience for the advancement of Inner Wheel.",
-        "The unprecedented worldwide pandemic with its many restrictions has only served to underline how important our ideals of personal service are. Working together in friendship and with International Understanding we have, through the dedication, kindness and generosity of members proved that Together We Can. Indeed, our first virtual International Inner Wheel Convention demonstrated our commitment to Lead the Change, encouraging us to embrace the three-year social project for the empowerment of women and girls everywhere.",
-        "Strong Women, Stronger World.",
-        "In 1924, 27 forward-thinking, determined, dedicated ladies wishing to serve, were inspired to found our great organization. With that same determination, dedication, and ambition, I will be inspired to pick up the baton and move resolutely towards an inviting new century of Inner Wheel."
-      ]
+      "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p>Trish Douglas, Club: Montrose, District: 1, Country: GB&I, Approx. members 11900. As a successful hotelier for over 30 years, I would describe myself as a people person with a caring attitude. My 34 years membership of Inner Wheel have taught me how important these qualities are. I lead from the front yet firmly believe in teamwork in Inner Wheel as in business. Inner Wheel has given me many positive experiences, especially through my involvement in International Service - my absolute passion. I was delighted to be invited to join the Committee organizing the new IIW Covid 19 Charity, had the honor of serving as your Vice President, I would use all this experience for the advancement of Inner Wheel.</p><p>The unprecedented worldwide pandemic with its many restrictions has only served to underline how important our ideals of personal service are. Working together in friendship and with International Understanding we have, through the dedication, kindness and generosity of members proved that Together We Can. Indeed, our first virtual International Inner Wheel Convention demonstrated our commitment to Lead the Change, encouraging us to embrace the three-year social project for the empowerment of women and girls everywhere.</p><p>Strong Women, Stronger World.</p><p>In 1924, 27 forward-thinking, determined, dedicated ladies wishing to serve, were inspired to found our great organization. With that same determination, dedication, and ambition, I will be inspired to pick up the baton and move resolutely towards an inviting new century of Inner Wheel.</p>"
     }
   },
   {
     "component": "Profilecard",
     "data": {
-      "imageSource": "/Images/Trish.jpg",
-      "profileTitle": "John Doe - SpecShyamial Title 1"
+      "imageSource": "",
+      "profileTitle": ""
     }
   },
   {
@@ -85,6 +78,73 @@
     "data": {
       "imageSource": "/Images/Trish.jpg",
       "profileTitle": "Test 2"
+    }
+  },
+  {
+    "component": "Profile2BY2",
+    "data": {
+      "imageInfos": [
+        {
+          "imageSource": "/Images/Trish.jpg",
+          "profileTitle": "John Doe - Special Title 1",
+          "cardWidth": "10rem",
+          "cardHeight": "90%"
+        },
+        {
+          "imageSource": "/Images/Trish.jpg",
+          "profileTitle": "John Doe - Special Title 2",
+          "cardWidth": "10rem",
+          "cardHeight": "90%"
+        },
+        {
+          "imageSource": "/Images/Trish.jpg",
+          "profileTitle": "Jane Doe - Special Title 3",
+          "cardWidth": "10rem",
+          "cardHeight": "90%"
+        }
+      ],
+      "profileTitle": "District Events Of 2023-2024",
+      "profileSubTitle1": "PDC Meet",
+      "profileSubTitle2": "Ojaswini",
+      "profileSub1": "30th July 2023",
+      "profileSub2": "Host club:IWC Hubli Bling De Mid Town"
+    }
+  },
+
+  {
+    "component": "Profile2BY2",
+    "data": {
+      "imageInfos": [
+        {
+          "imageSource": "/Images/Trish.jpg",
+          "profileTitle": "John Doe - Special Title 1",
+          "cardWidth": "10rem",
+          "cardHeight": "90%"
+        },
+        {
+          "imageSource": "/Images/Trish.jpg",
+          "profileTitle": "John Doe - Special Title 2",
+          "cardWidth": "10rem",
+          "cardHeight": "90%"
+        },
+        {
+          "imageSource": "/Images/Trish.jpg",
+          "profileTitle": "Jane Doe - Special Title 3",
+          "cardWidth": "10rem",
+          "cardHeight": "90%"
+        },
+        {
+          "imageSource": "/Images/Trish.jpg",
+          "profileTitle": "Jane Doe - Special Title 3",
+          "cardWidth": "10rem",
+          "cardHeight": "90%"
+        }
+      ],
+      "profileTitle": "District Events Of 2023-2024",
+      "profileSubTitle1": "PDC Meet",
+      "profileSubTitle2": "Ojaswini",
+      "profileSub1": "30th July 2023",
+      "profileSub2": "Host club:IWC Hubli Bling De Mid Town"
     }
   }
 ]
