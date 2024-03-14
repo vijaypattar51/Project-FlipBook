@@ -1,26 +1,28 @@
-@import "~bootstrap/scss/bootstrap";
-
 // $white: #ffffff;
 $body-bg: #e3dddd;
 $navbar-light-color: #f8f8f8;
-$font-size-base: 1.25rem;
+// $font-size-base: 1.25rem;
 
 $theme-colors: (
-  "light": #d8f0e7,
-  "dark": #baaf5e,
-  "primary": #48ACDD,
-  "secondary": #00496d,
-  "info": #508d0c,
+  "light": #fff,
+  "dark": #000000,
+  "primary": #48acdd,
+  "secondary": #340068,
+  "tertiary": #508d0c,
   "success": #069d56,
   "warning": #e2c807,
   "danger": #f10602,
 );
 
 // $font-family: "ui-monospace";
-// $font-family-sans-serif: "Playfair Display", sans-serif;
-$font-family: "Open Sans";
-$font-size: "13px";
-@import "../node_modules/bootstrap/scss/bootstrap.scss";
+$font-family-sans-serif: "Black+Ops+One", sans-serif;
+$font-size: "20px";
+
+@import "~bootstrap/scss/bootstrap";
+
+// @import "../node_modules/bootstrap/scss/bootstrap.scss";
+
+// $font-size: "13px";
 // @import url("https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Eczar&family=Nunito+Sans:ital,opsz,wght@1,6..12,300&family=Open+Sans:ital,wght@0,500;1,400&family=Playfair+Display:wght@400;900&family=Roboto:wght@700&display=swap");
 @import url("https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Open+Sans:ital,wght@0,500;1,400&family=Pacifico&display=swap");
 
