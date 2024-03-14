@@ -37,12 +37,12 @@
     "data": {
       "twoby1data": [
         {
-          "pageTitle": "With Association CCCC Azagu Annamali",
-          "imagesrc": "/Images/Trish.jpg"
+          "profileTitle": "With Association CCCC Azagu Annamali",
+          "imagesrc": "/flipbookimages/image1.jpg"
         },
         {
-          "pageTitle": "With Past IIW President Zenidar Farcon",
-          "imagesrc": "/Images/Trish.jpg"
+          "profileTitle": "With Past IIW President Zenidar Farcon",
+          "imagesrc": "/flipbookimages/image1.jpg"
         }
       ]
     }

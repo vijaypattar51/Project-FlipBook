@@ -1,33 +1,36 @@
-// import { Card, Col, Container, Row } from "react-bootstrap";
-// function TwoBy1Data({ twoby1data, pageTitle, item }) {
-//   return (
-//     <>
-//       <Container>
-//         {/* Loop through data -> fourby1data */}
-//         <h5>{pageTitle}</h5>
-//         {twoby1data.map((item, index) => {
-//           return (
-//             <Row
-//             // style={{ height: "100px", marginBottom: "7%" }}
-//             // className="px-2"
-//             >
-//               <div className="flipbookimage col-12">
-//                 <img className="flipbookimages" src={item.imagesrc} />
-//               </div>
-//               {/* <div className="card-container col-10 bg-primary ">
-//                 <div className="flipbooktext">
-//                   <p className="fw-bold pt-1 px-0 pb-0 m-0 text-white">
-//                     {item.line1}
-//                   </p>
-//                   <p className="fw-bold p-0 m-0">{item.line2}</p>
-//                   <p className="minimize">{item.line3}</p>
-//                 </div>
-//               </div> */}
-//             </Row>
-//           );
-//         })}
-//       </Container>
-//     </>
-//   );
-// }
-// export default TwoBy1Data;
+import { CardText, Container, Row } from "react-bootstrap";
+import React, { useEffect } from "react";
+import "../style/TwoBy1Data.css";
+
+const TwoBy1Data = ({ twoby1data, profileTitle, item }) => {
+  useEffect(() => {
+    console.log("", { twoby1data, profileTitle, item });
+  }, []);
+  return (
+    <>
+      <Container>
+        {/* Loop through data -> fourby1data */}
+        <h5>{profileTitle}</h5>
+        {twoby1data.map((item, index) => {
+          return (
+            <Row style={{ height: "250px" }}>
+              {" "}
+              <div className="dotpoint"></div>
+              <div style={{ height: "250px" }}>
+                <h4 className="resize text-primary">{item.profileTitle}</h4>
+
+                <img
+                  className="imageborder"
+                  src={item.imagesrc}
+                  height="75%"
+                  width="100%"
+                />
+              </div>
+            </Row>
+          );
+        })}
+      </Container>
+    </>
+  );
+};
+export default TwoBy1Data;
