@@ -19,10 +19,9 @@
     }
   },
   {
-    "component": "Profilecard",
+    "component": "ChapterTitle",
     "data": {
-      "imageSource": "",
-      "profileTitle": ""
+      "profileTitle": "DISTRICT EVENTS OF 2024"
     }
   },
   {
