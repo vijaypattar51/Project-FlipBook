@@ -1,0 +1,130 @@
+.clubofficial-card {
+  width: 400px;
+  height: 480px;
+  margin-top: 10px;
+  position: relative; 
+}
+
+/* Left semi-circle */
+.clubofficial-card::before,
+.clubofficial-card::after {
+  content: "";
+  position: absolute;
+  top: 30%;
+  width: 35px; 
+  height: 40px; 
+  border-radius: 60%;
+  background-color: #ffffff; 
+}
+
+.clubofficial-card::before {
+  left: -10px; 
+  transform: translateY(-50%);
+}
+
+/* Right semi-circle */
+.clubofficial-card::after {
+  right: -10px;
+  transform: translateY(-50%);
+}
+
+.president-table {
+  font-size: 11.5px;
+  text-align: start;
+  width: 440px;
+  margin-left: 30px;
+}
+
+.president-card {
+  width: 160px;
+  height: 90px;
+  border-radius: 0;
+  animation: sway 5s forwards; /* Animation duration set to 5 seconds */
+}
+
+@keyframes sway {
+  0% {
+    transform: rotate(0deg);
+  }
+  50% {
+    transform: rotate(15deg);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+}
+
+/* Define static state after animation */
+.president-card.stable {
+  animation: none; /* Remove animation */
+  transform: rotate(0deg); /* Set the card to the stable position */
+}
+
+
+.president-card-row {
+  display: flex;
+  justify-content: center;
+  margin-left: 2px;
+  margin-right: 5px;
+}
+
+.fifth-card {
+  display: flex;
+  justify-content: center;
+  margin-left: -50px;
+  position: relative; 
+}
+
+/* Left semi-circle for fifth card */
+.fifth-card::before,
+.fifth-card::after {
+  content: "";
+  position: absolute;
+  top: 20%; 
+  width: 25px; 
+  height: 15px; 
+  border-radius: 60%; 
+  background-color: #340068;   
+}
+
+.fifth-card::before {
+  left: -12px; 
+  transform: translateY(-50%);
+}
+
+/* Right semi-circle for fifth card */
+.fifth-card::after {
+  right: -12px; 
+  transform: translateY(-50%);
+}
+
+.president-hanging {
+  position: relative;
+  top: -14px;
+}
+
+.president-hanging::before,
+.president-hanging::after {
+  content: "";
+  position: absolute;
+  background-color:#48acdd;
+}
+
+/* Circle */
+.president-hanging::before {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* Vertical Line */
+.president-hanging::after {
+  width: 5px;
+  height: 5px;
+  top: 8px; 
+  left: 50%;
+  transform: translateX(-50%);
+}
