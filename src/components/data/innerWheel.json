@@ -166,5 +166,108 @@
       "profileSub1": "30th July 2023",
       "profileSub2": "Host club:IWC Hubli Bling De Mid Town"
     }
+  },
+  {
+    "component": "Clubofficial",
+    "data": {
+      "name": "IWC BANGLORE",
+      "tableData": [
+        { "label": "Charter Number", "value": "45321" },
+        { "label": "Date of formation", "value": "19/2/23" },
+        { "label": "Date of registration", "value": "30/3/23" },
+        { "label": "District chairman", "value": "Mrs. Nanda" },
+        { "label": "Charter president", "value": "Mrs. Anagha" },
+        { "label": "Members as on 30-4-23", "value": "16" }
+      ],
+      "presidents": [
+        {
+          "role": "President",
+          "name": "Mrs. Seema R. Tikke",
+          "address": "Adarsh Paramedical College Behind 5 T Bus stand Ramanagara, Chikkodi",
+          "email": "Seematikke@gmail.com",
+          "phone": "9611405632"
+        },
+        {
+          "role": "Secretary",
+          "name": "Bharti Ramesh Pujari",
+          "address": "Adarsh Paramedical College Behind 5 T Bus stand Ramanagara, Chikkodi",
+          "email": "Seematikke@gmail.com",
+          "phone": "9611405632"
+        },
+        {
+          "role": "Treasurer",
+          "name": "Mrs.Urmi AjitKumar Sherigar",
+          "address": "Adarsh Paramedical College Behind 5 T Bus stand Ramanagara, Chikkodi",
+          "email": "Seematikke@gmail.com",
+          "phone": "9611405632"
+        },
+        {
+          "role": "ISO",
+          "name": "Mrs. Seema R. Tikke",
+          "address": "Adarsh Paramedical College Behind 5 T Bus stand Ramanagara, Chikkodi",
+          "email": "Seematikke@gmail.com",
+          "phone": "9611405632"
+        },
+        {
+          "role": "Editor",
+          "name": "Mrs. Seema R. Tikke",
+          "address": "Adarsh Paramedical College Behind 5 T Bus stand Ramanagara, Chikkodi",
+          "email": "Seematikke@gmail.com",
+          "phone": "9611405632"
+        }
+      ]
+    }
+  },
+
+  {
+    "component": "Clubofficial",
+    "data": {
+      "name": "IWC BANGLORE",
+      "tableData": [
+        { "label": "Charter Number", "value": "45321" },
+        { "label": "Date of formation", "value": "19/2/23" },
+        { "label": "Date of registration", "value": "30/3/23" },
+        { "label": "District chairman", "value": "Mrs. Nanda" },
+        { "label": "Charter president", "value": "Mrs. Anagha" },
+        { "label": "Members as on 30-4-23", "value": "16" }
+      ],
+      "presidents": [
+        {
+          "role": "President",
+          "name": "Mrs. Seema R. Tikke",
+          "address": "Adarsh Paramedical College Behind 5 T Bus stand Ramanagara, Chikkodi",
+          "email": "Seematikke@gmail.com",
+          "phone": "9611405632"
+        },
+        {
+          "role": "Secretary",
+          "name": "Mrs. Seema R. Tikke",
+          "address": "Adarsh Paramedical College Behind 5 T Bus stand Ramanagara, Chikkodi",
+          "email": "Seematikke@gmail.com",
+          "phone": "9611405632"
+        },
+        {
+          "role": "Treasurer",
+          "name": "Mrs. Seema R. Tikke",
+          "address": "Adarsh Paramedical College Behind 5 T Bus stand Ramanagara, Chikkodi",
+          "email": "Seematikke@gmail.com",
+          "phone": "9611405632"
+        },
+        {
+          "role": "ISO",
+          "name": "Mrs. Seema R. Tikke",
+          "address": "Adarsh Paramedical College Behind 5 T Bus stand Ramanagara, Chikkodi",
+          "email": "Seematikke@gmail.com",
+          "phone": "9611405632"
+        },
+        {
+          "role": "Editor",
+          "name": "Mrs. Seema R. Tikke",
+          "address": "Adarsh Paramedical College Behind 5 T Bus stand Ramanagara, Chikkodi",
+          "email": "Seematikke@gmail.com",
+          "phone": "9611405632"
+        }
+      ]
+    }
   }
 ]
