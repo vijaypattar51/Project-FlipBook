@@ -1,7 +1,7 @@
 // $white: #ffffff;
 $body-bg: #e3dddd;
 $navbar-light-color: #f8f8f8;
-// $font-size-base: 1.25rem;
+$font-size-base: 0.6rem;
 
 $theme-colors: (
   "light": #fff,
@@ -11,12 +11,12 @@ $theme-colors: (
   "tertiary": #e9e3e3,
   "success": #069d56,
   "warning": #e2c807,
-  "danger": #f10602,
+  "danger": #000000,
 );
 
 // $font-family: "ui-monospace";
 $font-family-sans-serif: "Black+Ops+One", sans-serif;
-$font-size: "20px";
+$body-font-size: "10px";
 
 @import "~bootstrap/scss/bootstrap";
 

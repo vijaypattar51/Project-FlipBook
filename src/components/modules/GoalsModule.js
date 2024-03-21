@@ -13,12 +13,7 @@ const GoalsModule = ({ goalsmodule, pageTitle, pageSubTitle }) => {
           return (
             <Row>
               <div className="direction"></div>
-              <div
-                className="goalscarddesign col-12"
-                style={{ height: "30px", margin: "4px", fontSize: "10px" }}
-              >
-                {item.profileTitle}
-              </div>
+              <div className="goalscarddesign col-12">{item.profileTitle}</div>
             </Row>
           );
         })}
