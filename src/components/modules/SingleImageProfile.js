@@ -25,11 +25,7 @@ const SingleImageProfile = ({
         </Col>
       </Row>
       <Row className="no-gutters">
-        <Col
-          md={6}
-          className="profile-text-container p-0"
-          style={{ fontSize: "8px" }}
-        >
+        <Col md={6} className="profile-text-container p-0">
           <div className="profile-text">
             <p dangerouslySetInnerHTML={{ __html: profileText }} />
           </div>

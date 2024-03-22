@@ -9,12 +9,33 @@
     }
   },
   {
-    "component": "SingleImageProfile",
+    "component": "GoalsModule",
     "data": {
-      "pageHeader": "Profile",
-      "imageSource": "/Images/Trish.jpg",
-      "profileTitle": "Trish Douglas - SpecShyamial Title 1",
-      "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p>Trish Douglas, Club: Montrose, District: 1, Country: GB&I, Approx. members 11900. As a successful hotelier for over 30 years, I would describe myself as a people person with a caring attitude. My 34 years membership of Inner Wheel have taught me how important these qualities are. I lead from the front yet firmly believe in teamwork in Inner Wheel as in business. Inner Wheel has given me many positive experiences, especially through my involvement in International Service - my absolute passion. I was delighted to be invited to join the Committee organizing the new IIW Covid 19 Charity, had the honor of serving as your Vice President, I would use all this experience for the advancement of Inner Wheel.</p><p>The unprecedented worldwide pandemic with its many restrictions has only served to underline how important our ideals of personal service are. Working together in friendship and with International Understanding we have, through the dedication, kindness and generosity of members proved that Together We Can. Indeed, our first virtual International Inner Wheel Convention demonstrated our commitment to Lead the Change, encouraging us to embrace the three-year social project for the empowerment of women and girls everywhere.</p><p>Strong Women, Stronger World.</p><p>In 1924, 27 forward-thinking, determined, dedicated ladies wishing to serve, were inspired to found our great organization. With that same determination, dedication, and ambition, I will be inspired to pick up the baton and move resolutely towards an inviting new century of Inner Wheel.</p>"
+      "pageTitle": "Educate, Elevate & Evolve",
+      "pageSubTitle": "AIM",
+      "goalsmodule": [
+        {
+          "profileTitle": "Create Mentorship Programme to connect girls with successful women in different fields."
+        },
+        {
+          "profileTitle": "Distribute educational material to promote positive self-image. Focus on countering negative media influences."
+        },
+        {
+          "profileTitle": "Digital Literacy Programmes for girls in overlooked communities"
+        },
+        {
+          "profileTitle": "Workshops and Training Sessions for skills and knowledge to pursue career in non-traditional fields."
+        },
+        {
+          "profileTitle": "Education and Job Training for women in overlooked communities aiming economic independence."
+        },
+        {
+          "profileTitle": "Collaborate with organisations/companies for Skill Development and Training. Training in self defence."
+        },
+        {
+          "profileTitle": "Extensive projects on Health Checkups & Awareness of Health & Hygiene"
+        }
+      ]
     }
   },
   {
