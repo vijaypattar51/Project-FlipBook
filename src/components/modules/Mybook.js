@@ -13,6 +13,34 @@ const PageCover = React.forwardRef((props, ref) => {
   );
 });
 
+// const imageInfos = [
+//   {
+//     imageSource: "/Images/Trish.jpg",
+//     profileTitle: "John Doe - Special Title 1",
+//     cardWidth: "12rem",
+//     cardHeight: "95%"
+//   },
+//   {
+//     imageSource: "/Images/Trish.jpg",
+//     profileTitle: "John Doe - Special Title 2",
+//     cardWidth: "12rem",
+//     cardHeight: "95%"
+//   },
+//   {
+//     imageSource: "/Images/Trish.jpg",
+//     profileTitle: "Jane Doe - Special Title 3",
+//     cardWidth: "12rem",
+//     cardHeight: "95%"
+//   },
+//   // {
+//   //   imageSource: "/Images/Trish.jpg",
+//   //   profileTitle: "Jane Doe - Special Title 3",
+//   //   cardWidth: "12rem",
+//   //   cardHeight: "95%"
+//   // },
+//  // Add more image info objects as needed
+// ];
+
 const Page = React.forwardRef((props, ref) => {
   const isCoverPage = props.number === "cover";
   const isEvenPage = props.number % 2 === 0;
@@ -22,28 +50,28 @@ const Page = React.forwardRef((props, ref) => {
     ? { background: "#f0f0f0", color: "#333" }
     : { background: "#ddd", color: "#555" };
 
- return (
-   <div className="page" ref={ref} style={pageStyle}>
-     <div className="page-content">
-       <div className="logo-container">
-         <div className="logo">
-           <img
-             className="logo rounded-circle border bg-primary"
-             src="/Images/Trish.jpg"
-             alt="Logo"
-           />
-         </div>
-       </div>
-       <div className="page-main-content">{props.children}</div>
-     </div>
+  return (
+    <div className="page" ref={ref} style={pageStyle}>
+      <div className="page-content">
+        <div className="logo-container">
+          <div className="logo rounded-circle border bg-primary">
+            <img
+              className="logo rounded-circle border bg-primary"
+              src="/Images/Trish.jpg"
+              alt="Logo"
+            />
+          </div>
+        </div>
+        <div className="page-main-content">{props.children}</div>
+      </div>
 
-     <div className="page-footer bg-primary">
-       <div className="page-number-container rounded-circle bg-light text-dark">
-         <p className="page-number">{props.number}</p>
-       </div>
-     </div>
-   </div>
- );
+      <div className="page-footer bg-primary">
+        <div className="page-number-container rounded-circle bg-light text-dark">
+          <p className="page-number">{props.number}</p>
+        </div>
+      </div>
+    </div>
+  );
 });
 
 function MyBook(props) {
@@ -70,7 +98,7 @@ function MyBook(props) {
           style={{ margin: "0 auto" }}
           maxShadowOpacity={0.5}
           maxOpacity={10}
-          overflow= "hidden"
+          overflow="hidden"
         >
           <PageCover>WELCOME TO INNERWHEEL</PageCover>
           <PageCover></PageCover>
