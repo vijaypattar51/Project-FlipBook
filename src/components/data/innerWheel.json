@@ -1,6 +1,7 @@
 [
   {
     "component": "SingleImageProfile",
+    "backgroundimagesrc": "/public/Images/path.jpg",
     "data": {
       "pageHeader": "Profile",
       "imageSource": "/Images/Trish.jpg",
