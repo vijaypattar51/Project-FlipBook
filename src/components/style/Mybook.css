@@ -31,8 +31,8 @@
 
 .logo-container {
   display: flex;
-  justify-content: end; 
-  align-items: end; 
+  justify-content: end;
+  align-items: end;
 }
 
 .logo {
@@ -92,4 +92,3 @@
 .profile-text p + p {
   margin-top: 5px; /* adjust this value to control the gap between paragraphs */
 }
-
