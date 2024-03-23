@@ -106,7 +106,7 @@ function MyBook(props) {
             const Component = React.lazy(() => import(`./${page.component}`));
             console.log(page, Component);
             return (
-              <Page number={index + 1} key={index}>
+              <Page number={index + 1} key={index} className="test">
                 <React.Suspense fallback={<div>Loading...</div>}>
                   <Component {...page.data} />
                 </React.Suspense>
