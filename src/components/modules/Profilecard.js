@@ -2,13 +2,7 @@ import React from "react";
 import { Card } from "react-bootstrap";
 import "../style/Profilecard.css";
 
-
-const Profilecard = ({
-  imageSource,
-  profileTitle,
-  cardWidth,
-  cardHeight,
-}) => {
+const Profilecard = ({ imageSource, profileTitle, cardWidth, cardHeight }) => {
   const cardStyle = {
     width: cardWidth || "12rem", // Set the desired width or default to 100%
     height: cardHeight || "35%", // Set the desired height or default to auto
