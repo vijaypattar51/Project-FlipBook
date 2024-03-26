@@ -100,13 +100,7 @@
       ]
     }
   },
-  {
-    "component": "Prayerpage",
-    "data": {
-      "imageSource": "/Images/Trish.jpg",
-      "profileTitle": "Test 2"
-    }
-  },
+
   {
     "component": "Profile2BY2",
     "data": {
