@@ -13,6 +13,34 @@ const PageCover = React.forwardRef((props, ref) => {
   );
 });
 
+// const imageInfos = [
+//   {
+//     imageSource: "/Images/Trish.jpg",
+//     profileTitle: "John Doe - Special Title 1",
+//     cardWidth: "12rem",
+//     cardHeight: "95%"
+//   },
+//   {
+//     imageSource: "/Images/Trish.jpg",
+//     profileTitle: "John Doe - Special Title 2",
+//     cardWidth: "12rem",
+//     cardHeight: "95%"
+//   },
+//   {
+//     imageSource: "/Images/Trish.jpg",
+//     profileTitle: "Jane Doe - Special Title 3",
+//     cardWidth: "12rem",
+//     cardHeight: "95%"
+//   },
+//   // {
+//   //   imageSource: "/Images/Trish.jpg",
+//   //   profileTitle: "Jane Doe - Special Title 3",
+//   //   cardWidth: "12rem",
+//   //   cardHeight: "95%"
+//   // },
+//  // Add more image info objects as needed
+// ];
+
 const Page = React.forwardRef((props, ref) => {
   const isCoverPage = props.number === "cover";
   const isEvenPage = props.number % 2 === 0;
@@ -26,7 +54,7 @@ const Page = React.forwardRef((props, ref) => {
     <div className="page" ref={ref} style={pageStyle}>
       <div className="page-content">
         <div className="logo-container">
-          <div className="logo">
+          <div className="logo rounded-circle border bg-primary">
             <img
               className="logo rounded-circle border bg-primary"
               src="/Images/Trish.jpg"
@@ -77,12 +105,18 @@ function MyBook(props) {
           {pages.map((page, index) => {
             const Component = React.lazy(() => import(`./${page.component}`));
             console.log(page, Component);
+            if (page.backgroundImage) {
+            }
+            const singlepageStyle = page.backgroundImage
+              ? { backgroundImage: "/public/Images/pagebg.png" }
+              : { backgroundImage: "none" };
             return (
               <Page number={index + 1} key={index}>
                 {/* if condition check props.backgroundimage present */}
-                {/* if(backgroundImage: props.backgroundImagepresent) ?
-                backgroundImage:props.backgroundImagepresent; */}
-                <div style={{ backgroundImage: props.backgroundimage }}>
+                <div
+                  style={{ singlepageStyle }}
+                  style={{ backgroundImage: props.backgroundimage }}
+                >
                   <React.Suspense fallback={<div>Loading...</div>}>
                     <Component {...page.data} />
                   </React.Suspense>
@@ -90,54 +124,7 @@ function MyBook(props) {
               </Page>
             );
           })}
-          {/* <Page number="4"></Page>
-          <Page number="5"></Page>
-          <Page number="6"></Page>
-          <Page number="7"></Page>
-          <Page number="8"></Page>
-          <Page number="9"></Page>
-          <Page number="10"></Page>
-          <Page number="11"></Page>
-          <Page number="12"></Page>
-          <Page number="13"></Page>
-          <Page number="14"></Page>
-          <Page number="15"></Page>
-          <Page number="16"></Page>
-          <Page number="17"></Page>
-          <Page number="18"></Page>
-          <Page number="19"></Page>
-          <Page number="20"></Page>
-          <Page number="21"></Page>
-          <Page number="22"></Page>
-          <Page number="23"></Page>
-          <Page number="24"></Page>
-          <Page number="25"></Page>
-          <Page number="26"></Page>
-          <Page number="27"></Page>
-          <Page number="28"></Page>
-          <Page number="29"></Page>
-          <Page number="30"></Page>
-          <Page number="31"></Page>
-          <Page number="32"></Page>
-          <Page number="33"></Page>
-          <Page number="34"></Page>
-          <Page number="35"></Page>
-          <Page number="36"></Page>
-          <Page number="37"></Page>
-          <Page number="38"></Page>
-          <Page number="39"></Page>
-          <Page number="40"></Page>
-          <Page number="41"></Page>
-          <Page number="42"></Page>
-          <Page number="43"></Page>
-          <Page number="44"></Page>
-          <Page number="45"></Page>
-          <Page number="46"></Page>
-          <Page number="47"></Page>
-          <Page number="48"></Page>
-          <Page number="49"></Page>
-          <Page number="50"></Page>  */}
-          {/* <PageCover></PageCover> */}
+
           <PageCover>Thank You</PageCover>
         </HTMLFlipBook>
         <br />

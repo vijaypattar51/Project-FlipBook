@@ -28,6 +28,16 @@
   background-color: blue;
 }
 
+h1 {
+  font-size: 3rem;
+}
+h6 {
+  font-size: 1rem;
+}
+h5 {
+  font-size: 1.15rem;
+}
+
 .App-header {
   background-color: #282c34;
   min-height: 100vh;
@@ -52,7 +62,6 @@
   }
 }
 .fb-title {
-  border-bottom: 2px solid pink; 
-  padding-bottom: 5px; 
+  border-bottom: 2px solid pink;
+  padding-bottom: 5px;
 }
-
