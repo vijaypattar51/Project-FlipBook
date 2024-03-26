@@ -87,10 +87,9 @@ function MyBook(props) {
                 {/* if condition check props.backgroundimage present */}
                 <div
                   style={{
-                    singlepageStyle,
-                    backgroundImage: props.backgroundimage,
+                    ...singlepageStyle,
+                    backgroundImage: `url(${props.backgroundimage})`,
                   }}
-                  // style={{ backgroundImage: props.backgroundimage }}
                 >
                   <React.Suspense fallback={<div>Loading...</div>}>
                     <Component {...page.data} />
