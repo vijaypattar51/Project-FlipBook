@@ -42,7 +42,23 @@
   {
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "hthmkjkjhksdjhjfhkjdsgfkjsdgfkjgfkjsdgfjdsgkjfgjdsgfkjdsfkhgdskjgfdskjfgkj"
+      "pageTitle": "WHAT IS INNER WHEEL?",
+      "imageSource": "/flipbookimages/image1.jpg",
+      "pageText": "<p>The Inner Wheel is the Largest women's voluntary service organization. It is a recognized voluntary non-governmental organization to help and serves the needy and underprivileged sections of the society. In recognition of its social service, it has got representation in the united nations economic and social council for matters on women and child welfare The Inner Wheel concentrates upon FRIENDSHIP AND PERSONAL SERVICE. Each club selects its own charities and channels of service. One of the greatest features of Inner Wheel is the opportunity given to its members the world over to get target to know one another, thus contributing to International Friendship and Understanding. The Inner Wheel Logo has Friendship & Service which are its two basic doctrines.</p>"
+    }
+  },
+  {
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "WHY JOIN INNER WHEEL?",
+      "subTitle": "1) Friendship",
+      "pageText": "Inner Wheel provides one of the most basic human needs, the need for friends and fellowship."
+    }
+  },
+  {
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": ""
     }
   },
 
@@ -50,6 +66,12 @@
     "component": "ChapterTitle",
     "data": {
       "profileTitle": "DISTRICT EVENTS OF 2024"
+    }
+  },
+  {
+    "component": "ChapterTitle",
+    "data": {
+      "profileTitle": "KNOW YOUR INNER WHEEL"
     }
   },
   {
@@ -100,7 +122,13 @@
       ]
     }
   },
-
+  {
+    "component": "Prayerpage",
+    "data": {
+      "imageSource": "/public/flipbookimages/prayerpage3.png",
+      "profileTitle": ""
+    }
+  },
   {
     "component": "Profile2BY2",
     "data": {

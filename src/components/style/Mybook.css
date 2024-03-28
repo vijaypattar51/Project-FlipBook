@@ -14,8 +14,8 @@
   width: 100%;
   background-image: url("/public/Images/pagebg.png");
 }
-.test {
-  background-image: url("/public/flipbookimages/500-picture-cms.jpg");
+.text {
+  background-image: url("/public/flipbookimages/prayerpage3.png") !important;
 }
 .page-number {
   position: absolute;

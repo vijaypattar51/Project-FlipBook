@@ -88,7 +88,7 @@ function MyBook(props) {
                 <div
                   style={{
                     ...singlepageStyle,
-                    backgroundImage: `url(${props.backgroundimage})`,
+                    backgroundImage: `(${props.backgroundimage})`,
                   }}
                 >
                   <React.Suspense fallback={<div>Loading...</div>}>
