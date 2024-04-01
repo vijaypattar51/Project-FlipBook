@@ -4,7 +4,7 @@ const emptyHTMLPage = (pageText) => {
   return (
     <>
       <div className="page-text">
-        <p />
+        <p dangerouslySetInnerHTML={{ __html: pageText.pageText }} />
       </div>
     </>
   );

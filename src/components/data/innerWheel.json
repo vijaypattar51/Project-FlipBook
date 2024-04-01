@@ -41,7 +41,7 @@
   {
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "hthmkjkjhksdjhjfhkjdsgfkjsdgfkjgfkjsdgfjdsgkjfgjdsgfkjdsfkhgdskjgfdskjfgkj"
+      "pageText": "<img className=' bg-primary' src='/flipbookimages/2image.png' alt='Logo'/>"
     }
   },
 
@@ -97,13 +97,6 @@
           "line3": " Sriram, 364 19th F Main Road, 1st N Block Rajajinagar Bangalore 560010, Karnataka 9448088052 vinuthaharishas2324@gmail.com"
         }
       ]
-    }
-  },
-  {
-    "component": "Prayerpage",
-    "data": {
-      "imageSource": "/Images/Trish.jpg",
-      "profileTitle": "Test 2"
     }
   },
   {
