@@ -99,13 +99,7 @@
       ]
     }
   },
-  {
-    "component": "Prayerpage",
-    "data": {
-      "imageSource": "/Images/Trish.jpg",
-      "profileTitle": "Test 2"
-    }
-  },
+
   {
     "component": "Profile2BY2",
     "data": {
@@ -274,6 +268,36 @@
           "phone": "9611405632"
         }
       ]
+    }
+  },
+  {
+    "component": "EmptyHTMLPage",
+    "data": {
+      "content": "<p><h1>PROTOCAL IN INNER WHEEL Protocol</h1>, carried effectively maintains the decorum of any meeting and adds dignity. Protocol is the formal etiquette and procedure for formal ceremonies. It is a code of behavior and set of courtesies, which add grace, beauty, and dignity to any function. It also enhances the stature of all those who observe these customs and creates an ambience of goodwill and happiness all around. Inner Wheel being an international organization and having different layers of administration has plenty of scope for both – the need to follow certain decorum and the desirability of observing proprieties. Protocol has many facets and must be applied and followed in different ways. 1. Correspondence 2. Seating arrangements at various meetings. 3. Addressing the Inner Wheel Dignitaries. 4. Visits of Inner Wheel Dignitaries. CORRESPONDENCE Line of Communication Correspondence should be from Club-----------District District Association IIW Only greeting cards, invitations, newsletters can be sent directly to IIW.</p>"
+    }
+  },
+  {
+    "component": "EmptyHTMLPage",
+    "data": {
+      "content": "SEATING ARRANGEMENTS AT VARIOUS MEETINGS Club Level TREA IPP Chief Guest PRES VP SEC ISO AUDIENCE • During District Chairman's Official visit to the club, the District Chairman is the Chief Guest and thus sits where it is written Chief Guest. • For Club Projects and Programs instead of IPP Project Chairman should be seated. • If Association President or Guest of Honour is also present then they will sit between the President and Vice President. • Place of Honour is to be given on the Dais to any other Association Officer present. District Level This is to be followed at the District Meetings such as District Assembly/ Conference. DISTRICT CONFERENCE/ASSEMBLY – DC MEETING & BUSINESS SESSION DIST. ISO DIST. TREA AC MEM ASSN. PRES DIST. CHMN DIST. VC DIST. SEC DIST. ESO DIST. EDIT AUDIENCE FOR CONFERENCE INAUGURAL SESSION/CHAIRMAN’S INSTALLATION CEREMONY EVENT CHAIR EVENT CONVE DIST. ISO DIST. TREA AC MEM ASSN. PRES DIST. CHAIR HOST PRES DIST. VC DIST. SEC DIST. ESO DIST. EDIT HOST SEC EVENT SEC AUDIENCE • If Association President is not present then the seating arrangements remain the same except that Association President’s Chair is not kept. • All other Inner Wheel Dignitaries Past District Chairmen Past and Present Association Officers to be seated in the front row. • Rotary Governor is also to be seated in the front row."
+    }
+  },
+  {
+    "component": "EmptyHTMLPage",
+    "data": {
+      "content": "<p><strong>ADDRESSING THE INNER WHEEL DIGNITARIES</strong></p><p><strong>Club Function</strong></p><ul><li>Club President presides over all the meetings, she must be addressed first. All others including District Chairman/Chief Guest will be addressed after addressing the President.</li><li>If District Chairman is present, then she will be addressed after the Club President.</li><li>If both the Association President/District Chairman are present, then after the Club President, the Association President and then the District Chairman will be addressed.</li><li>If the District Chairman is present, she will be the Chief Guest.</li></ul><p><strong>District Function</strong></p><ul><li>Chairman presides and to be addressed first.</li><li>If Association President is present, she is next.</li><li>If IIW President is present, then she will be addressed first and Association President after her.</li><li>Association President is the Chief Guest at the District Conference/ District Assembly. All others could only be guest speakers or Guests of Honour. But avoid calling others.</li><li>All PDCs, Past and Present Association Officers, District EC Members (if not on the dais) are to be seated in the first row.</li><li>IIW or Association Officers are addressed before District Executive, PDCs, dignitaries, and Members of Inner Wheel.</li><li>The above will be addressed before acknowledging Rotary dignitaries and guests.</li><li>The spouses of the District Chairman and District Officers, if present, must be seated in the first row, and their presence to be acknowledged.</li><li>The first lady of Rotary District also must be seated in the front row, and her presence to be acknowledged.</li></ul>"
+    }
+  },
+  {
+    "component": "EmptyHTMLPage",
+    "data": {
+      "content": "<p>Inner Wheel is an International Organization based on the Motto of Friendship, Service, and International Understanding. Administratively, it functions at 4 levels. India is the 2nd largest Association. Inner Wheel is totally democratic at all levels. Every office is an elected one and every Club has a right to vote. IIW is governed by a Constitution and it is amended every 3 years at the IIW Convention. Once in three years an International Convention is held, proposals are submitted to amend the Constitution.</p><p>A conference of the Association or the Triennial Conference is held once in three years and amendments to the bylaws of the Association of Inner Wheel Clubs in India are passed by a majority of the Voting delegates.</p><p><strong>Meetings Club Level</strong></p><p>It is usual for Clubs to meet monthly although some Clubs do prefer to meet fortnightly. Where Clubs have a speaker at the meeting, the business session should be transacted before the speaker arrives.</p><p>The following is a suggested procedure:</p><ul><li>President’s opening remarks</li><li>Apologies for absence</li><li>Minutes of the previous meeting to be read, confirmed and signed.</li><li>Matters arising</li><li>Finance</li><li>Any other business</li></ul><p><strong>Quorum of Meeting</strong></p><p>20% of the Members of the Club form Quorum for the General Body Meeting and 4 Members form Quorum for the Executive Meetings respectively. At least 10 General Body Meetings should be held in one year and Executive Meetings should be held depending on the needs of the Club.</p><p><strong>Meetings District Level</strong></p><p>30% of the District Committee or any Standing Committee shall constitute a Quorum. The District Committee shall meet at least twice a year (held during July Assembly and December Conference time). Meetings of the District Executive Committee shall be held as often as necessary.</p><p><strong>VISITS OF INNER WHEEL DIGNITARIES</strong></p><ul><li>Club President receives the District Chairman.</li><li>District Chairman/Club President receives the Association President.</li><li>The Visiting dignitary must be seen off by District Chairman / Club President.</li></ul>"
+    }
+  },
+  {
+    "component": "EmptyHTMLPage",
+    "data": {
+      "content": "<p><strong>Certain Facts for your Attention Please:</strong></p><ul><li>Be prompt in replying, especially to an invitation.</li><li>Each invitation card of Club / District must have District Number.</li><li>It must have at least one full R.S.V.P. address with Pincode and telephone number for acknowledgment.</li><li>Colour of Inner Wheel emblem, badges and collar should be uniform.</li><li>Colour of Badges and Ribbon of the Collar: Royal Blue for Clubs. Light Blue for District.</li><li>Wear your lapel pin at all meetings. If chairing a meeting, wear the Collar.</li><li>We are Members of Inner Wheel and not Inner Wheelers.</li><li>Don’t use or encourage the use of Chairperson, it is Chairman.</li><li>Don’t print International Inner Wheel on your stationary.</li><li>Use only Inner Wheel District Number and not Rotary District Number.</li><li>Use the name of the Club as it is given in the Charter.</li><li>Club Charter must be handed over at the Club Installation and preferably shown to the Chairman during her official visit.</li><li>Inner Wheel prayer to be read at the start of an Inner Wheel meeting.</li><li>Be aware of Rules, Constitutions and Bye Laws. Do not hesitate to refer to them as often as necessary.</li><li>Check that you have the latest copy and not any outdated one.</li><li>Check that the Clubs / District E.C. Members also have the latest copies.</li><li>Do not ask the invited Inner Wheel Member or guest for any contribution, sunshine or raffle.</li><li>Do not impose yourself on others, while visiting other cities, districts or countries.</li><li>Share news, views and responsibilities with your E.C. Members.</li><li>Be impartial, fair and just in case of any dispute.</li></ul>"
     }
   }
 ]
