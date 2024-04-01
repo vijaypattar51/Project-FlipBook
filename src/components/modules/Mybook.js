@@ -57,7 +57,7 @@ const Page = React.forwardRef((props, ref) => {
           <div className="logo rounded-circle border bg-primary">
             <img
               className="logo rounded-circle border bg-primary"
-              src="/Images/Trish.jpg"
+              src="/Images/logo.jpg"
               alt="Logo"
             />
           </div>
