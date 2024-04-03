@@ -1,12 +1,21 @@
 import React from "react";
 
-const emptyHTMLPage = (pageText) => {
+const EmptyHTMLPage = ({ pageText, imageURL }) => {
+  // Modify pageText to add style to <p> tags
+  const modifiedPageText = pageText.replace(
+    /<p>/g,
+    '<p style="margin-bottom: 5px;">'
+  );
+
   return (
-    <>
-      <div className="page-text">
-        <p dangerouslySetInnerHTML={{ __html: pageText.pageText }} />
-      </div>
-    </>
+    <div className="page-container">
+      <div
+        className="page-text"
+        style={{ textAlign: "justify" }}
+        dangerouslySetInnerHTML={{ __html: modifiedPageText }}
+      />
+    </div>
   );
 };
-export default emptyHTMLPage;
+
+export default EmptyHTMLPage;

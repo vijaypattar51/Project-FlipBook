@@ -13,33 +13,6 @@ const PageCover = React.forwardRef((props, ref) => {
   );
 });
 
-// const imageInfos = [
-//   {
-//     imageSource: "/Images/Trish.jpg",
-//     profileTitle: "John Doe - Special Title 1",
-//     cardWidth: "12rem",
-//     cardHeight: "95%"
-//   },
-//   {
-//     imageSource: "/Images/Trish.jpg",
-//     profileTitle: "John Doe - Special Title 2",
-//     cardWidth: "12rem",
-//     cardHeight: "95%"
-//   },
-//   {
-//     imageSource: "/Images/Trish.jpg",
-//     profileTitle: "Jane Doe - Special Title 3",
-//     cardWidth: "12rem",
-//     cardHeight: "95%"
-//   },
-//   // {
-//   //   imageSource: "/Images/Trish.jpg",
-//   //   profileTitle: "Jane Doe - Special Title 3",
-//   //   cardWidth: "12rem",
-//   //   cardHeight: "95%"
-//   // },
-//  // Add more image info objects as needed
-// ];
 
 const Page = React.forwardRef((props, ref) => {
   const isCoverPage = props.number === "cover";
@@ -87,7 +60,7 @@ function MyBook(props) {
     <div className="bg-container">
       <div className="album-web bg-light">
         <HTMLFlipBook
-          width={475}
+          width={450}
           height={585}
           minWidth={315}
           maxWidth={1000}
