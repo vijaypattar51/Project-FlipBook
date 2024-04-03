@@ -57,7 +57,7 @@ const Page = React.forwardRef((props, ref) => {
           <div className="logo rounded-circle border bg-primary">
             <img
               className="logo rounded-circle border bg-primary"
-              src="/Images/Trish.jpg"
+              src="/Images/logo.jpg"
               alt="Logo"
             />
           </div>
@@ -87,7 +87,7 @@ function MyBook(props) {
     <div className="bg-container">
       <div className="album-web bg-light">
         <HTMLFlipBook
-          width={450}
+          width={475}
           height={585}
           minWidth={315}
           maxWidth={1000}
@@ -95,10 +95,9 @@ function MyBook(props) {
           maxHeight={1350}
           showCover={true}
           flippingTime={1000}
-          style={{ margin: "0 auto" }}
+          style={{ margin: "0 auto", overflow: "hidden" }}
           maxShadowOpacity={0.5}
           maxOpacity={10}
-          overflow="hidden"
         >
           <PageCover>WELCOME TO INNERWHEEL</PageCover>
           <PageCover></PageCover>
