@@ -58,7 +58,7 @@ function MyBook(props) {
 
   return (
     <div className="bg-container">
-      <div className="album-web bg-light">
+      <div className="album-web">
         <HTMLFlipBook
           width={450}
           height={585}
