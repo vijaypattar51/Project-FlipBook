@@ -5,6 +5,7 @@ import Profilecard from "./Profilecard";
 const SingleImageProfile = ({
   imageSource,
   profileTitle,
+  profileSubTitle,
   profileText,
   pageHeader,
 }) => {
@@ -13,22 +14,27 @@ const SingleImageProfile = ({
   return (
     <Container fluid className="p-0">
       <Row>
-        <h3>{pageHeader}</h3>
+        <h5 dangerouslySetInnerHTML={{ __html: pageHeader }} />
+      </Row>
+      <Row>
         {/* First row */}
-        <Col md={12} style={{ marginTop: "-20px" }}>
+        <Col md={12} style={{ marginTop: "-35px" }}>
           <Profilecard
             imageSource={imageSource}
             profileTitle={profileTitle}
+            profileSubTitle={profileSubTitle}
             cardWidth={cardWidth1}
             cardHeight={cardHeight1}
           />
         </Col>
       </Row>
+      {/* Second row */}
       <Row className="no-gutters">
         <Col md={6} className="profile-text-container p-0">
-          <div className="profile-text">
-            <p dangerouslySetInnerHTML={{ __html: profileText }} />
-          </div>
+          <div
+            className="profile-text"
+            dangerouslySetInnerHTML={{ __html: profileText }}
+          />
         </Col>
       </Row>
     </Container>

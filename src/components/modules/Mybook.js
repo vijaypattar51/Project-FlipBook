@@ -29,7 +29,7 @@ const Page = React.forwardRef((props, ref) => {
           <div className="logo rounded-circle border bg-primary">
             <img
               className="logo rounded-circle border bg-primary"
-              src="/Images/logo.jpg"
+              src="/Images/logo.png"
               alt="Logo"
             />
           </div>
@@ -57,7 +57,7 @@ function MyBook(props) {
 
   return (
     <div className="bg-container">
-      <div className="album-web bg-light">
+      <div className="album-web">
         <HTMLFlipBook
           width={450}
           height={585}

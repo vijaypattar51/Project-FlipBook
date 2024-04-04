@@ -8,6 +8,7 @@ const TwoBy1Data = ({ twoby1data, profileTitle, item }) => {
   }, []);
   return (
     <>
+      <div className="sample"></div>
       <Container>
         {/* Loop through data -> fourby1data */}
         <h5>{profileTitle}</h5>

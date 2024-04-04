@@ -35,10 +35,7 @@ const Clubofficial = ({ name, tableData, presidents }) => {
           </Col>
         </Row>
         {tableData.map(({ label, value }, index) => (
-          <Row
-            key={index}
-            className="president-table text-light"
-          >
+          <Row key={index} className="president-table text-light">
             <Col xs={4}>{label}</Col>
             <Col xs={6} style={{ display: "flex", alignItems: "center" }}>
               <span style={{ marginRight: "10px" }}>: </span>{" "}
@@ -68,24 +65,19 @@ const Clubofficial = ({ name, tableData, presidents }) => {
                         isFifthCard ? " fifth-card" : ""
                       }`}
                     >
-                      {/* Add a div inside each president card */}
                       <div className="president-hanging"></div>
-                      
-                      <div
-                        className="president-para"
-                        style={{ fontSize: "8px" }}
-                      >
-                        <span style={{ fontSize: "14px", fontWeight: "bold" }}>
+                      <div className="president-para">
+                        <span style={{ fontSize: "12px", fontWeight: "bold" }}>
                           {role}
                         </span>
                         <br />
-                        <span style={{ fontSize: "12px" }}>{name}</span>
+                        <span style={{ fontSize: "10px" }}>{name}</span>
                         <br />
-                        {address}
+                        <span style={{ fontSize: "8px" }}>{address}</span>
                         <br />
-                        {email}
+                        <span style={{ fontSize: "8px" }}>{email}</span>
                         <br />
-                        {phone}
+                        <span style={{ fontSize: "8px" }}>{phone}</span>
                       </div>
                     </Card>
                   )}

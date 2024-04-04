@@ -5,6 +5,7 @@ import "../style/GoalsModule.css";
 const GoalsModule = ({ goalsmodule, pageTitle, pageSubTitle }) => {
   return (
     <>
+      <div className="sample"></div>
       <Container style={{ marginTop: "175px" }}>
         <h6 className="goalstext text-primary">{pageTitle}</h6>
         <h6 className="goalstext text-primary">{pageSubTitle}</h6>
