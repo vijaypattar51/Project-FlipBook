@@ -5,14 +5,13 @@ import flipbookData from "../data/innerWheel.json";
 
 const PageCover = React.forwardRef((props, ref) => {
   return (
-    <div className="cover" ref={ref} data-density="hard">
+    <div className="cover bg-primary" ref={ref} data-density="hard">
       <div>
         <h2>{props.children}</h2>
       </div>
     </div>
   );
 });
-
 
 const Page = React.forwardRef((props, ref) => {
   const isCoverPage = props.number === "cover";
@@ -72,7 +71,14 @@ function MyBook(props) {
           maxShadowOpacity={0.5}
           maxOpacity={10}
         >
-          <PageCover>WELCOME TO INNERWHEEL</PageCover>
+          <PageCover>
+            <img
+              className="logo rounded-circle border bg-primary"
+              src="/Images/logo.jpg"
+              alt="Logo"
+            />
+            WELCOME TO INNERWHEEL
+          </PageCover>
           <PageCover></PageCover>
           {pages.map((page, index) => {
             const Component = React.lazy(() => import(`./${page.component}`));

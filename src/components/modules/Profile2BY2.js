@@ -1,11 +1,16 @@
-
 import React from "react";
 import { Container, Row, Col } from "react-bootstrap";
 import Profilecard from "./Profilecard";
 import "../style/Profile2BY2.css";
 
-const Profile2BY2 = ({ imageInfos, profileTitle, profileSubTitle1, profileSubTitle2, profileSub1, profileSub2 }) => {
-  
+const Profile2BY2 = ({
+  imageInfos,
+  profileTitle,
+  profileSubTitle1,
+  profileSubTitle2,
+  profileSub1,
+  profileSub2,
+}) => {
   const totalImages = imageInfos.length;
   const isThreeImages = totalImages === 3;
 
@@ -20,7 +25,10 @@ const Profile2BY2 = ({ imageInfos, profileTitle, profileSubTitle1, profileSubTit
       <Row>
         {profileSubTitle1 && (
           <Col md={12}>
-            <h2 className="font-weight-bold text-secondary" style={{ fontSize:"20px",background:"#87CEEB", display:"inline-block"}}>
+            <h2
+              className="font-weight-bold text-secondary bg-primary"
+              style={{ fontSize: "20px", display: "inline-block" }}
+            >
               {profileSubTitle1}
             </h2>
           </Col>
@@ -28,7 +36,10 @@ const Profile2BY2 = ({ imageInfos, profileTitle, profileSubTitle1, profileSubTit
 
         {profileSubTitle2 && (
           <Col md={12}>
-            <h2 className="font-weight-bold text-secondary"style={{ fontSize: "small" }}>
+            <h2
+              className="font-weight-bold text-secondary"
+              style={{ fontSize: "small" }}
+            >
               {profileSubTitle2}
             </h2>
           </Col>
@@ -36,7 +47,7 @@ const Profile2BY2 = ({ imageInfos, profileTitle, profileSubTitle1, profileSubTit
 
         {profileSub1 && (
           <Col md={6}>
-            <h5 style={{ fontSize: "small" }} >{profileSub1}</h5>
+            <h5 style={{ fontSize: "small" }}>{profileSub1}</h5>
           </Col>
         )}
 
@@ -55,8 +66,6 @@ const Profile2BY2 = ({ imageInfos, profileTitle, profileSubTitle1, profileSubTit
               profileTitle={info.profileTitle}
               cardWidth={info.cardWidth}
               cardHeight={info.cardHeight}
-              
-              
             />
           </Col>
         ))}
@@ -66,31 +75,25 @@ const Profile2BY2 = ({ imageInfos, profileTitle, profileSubTitle1, profileSubTit
         <Row style={{ marginTop: "-.1" }}>
           {imageInfos.slice(2).map((info, index) => (
             <Col key={index} md={6}>
-              <Profilecard 
+              <Profilecard
                 imageSource={info.imageSource}
                 profileTitle={info.profileTitle}
                 cardWidth={info.cardWidth}
                 cardHeight={info.cardHeight}
-                
-
-                
-                 
               />
             </Col>
           ))}
         </Row>
       )}
 
-      {isThreeImages  && (
+      {isThreeImages && (
         <Row style={{ marginTop: "-.1" }}>
           <Col md={{ span: 6, offset: 3 }}>
-            <Profilecard 
+            <Profilecard
               imageSource={imageInfos[2].imageSource}
               profileTitle={imageInfos[2].profileTitle}
               cardWidth={imageInfos[2].cardWidth}
               cardHeight={imageInfos[2].cardHeight}
-              
-
             />
           </Col>
         </Row>
@@ -100,4 +103,3 @@ const Profile2BY2 = ({ imageInfos, profileTitle, profileSubTitle1, profileSubTit
 };
 
 export default Profile2BY2;
-

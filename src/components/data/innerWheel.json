@@ -4,7 +4,16 @@
     "data": {
       "pageHeader": "Profile",
       "imageSource": "/Images/Trish.jpg",
-      "profileTitle": "Trish Douglas - SpecShyamial Title 1",
+      "profileTitle": "Trish Douglas - GB & I IIW President 2023-24",
+      "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p>Trish Douglas, Club: Montrose, District: 1, Country: GB&I, Approx. members 11900. As a successful hotelier for over 30 years, I would describe myself as a people person with a caring attitude. My 34 years membership of Inner Wheel have taught me how important these qualities are. I lead from the front yet firmly believe in teamwork in Inner Wheel as in business. Inner Wheel has given me many positive experiences, especially through my involvement in International Service - my absolute passion. I was delighted to be invited to join the Committee organizing the new IIW Covid 19 Charity, had the honor of serving as your Vice President, I would use all this experience for the advancement of Inner Wheel.</p><p>The unprecedented worldwide pandemic with its many restrictions has only served to underline how important our ideals of personal service are. Working together in friendship and with International Understanding we have, through the dedication, kindness and generosity of members proved that Together We Can. Indeed, our first virtual International Inner Wheel Convention demonstrated our commitment to Lead the Change, encouraging us to embrace the three-year social project for the empowerment of women and girls everywhere.</p><p>Strong Women, Stronger World.</p><p>In 1924, 27 forward-thinking, determined, dedicated ladies wishing to serve, were inspired to found our great organization. With that same determination, dedication, and ambition, I will be inspired to pick up the baton and move resolutely towards an inviting new century of Inner Wheel.</p>"
+    }
+  },
+  {
+    "component": "SingleImageProfile",
+    "data": {
+      "pageHeader": "Profile",
+      "imageSource": "/Images/Trish.jpg",
+      "profileTitle": "Trish Douglas - GB & I IIW President 2023-24",
       "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p>Trish Douglas, Club: Montrose, District: 1, Country: GB&I, Approx. members 11900. As a successful hotelier for over 30 years, I would describe myself as a people person with a caring attitude. My 34 years membership of Inner Wheel have taught me how important these qualities are. I lead from the front yet firmly believe in teamwork in Inner Wheel as in business. Inner Wheel has given me many positive experiences, especially through my involvement in International Service - my absolute passion. I was delighted to be invited to join the Committee organizing the new IIW Covid 19 Charity, had the honor of serving as your Vice President, I would use all this experience for the advancement of Inner Wheel.</p><p>The unprecedented worldwide pandemic with its many restrictions has only served to underline how important our ideals of personal service are. Working together in friendship and with International Understanding we have, through the dedication, kindness and generosity of members proved that Together We Can. Indeed, our first virtual International Inner Wheel Convention demonstrated our commitment to Lead the Change, encouraging us to embrace the three-year social project for the empowerment of women and girls everywhere.</p><p>Strong Women, Stronger World.</p><p>In 1924, 27 forward-thinking, determined, dedicated ladies wishing to serve, were inspired to found our great organization. With that same determination, dedication, and ambition, I will be inspired to pick up the baton and move resolutely towards an inviting new century of Inner Wheel.</p>"
     }
   },
@@ -34,34 +43,6 @@
         },
         {
           "profileTitle": "Extensive projects on Health Checkups & Awareness of Health & Hygiene"
-        }
-      ]
-    }
-  },
-  {
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageText": "<img className=' bg-primary' src='/flipbookimages/2image.png' alt='Logo'/>"
-    }
-  },
-
-  {
-    "component": "ChapterTitle",
-    "data": {
-      "profileTitle": "DISTRICT EVENTS OF 2024"
-    }
-  },
-  {
-    "component": "TwoBy1Data",
-    "data": {
-      "twoby1data": [
-        {
-          "profileTitle": "With Association CCCC Azagu Annamali",
-          "imagesrc": "/flipbookimages/image1.jpg"
-        },
-        {
-          "profileTitle": "With Past IIW President Zenidar Farcon",
-          "imagesrc": "/flipbookimages/image1.jpg"
         }
       ]
     }
@@ -169,7 +150,7 @@
   {
     "component": "Clubofficial",
     "data": {
-      "name": "IWC BANGLORE",
+      "name": "IWC 317 NARGUND",
       "tableData": [
         { "label": "Charter Number", "value": "45321" },
         { "label": "Date of formation", "value": "19/2/23" },
@@ -181,38 +162,38 @@
       "presidents": [
         {
           "role": "President",
-          "name": "Mrs. Seema R. Tikke",
-          "address": "Adarsh Paramedical College Behind 5 T Bus stand Ramanagara, Chikkodi",
-          "email": "Seematikke@gmail.com",
-          "phone": "9611405632"
+          "name": "Sangeeta P Anegundi",
+          "address": "C/o S R Gudisagar TMC Road  At: Nargund  Dist: Gadag",
+          "email": "sangeetapanegundi@gmail.com",
+          "phone": "8277114005"
         },
         {
           "role": "Secretary",
-          "name": "Bharti Ramesh Pujari",
-          "address": "Adarsh Paramedical College Behind 5 T Bus stand Ramanagara, Chikkodi",
-          "email": "Seematikke@gmail.com",
-          "phone": "9611405632"
+          "name": "Sujata P Hasbi",
+          "address": "Bharat petrol pump opp KEB Office Vinayak Nagar. at: Nargund Dist:Gadagnear Vi",
+          "email": "sujataphasbi210@gmail.com",
+          "phone": "9591403699"
         },
         {
           "role": "Treasurer",
-          "name": "Mrs.Urmi AjitKumar Sherigar",
-          "address": "Adarsh Paramedical College Behind 5 T Bus stand Ramanagara, Chikkodi",
-          "email": "Seematikke@gmail.com",
-          "phone": "9611405632"
+          "name": "Renuka C Asuti",
+          "address": "c/o C S Asuti Asuti Hospital Kasaba oni At:  Nargund Dist:Gadag",
+          "email": "renukak123pr@gmail.com",
+          "phone": "9480323698"
         },
         {
           "role": "ISO",
-          "name": "Mrs. Seema R. Tikke",
-          "address": "Adarsh Paramedical College Behind 5 T Bus stand Ramanagara, Chikkodi",
-          "email": "Seematikke@gmail.com",
-          "phone": "9611405632"
+          "name": "Pratima M Anegundi",
+          "address": "Sri Renuka nilaya c/o Manjunath V Anegundi Kasaba oni At Nargund Dist Gadag",
+          "email": "Prathimaanegundi@gmail.com",
+          "phone": "9742537109"
         },
         {
           "role": "Editor",
-          "name": "Mrs. Seema R. Tikke",
-          "address": "Adarsh Paramedical College Behind 5 T Bus stand Ramanagara, Chikkodi",
-          "email": "Seematikke@gmail.com",
-          "phone": "9611405632"
+          "name": "Soubhagya S Kustagi",
+          "address": "c/ o Sunil Kustagi Near patrivana math At: Nargund Dist:Gadag ",
+          "email": "soubhagya123321@gmail.com",
+          "phone": "8722028609"
         }
       ]
     }
@@ -221,7 +202,7 @@
   {
     "component": "Clubofficial",
     "data": {
-      "name": "IWC BANGLORE",
+      "name": "IWC ICHALKARANJI",
       "tableData": [
         { "label": "Charter Number", "value": "45321" },
         { "label": "Date of formation", "value": "19/2/23" },
@@ -233,38 +214,38 @@
       "presidents": [
         {
           "role": "President",
-          "name": "Mrs. Seema R. Tikke",
-          "address": "Adarsh Paramedical College Behind 5 T Bus stand Ramanagara, Chikkodi",
-          "email": "Seematikke@gmail.com",
-          "phone": "9611405632"
+          "name": "Chanda Rajendra Kothari",
+          "address": "16/120, Kothari building, First Floor, Sangram Chowk,Dist-Kolhapur, Ichalkaranji -416115",
+          "email": "crkothari14@gmail.com",
+          "phone": "9423340725"
         },
         {
           "role": "Secretary",
-          "name": "Mrs. Seema R. Tikke",
-          "address": "Adarsh Paramedical College Behind 5 T Bus stand Ramanagara, Chikkodi",
-          "email": "Seematikke@gmail.com",
-          "phone": "9611405632"
+          "name": "Premlata Purushottam Sarda",
+          "address": "5/14,Kapad Market Housing Complex,Near Big Bazaar,Dist-Kolhapur, Ichalkaranji -416115",
+          "email": "Premlatasarada83035@gmail.com",
+          "phone": "9763358449"
         },
         {
           "role": "Treasurer",
-          "name": "Mrs. Seema R. Tikke",
-          "address": "Adarsh Paramedical College Behind 5 T Bus stand Ramanagara, Chikkodi",
-          "email": "Seematikke@gmail.com",
-          "phone": "9611405632"
+          "name": "Archana Mandhane",
+          "address": "Yogesh building,Thorat Chowk,Apsara Textile Mills,Dist-Kolhapur, Ichalkaranji -416115",
+          "email": "archanamandhane25@gmail.com",
+          "phone": "9823219669"
         },
         {
           "role": "ISO",
-          "name": "Mrs. Seema R. Tikke",
-          "address": "Adarsh Paramedical College Behind 5 T Bus stand Ramanagara, Chikkodi",
-          "email": "Seematikke@gmail.com",
-          "phone": "9611405632"
+          "name": "Rakhi Anil Bangad",
+          "address": "16/1578,Ramkunj,Mahesh nagar, Behind BhagyRekha Talkies,Dist-Kolhapur, Ichalkaranji -416115",
+          "email": "bangadrakhi.rb@gmail.com",
+          "phone": "9422364019"
         },
         {
           "role": "Editor",
-          "name": "Mrs. Seema R. Tikke",
-          "address": "Adarsh Paramedical College Behind 5 T Bus stand Ramanagara, Chikkodi",
-          "email": "Seematikke@gmail.com",
-          "phone": "9611405632"
+          "name": "Vibha Sunil Patni",
+          "address": "13/324-3,Mahadevnagar, near Minakshi Residency, Dist-Kolhapur,Ichalkaranji -416115",
+          "email": "vibhapatni3@gmail.com",
+          "phone": "9371806125"
         }
       ]
     }
@@ -330,12 +311,6 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<h5 class='text-secondary'><b>INDUCTION OF NEW MEMBERS & WELCOME OATH</b></h5> <p>At the General Body Meeting, the President/Past President or any other Inner Wheel dignitary present can induct the new Member. The person inducting shall read the objects of Inner Wheel and address each of the new Members by name and say,</p><p><b> \"You have been invited to become a Member of this Inner Wheel Club because we are sure you will welcome the responsibilities if friendship and service that membership brings with it. We believe that you will enjoy being a member of our truly international organization and take a full and active part in all that this club offers. We do hope that you will feel you are among friends and enjoy participating in all the aspects of Inner Wheel. The President will call upon all present to stand and addressing the new member say, (Say name of person) _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ on behalf of the members of the Inner Wheel club of _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ I welcome you and (addressing the club) I introduce this new member to you and ask to extend your friendship to her\". <b></p>"
-    }
-  },
-    {
-      "component": "EmptyHTMLPage",
-    "data": {
-      "pageText": "<h3 element-id='32'>The standard Lorem Ipsum passage, used since the 1500s</h3><p element-id='31'>'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.'</p><h3 element-id='30'>Section 1.10.32 of 'de Finibus Bonorum et Malorum', written by Cicero in 45 BC</h3><p element-id='29'>'Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur? Quis autem vel eum iure r eprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur, vel illum qui dolorem eu m fugiat quo voluptas nulla pariatur?'</p>"
     }
   }
 ]
