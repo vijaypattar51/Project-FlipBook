@@ -36,6 +36,8 @@ h6 {
 }
 h5 {
   font-size: 1.15rem;
+  color: #340068;
+  font-weight: bold;
 }
 
 .App-header {
