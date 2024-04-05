@@ -1,19 +1,1 @@
-mark {
-  color: blue;
-}
 
-blockquote {
-  font: 1.2em/1.6em Georgia, "Times New Roman", Times, serif;
-  width: 400px;
-  background: url(/public//flipbookimages/close-quote.gif) no-repeat right
-    bottom;
-  padding-left: 18px;
-  text-indent: -18px;
-}
-blockquote:first-letter {
-  background: url(/public/flipbookimages/open-quote.gif) no-repeat left top;
-  padding-left: 18px;
-  font: italic 1.4em Georgia, "Times New Roman", Times, serif;
- 
-
-}

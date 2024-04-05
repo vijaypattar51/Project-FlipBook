@@ -14,9 +14,7 @@
   width: 100%;
   background-image: url("/public/Images/pagebg.png");
 }
-.text {
-  background-image: url("/public/flipbookimages/prayerpage3.png") !important;
-}
+
 .page-number {
   position: absolute;
   bottom: -17px;
@@ -25,11 +23,6 @@
   color: #020202;
   font-size: 15px;
 }
-
-/* .cover {
-  background-color: rgb(4, 8, 246);
-   
-} */
 
 .logo-container {
   display: flex;

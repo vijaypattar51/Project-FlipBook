@@ -1,8 +1,7 @@
 import React from "react";
 import { Container } from "react-bootstrap";
-import "../style/EmptyHTMLPage.css";
 
-const emptyHTMLPage = ({ pageText, pageTitle, imageSource }) => {
+const emptyHTMLPage = ({ pageText, pageTitle }) => {
   return (
     <>
       <Container>
