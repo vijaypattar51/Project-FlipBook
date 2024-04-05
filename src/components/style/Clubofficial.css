@@ -36,7 +36,7 @@
 }
 
 .president-card {
-  width: 160px;
+  width: 175px;
   height: 90px;
   border-radius: 0;
   animation: sway 5s forwards; /* Animation duration set to 5 seconds */
@@ -63,8 +63,8 @@
 .president-card-row {
   display: flex;
   justify-content: center;
-  margin-left: 2px;
-  margin-right: 5px;
+  margin-left: -5px;
+  margin-right: 16px;
 }
 
 .fifth-card {

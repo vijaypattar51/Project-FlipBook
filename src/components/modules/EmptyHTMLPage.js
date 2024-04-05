@@ -8,19 +8,24 @@ import {
 } from "react-bootstrap-icons";
 import "../style/EmptyHTMLPage.css";
 
-const emptyHTMLPage = ({ pageText, pageTitle, imageSource }) => {
-  return (
-    <>
-      <Container>
-        <h5>{pageTitle}</h5>
+import "../style/EmptyHTMLPage.css";
 
-        <div className="page-text"></div>
-        <p
-          style={{ textAlign: "justify", }}
-          dangerouslySetInnerHTML={{ __html: pageText }}
-        />
-      </Container>
-    </>
+const EmptyHTMLPage = ({ pageText, imageURL }) => {
+  // Modify pageText to add style to <p> tags
+  const modifiedPageText = pageText.replace(
+    /<p>/g,
+    '<p style="margin-bottom: 5px;">'
+  );
+
+  return (
+    <div className="page-container">
+      <div
+        className="page-text"
+        style={{ textAlign: "justify" }}
+        dangerouslySetInnerHTML={{ __html: modifiedPageText }}
+      />
+    </div>
   );
 };
-export default emptyHTMLPage;
+
+export default EmptyHTMLPage;
