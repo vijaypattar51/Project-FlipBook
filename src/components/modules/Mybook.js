@@ -29,7 +29,7 @@ const Page = React.forwardRef((props, ref) => {
           <div className="logo rounded-circle border bg-primary">
             <img
               className="logo rounded-circle border bg-primary"
-              src="/Images/logo.png"
+              src="/images/innerwheel/logo.png"
               alt="Logo"
             />
           </div>
@@ -74,7 +74,7 @@ function MyBook(props) {
           <PageCover>
             <img
               className="logo rounded-circle border bg-primary"
-              src="/Images/logo.jpg"
+              src="/images/innerwheel/logo.jpg"
               alt="Logo"
             />
             WELCOME TO INNERWHEEL
@@ -86,7 +86,7 @@ function MyBook(props) {
             if (page.backgroundImage) {
             }
             const singlepageStyle = page.backgroundImage
-              ? { backgroundImage: "/public/Images/pagebg.png" }
+              ? { backgroundImage: "/public/images/innerwheel/pagebg.png" }
               : { backgroundImage: "none" };
             return (
               <Page number={index + 1} key={index}>

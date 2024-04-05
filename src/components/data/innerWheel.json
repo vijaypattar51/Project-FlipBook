@@ -7,10 +7,10 @@
   },
   {
     "component": "SingleImageProfile",
-    "backgroundimagesrc": "/public/Images/path.jpg",
+    "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
     "data": {
       "pageHeader": "<h7 class=highlight><b>Profile</b></h7>",
-      "imageSource": "/Images/Trish.jpg",
+      "imageSource": "/images/innerwheel/Trish.jpg",
       "profileTitle": "<h8 class=text-light><b>Trish Douglas</b></h8>",
       "profileSubTitle": "<p class='text-light' style='margin: 1px;'>GB &I</p><p class='text-light' style='margin: 1px;'>IIW presidents- 2023-24</p>",
       "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p>Trish Douglas, Club: Montrose, District: 1, Country: GB&I, Approx. members 11900. As a successful hotelier for over 30 years, I would describe myself as a people person with a caring attitude. My 34 years membership of Inner Wheel have taught me how important these qualities are. I lead from the front yet firmly believe in teamwork in Inner Wheel as in business. Inner Wheel has given me many positive experiences, especially through my involvement in International Service - my absolute passion. I was delighted to be invited to join the Committee organizing the new IIW Covid 19 Charity, had the honor of serving as your Vice President, I would use all this experience for the advancement of Inner Wheel.</p><p>The unprecedented worldwide pandemic with its many restrictions has only served to underline how important our ideals of personal service are. Working together in friendship and with International Understanding we have, through the dedication, kindness and generosity of members proved that Together We Can. Indeed, our first virtual International Inner Wheel Convention demonstrated our commitment to Lead the Change, encouraging us to embrace the three-year social project for the empowerment of women and girls everywhere.</p><p>Strong Women, Stronger World.</p><p>In 1924, 27 forward-thinking, determined, dedicated ladies wishing to serve, were inspired to found our great organization. With that same determination, dedication, and ambition, I will be inspired to pick up the baton and move resolutely towards an inviting new century of Inner Wheel.</p>"
@@ -20,7 +20,7 @@
     "component": "SingleImageProfile",
     "data": {
       "pageHeader": "<h7><b>Message</b></h7>",
-      "imageSource": "/Images/Trish.jpg",
+      "imageSource": "/images/innerwheel/Trish.jpg",
       "profileTitle": "<h8 class='text-light'><b>Trish Douglas</b></h8>",
       "profileSubTitle": "<p class='text-light' style='margin: 1px;'>GB &I</p><p class='text-light' style='margin: 1px;'>IIW presidents- 2023-24</p>",
       "profileText": "<style>.profile-text p { margin: 0 0 5px; }</style><p>My Dear Friends,</p> <p>It is with a great sense of honour that I take over the role of International Inner Wheel President for our Centennial Year, a year in which, with your help, we can 'Shine a Light' on all the amazing work that we do in the name of Inner Wheel around the world.</p><p> I chose 'Shine a Light' because sometimes the light does not 'Shine' on all the marvelous projects we are involved in. This past year we have been asked to 'Work Wonders,' and now we have to 'Shine a Light' on all the work wonders we have done and will be doing in this very special year ahead.</p><p> An action goal for 'Shine a Light' - Support mental health and well-being. The action goal is to raise awareness about mental health, provide support and resources for those struggling with mental health issues and promote a culture of self-care, empathy, and compassion.</p><p> 'Project Brighten Lives' A centenary project to celebrate 100 years of Inner Wheel.</p><p> An environmental project to fit with the resources of clubs or districts - 'Shine a Light' on improving public areas for community enjoyment; raising money to refresh or rebuild community facilities (money can be raised by clubs and districts to fund larger projects such as these)</p>"
@@ -73,8 +73,8 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "WHAT IS INNER WHEEL?",
-      "imageSource": "/flipbookimages/image1.jpg",
-      "pageText": "<img src='/flipbookimages/innerwheel.png' alt='innerwheel' style='display: block; margin: 0 auto; margin-bottom:30px;'  /><p>The Inner Wheel is the Largest women's voluntary service organization. It is a recognized voluntary non-governmental organization to help and serves the needy and underprivileged sections of the society. In recognition of its social service, it has got representation in the united nations economic and social council for matters on women and child welfare The Inner Wheel concentrates upon FRIENDSHIP AND PERSONAL SERVICE. Each club selects its own charities and channels of service. One of the greatest features of Inner Wheel is the opportunity given to its members the world over to get target to know one another, thus contributing to International Friendship and Understanding. The Inner Wheel Logo has Friendship & Service which are its two basic doctrines.</p>"
+      "imageSource": "/images/innerwheel/image1.jpg",
+      "pageText": "<img src='/images/innerwheel/innerwheel.png' alt='innerwheel' style='display: block; margin: 0 auto; margin-bottom:30px;'  /><p>The Inner Wheel is the Largest women's voluntary service organization. It is a recognized voluntary non-governmental organization to help and serves the needy and underprivileged sections of the society. In recognition of its social service, it has got representation in the united nations economic and social council for matters on women and child welfare The Inner Wheel concentrates upon FRIENDSHIP AND PERSONAL SERVICE. Each club selects its own charities and channels of service. One of the greatest features of Inner Wheel is the opportunity given to its members the world over to get target to know one another, thus contributing to International Friendship and Understanding. The Inner Wheel Logo has Friendship & Service which are its two basic doctrines.</p>"
     }
   },
   {
@@ -96,8 +96,8 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "SIGNIFICANCE OF 10th JANUARY",
-      "imageSource": "/flipbookimages/image1.jpg",
-      "pageText": "<img src='/flipbookimages/innerwheel.png' alt='innerwheel' style='display: block; margin: 0 auto; margin-bottom:30px;' /><p>We celebrate 10th January as International Inner Wheel Day. The idea of celebrating this day wasput forth by the second IIW President Mrs. HelenaFoster. She chose this special day because it was on 10th January 1924 that the first Club was formed and the name ‘INNER WHEEL' was adopted. Mrs. Helenahad said I would like to have one day in the year whenall Inner Wheel members do something special andthink of their fellow Members around the world, to dosome kind of personal service.This Day has now become a wonderful opportunity for all of us, to take out the time for any worthy cause.</p>"
+      "imageSource": "/images/innerwheel/image1.jpg",
+      "pageText": "<img src='/images/innerwheel/innerwheel.png' alt='innerwheel' style='display: block; margin: 0 auto; margin-bottom:30px;' /><p>We celebrate 10th January as International Inner Wheel Day. The idea of celebrating this day wasput forth by the second IIW President Mrs. HelenaFoster. She chose this special day because it was on 10th January 1924 that the first Club was formed and the name ‘INNER WHEEL' was adopted. Mrs. Helenahad said I would like to have one day in the year whenall Inner Wheel members do something special andthink of their fellow Members around the world, to dosome kind of personal service.This Day has now become a wonderful opportunity for all of us, to take out the time for any worthy cause.</p>"
     }
   },
   {
@@ -190,7 +190,7 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
-      "pageText": "<p>1.Our District has also worked at the Association level. PDC Mrs. Smita Shirgaonkar from IWC Miraj, PDC Mrs.Maneck Kapadia from IWC Belgaum and PDC Mrs. Vidyut Shah from IWC Kolhapur have served as Association Treasurer. IPDC Mrs. Ratna Behere will be elected as Association Secretary for the year 2022-23.</p> <p>2.PAT Mrs. Smita Shirgaonkar from IWC Miraj, the first lady from Dsitrict 317 who received the prestigious Margarette Golding award for the year 2019-20 for her commendable service to the community.</p><p>3. IPDC Mrs. Ratna Behere served as Association Secretary for the year 2022-23.</p> <style> .clubofficial-card::before, .clubofficial-card::after {  top: 50% !important;  }</style> <p class='clubofficial-card d-flex justify-content-center flex-column px-5' style='height:150px;width:100%;top:50%;background-color:blue;text-align:center;position:relative;overflow:hidden; text:center; margin-top:50px;'><span class='fs-4 fw-bold'><q  class='text-white' style=''>Teamwork means that you are willing to compromise when it is best for the team to advance to reach their goals.</q></span><br>Byron Pulsifer <div><img src='/flipbookimages/pen_icon.png' alt='pen_icon image' style='padding-left:300px; position:relative; top:-200px;'/></div></p>"
+      "pageText": "<p>1.Our District has also worked at the Association level. PDC Mrs. Smita Shirgaonkar from IWC Miraj, PDC Mrs.Maneck Kapadia from IWC Belgaum and PDC Mrs. Vidyut Shah from IWC Kolhapur have served as Association Treasurer. IPDC Mrs. Ratna Behere will be elected as Association Secretary for the year 2022-23.</p> <p>2.PAT Mrs. Smita Shirgaonkar from IWC Miraj, the first lady from Dsitrict 317 who received the prestigious Margarette Golding award for the year 2019-20 for her commendable service to the community.</p><p>3. IPDC Mrs. Ratna Behere served as Association Secretary for the year 2022-23.</p> <style> .clubofficial-card::before, .clubofficial-card::after {  top: 50% !important;  }</style> <p class='clubofficial-card d-flex justify-content-center flex-column px-5' style='height:150px;width:100%;top:50%;background-color:blue;text-align:center;position:relative;overflow:hidden; text:center; margin-top:50px;'><span class='fs-4 fw-bold'><q  class='text-white' style=''>Teamwork means that you are willing to compromise when it is best for the team to advance to reach their goals.</q></span><br>Byron Pulsifer <div><img src='/images/innerwheel/pen_icon.png' alt='pen_icon image' style='padding-left:300px; position:relative; top:-200px;'/></div></p>"
     }
   },
 
@@ -219,14 +219,14 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "Know Your HIERARCHY IN INNER WHEEL ",
-      "pageText": "<p>The hierarchy of Inner Wheel shows that at the apex is the International Inner Wheel under which is the associationconsisting of various Districts and at the end are the clubs with its members providing selfless service. Every level ofInner Wheel has its Governing Body to help smooth functioning of Inner Wheel.</p><img src='/flipbookimages/InnerWheelFlow1.png' alt='InnerWheelFlow1 Image' style='height:200px;width:400px;'/><img src='/flipbookimages/InnerWheelFlow2.png' alt='InnerWheelFlow2 Image' style='height:160px;width:400px;'/>"
+      "pageText": "<p>The hierarchy of Inner Wheel shows that at the apex is the International Inner Wheel under which is the associationconsisting of various Districts and at the end are the clubs with its members providing selfless service. Every level ofInner Wheel has its Governing Body to help smooth functioning of Inner Wheel.</p><img src='/images/innerwheel/InnerWheelFlow1.png' alt='InnerWheelFlow1 Image' style='height:200px;width:400px;'/><img src='/images/innerwheel/InnerWheelFlow2.png' alt='InnerWheelFlow2 Image' style='height:160px;width:400px;'/>"
     }
   },
   {
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "Know Your HIERARCHY IN INNER WHEEL",
-      "pageText": "<img src='/flipbookimages/InnerWheelFlow3.png' alt='InnerWheelFlow2 Image' style='height:200px;width:400px;'/>"
+      "pageText": "<img src='/images/innerwheel/InnerWheelFlow3.png' alt='InnerWheelFlow2 Image' style='height:200px;width:400px;'/>"
     }
   },
 
@@ -243,11 +243,11 @@
       "twoby1data": [
         {
           "profileTitle": "With Association CCCC Azagu Annamali",
-          "imagesrc": "/flipbookimages/image1.jpg"
+          "imagesrc": "/images/innerwheel/image1.jpg"
         },
         {
           "profileTitle": "With Past IIW President Zenidar Farcon",
-          "imagesrc": "/flipbookimages/image1.jpg"
+          "imagesrc": "/images/innerwheel/image1.jpg"
         }
       ]
     }
@@ -259,25 +259,25 @@
       "pageTitle": "Association Executive Committee 2023-24",
       "fourby1data": [
         {
-          "imagesrc": "/flipbookimages/image1.jpg",
+          "imagesrc": "/images/innerwheel/image1.jpg",
           "line1": "Association Executive Committee 2023-24 Association President & National Representative",
           "line2": " Mrs. PREETI GUGNANI (District 301)",
           "line3": "399/19, Green Road, Rohtak-124001, Haryana 9991250000/7506200000 iwindiaPreetigugnani@gmail.com"
         },
         {
-          "imagesrc": "/flipbookimages/image1.jpg",
+          "imagesrc": "/images/innerwheel/image1.jpg",
           "line1": "Association vice president & deputy national representative",
           "line2": "Mrs. SUNITA JAIN (District 305)",
           "line3": " T-1 T-3, Parikalp Home A- 37/38, Harishankar Puram Gwalior-474002 (M.P.) 9425115-409 jainsunita.lwc@gmail.com"
         },
         {
-          "imagesrc": "/flipbookimages/image1.jpg",
+          "imagesrc": "/images/innerwheel/image1.jpg",
           "line1": "Immediate Past Association President",
           "line2": " President DR. SURJIT KAUR (District 307)",
           "line3": "Kapurthala Hospital & Nursing Home, Jalandhar Road, Kapurthala-144601, Punjab 9814063457 iwsurjitdr@gmail.com"
         },
         {
-          "imagesrc": "/flipbookimages/image1.jpg",
+          "imagesrc": "/images/innerwheel/image1.jpg",
           "line1": "Honorary Association Secretary",
           "line2": "Mrs. VINUTHA HARISH (District 319)",
           "line3": " Sriram, 364 19th F Main Road, 1st N Block Rajajinagar Bangalore 560010, Karnataka 9448088052 vinuthaharishas2324@gmail.com"
@@ -290,19 +290,19 @@
     "data": {
       "imageInfos": [
         {
-          "imageSource": "/Images/Trish.jpg",
+          "imageSource": "/images/innerwheel/Trish.jpg",
           "profileTitle": "John Doe - Special Title 1",
           "cardWidth": "10rem",
           "cardHeight": "90%"
         },
         {
-          "imageSource": "/Images/Trish.jpg",
+          "imageSource": "/images/innerwheel/Trish.jpg",
           "profileTitle": "John Doe - Special Title 2",
           "cardWidth": "10rem",
           "cardHeight": "90%"
         },
         {
-          "imageSource": "/Images/Trish.jpg",
+          "imageSource": "/images/innerwheel/Trish.jpg",
           "profileTitle": "Jane Doe - Special Title 3",
           "cardWidth": "10rem",
           "cardHeight": "90%"
@@ -321,25 +321,25 @@
     "data": {
       "imageInfos": [
         {
-          "imageSource": "/Images/Trish.jpg",
+          "imageSource": "/images/innerwheel/Trish.jpg",
           "profileTitle": "John Doe - Special Title 1",
           "cardWidth": "10rem",
           "cardHeight": "90%"
         },
         {
-          "imageSource": "/Images/Trish.jpg",
+          "imageSource": "/images/innerwheel/Trish.jpg",
           "profileTitle": "John Doe - Special Title 2",
           "cardWidth": "10rem",
           "cardHeight": "90%"
         },
         {
-          "imageSource": "/Images/Trish.jpg",
+          "imageSource": "/images/innerwheel/Trish.jpg",
           "profileTitle": "Jane Doe - Special Title 3",
           "cardWidth": "10rem",
           "cardHeight": "90%"
         },
         {
-          "imageSource": "/Images/Trish.jpg",
+          "imageSource": "/images/innerwheel/Trish.jpg",
           "profileTitle": "Jane Doe - Special Title 3",
           "cardWidth": "10rem",
           "cardHeight": "90%"
@@ -470,14 +470,14 @@
   {
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<p><h5 class='text-secondary' style='text-align: left;'><b>SEATING ARRANGEMENTS AT VARIOUS MEETINGS CLUB LEVEL</b></h5><img src='/Images/chieftable.png' alt='Chief Guest Image' style='width: 400px; height: auto;'/></p><p><ul><li> During District Chairman's Official visit to the club, the District Chairman is the Chief Guest and thus sits where it is written Chief Guest.</li></p> <p><li>For Club Projects and Programs instead of IPP Project Chairman should be seated.</li></p> <p><li> If Association President or Guest of Honour is also present then they will sit between the President and Vice President.</li></p> <p><li>Place of Honour is to be given on the Dais to any other Association Officer present.</li></p>"
+      "pageText": "<p><h5 class='text-secondary' style='text-align: left;'><b>SEATING ARRANGEMENTS AT VARIOUS MEETINGS CLUB LEVEL</b></h5><img src='/images/innerwheel/chieftable.png' alt='Chief Guest Image' style='width: 400px; height: auto;'/></p><p><ul><li> During District Chairman's Official visit to the club, the District Chairman is the Chief Guest and thus sits where it is written Chief Guest.</li></p> <p><li>For Club Projects and Programs instead of IPP Project Chairman should be seated.</li></p> <p><li> If Association President or Guest of Honour is also present then they will sit between the President and Vice President.</li></p> <p><li>Place of Honour is to be given on the Dais to any other Association Officer present.</li></p>"
     }
   },
 
   {
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<h5 class='text-secondary'><b>District Level</b></h5>This is to be followed at the District Meetings such as District Assembly/ Conference.</p> <p><h5 class='text-secondary' style='text-align: left;'><b> DISTRICT CONFERENCE/ASSEMBLY – DC MEETING & BUSINESS SESSION</b></h5></p> <p><h3 style='text-align: left;'>FOR CONFERENCE INAUGURAL SESSION/CHAIRMAN’S INSTALLATION CEREMONY</h3></p><img src='/Images/districtconference.png' alt='District conference' style='width: 400px; height: auto;'/><p><ul><li> If Association President is not present then the seating arrangements remain the same except that Association President’s Chair is not kept.</li></p><p><li> All other Inner Wheel Dignitaries Past District Chairmen Past and Present Association Officers to be seated in the front row.</li></p><p><li>Rotary Governor is also to be seated in the front row.</li></ul></p><h5 Class='text-secondary' style='text-align: left;'><b>FOR CONFERANCE INAUGURAL SESSION/CHAIRMAN'S INSTALLATION CEREMONY</b></h5> <img src='/Images/conferenceinaugural.png' alt='Chief Guest Image' style='width: 400px; height: auto;'/>"
+      "pageText": "<h5 class='text-secondary'><b>District Level</b></h5>This is to be followed at the District Meetings such as District Assembly/ Conference.</p> <p><h5 class='text-secondary' style='text-align: left;'><b> DISTRICT CONFERENCE/ASSEMBLY – DC MEETING & BUSINESS SESSION</b></h5></p> <p><h3 style='text-align: left;'>FOR CONFERENCE INAUGURAL SESSION/CHAIRMAN’S INSTALLATION CEREMONY</h3></p><img src='/images/innerwheel/districtconference.png' alt='District conference' style='width: 400px; height: auto;'/><p><ul><li> If Association President is not present then the seating arrangements remain the same except that Association President’s Chair is not kept.</li></p><p><li> All other Inner Wheel Dignitaries Past District Chairmen Past and Present Association Officers to be seated in the front row.</li></p><p><li>Rotary Governor is also to be seated in the front row.</li></ul></p><h5 Class='text-secondary' style='text-align: left;'><b>FOR CONFERANCE INAUGURAL SESSION/CHAIRMAN'S INSTALLATION CEREMONY</b></h5> <img src='/images/innerwheel/conferenceinaugural.png' alt='Chief Guest Image' style='width: 400px; height: auto;'/>"
     }
   },
 
@@ -523,63 +523,63 @@
     "data": {
       "imageInfos": [
         {
-          "imageSource": "/Images/Trish.jpg",
+          "imageSource": "/images/innerwheel/Trish.jpg",
           "profileTitle": "<h8 class=text-light><b>Trish Douglas</b></h8>",
           "profileSubTitle": "<p class='text-light' style='margin: 1px;'>GB &I</p><p class='text-light' style='margin: 1px;'>IIW presidents </p>",
           "cardWidth": "8rem",
           "cardHeight": "140px"
         },
         {
-          "imageSource": "/Images/Trish.jpg",
+          "imageSource": "/images/innerwheel/Trish.jpg",
           "profileTitle": "<h8 class=text-light><b>Trish Douglas</b></h8>",
           "profileSubTitle": "<p class='text-light' style='margin: 1px;'>GB &I</p><p class='text-light' style='margin: 1px;'>IIW presidents</p>",
           "cardWidth": "8rem",
           "cardHeight": "140px"
         },
         {
-          "imageSource": "/Images/Trish.jpg",
+          "imageSource": "/images/innerwheel/Trish.jpg",
           "profileTitle": "<h8 class=text-light><b>Trish Douglas</b></h8>",
           "profileSubTitle": "<p class='text-light' style='margin: 1px;'>GB &I</p><p class='text-light' style='margin: 1px;'>IIW presidents</p>",
           "cardWidth": "8rem",
           "cardHeight": "140px"
         },
         {
-          "imageSource": "/Images/Trish.jpg",
+          "imageSource": "/images/innerwheel/Trish.jpg",
           "profileTitle": "<h8 class=text-light><b>Trish Douglas</b></h8>",
           "profileSubTitle": "<p class='text-light' style='margin: 1px;'>GB &I</p><p class='text-light' style='margin: 1px;'>IIW presidents</p>",
           "cardWidth": "8rem",
           "cardHeight": "140px"
         },
         {
-          "imageSource": "/Images/Trish.jpg",
+          "imageSource": "/images/innerwheel/Trish.jpg",
           "profileTitle": "<h8 class=text-light><b>Trish Douglas</b></h8>",
           "profileSubTitle": "<p class='text-light' style='margin: 1px;'>GB &I</p><p class='text-light' style='margin: 1px;'>IIW presidents</p>",
           "cardWidth": "8rem",
           "cardHeight": "140px"
         },
         {
-          "imageSource": "/Images/Trish.jpg",
+          "imageSource": "/images/innerwheel/Trish.jpg",
           "profileTitle": "<h8 class=text-light><b>Trish Douglas</b></h8>",
           "profileSubTitle": "<p class='text-light' style='margin: 1px;'>GB &I</p><p class='text-light' style='margin: 1px;'>IIW presidents</p>",
           "cardWidth": "8rem",
           "cardHeight": "140px"
         },
         {
-          "imageSource": "/Images/Trish.jpg",
+          "imageSource": "/images/innerwheel/Trish.jpg",
           "profileTitle": "<h8 class=text-light><b>Trish Douglas</b></h8>",
           "profileSubTitle": "<p class='text-light' style='margin: 1px;'>GB &I</p><p class='text-light' style='margin: 1px;'>IIW presidents</p>",
           "cardWidth": "8rem",
           "cardHeight": "140px"
         },
         {
-          "imageSource": "/Images/Trish.jpg",
+          "imageSource": "/images/innerwheel/Trish.jpg",
           "profileTitle": "<h8 class=text-light><b>Trish Douglas</b></h8>",
           "profileSubTitle": "<p class='text-light' style='margin: 1px;'>GB &I</p><p class='text-light' style='margin: 1px;'>IIW presidents          </p>",
           "cardWidth": "8rem",
           "cardHeight": "140px"
         },
         {
-          "imageSource": "/Images/Trish.jpg",
+          "imageSource": "/images/innerwheel/Trish.jpg",
           "profileTitle": "<h8 class=text-light><b>Trish Douglas</b></h8>",
           "profileSubTitle": "<p class='text-light' style='margin: 1px;'>GB &I</p><p class='text-light' style='margin: 1px;'>IIW presidents</p>",
           "cardWidth": "8rem",

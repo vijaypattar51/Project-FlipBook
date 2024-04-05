@@ -12,7 +12,7 @@
 .page-content {
   height: 100%;
   width: 100%;
-  background-image: url("/public/Images/pagebg.png");
+  background-image: url("/public/images/innerwheel/pagebg.png");
 }
 
 .page-number {
@@ -84,7 +84,7 @@
   position: fixed;
   margin-top: 200px;
   z-index: 1;
-  background-image: url("/public/Images/sample.png");
+  background-image: url("/public/images/innerwheel/sample.png");
 }
 
 .profile-text p {
