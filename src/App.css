@@ -29,13 +29,16 @@
 }
 
 h1 {
-  font-size: 3rem;
+  font-size: 2.8rem;
 }
 h6 {
   font-size: 1rem;
+  color: #07e2c1;
 }
 h5 {
   font-size: 1.15rem;
+  color: #340068;
+  font-weight: bold;
 }
 
 .App-header {

@@ -10,7 +10,11 @@ const Profileoneimage = () => {
         </h1>
         <Col md={6}>
           <Card style={{ width: "20px", height: "20px" }}>
-            <Card.Img variant="left" src="/Images/Trish.jpg" alt="Card Image" />
+            <Card.Img
+              variant="left"
+              src="/images/innerwheel/Trish.jpg"
+              alt="Card Image"
+            />
           </Card>
         </Col>
         <Col md={6}>
