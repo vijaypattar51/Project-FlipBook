@@ -12,7 +12,7 @@
 .page-content {
   height: 100%;
   width: 100%;
-  background-image: url("/public/Images/pagebg.png");
+  background-image: url("/public/Images/Pagebg.png");
 }
 
 .page-number {
@@ -24,10 +24,10 @@
   font-size: 15px;
 }
 
-.cover {
+/* .cover {
   background-color: rgb(4, 8, 246);
-  /* box-shadow: 0 1.5em 3em -1em rgb(70, 69, 69); */
-}
+   
+} */
 
 .logo-container {
   display: flex;
@@ -79,6 +79,17 @@
   display: flex;
   align-items: center;
   justify-content: center;
+}
+.sample {
+  height: 150px;
+  width: 185px;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  position: fixed;
+  margin-top: 200px;
+  z-index: 1;
+  background-image: url("/public/Images/sample.png");
 }
 
 .profile-text p {
