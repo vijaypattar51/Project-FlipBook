@@ -1,11 +1,4 @@
 import React from "react";
-import { Container } from "react-bootstrap";
-import {
-  ChatLeftQuote,
-  ChatRightQuote,
-  Quote,
-  ChatQuote,
-} from "react-bootstrap-icons";
 import "../style/EmptyHTMLPage.css";
 
 import "../style/EmptyHTMLPage.css";
