@@ -1,24 +1,23 @@
 import React from "react";
+import { Container } from "react-bootstrap";
 import "../style/EmptyHTMLPage.css";
 
-import "../style/EmptyHTMLPage.css";
-
-const EmptyHTMLPage = ({ pageText, imageURL }) => {
-  // Modify pageText to add style to <p> tags
-  const modifiedPageText = pageText.replace(
-    /<p>/g,
-    '<p style="margin-bottom: 5px;">'
-  );
-
+const emptyHTMLPage = ({ pageText, pageTitle, imageSource }) => {
   return (
-    <div className="page-container">
-      <div
-        className="page-text"
-        style={{ textAlign: "justify" }}
-        dangerouslySetInnerHTML={{ __html: modifiedPageText }}
-      />
-    </div>
+    <>
+      <Container>
+        <h5 className="pagetitlespacing" style={{ marginTop: "20px" }}>
+          {pageTitle}
+        </h5>
+
+        <div className="page-text"></div>
+        <p
+          style={{ textAlign: "justify" }}
+          dangerouslySetInnerHTML={{ __html: pageText }}
+        />
+      </Container>
+    </>
   );
 };
 
-export default EmptyHTMLPage;
+export default emptyHTMLPage;

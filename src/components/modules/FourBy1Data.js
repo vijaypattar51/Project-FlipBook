@@ -11,7 +11,7 @@ const FourBy1Data = ({ fourby1data, pageTitle, item }) => {
       <Container>
         <div className="sample"></div>
         {/* Loop through data -> fourby1data */}
-        <h5>{pageTitle}</h5>
+        <h5 style={{ marginTop: "10px" }}>{pageTitle}</h5>
         {fourby1data.map((item, index) => {
           return (
             <Row
