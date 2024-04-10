@@ -23,9 +23,7 @@ const TextWithPoints = ({ textwithpoints, pageTitle, pageSubTitle }) => {
               <div className="textwithpointcheckmark">
                 <CheckLg color="#FF6978" size={20} />
               </div>
-              <div className="textcarddesign col-12 pb-4">
-                {item.profileTitle}
-              </div>
+              <div className="textcarddesign col-12 pb-4">{item}</div>
             </Row>
           );
         })}

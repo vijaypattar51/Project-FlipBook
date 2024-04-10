@@ -39,27 +39,13 @@
       "pageTitle": "Educate, Elevate & Evolve",
       "pageSubTitle": "AIM",
       "goalsmodule": [
-        {
-          "profileTitle": "Create Mentorship Programme to connect girls with successful women in different fields."
-        },
-        {
-          "profileTitle": "Distribute educational material to promote positive self-image. Focus on countering negative media influences."
-        },
-        {
-          "profileTitle": "Digital Literacy Programmes for girls in overlooked communities"
-        },
-        {
-          "profileTitle": "Workshops and Training Sessions for skills and knowledge to pursue career in non-traditional fields."
-        },
-        {
-          "profileTitle": "Education and Job Training for women in overlooked communities aiming economic independence."
-        },
-        {
-          "profileTitle": "Collaborate with organisations/companies for Skill Development and Training. Training in self defence."
-        },
-        {
-          "profileTitle": "Extensive projects on Health Checkups & Awareness of Health & Hygiene"
-        }
+        "Create Mentorship Programme to connect girls with successful women in different fields.",
+        "Distribute educational material to promote positive self-image. Focus on countering negative media influences.",
+        "Digital Literacy Programmes for girls in overlooked communities",
+        "Workshops and Training Sessions for skills and knowledge to pursue career in non-traditional fields.",
+        "Education and Job Training for women in overlooked communities aiming economic independence.",
+        "Collaborate with organisations/companies for Skill Development and Training. Training in self defence.",
+        "Extensive projects on Health Checkups & Awareness of Health & Hygiene"
       ]
     }
   },
@@ -70,33 +56,15 @@
       "pageSubTitle": "CHAIRMAN'S VISIT",
       "imageSource": "/images/innerwheel/checkmark.png",
       "textwithpoints": [
-        {
-          "profileTitle": "Collar and Pins (President, Secretary, Treasurer and ISO) Gong and Gavel."
-        },
-        {
-          "profileTitle": "IIW Constitution and Association Byelaws Book."
-        },
-        {
-          "profileTitle": "Association Guidelines Book."
-        },
-        {
-          "profileTitle": "District Directory (With new addition and Corrections)"
-        },
-        {
-          "profileTitle": "Original Club Charter (Framed) and 1 or 2 photo copies."
-        },
-        {
-          "profileTitle": "Attendance Register and Minutes Book for Executive Committee Meeting."
-        },
-        {
-          "profileTitle": "Attendance Register and Minutes Book for General Body Meeting."
-        },
-        {
-          "profileTitle": "Correspondence Files: From Club, District, Association & IIW Maintained by:  ⭐President ⭐Secretary ⭐Treasurer ⭐ISO "
-        },
-        {
-          "profileTitle": "Attendance Register and Minutes Book for General Body Meeting."
-        }
+        "Collar and Pins (President, Secretary, Treasurer and ISO) Gong and Gavel.",
+        "IIW Constitution and Association Byelaws Book.",
+        "Association Guidelines Book.",
+        "District Directory (With new addition and Corrections)",
+        "Original Club Charter (Framed) and 1 or 2 photo copies.",
+        "Attendance Register and Minutes Book for Executive Committee Meeting.",
+        "Attendance Register and Minutes Book for General Body Meeting.",
+        "Correspondence Files: From Club, District, Association & IIW Maintained by:  ⭐President ⭐Secretary ⭐Treasurer ⭐ISO ",
+        "Attendance Register and Minutes Book for General Body Meeting."
       ]
     }
   },
@@ -107,30 +75,14 @@
       "pageSubTitle": "CHAIRMAN'S VISIT",
 
       "textwithpoints": [
-        {
-          "profileTitle": "Club History"
-        },
-        {
-          "profileTitle": "Newspaper Cuttings File"
-        },
-        {
-          "profileTitle": "Chairman's Remarks Book"
-        },
-        {
-          "profileTitle": "Club Property Book"
-        },
-        {
-          "profileTitle": "Photo Album"
-        },
-        {
-          "profileTitle": "Club Flag"
-        },
-        {
-          "profileTitle": "A visit to project site can be arranged."
-        },
-        {
-          "profileTitle": "Letter Head, Envelope and Club Stamps "
-        }
+        "Club History",
+        "Newspaper Cuttings File",
+        "Chairman's Remarks Book",
+        "Club Property Book",
+        "Photo Album",
+        "Club Flag",
+        "A visit to project site can be arranged.",
+        "Letter Head, Envelope and Club Stamps "
       ]
     }
   },
