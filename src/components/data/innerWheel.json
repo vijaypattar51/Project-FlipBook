@@ -39,30 +39,54 @@
       "pageTitle": "Educate, Elevate & Evolve",
       "pageSubTitle": "AIM",
       "goalsmodule": [
-        {
-          "profileTitle": "Create Mentorship Programme to connect girls with successful women in different fields."
-        },
-        {
-          "profileTitle": "Distribute educational material to promote positive self-image. Focus on countering negative media influences."
-        },
-        {
-          "profileTitle": "Digital Literacy Programmes for girls in overlooked communities"
-        },
-        {
-          "profileTitle": "Workshops and Training Sessions for skills and knowledge to pursue career in non-traditional fields."
-        },
-        {
-          "profileTitle": "Education and Job Training for women in overlooked communities aiming economic independence."
-        },
-        {
-          "profileTitle": "Collaborate with organisations/companies for Skill Development and Training. Training in self defence."
-        },
-        {
-          "profileTitle": "Extensive projects on Health Checkups & Awareness of Health & Hygiene"
-        }
+        "Create Mentorship Programme to connect girls with successful women in different fields.",
+        "Distribute educational material to promote positive self-image. Focus on countering negative media influences.",
+        "Digital Literacy Programmes for girls in overlooked communities",
+        "Workshops and Training Sessions for skills and knowledge to pursue career in non-traditional fields.",
+        "Education and Job Training for women in overlooked communities aiming economic independence.",
+        "Collaborate with organisations/companies for Skill Development and Training. Training in self defence.",
+        "Extensive projects on Health Checkups & Awareness of Health & Hygiene"
       ]
     }
   },
+  {
+    "component": "TextWithPoints",
+    "data": {
+      "pageTitle": "CHECK LIST FOR CLUBS FOR DISTRICT",
+      "pageSubTitle": "CHAIRMAN'S VISIT",
+      "imageSource": "/images/innerwheel/checkmark.png",
+      "textwithpoints": [
+        "Collar and Pins (President, Secretary, Treasurer and ISO) Gong and Gavel.",
+        "IIW Constitution and Association Byelaws Book.",
+        "Association Guidelines Book.",
+        "District Directory (With new addition and Corrections)",
+        "Original Club Charter (Framed) and 1 or 2 photo copies.",
+        "Attendance Register and Minutes Book for Executive Committee Meeting.",
+        "Attendance Register and Minutes Book for General Body Meeting.",
+        "Correspondence Files: From Club, District, Association & IIW Maintained by:  ⭐President ⭐Secretary ⭐Treasurer ⭐ISO ",
+        "Attendance Register and Minutes Book for General Body Meeting."
+      ]
+    }
+  },
+  {
+    "component": "TextWithPoints",
+    "data": {
+      "pageTitle": "CHECK LIST FOR CLUBS FOR DISTRICT",
+      "pageSubTitle": "CHAIRMAN'S VISIT",
+
+      "textwithpoints": [
+        "Club History",
+        "Newspaper Cuttings File",
+        "Chairman's Remarks Book",
+        "Club Property Book",
+        "Photo Album",
+        "Club Flag",
+        "A visit to project site can be arranged.",
+        "Letter Head, Envelope and Club Stamps "
+      ]
+    }
+  },
+
   {
     "component": "ChapterTitle",
     "data": {
@@ -74,7 +98,7 @@
     "data": {
       "pageTitle": "WHAT IS INNER WHEEL?",
       "imageSource": "/images/innerwheel/image1.jpg",
-      "pageText": "<img src='/images/innerwheel/innerwheel.png' alt='innerwheel' style='display: block; margin: 0 auto; margin-bottom:30px;'  /><p>The Inner Wheel is the Largest women's voluntary service organization. It is a recognized voluntary non-governmental organization to help and serves the needy and underprivileged sections of the society. In recognition of its social service, it has got representation in the united nations economic and social council for matters on women and child welfare The Inner Wheel concentrates upon FRIENDSHIP AND PERSONAL SERVICE. Each club selects its own charities and channels of service. One of the greatest features of Inner Wheel is the opportunity given to its members the world over to get target to know one another, thus contributing to International Friendship and Understanding. The Inner Wheel Logo has Friendship & Service which are its two basic doctrines.</p>"
+      "pageText": "<img src='/images/innerwheel/innerwheel.png' alt='innerwheel' style='display: block; margin: 0 auto; margin-bottom:30px;'  /><p>The Inner Wheel is the Largest women's voluntary service organization. It is a recognized voluntary non-governmental organization to help and serves the needy and underprivileged sections of the society. In recognition of its social service, it has got representation in the united nations economic and social council for matters on women and child welfare.</p><p>The Inner Wheel concentrates upon FRIENDSHIP AND PERSONAL SERVICE. Each club selects its own charities and channels of service. One of the greatest features of Inner Wheel is the opportunity given to its members the world over to get target to know one another, thus contributing to International Friendship and Understanding. The Inner Wheel Logo has Friendship & Service which are its two basic doctrines.</p>"
     }
   },
   {
@@ -97,7 +121,7 @@
     "data": {
       "pageTitle": "SIGNIFICANCE OF 10th JANUARY",
       "imageSource": "/images/innerwheel/image1.jpg",
-      "pageText": "<img src='/images/innerwheel/innerwheel.png' alt='innerwheel' style='display: block; margin: 0 auto; margin-bottom:30px;' /><p>We celebrate 10th January as International Inner Wheel Day. The idea of celebrating this day wasput forth by the second IIW President Mrs. HelenaFoster. She chose this special day because it was on 10th January 1924 that the first Club was formed and the name ‘INNER WHEEL' was adopted. Mrs. Helenahad said \" I would like to have one day in the year whenall Inner Wheel members do something special andthink of their fellow Members around the world, to dosome kind of personal service.\"This Day has now become a wonderful opportunity for all of us, to take out the time for any worthy cause.</p>"
+      "pageText": "<img src='/images/innerwheel/innerwheel.png' alt='innerwheel' style='display: block; margin: 0 auto; margin-bottom:30px;' /><p>We celebrate 10th January as International Inner Wheel Day. The idea of celebrating this day wasput forth by the second IIW President Mrs. HelenaFoster. She chose this special day because it was on 10th January 1924 that the first Club was formed and the name ‘INNER WHEEL' was adopted. Mrs. Helenahad said I would like to have one day in the year whenall Inner Wheel members do something special andthink of their fellow Members around the world, to dosome kind of personal service.</p><p>This Day has now become a wonderful opportunity for all of us, to take out the time for any worthy cause.</p>"
     }
   },
   {
