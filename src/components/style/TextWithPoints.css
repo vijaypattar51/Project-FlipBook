@@ -1,0 +1,14 @@
+.textwithpointcheckmark {
+  height: 50px;
+  width: 50px;
+  position: absolute;
+  left: -4px;
+  margin-top: 3px;
+}
+.textcarddesign {
+  height: 30px;
+  box-shadow: -10px 0px 18px 0px rgba(0, 0, 0, 0.1);
+  margin: "6px";
+  text-align: start;
+  margin-bottom: 8px;
+}

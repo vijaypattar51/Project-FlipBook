@@ -39,30 +39,54 @@
       "pageTitle": "Educate, Elevate & Evolve",
       "pageSubTitle": "AIM",
       "goalsmodule": [
-        {
-          "profileTitle": "Create Mentorship Programme to connect girls with successful women in different fields."
-        },
-        {
-          "profileTitle": "Distribute educational material to promote positive self-image. Focus on countering negative media influences."
-        },
-        {
-          "profileTitle": "Digital Literacy Programmes for girls in overlooked communities"
-        },
-        {
-          "profileTitle": "Workshops and Training Sessions for skills and knowledge to pursue career in non-traditional fields."
-        },
-        {
-          "profileTitle": "Education and Job Training for women in overlooked communities aiming economic independence."
-        },
-        {
-          "profileTitle": "Collaborate with organisations/companies for Skill Development and Training. Training in self defence."
-        },
-        {
-          "profileTitle": "Extensive projects on Health Checkups & Awareness of Health & Hygiene"
-        }
+        "Create Mentorship Programme to connect girls with successful women in different fields.",
+        "Distribute educational material to promote positive self-image. Focus on countering negative media influences.",
+        "Digital Literacy Programmes for girls in overlooked communities",
+        "Workshops and Training Sessions for skills and knowledge to pursue career in non-traditional fields.",
+        "Education and Job Training for women in overlooked communities aiming economic independence.",
+        "Collaborate with organisations/companies for Skill Development and Training. Training in self defence.",
+        "Extensive projects on Health Checkups & Awareness of Health & Hygiene"
       ]
     }
   },
+  {
+    "component": "TextWithPoints",
+    "data": {
+      "pageTitle": "CHECK LIST FOR CLUBS FOR DISTRICT",
+      "pageSubTitle": "CHAIRMAN'S VISIT",
+      "imageSource": "/images/innerwheel/checkmark.png",
+      "textwithpoints": [
+        "Collar and Pins (President, Secretary, Treasurer and ISO) Gong and Gavel.",
+        "IIW Constitution and Association Byelaws Book.",
+        "Association Guidelines Book.",
+        "District Directory (With new addition and Corrections)",
+        "Original Club Charter (Framed) and 1 or 2 photo copies.",
+        "Attendance Register and Minutes Book for Executive Committee Meeting.",
+        "Attendance Register and Minutes Book for General Body Meeting.",
+        "Correspondence Files: From Club, District, Association & IIW Maintained by:  ⭐President ⭐Secretary ⭐Treasurer ⭐ISO ",
+        "Attendance Register and Minutes Book for General Body Meeting."
+      ]
+    }
+  },
+  {
+    "component": "TextWithPoints",
+    "data": {
+      "pageTitle": "CHECK LIST FOR CLUBS FOR DISTRICT",
+      "pageSubTitle": "CHAIRMAN'S VISIT",
+
+      "textwithpoints": [
+        "Club History",
+        "Newspaper Cuttings File",
+        "Chairman's Remarks Book",
+        "Club Property Book",
+        "Photo Album",
+        "Club Flag",
+        "A visit to project site can be arranged.",
+        "Letter Head, Envelope and Club Stamps "
+      ]
+    }
+  },
+
   {
     "component": "ChapterTitle",
     "data": {
@@ -74,7 +98,7 @@
     "data": {
       "pageTitle": "WHAT IS INNER WHEEL?",
       "imageSource": "/images/innerwheel/image1.jpg",
-      "pageText": "<img src='/images/innerwheel/innerwheel.png' alt='innerwheel' style='display: block; margin: 0 auto; margin-bottom:30px;'  /><p>The Inner Wheel is the Largest women's voluntary service organization. It is a recognized voluntary non-governmental organization to help and serves the needy and under privileged sections of the society. In recognition of its social service, it has got representation in the united nations economic and social council for matters on women and child welfare The Inner Wheel concentrates upon FRIENDSHIP AND PERSONAL SERVICE. Each club selects its own charities and channels of service. One of the greatest features of Inner Wheel is the opportunity given to its members the world over to get target to know one another, thus contributing to International Friendship and Understanding. The Inner Wheel Logo has Friendship & Service which are its two basic doctrines.</p>"
+      "pageText": "<img src='/images/innerwheel/innerwheel.png' alt='innerwheel' style='display: block; margin: 0 auto; margin-bottom:30px;'  /><p>The Inner Wheel is the Largest women's voluntary service organization. It is a recognized voluntary non-governmental organization to help and serves the needy and underprivileged sections of the society. In recognition of its social service, it has got representation in the united nations economic and social council for matters on women and child welfare.</p><p>The Inner Wheel concentrates upon FRIENDSHIP AND PERSONAL SERVICE. Each club selects its own charities and channels of service. One of the greatest features of Inner Wheel is the opportunity given to its members the world over to get target to know one another, thus contributing to International Friendship and Understanding. The Inner Wheel Logo has Friendship & Service which are its two basic doctrines.</p>"
     }
   },
   {
@@ -97,7 +121,7 @@
     "data": {
       "pageTitle": "SIGNIFICANCE OF 10th JANUARY",
       "imageSource": "/images/innerwheel/image1.jpg",
-      "pageText": "<img src='/images/innerwheel/innerwheel.png' alt='innerwheel' style='display: block; margin: 0 auto; margin-bottom:30px;' /><p>We celebrate 10th January as International Inner Wheel Day. The idea of celebrating this day was put forth by the second IIW President Mrs. Helena Foster. She chose this special day because it was on 10th January 1924 that the first Club was formed and the name ‘INNER WHEEL' was adopted. Mrs. Helena had said \" I would like to have one day in the year when all Inner Wheel members do something special and think of their fellow Members around the world, to do some kind of personal service.\"This day has now become a wonderful opportunity for all of us, to take out the time for any worthy cause.</p>"
+      "pageText": "<img src='/images/innerwheel/innerwheel.png' alt='innerwheel' style='display: block; margin: 0 auto; margin-bottom:30px;' /><p>We celebrate 10th January as International Inner Wheel Day. The idea of celebrating this day wasput forth by the second IIW President Mrs. HelenaFoster. She chose this special day because it was on 10th January 1924 that the first Club was formed and the name ‘INNER WHEEL' was adopted. Mrs. Helenahad said I would like to have one day in the year whenall Inner Wheel members do something special andthink of their fellow Members around the world, to dosome kind of personal service.</p><p>This Day has now become a wonderful opportunity for all of us, to take out the time for any worthy cause.</p>"
     }
   },
   {
@@ -212,7 +236,7 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "INNER WHEEL ABBREVIATIONS",
-      "pageText": "<style>table { border-collapse: collapse; width: 100%; } th, td { border: 1px solid black; padding: 0px; padding-left:5px } th { background-color: #f2f2f2; }</style><table style=''> <tr> <td>IIW</td> <td>International Inner Wheel</td> </tr> <tr> <td>IWC</td> <td>Inner Wheel Club</td> </tr> <tr> <td>IWD</td> <td>Inner Wheel District</td> </tr> <tr> <td>DC</td> <td>District Chairman</td> </tr> <tr> <td>PDC</td> <td>Past District Chairman</td> </tr> <tr> <td>PP</td> <td>Past President</td> </tr> <tr> <td>IPP</td> <td>Immediate Past President</td> </tr> <tr> <td>ASSN.</td> <td>Association</td> </tr> <tr> <td>AC Member</td> <td>Association Council Member</td> </tr> <tr> <td>PAP</td> <td>Past Association President</td> </tr> <tr> <td>SEC</td> <td>Secretary</td> </tr> <tr> <td>Jt.SEC.</td> <td>Joint Secretary</td> </tr> <tr> <td>TRE</td> <td>Treasurer</td> </tr> <tr> <td>VP</td> <td>Vice President</td> </tr> <tr> <td>IPAP</td> <td>Immediate Past Association President</td> </tr> <tr> <td>ISO</td> <td>International Service Organizer</td> </tr> <tr> <td>ESO</td> <td>Extension Service Organizer</td> </tr> <tr> <td>CCCC</td> <td>Constitution & Credential Committee Chairman</td> </tr> <tr> <td>NR</td> <td>National Representative</td> </tr> <tr> <td>Dy. NR</td> <td>Deputy National Representative</td> </tr> <tr> <td>IIWR</td> <td>International Inner Wheel Representative</td> </tr> <tr> <td>Dist</td> <td>District</td> </tr> <tr> <td>DEC</td> <td>District Executive Committee</td> </tr> <tr> <td>DCM</td> <td>District Committee Meeting</td> </tr> <tr> <td>GBM</td> <td>General Body Meeting</td> </tr> <tr> <td>COTI</td> <td>Club Officer’s Training Institute</td> </tr> <tr> <td>PIIWP</td> <td>Past International Inner Wheel President</td> </tr> <tr> <td>PIIWBD</td> <td>Past International Inner Wheel Board of Directors</td> </tr> <tr> <td>IPIIWP</td> <td>Immediate Past International Inner Wheel President</td> </tr> </table>"
+      "pageText": "<style>table { border-collapse: collapse; width: 100%; } th, td { border: 1px solid black; padding: 0px; padding-left:5px } th { background-color: #f2f2f2; }</style><table > <tr> <td>IIW</td> <td>International Inner Wheel</td> </tr> <tr> <td>IWC</td> <td>Inner Wheel Club</td> </tr> <tr> <td>IWD</td> <td>Inner Wheel District</td> </tr> <tr> <td>DC</td> <td>District Chairman</td> </tr> <tr> <td>PDC</td> <td>Past District Chairman</td> </tr> <tr> <td>PP</td> <td>Past President</td> </tr> <tr> <td>IPP</td> <td>Immediate Past President</td> </tr> <tr> <td>ASSN.</td> <td>Association</td> </tr> <tr> <td>AC Member</td> <td>Association Council Member</td> </tr> <tr> <td>PAP</td> <td>Past Association President</td> </tr> <tr> <td>SEC</td> <td>Secretary</td> </tr> <tr> <td>Jt.SEC.</td> <td>Joint Secretary</td> </tr> <tr> <td>TRE</td> <td>Treasurer</td> </tr> <tr> <td>VP</td> <td>Vice President</td> </tr> <tr> <td>IPAP</td> <td>Immediate Past Association President</td> </tr> <tr> <td>ISO</td> <td>International Service Organizer</td> </tr> <tr> <td>ESO</td> <td>Extension Service Organizer</td> </tr> <tr> <td>CCCC</td> <td>Constitution & Credential Committee Chairman</td> </tr> <tr> <td>NR</td> <td>National Representative</td> </tr> <tr> <td>Dy. NR</td> <td>Deputy National Representative</td> </tr> <tr> <td>IIWR</td> <td>International Inner Wheel Representative</td> </tr> <tr> <td>Dist</td> <td>District</td> </tr> <tr> <td>DEC</td> <td>District Executive Committee</td> </tr> <tr> <td>DCM</td> <td>District Committee Meeting</td> </tr> <tr> <td>GBM</td> <td>General Body Meeting</td> </tr> <tr> <td>COTI</td> <td>Club Officer’s Training Institute</td> </tr> <tr> <td>PIIWP</td> <td>Past International Inner Wheel President</td> </tr> <tr> <td>PIIWBD</td> <td>Past International Inner Wheel Board of Directors</td> </tr> <tr> <td>IPIIWP</td> <td>Immediate Past International Inner Wheel President</td> </tr> </table>"
     }
   },
   {
@@ -518,14 +542,78 @@
       "pageText": "<h5><b>INDUCTION OF NEW MEMBERS & WELCOME OATH</b></h5> <p>At the General Body Meeting, the President/Past President or any other Inner Wheel dignitary present can induct the new Member. The person inducting shall read the objects of Inner Wheel and address each of the new Members by name and say,</p><p><b> \"You have been invited to become a Member of this Inner Wheel Club because we are sure you will welcome the responsibilities if friendship and service that membership brings with it. We believe that you will enjoy being a member of our truly international organization and take a full and active part in all that this club offers. We do hope that you will feel you are among friends and enjoy participating in all the aspects of Inner Wheel. The President will call upon all present to stand and addressing the new member say, (Say name of person) _ _ _ _ _ _ _ _ _ _ _ _ _ _  on behalf of the members of the Inner Wheel club of _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ I welcome you and (addressing the club) I introduce this new member to you and ask to extend your friendship to her\". <b></p>"
     }
   },
+  {
+    "component": "ChapterTitle",
+    "data": {
+      "profileTitle": "SAMPLE FORMATS & AGENDAS"
+    }
+  },
 
   {
     "component": "EmptyHTMLPage",
     "data": {
-      "pageTitle": "SAMPLE OF CLUB BANNER?",
-      "pageText": "<img src='/images/innerwheel/flipbookagenda1.png' alt='flipbookagenda1 Image' style='height:50%; width:100%'>"
+      "pageTitle": "SAMPLE FOR THE CLUB BANNER",
+      "pageText": "<img src='/images/innerwheel/flipbookagenda1.png' alt='flipbookagenda1 Image' style='height:50%; width:100%'><h5 style='margin-left:60px; margin-top:10px;'>SAMPLE FOR THE CLUB FLAG</h5><img src='/images/innerwheel/innerwheelagenda1.png' alt='innerwheelagenda1' style='height:10%; width:50%; margin-left:90px;'>"
     }
   },
+  {
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "Sample of Club Letter Head Format for 2024-25",
+      "pageText": "<img src='/images/innerwheel/innerwheel4.png' alt='nnerwheel4 Image' style='height:100%; width:100%'>"
+    }
+  },
+
+  {
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "INNER WHEEL CLUB ENVELOPE",
+      "pageText": "<img src='/images/innerwheel/innerwheel5.png' alt='nnerwheel5 Image' style='height:50%; width:50%;margin-left:90px;'>"
+    }
+  },
+  {
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "FORMAT OF THE INVITATION FOR CLUB INSTALLATION",
+      "pageText": "<img src='/images/innerwheel/image7.png' alt='image7' style='height:50%; width:50%;margin-left:90px;'><h5 style='margin-top:10px;'>Format Of The Invitation For District Chairman's Official Visit Public function</h5><img src='/images/innerwheel/image8.png' alt='image8' style='height:50%; width:50%;margin-left:90px;'>"
+    }
+  },
+  {
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "SAMPLE AGENDA FOR MEETINGS",
+      "pageText": "<img src='/images/innerwheel/image9.png' alt='image9' style='height:150%; width:160%; margin-left:10px;'>"
+    }
+  },
+  {
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "",
+      "pageText": "<h5 style='text-align:center;'>General Body Meeting</h5><table><tr><th>Item</th><th>Person Responsible</th></tr> <tr> <td>1. Meeting called to order </td> <td>By President</td> </tr> <tr> <td>2. Inner Wheel Prayer </td> <td>By Secretary</td> </tr> <tr> <td>3. Welcome</td> <td>By President</td> </tr> <tr> <td>4. Apologies/Messages/Condolences if any </td> <td>By Secretary</td> </tr> <tr> <td>5.Reading & Confirmation of the Minutes of the last GB Meeting</td> <td>By President</td> </tr> <tr> <td>Proposed by Seconded by Matters arising from the minutes Correspondence Received from Clubs/District</td> <td>By Secretary</td> </tr> <tr> <td>7. Association/IW</td> <td>By Treasurer</td> </tr> <tr> <td>8.Reports of the club activities of Finance / Fund raising </td> <td>By President</td> </tr> <tr> <td>9. Correspondence ReceivedBy ISO Info regarding Project planning & execution etc.</td> <td> By President </td> </tr> <tr> <td>10. Any other matters with the permission of the chair Guest lecture/Demonstration etc. Felicitation of the Guest </td> <td></td> </tr> <tr> <td>11.Greetings: Birthday, Wedding Anniversary etc.</td> <td>By President</td> </tr> <tr> <td>12. Lucky Lady Draw</td> <td>By Secretary</td> </tr> <tr> <td>13. Vote of Thanks</td> <td>By Secretary</td> </tr> <tr> <td>14. Meeting adjourned</td> <td>By President</td> </tr> </table>"
+    }
+  },
+  {
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "SAMPLE AGENDA FOR MEETINGS",
+      "pageText": "<img src='/images/innerwheel/image11.png' alt='image11' style='height:100%; width:90%; margin-left:35px;'>"
+    }
+  },
+  {
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "Agenda-District Chairman's Visit",
+      "pageText": "<table><tr><th>Item</th><th>Person Responsible</th></tr><tr><td>1. Escorting the Dignitaries to the dais</td><td/></tr><tr><td>2. Adorning of Collar to the Club President</td><td>By Club Secretary</td></tr><tr><td>3. Adorning of Collar to the District Chairman and EC member if present</td><td>By Past President/ PDC</td></tr><tr><td>4. Meeting Called to Order</td><td>By Club President</td></tr><tr><td>5. Inner Wheel Prayer</td><td>By Club Secretary</td></tr><tr><td>6. Welcome Speech</td><td>By Club President</td></tr><tr><td>7. Floral Welcome</td><td>By Club President</td></tr><tr><td>8. Introduction of the Dist. Chairman</td><td>By Any Member</td></tr><tr><td>9. Club activity report</td><td>By Club Secretary</td></tr><tr><td>10. Felicitation and Awards</td><td/></tr><tr><td>11. Induction of New Members</td><td/></tr><tr><td>12. Release of Club Bulletin</td><td/></tr><tr><td>13. Speech by District Chairman</td><td/></tr><tr><td>14. Vote of Thanks</td><td>By Club Secretary</td></tr></table>"
+    }
+  },
+  {
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "CHARTER PRESENTATION FUNCTION AGENDA",
+      "pageText": "<p>(Formation of New Club)<br>Inner Wheel Club of......................................................................................<br> Inner Wheel District.........................................................................................<br> Theme:........................................................................................2022-2023 <br> Date:.............................. Time:.........................Venue:........................</p><h6 style='text-align:center;'>Master of Ceremony</h6><p>1. Meeting Called to Order: District Chairman ISponsoringRotaryIInnerWheelPresident <br> 2. InnerWheel Prayer:District ESOISponsoring InnerWheelClubSecretary<br> 3. LightingoftheLamp:Chief GuestandOtherDignitaries ontheDais.<br> 4. FloralWelcome:SponsoringRotaryI InnerWheelClubPresidentINewClub President.<br> 5. Introduction of Charter President: District ESO or President of Sponsoring Inner Wheel Club.<br> 6. Charter Presentation(alsobadgeandcollar):District Chairman and District ESO.<br> 7. Speech by Charter President:Mrs...................<br> 8. Installation of Charter Team:District Chairman and District ESO.<br> 9. Induction of New Members,if any:District Chairman and District ESO. <br>10. Felicitations, if any: Chief Guest & District Chairman <br>11. Message of Association President :Charter Secretary <br>12. Introduction of Guest of Honor: New Club Member <br>13. Address by Guest of Honor: District ESO <br>14. Introduction of Chief Guest: New Club Member <br>15. Address by the Chief Guest :District Chairman <br>16. Presentation of Mementoes: Charter president <br>17. Vote of Thanks: Charter Vice President <br>18. Secretary's Final Announcement :Charter Secretary <br>19. National Anthem <br>20. Meeting adjourned National Anthem :Charter President.</p>"
+    }
+  },
+
   {
     "component": "Profile3By3",
     "data": {
