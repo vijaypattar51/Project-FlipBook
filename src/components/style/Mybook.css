@@ -1,12 +1,14 @@
 .album-web {
   text-align: center;
-  background-image: url("/public/images/innerwheel/websitebg.png");
   background-size: cover;
   background-repeat: no-repeat;
   height: 100%; 
   width: 100%; 
 }
 
+body{
+  background-image: url("/public/images/innerwheel/websitebg.png");
+}
 
 .page {
   box-shadow: 0 1.5em 3em -1em rgb(70, 69, 69);
