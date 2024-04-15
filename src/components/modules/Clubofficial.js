@@ -53,6 +53,7 @@ const Clubofficial = ({ name, tableData, presidents }) => {
                 <Col
                   key={idx}
                   md={6}
+                  xs={6}
                   className={isFifthCard ? "offset-md-3" : ""}
                   style={{
                     marginBottom: "10px",
@@ -61,7 +62,7 @@ const Clubofficial = ({ name, tableData, presidents }) => {
                 >
                   {cardIndex < 5 && (
                     <Card
-                      className={`president-card bg-tertiary${
+                      className={`president-card bg-tertiary xs={6}${
                         isFifthCard ? " fifth-card" : ""
                       }`}
                     >

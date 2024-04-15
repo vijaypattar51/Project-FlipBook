@@ -10,6 +10,8 @@ const Profile2BY2 = ({
   profileSubTitle2,
   profileSub1,
   profileSub2,
+  imageWidth,
+  imageHeight,
 }) => {
   const totalImages = imageInfos.length;
   const isThreeImages = totalImages === 3;
@@ -48,56 +50,70 @@ const Profile2BY2 = ({
           )}
 
           {profileSub1 && (
-            <Col md={6}>
+            <Col md={6} xs={12}>
               <h5 style={{ fontSize: "small" }}>{profileSub1}</h5>
             </Col>
           )}
 
           {profileSub2 && (
-            <Col md={6}>
+            <Col md={6} xs={12}>
               <h4 style={{ fontSize: "small" }}>{profileSub2}</h4>
             </Col>
           )}
         </Row>
 
-        <Row style={{ marginTop: "-.1" }}>
+        <Row style={{ marginTop: "-10px" }}>
           {imageInfos.slice(0, 2).map((info, index) => (
-            <Col key={index} md={6}>
+            <Col key={index} md={6} xs={6} className="mb-3">
               <Profilecard
                 imageSource={info.imageSource}
-                profileTitle={info.profileTitle}
+                profileTitle={`<div style="font-size: 10px; margin-top: 8px"><b>${info.profileTitle}</b></div>`}
+                profileSubTitle={info.profileSubTitle}
                 cardWidth={info.cardWidth}
                 cardHeight={info.cardHeight}
+                imageWidth={info.imageWidth}
+                imageHeight={info.imageHeight}
               />
             </Col>
           ))}
         </Row>
 
-        {!isThreeImages && (
-          <Row style={{ marginTop: "-.1" }}>
-            {imageInfos.slice(2).map((info, index) => (
-              <Col key={index} md={6}>
-                <Profilecard
-                  imageSource={info.imageSource}
-                  profileTitle={info.profileTitle}
-                  cardWidth={info.cardWidth}
-                  cardHeight={info.cardHeight}
-                />
-              </Col>
-            ))}
+        {isThreeImages && (
+          <Row style={{ marginTop: "-10px" }}>
+            <Col xs={{ span: 6, offset: 3 }} className="text-center mb-3">
+              <Profilecard
+                imageSource={imageInfos[2].imageSource}
+                profileTitle={`<div style="font-size: 10px; margin-top: 8px"><b>${imageInfos[2].profileTitle}</b></div>`}
+                profileSubTitle={imageInfos[2].profileSubTitle}
+                cardWidth={imageInfos[2].cardWidth}
+                cardHeight={imageInfos[2].cardHeight}
+                imageWidth={imageInfos[2].imageWidth}
+                imageHeight={imageInfos[2].imageHeight}
+              />
+            </Col>
           </Row>
         )}
 
-        {isThreeImages && (
-          <Row style={{ marginTop: "-.1" }}>
-            <Col md={{ span: 6, offset: 3 }}>
-              <Profilecard
-                imageSource={imageInfos[2].imageSource}
-                profileTitle={imageInfos[2].profileTitle}
-                cardWidth={imageInfos[2].cardWidth}
-                cardHeight={imageInfos[2].cardHeight}
-              />
-            </Col>
+        {!isThreeImages && (
+          <Row style={{ marginTop: "-10px" }}>
+            {imageInfos.slice(2).map((info, index) => (
+              <Col
+                key={index}
+                md={6}
+                xs={6}
+                className=" district-fourthimage mb-3"
+              >
+                <Profilecard
+                  imageSource={info.imageSource}
+                  profileTitle={`<div style="font-size: 10px; margin-top: 8px"><b>${info.profileTitle}</b></div>`}
+                  profileSubTitle={info.profileSubTitle}
+                  cardWidth={info.cardWidth}
+                  cardHeight={info.cardHeight}
+                  imageWidth={info.imageWidth}
+                  imageHeight={info.imageHeight}
+                />
+              </Col>
+            ))}
           </Row>
         )}
       </Container>
