@@ -553,14 +553,14 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "SAMPLE FOR THE CLUB BANNER",
-      "pageText": "<img src='/images/innerwheel/flipbookagenda1.png' alt='flipbookagenda1 Image' style='height:50%; width:100%'><h5 style='margin-left:60px; margin-top:10px;'>SAMPLE FOR THE CLUB FLAG</h5><img src='/images/innerwheel/innerwheelagenda1.png' alt='innerwheelagenda1' style='height:10%; width:50%; margin-left:90px;'>"
+      "pageText": "<img src='/images/innerwheel/sampleagenda1.png' alt='flipbookagenda1 Image' style='height:50%; width:100%'><h5 style='margin-left:60px; margin-top:10px;'>SAMPLE FOR THE CLUB FLAG</h5><img src='/images/innerwheel/sampleagenda2.png' alt='innerwheelagenda1' style='height:10%; width:50%; margin-left:90px;'>"
     }
   },
   {
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "Sample of Club Letter Head Format for 2024-25",
-      "pageText": "<img src='/images/innerwheel/innerwheel4.png' alt='nnerwheel4 Image' style='height:100%; width:100%'>"
+      "pageText": "<img src='/images/innerwheel/sampleagenda3.png' alt=sampleagenda3 Image' style='height:100%; width:100%'>"
     }
   },
 
@@ -568,21 +568,44 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "INNER WHEEL CLUB ENVELOPE",
-      "pageText": "<img src='/images/innerwheel/innerwheel5.png' alt='nnerwheel5 Image' style='height:50%; width:50%;margin-left:90px;'>"
+      "pageText": "<img src='/images/innerwheel/sampleagenda4.png' alt='sampleagenda4 Image' style='height:50%; width:50%;margin-left:90px;'>"
     }
   },
   {
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "FORMAT OF THE INVITATION FOR CLUB INSTALLATION",
-      "pageText": "<img src='/images/innerwheel/image7.png' alt='image7' style='height:50%; width:50%;margin-left:90px;'><h5 style='margin-top:10px;'>Format Of The Invitation For District Chairman's Official Visit Public function</h5><img src='/images/innerwheel/image8.png' alt='image8' style='height:50%; width:50%;margin-left:90px;'>"
+      "pageText": "<img src='/images/innerwheel/sampleagenda5.png' alt='sampleagenda5' style='height:50%; width:50%;margin-left:90px;'><h5 style='margin-top:10px;'>Format Of The Invitation For District Chairman's Official Visit Public function</h5><img src='/images/innerwheel/sampleagenda6.png' alt='sampleagenda6' style='height:50%; width:50%;margin-left:90px;'>"
+    }
+  },
+  {
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "Agenda Of Annual General Meeting",
+      "pageText": "<p><ul>1.Meeting Called to order President</ul> <ul>2. Inner Wheel Prayer Secretary</ul> <ul>3. Apologies and Condolences if any Secretary</ul> <ul>4. Welcome President</ul> <ul>5. Confirmation of Minutes of previous GBM</ul. <ul>6. Matters arising out of minutes</ul> <ul>7. Finance: Club and Charity account complete details of IW Year: Treasurer (Both accounts need to be approved by members to submit to Auditor)</ul> <ul>8. Proposed Tentative Budget fornext Year Incoming Treasurer To be approved by members. Budget to be proposed and seconded by members</ul> <ul>9. Reports of Club Officers <ul>a. President Review of the year Annual Project Report Submitted to the District to be shown to members.</ul><ul> b. Secretary: Annual Report of Club Meetings, Programmes, Charter Night, guest lectures, demonstrations, picnic etc.</ul><ul> c. ISO: Annual Report submitted to District</ul><ul> d. Editor: Bulletins published, received, any report in newspaper etc.</ul><ul> e. Club CCCC </ul></p>"
+    }
+  },
+
+  {
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "",
+      "pageText": "<p><ul>10. Correspondence: President</ul> <ul>11. Resolutions: Treasurer 1) Change of Signatories ii) Appointment of auditor for all club accounts and FDR iii) Portion of fee to be transferred to Charity from Club Account iv) Resolution to appoint Club CCCC v) Resolution for FD with purpose and period (if any).</ul> <ul>12. Handover from outgoing officer to incoming officer to be noted by Club Secretary. Signatures of both on each handover entered in the Log Book. ncoming officer to check the handover as per the list given.</ul> <ul>13. Any Other Business: <ul>a) Announcements: Plans by incoming President, any other</ul> <ul>b)Planning of Installation of President Elect </ul><ul>c) Invitation to all by President Elect</ul> <ul>d) Any other important matter</ul> <p>14. Birthday Anniversaries Announcements: ClubCorrespondent</p> <p>15. Vote of Thanks Vice President President </p> <p>16. Meeting Adjourned <p>• The Minutes of AGM should be confirmed in the first GBM of next year in July</ul> <ul>• All officers should present Annual Reports Submitted to District Officers </ul></ul></p>"
+    }
+  },
+
+  {
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "SAMPLE AGENDA FOR MEETINGS",
+      "pageText": "<img src='/images/innerwheel/sampleagenda8.png' alt='sampleagenda8' style='height:150%; width:160%; margin-left:10px;'>"
     }
   },
   {
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "SAMPLE AGENDA FOR MEETINGS",
-      "pageText": "<img src='/images/innerwheel/image9.png' alt='image9' style='height:150%; width:160%; margin-left:10px;'>"
+      "pageText": "<img src='/images/innerwheel/sampleagenda10.png' alt='sampleagenda10' style='height:100%; width:90%; margin-left:35px;'>"
     }
   },
   {
@@ -592,13 +615,7 @@
       "pageText": "<h5 style='text-align:center;'>General Body Meeting</h5><table><tr><th>Item</th><th>Person Responsible</th></tr> <tr> <td>1. Meeting called to order </td> <td>By President</td> </tr> <tr> <td>2. Inner Wheel Prayer </td> <td>By Secretary</td> </tr> <tr> <td>3. Welcome</td> <td>By President</td> </tr> <tr> <td>4. Apologies/Messages/Condolences if any </td> <td>By Secretary</td> </tr> <tr> <td>5.Reading & Confirmation of the Minutes of the last GB Meeting</td> <td>By President</td> </tr> <tr> <td>Proposed by Seconded by Matters arising from the minutes Correspondence Received from Clubs/District</td> <td>By Secretary</td> </tr> <tr> <td>7. Association/IW</td> <td>By Treasurer</td> </tr> <tr> <td>8.Reports of the club activities of Finance / Fund raising </td> <td>By President</td> </tr> <tr> <td>9. Correspondence ReceivedBy ISO Info regarding Project planning & execution etc.</td> <td> By President </td> </tr> <tr> <td>10. Any other matters with the permission of the chair Guest lecture/Demonstration etc. Felicitation of the Guest </td> <td></td> </tr> <tr> <td>11.Greetings: Birthday, Wedding Anniversary etc.</td> <td>By President</td> </tr> <tr> <td>12. Lucky Lady Draw</td> <td>By Secretary</td> </tr> <tr> <td>13. Vote of Thanks</td> <td>By Secretary</td> </tr> <tr> <td>14. Meeting adjourned</td> <td>By President</td> </tr> </table>"
     }
   },
-  {
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageTitle": "SAMPLE AGENDA FOR MEETINGS",
-      "pageText": "<img src='/images/innerwheel/image11.png' alt='image11' style='height:100%; width:90%; margin-left:35px;'>"
-    }
-  },
+
   {
     "component": "EmptyHTMLPage",
     "data": {
