@@ -127,3 +127,10 @@
   left: 50%;
   transform: translateX(-50%);
 }
+
+@media (max-width: 767px) {
+  .fifth-card {
+    margin-left: auto;
+    margin-right: auto;
+  }
+}

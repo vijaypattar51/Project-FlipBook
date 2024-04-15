@@ -1,8 +1,13 @@
-.imagePhoto .profile-pic{
+.imagePhoto .profile-pic {
     width: 70px;
     height: 70px;
     border-radius: 50%;
     margin: auto;
     position: relative;
-    top: 10%;
+    top: 50%; 
+    transform: translateY(-50%); 
 }
+/* .district-fourthimage{
+    margin-left: 70px;
+    padding-left: 40px;
+} */

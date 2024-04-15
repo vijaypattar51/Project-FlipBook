@@ -291,21 +291,30 @@
       "imageInfos": [
         {
           "imageSource": "/images/innerwheel/Trish.jpg",
-          "profileTitle": "John Doe - Special Title 1",
+          "profileTitle": "PDC Radhika Shirgaonkar",
+          "profileSubTitle": "Event Convenor",
           "cardWidth": "10rem",
-          "cardHeight": "90%"
+          "cardHeight": "180px",
+          "imageWidth": "90px",
+          "imageHeight": "90px"
         },
         {
           "imageSource": "/images/innerwheel/Trish.jpg",
-          "profileTitle": "John Doe - Special Title 2",
+          "profileTitle": "PDC Dr.Sayali Prabhu",
+          "profileSubTitle": "Event Chairman",
           "cardWidth": "10rem",
-          "cardHeight": "90%"
+          "cardHeight": "180px",
+          "imageWidth": "90px",
+          "imageHeight": "90px"
         },
         {
           "imageSource": "/images/innerwheel/Trish.jpg",
-          "profileTitle": "Jane Doe - Special Title 3",
+          "profileTitle": "PDC Nanda Zadbuke",
+          "profileSubTitle": "Event Secretary",
           "cardWidth": "10rem",
-          "cardHeight": "90%"
+          "cardHeight": "180px",
+          "imageWidth": "90px",
+          "imageHeight": "90px"
         }
       ],
       "profileTitle": "District Events Of 2023-2024",
@@ -322,27 +331,39 @@
       "imageInfos": [
         {
           "imageSource": "/images/innerwheel/Trish.jpg",
-          "profileTitle": "John Doe - Special Title 1",
+          "profileTitle": "PDC Dr.Sayali Prabhu",
+          "profileSubTitle": "Event Chairman",
           "cardWidth": "10rem",
-          "cardHeight": "90%"
+          "cardHeight": "180px",
+          "imageWidth": "90px",
+          "imageHeight": "90px"
         },
         {
           "imageSource": "/images/innerwheel/Trish.jpg",
-          "profileTitle": "John Doe - Special Title 2",
+          "profileTitle": "PDC Radhika Shirgaonkar",
+          "profileSubTitle": "Event Convenor",
           "cardWidth": "10rem",
-          "cardHeight": "90%"
+          "cardHeight": "180px",
+          "imageWidth": "90px",
+          "imageHeight": "90px"
         },
         {
           "imageSource": "/images/innerwheel/Trish.jpg",
-          "profileTitle": "Jane Doe - Special Title 3",
+          "profileTitle": "PDC Mrs. Jyoti Madiman",
+          "profileSubTitle": "Event Chairman",
           "cardWidth": "10rem",
-          "cardHeight": "90%"
+          "cardHeight": "180px",
+          "imageWidth": "90px",
+          "imageHeight": "90px"
         },
         {
           "imageSource": "/images/innerwheel/Trish.jpg",
-          "profileTitle": "Jane Doe - Special Title 3",
+          "profileTitle": "PDC Radhika Shirgaonkar",
+          "profileSubTitle": "Event Chairman",
           "cardWidth": "10rem",
-          "cardHeight": "90%"
+          "cardHeight": "180px",
+          "imageWidth": "90px",
+          "imageHeight": "90px"
         }
       ],
       "profileTitle": "District Events Of 2023-2024",
@@ -523,67 +544,165 @@
     "data": {
       "imageInfos": [
         {
-          "imageSource": "/images/innerwheel/Trish.jpg",
-          "profileTitle": "<h8 class=text-light><b>Trish Douglas</b></h8>",
-          "profileSubTitle": "<p class='text-light' style='margin: 1px;'>GB &I</p><p class='text-light' style='margin: 1px;'>IIW presidents </p>",
+          "imageSource": "/images/innerwheel/Meenakshi.jpg",
+          "profileTitle": "<b>PDC Mrs. Jyoti Madiman</b>",
+          "address": "Madiman Complex, Next to Canara Bank, Deshpande Nagar Neeligin Road, Hubballi, Karnataka - 580029",
+          "district": "<b>IWC Hubbali MT</b>",
+          "contactNo": "9986160566",
+          "emailId": "madimanjyoti@gmail.com",
           "cardWidth": "8rem",
-          "cardHeight": "140px"
+          "cardHeight": "175px",
+          "imageWidth": "80px",
+          "imageHeight": "80px"
         },
         {
-          "imageSource": "/images/innerwheel/Trish.jpg",
-          "profileTitle": "<h8 class=text-light><b>Trish Douglas</b></h8>",
-          "profileSubTitle": "<p class='text-light' style='margin: 1px;'>GB &I</p><p class='text-light' style='margin: 1px;'>IIW presidents</p>",
+          "imageSource": "/images/innerwheel/Meenakshi.jpg",
+          "profileTitle": "<b>PDC Mrs. Jyoti Madiman</b>",
+          "address": "Madiman Complex, Next to Canara Bank, Deshpande Nagar Neeligin Road, Hubballi, Karnataka - 580029",
+          "district": "<b>IWC Hubbali MT</b>",
+          "contactNo": "9986160566",
+          "emailId": "madimanjyoti@gmail.com",
           "cardWidth": "8rem",
-          "cardHeight": "140px"
+          "cardHeight": "175px",
+          "imageWidth": "80px",
+          "imageHeight": "80px"
         },
         {
-          "imageSource": "/images/innerwheel/Trish.jpg",
-          "profileTitle": "<h8 class=text-light><b>Trish Douglas</b></h8>",
-          "profileSubTitle": "<p class='text-light' style='margin: 1px;'>GB &I</p><p class='text-light' style='margin: 1px;'>IIW presidents</p>",
+          "imageSource": "/images/innerwheel/Meenakshi.jpg",
+          "profileTitle": "<b>PDC Mrs. Jyoti Madiman</b>",
+          "address": "Madiman Complex, Next to Canara Bank, Deshpande Nagar Neeligin Road, Hubballi, Karnataka - 580029",
+          "district": "<b>IWC Hubbali MT</b>",
+          "contactNo": "9986160566",
+          "emailId": "madimanjyoti@gmail.com",
           "cardWidth": "8rem",
-          "cardHeight": "140px"
+          "cardHeight": "175px",
+          "imageWidth": "80px",
+          "imageHeight": "80px"
         },
         {
-          "imageSource": "/images/innerwheel/Trish.jpg",
-          "profileTitle": "<h8 class=text-light><b>Trish Douglas</b></h8>",
-          "profileSubTitle": "<p class='text-light' style='margin: 1px;'>GB &I</p><p class='text-light' style='margin: 1px;'>IIW presidents</p>",
+          "imageSource": "/images/innerwheel/Meenakshi.jpg",
+          "profileTitle": "<b>PDC Mrs. Jyoti Madiman</b>",
+          "address": "Madiman Complex, Next to Canara Bank, Deshpande Nagar Neeligin Road, Hubballi, Karnataka - 580029",
+          "district": "<b>IWC Hubbali MT</b>",
+          "contactNo": "9986160566",
+          "emailId": "madimanjyoti@gmail.com",
           "cardWidth": "8rem",
-          "cardHeight": "140px"
+          "cardHeight": "175px",
+          "imageWidth": "80px",
+          "imageHeight": "80px"
         },
         {
-          "imageSource": "/images/innerwheel/Trish.jpg",
-          "profileTitle": "<h8 class=text-light><b>Trish Douglas</b></h8>",
-          "profileSubTitle": "<p class='text-light' style='margin: 1px;'>GB &I</p><p class='text-light' style='margin: 1px;'>IIW presidents</p>",
+          "imageSource": "/images/innerwheel/Meenakshi.jpg",
+          "profileTitle": "<b>PDC Mrs. Jyoti Madiman</b>",
+          "address": "Madiman Complex, Next to Canara Bank, Deshpande Nagar Neeligin Road, Hubballi, Karnataka - 580029",
+          "district": "<b>IWC Hubbali MT</b>",
+          "contactNo": "9986160566",
+          "emailId": "madimanjyoti@gmail.com",
           "cardWidth": "8rem",
-          "cardHeight": "140px"
+          "cardHeight": "175px",
+          "imageWidth": "80px",
+          "imageHeight": "80px"
         },
         {
-          "imageSource": "/images/innerwheel/Trish.jpg",
-          "profileTitle": "<h8 class=text-light><b>Trish Douglas</b></h8>",
-          "profileSubTitle": "<p class='text-light' style='margin: 1px;'>GB &I</p><p class='text-light' style='margin: 1px;'>IIW presidents</p>",
+          "imageSource": "/images/innerwheel/Meenakshi.jpg",
+          "profileTitle": "<b>PDC Mrs. Jyoti Madiman</b>",
+          "address": "Madiman Complex, Next to Canara Bank, Deshpande Nagar Neeligin Road, Hubballi, Karnataka - 580029",
+          "district": "<b>IWC Hubbali MT</b>",
+          "contactNo": "9986160566",
+          "emailId": "madimanjyoti@gmail.com",
           "cardWidth": "8rem",
-          "cardHeight": "140px"
+          "cardHeight": "175px",
+          "imageWidth": "80px",
+          "imageHeight": "80px"
         },
         {
-          "imageSource": "/images/innerwheel/Trish.jpg",
-          "profileTitle": "<h8 class=text-light><b>Trish Douglas</b></h8>",
-          "profileSubTitle": "<p class='text-light' style='margin: 1px;'>GB &I</p><p class='text-light' style='margin: 1px;'>IIW presidents</p>",
+          "imageSource": "/images/innerwheel/Meenakshi.jpg",
+          "profileTitle": "<b>PDC Mrs. Jyoti Madiman</b>",
+          "address": "Madiman Complex, Next to Canara Bank, Deshpande Nagar Neeligin Road, Hubballi, Karnataka - 580029",
+          "district": "<b>IWC Hubbali MT</b>",
+          "contactNo": "9986160566",
+          "emailId": "madimanjyoti@gmail.com",
           "cardWidth": "8rem",
-          "cardHeight": "140px"
+          "cardHeight": "175px",
+          "imageWidth": "80px",
+          "imageHeight": "80px"
         },
         {
-          "imageSource": "/images/innerwheel/Trish.jpg",
-          "profileTitle": "<h8 class=text-light><b>Trish Douglas</b></h8>",
-          "profileSubTitle": "<p class='text-light' style='margin: 1px;'>GB &I</p><p class='text-light' style='margin: 1px;'>IIW presidents          </p>",
+          "imageSource": "/images/innerwheel/Meenakshi.jpg",
+          "profileTitle": "<b>PDC Mrs. Jyoti Madiman</b>",
+          "address": "Madiman Complex, Next to Canara Bank, Deshpande Nagar Neeligin Road, Hubballi, Karnataka - 580029",
+          "district": "<b>IWC Hubbali MT</b>",
+          "contactNo": "9986160566",
+          "emailId": "madimanjyoti@gmail.com",
           "cardWidth": "8rem",
-          "cardHeight": "140px"
+          "cardHeight": "175px",
+          "imageWidth": "80px",
+          "imageHeight": "80px"
         },
         {
-          "imageSource": "/images/innerwheel/Trish.jpg",
-          "profileTitle": "<h8 class=text-light><b>Trish Douglas</b></h8>",
-          "profileSubTitle": "<p class='text-light' style='margin: 1px;'>GB &I</p><p class='text-light' style='margin: 1px;'>IIW presidents</p>",
+          "imageSource": "/images/innerwheel/Meenakshi.jpg",
+          "profileTitle": "<b>PDC Mrs. Jyoti Madiman</b>",
+          "address": "Madiman Complex, Next to Canara Bank, Deshpande Nagar Neeligin Road, Hubballi, Karnataka - 580029",
+          "district": "<b>IWC Hubbali MT</b>",
+          "contactNo": "9986160566",
+          "emailId": "madimanjyoti@gmail.com",
           "cardWidth": "8rem",
-          "cardHeight": "140px"
+          "cardHeight": "175px",
+          "imageWidth": "80px",
+          "imageHeight": "80px"
+        }
+      ]
+    }
+  },
+  {
+    "component": "OnebyFourProfile",
+    "data": {
+      "pageHeader": "District Constitutional & Credential Committee",
+      "pageSubHeader": "Constitutional & Credential Committee Chairman",
+      "imageSource": "/images/innerwheel/image1.jpg",
+      "profileTitle": "PDC Mrs. Jyoti Madiman",
+      "address": "Madiman Complex, Next to Canara Bank, Deshpande Nagar Neeligin Road, Hubballi, Karnataka - 580029",
+      "district": "<b>IWC Hubbali MT</b>",
+      "contactNo": "9986160566",
+      "emailId": "madimanjyoti@gmail.com",
+      "cardWidth": "300px",
+      "cardHeight": "255px",
+      "profileData": [
+        {
+          "imageSource": "/images/innerwheel/Jyoti.jpg",
+          "profileTitle": "<div style='font-size: 8px;'>PDC Mrs. Radhika Gokhale</div>",
+          "profileSubTitle": "<p  class='text-light' style='margin: 1px;'>IWC Hubbali Midtown</p><p class='text-light' style='margin: 1px;'>9448053337</p>",
+          "cardWidth": "6rem",
+          "cardHeight": "180px",
+          "imageWidth": "80px",
+          "imageHeight": "80px"
+        },
+        {
+          "imageSource": "/images/innerwheel/Meenakshi.jpg",
+          "profileTitle": "<div style='font-size: 8px;'>PDC Dr. Sayali Prabhu</div>",
+          "profileSubTitle": "<p  class='text-light' style='margin: 1px;'>IWC Kudal</p><p  class='text-light' style='margin: 1px;'>9422434365</p>",
+          "cardWidth": "6rem",
+          "cardHeight": "180px",
+          "imageWidth": "80px",
+          "imageHeight": "80px"
+        },
+        {
+          "imageSource": "/images/innerwheel/Laxmi.jpg",
+          "profileTitle": "<div style='font-size: 8px;'>IWC Dr. Vanita Talaulikar</div>",
+          "profileSubTitle": "<p  class='text-light' style='margin: 1px;'>IWC Ponda Hillitown</p><p  class='text-light' style='margin: 1px;'>9422593623</p>",
+          "cardWidth": "6rem",
+          "cardHeight": "180px",
+          "imageWidth": "80px",
+          "imageHeight": "80px"
+        },
+        {
+          "imageSource": "/images/innerwheel/Indrani.jpg",
+          "profileTitle": "<div style='font-size: 8px;'>PDC Lata Kittur</div>",
+          "profileSubTitle": "<p  class='text-light' style='margin: 1px;'>IWC Belgaum</p><p  class='text-light' style='margin: 1px;'>9449505836</p>",
+          "cardWidth": "6rem",
+          "cardHeight": "180px",
+          "imageWidth": "80px",
+          "imageHeight": "80px"
         }
       ]
     }
