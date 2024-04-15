@@ -2,13 +2,13 @@ import React from "react";
 import { Container, Row, Col } from "react-bootstrap";
 import ProfileCardAddress from "./ProfileCardAddress";
 
-const Profile3By3 = ({ imageInfos }) => {
+const Profile3By3 = ({profileHeading, imageInfos }) => {
   return (
     <>
       <Container className="imagePhoto">
-        <h5 class="text-secondary">
-          <b>ASSOCIATION COUNCIL MEMEBERS 2024-2025</b>
-        </h5>
+        {profileHeading && (
+        <h5>{profileHeading}</h5>
+        )}
         <Row style={{ fontSize: "4px" }}>
           {imageInfos.map((info, index) => (
             <Col key={index} md={4} style={{ marginBottom: "15px" }} xs={4}>

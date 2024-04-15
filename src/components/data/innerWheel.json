@@ -542,6 +542,7 @@
   {
     "component": "Profile3By3",
     "data": {
+      "profileHeading": "ASSOCIATION COUNCIL MEMEBERS 2024-2025",
       "imageInfos": [
         {
           "imageSource": "/images/innerwheel/Meenakshi.jpg",
