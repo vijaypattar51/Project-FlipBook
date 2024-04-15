@@ -14,7 +14,7 @@ const GoalsModule = ({ goalsmodule, pageTitle, pageSubTitle }) => {
           return (
             <Row>
               <div className="direction"></div>
-              <div className="goalscarddesign col-12">{item.profileTitle}</div>
+              <div className="goalscarddesign col-12">{item}</div>
             </Row>
           );
         })}
