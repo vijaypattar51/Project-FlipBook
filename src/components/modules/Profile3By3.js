@@ -1,25 +1,28 @@
 import React from "react";
 import { Container, Row, Col } from "react-bootstrap";
-import Profilecard from "./Profilecard";
-import "../style/Profile2BY2.css";
+import ProfileCardAddress from "./ProfileCardAddress";
 
-const Profile3By3 = ({ imageInfos }) => {
+const Profile3By3 = ({profileHeading, imageInfos }) => {
   return (
     <>
-      <div className="sample"></div>
       <Container className="imagePhoto">
-        <h5 class="text-secondary">
-          <b>ASSOCIATION COUNCIL MEMEBERS 2024-2025</b>
-        </h5>
-        <Row>
+        {profileHeading && (
+        <h5>{profileHeading}</h5>
+        )}
+        <Row style={{ fontSize: "4px" }}>
           {imageInfos.map((info, index) => (
-            <Col key={index} md={4}>
-              <Profilecard
+            <Col key={index} md={4} style={{ marginBottom: "15px" }} xs={4}>
+              <ProfileCardAddress
                 imageSource={info.imageSource}
-                profileTitle={info.profileTitle}
-                profileSubTitle={info.profileSubTitle}
+                district={info.district}
+                profileTitle={`<div style="font-size: 6px; margin-top: -15px"><b>${info.profileTitle}</b></div>`}
+                address={`<div style="font-size: 4px; margin-top: -8px">${info.address}</div>`}
+                contactNo={info.contactNo}
+                emailId={info.emailId}
                 cardWidth={info.cardWidth}
                 cardHeight={info.cardHeight}
+                imageWidth={info.imageWidth}
+                imageHeight={info.imageHeight}
               />
             </Col>
           ))}

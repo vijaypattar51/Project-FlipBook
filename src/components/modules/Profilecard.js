@@ -8,10 +8,17 @@ const Profilecard = ({
   profileSubTitle,
   cardWidth,
   cardHeight,
+  imageWidth,
+  imageHeight, 
 }) => {
   const cardStyle = {
     width: cardWidth || "12rem", // Set the desired width or default to 12rem
     height: cardHeight || "35%", // Set the desired height or default to 35%
+  };
+
+  const imageStyle = {
+    width: imageWidth || "100px", // Set the desired width or default to 100%
+    height: imageHeight || "100px", // Set the desired height or default to auto
   };
 
   return (
@@ -19,9 +26,10 @@ const Profilecard = ({
       <Card.Img
         variant="top"
         src={process.env.PUBLIC_URL + imageSource}
+        style={imageStyle} 
         className="profile-pic bg-primary"
       />
-      <Card.Body className="profile-text-layout bg-primary">
+      <Card.Body className="profile-text-layout bg-primary text-light">
         {profileTitle && (
           <Card.Title dangerouslySetInnerHTML={{ __html: profileTitle }} />
         )}
