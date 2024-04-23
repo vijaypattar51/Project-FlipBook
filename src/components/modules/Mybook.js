@@ -79,7 +79,7 @@ function MyBook(props) {
             />
             WELCOME TO INNERWHEEL
           </PageCover>
-          <PageCover></PageCover>
+          
           {pages.map((page, index) => {
             const Component = React.lazy(() => import(`./${page.component}`));
             console.log(page, Component);
@@ -89,8 +89,8 @@ function MyBook(props) {
               ? { backgroundImage: "/public/images/innerwheel/pagebg.png" }
               : { backgroundImage: "none" };
             return (
-              <Page number={index + 1} key={index}>
-                {/* if condition check props.backgroundimage present */}
+              <Page number={page.pageNumber} key={index}>
+                {/* Render the component for this page */}
                 <div
                   style={{
                     ...singlepageStyle,
@@ -104,7 +104,6 @@ function MyBook(props) {
               </Page>
             );
           })}
-
           <PageCover>Thank You</PageCover>
         </HTMLFlipBook>
         <br />
