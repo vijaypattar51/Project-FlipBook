@@ -820,5 +820,25 @@
         }
       ]
     }
+  },
+  {
+    "component": "ChapterTitle",
+    "data": {
+      "profileTitle": "Inner Wheel At Glance"
+    }
+  },
+  {
+    "component": "FourColumnTable",
+    "data": {
+      "pageTitle": "IIW PAST PRESIDENT'S & THEMES",
+      "pageText": "<table> <thead> <tr> <th>SLNO</th> <th>NAME</th> <th>YEAR</th> <th>THEMES</th> </tr> </thead> <tbody> <tr> <td>01</td> <td>Mrs. Lavender Weightman (G.B.&L)</td> <td>67-69</td> <td>------</td> </tr> <tr> <td>02</td> <td>Mrs. Heleina Foster (G.B.61.)</td> <td>69-70</td> <td>Action</td> </tr> <tr> <td>03</td> <td>Mrs. Elesebeth Sagar (Sweden)</td> <td>70-71</td> <td>Participation, Engagement Activity</td> </tr> <tr> <td>04</td> <td>Mrs. C.Sharp (G.B.&l.)</td> <td>71-72</td> <td>Unity and Understanding</td> </tr> <tr> <td>05</td> <td>Mrs.Birte Fangel(Denmark)</td> <td>72-73</td> <td>-----</td> </tr> </tbody> </table>"
+    }
+  },
+  {
+    "component": "FiveColumnTable",
+    "data": {
+      "pageTitle": "PAST ASSOCIATION PRESIDENT'S OF INDIA",
+      "pageText": "<table><thead><tr><th>SLNO</th><th>NAME</th><th>DISTRICT</th><th>PLACE</th><th>YEAR</th></tr></thead><tbody><tr><td>01</td><td>Raksha Mehta</td><td>314</td><td>Mumbai</td><td>76-77</td></tr><tr><td>02</td><td>Sharada Bhargava</td><td>312</td><td>-----</td><td>77-78</td></tr><tr><td>03</td><td>Prema Ullal</td><td>318</td><td>Bangalore</td><td>78-79</td></tr><tr><td>04</td><td>Mrs. Saroj Lalwani</td><td>304</td><td>Bhopal</td><td>79-80</td></tr><tr><td>05</td><td>Mrs.Sheela Irani</td><td>318</td><td>Mysore</td><td>80-81</td></tr></tbody></table>"
+    }
   }
 ]
