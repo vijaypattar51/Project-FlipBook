@@ -1032,18 +1032,75 @@
       "profileTitle": "Inner Wheel At Glance"
     }
   },
-  {
-    "component": "FourColumnTable",
-    "data": {
-      "pageTitle": "IIW PAST PRESIDENT'S & THEMES",
-      "pageText": "<table> <thead> <tr> <th>SLNO</th> <th>NAME</th> <th>YEAR</th> <th>THEMES</th> </tr> </thead> <tbody> <tr> <td>01</td> <td>Mrs. Lavender Weightman (G.B.&L)</td> <td>67-69</td> <td>------</td> </tr> <tr> <td>02</td> <td>Mrs. Heleina Foster (G.B.61.)</td> <td>69-70</td> <td>Action</td> </tr> <tr> <td>03</td> <td>Mrs. Elesebeth Sagar (Sweden)</td> <td>70-71</td> <td>Participation, Engagement Activity</td> </tr> <tr> <td>04</td> <td>Mrs. C.Sharp (G.B.&l.)</td> <td>71-72</td> <td>Unity and Understanding</td> </tr> <tr> <td>05</td> <td>Mrs.Birte Fangel(Denmark)</td> <td>72-73</td> <td>-----</td> </tr> </tbody> </table>"
-    }
-  },
+
   {
     "component": "FiveColumnTable",
     "data": {
-      "pageTitle": "PAST ASSOCIATION PRESIDENT'S OF INDIA",
-      "pageText": "<table><thead><tr><th>SLNO</th><th>NAME</th><th>DISTRICT</th><th>PLACE</th><th>YEAR</th></tr></thead><tbody><tr><td>01</td><td>Raksha Mehta</td><td>314</td><td>Mumbai</td><td>76-77</td></tr><tr><td>02</td><td>Sharada Bhargava</td><td>312</td><td>-----</td><td>77-78</td></tr><tr><td>03</td><td>Prema Ullal</td><td>318</td><td>Bangalore</td><td>78-79</td></tr><tr><td>04</td><td>Mrs. Saroj Lalwani</td><td>304</td><td>Bhopal</td><td>79-80</td></tr><tr><td>05</td><td>Mrs.Sheela Irani</td><td>318</td><td>Mysore</td><td>80-81</td></tr></tbody></table>"
+      "profileTitle": "PAST ASSOCIATION PRESIDENT'S OF INDIA",
+      "tableHeader": ["SLNO", "NAME", "District", "Place", "Year"],
+      "tableRows": [
+        {
+          "column1": 1,
+          "column2": "Raksha Mehta",
+          "column3": "Mumbai",
+          "column4": "314",
+          "column5": "76-77"
+        },
+        {
+          "column1": 2,
+          "column2": "Sharada Bhargava",
+          "column3": "----",
+          "column4": "312",
+          "column5": "77-78"
+        },
+        {
+          "column1": 3,
+          "column2": "Prema Ullal",
+          "column3": "Bangalore",
+          "column4": "318",
+          "column5": "78-79"
+        },
+        {
+          "column1": 3,
+          "column2": "Mrs. Saroj Lalwani",
+          "column3": "Bhopal",
+          "column4": "304",
+          "column5": "79-80"
+        }
+      ]
+    }
+  },
+  {
+    "component": "FourColumnTable",
+    "data": {
+      "profileTitle": "IIW PAST PRESIDENT'S & THEMES",
+      "tableHeader": ["SLNO", "NAME", "District", "Place", "Year"],
+      "tableRows": [
+        {
+          "column1": 1,
+          "column2": "Raksha Mehta",
+          "column3": "314",
+          "column4": "76-77"
+        },
+        {
+          "column1": 2,
+          "column2": "Sharada Bhargava",
+          "column3": "312",
+          "column4": "77-78"
+        },
+        {
+          "column1": 3,
+          "column2": "Prema Ullal",
+          "column3": "318",
+          "column4": "78-79"
+        },
+        {
+          "column1": 3,
+          "column2": "Mrs. Saroj Lalwani",
+          "column3": "304",
+          "column4": "79-80"
+        }
+      ]
     }
   }
 ]
