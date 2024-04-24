@@ -1,6 +1,13 @@
 [
   {
     "pageNumber": " ",
+    "component": "Indexpage",
+    "data": {
+      "imagesrc": "/images/innerwheel/Group 302.png"
+    }
+  },
+  {
+    "pageNumber": " ",
     "component": "TwoBy1Data",
     "data": {
       "twoby1data": [
