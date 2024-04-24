@@ -79,7 +79,7 @@ const Profile2BY2 = ({
         </Row>
 
         {isThreeImages && (
-          <Row style={{ marginTop: "-10px" }}>
+          <Row style={{ marginTop: "-20px" }}>
             <Col xs={{ span: 6, offset: 3 }} className="text-center mb-3">
               <Profilecard
                 imageSource={imageInfos[2].imageSource}
@@ -95,13 +95,13 @@ const Profile2BY2 = ({
         )}
 
         {!isThreeImages && (
-          <Row style={{ marginTop: "-10px" }}>
+          <Row style={{ marginTop: "-20px" }}>
             {imageInfos.slice(2).map((info, index) => (
               <Col
                 key={index}
                 md={6}
                 xs={6}
-                className=" district-fourthimage mb-3"
+                className="district-fourthimage mb-3"
               >
                 <Profilecard
                   imageSource={info.imageSource}
