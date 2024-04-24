@@ -1074,7 +1074,7 @@
     "component": "FourColumnTable",
     "data": {
       "profileTitle": "IIW PAST PRESIDENT'S & THEMES",
-      "tableHeader": ["SLNO", "NAME", "District", "Place", "Year"],
+      "tableHeader": ["SLNO", "Address", "District", "Place", "Year"],
       "tableRows": [
         {
           "column1": 1,
