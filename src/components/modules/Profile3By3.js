@@ -2,16 +2,18 @@ import React from "react";
 import { Container, Row, Col } from "react-bootstrap";
 import ProfileCardAddress from "./ProfileCardAddress";
 
-const Profile3By3 = ({profileHeading, imageInfos }) => {
+const Profile3By3 = ({ profileHeading, imageInfos }) => {
   return (
     <>
       <Container className="imagePhoto">
         {profileHeading && (
-        <h5>{profileHeading}</h5>
+          <h5>
+            <b>{profileHeading}</b>
+          </h5>
         )}
         <Row style={{ fontSize: "4px" }}>
           {imageInfos.map((info, index) => (
-            <Col key={index} md={4} style={{ marginBottom: "15px" }} xs={4}>
+            <Col key={index} md={4} style={{ marginBottom: "10px" }} xs={4}>
               <ProfileCardAddress
                 imageSource={info.imageSource}
                 district={info.district}
