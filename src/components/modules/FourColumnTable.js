@@ -1,6 +1,6 @@
 import "../style/ChapterTitle.css";
 
-function FourColumnTable({ profileTitle, index, tableRows }) {
+function FourColumnTable({ profileTitle, index, tableRows, tableHeader }) {
   return (
     <>
       <h5 style={{ marginTop: "20px" }}>{profileTitle}</h5>
