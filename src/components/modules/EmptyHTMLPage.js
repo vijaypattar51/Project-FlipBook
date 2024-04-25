@@ -1,6 +1,6 @@
 import React from "react";
 import { Container } from "react-bootstrap";
-
+import "../style/EmptyHTMLPage.css";
 
 const EmptyHTMLPage = ({ pageText, pageTitle }) => {
   const hasListItems = /<li[^>]*>/.test(pageText); // Check if <li> tags are present
@@ -16,7 +16,6 @@ const EmptyHTMLPage = ({ pageText, pageTitle }) => {
 
   return (
     <>
-    
       <Container className={`li-spacing ${hasListItems ? "pb-1" : ""}`}>
         <h5 className="pagetitlespacing" style={{ marginTop: "20px" }}>
           {pageTitle}
@@ -27,7 +26,7 @@ const EmptyHTMLPage = ({ pageText, pageTitle }) => {
             dangerouslySetInnerHTML={{
               __html: addGapBetweenListItems(pageText),
             }}
-            style={{ paddingBottom: paddingBottom }} 
+            style={{ paddingBottom: paddingBottom }}
           />
         </div>
       </Container>
