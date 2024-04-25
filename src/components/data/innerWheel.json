@@ -3,7 +3,43 @@
     "pageNumber": " ",
     "component": "Indexpage",
     "data": {
-      "imagesrc": "/images/innerwheel/Group 302.png"
+      "imagesrc": "/images/innerwheel/Group 302.png",
+      "tableofcontent": [
+        {
+          "title": "PARTICULARS",
+          "subtitles": [
+            {
+              "subtitle": "Inner Wheel Prayer",
+              "pageNo": 3
+            },
+            {
+              "subtitle": "Founder of Inner Wheel-Mrs. Margarette Oliver Golding",
+              "pageNo": 5
+            }
+          ]
+        },
+        {
+          "title": "CONTACTS",
+          "subtitles": [
+            {
+              "subtitle": "ITW Executive Committee",
+              "pageNo": 6
+            },
+            {
+              "subtitle": "Association Executive Committee 2023-24.",
+              "pageNo": 8
+            },
+            {
+              "subtitle": "District Executive Committee 2023-24-",
+              "pageNo": 9
+            },
+            {
+              "subtitle": "District CCCC Committee.",
+              "pageNo": 13
+            }
+          ]
+        }
+      ]
     }
   },
   {
