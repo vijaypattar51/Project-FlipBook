@@ -7,6 +7,11 @@
   border-radius: 10px 10px 10px 10px;
   box-shadow: -4px 3px 0px 1px rgb(0, 142, 212);
 }
+.parentdiv:focus .imageborder,
+.parentdiv:hover .imageborder{
+  transform: scale(1.03); 
+  box-shadow: 0 0 50px rgb(233, 147, 193);
+}
 .dotpoint {
   padding: 0px;
   height: 12px;

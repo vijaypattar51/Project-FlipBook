@@ -8,7 +8,7 @@ const TwoBy1Data = ({ twoby1data, profileTitle, item }) => {
   }, []);
   return (
     <>
-      <div className="sample"></div>
+     
       <Container>
         {/* Loop through data -> fourby1data */}
         <h5 style={{ marginTop: "10px" }}>{profileTitle}</h5>
@@ -17,7 +17,7 @@ const TwoBy1Data = ({ twoby1data, profileTitle, item }) => {
             <Row style={{ height: "250px" }}>
               {" "}
               <div className="dotpoint"></div>
-              <div style={{ height: "250px" }}>
+              <div className="parentdiv" style={{ height: "250px" }}>
                 <h4 className="resize text-primary">{item.profileTitle}</h4>
 
                 <img
