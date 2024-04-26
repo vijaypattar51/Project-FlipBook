@@ -6,11 +6,11 @@
       "twoby1data": [
         {
           "profileTitle": "Talent Show",
-          "imagesrc": "/images/innerwheel/family1.jpeg"
+          "imagesrc": "/images/innerwheel/talentshow.jpg"
         },
         {
-          "profileTitle": "With Association President",
-          "imagesrc": "/images/innerwheel/family2.jpg"
+          "profileTitle": "Association President Mrs Sunita Jain",
+          "imagesrc": "/images/innerwheel/withpresident.jpg"
         }
       ]
     }
@@ -22,12 +22,12 @@
     "data": {
       "twoby1data": [
         {
-          "profileTitle": "Felicitation to Mamta Madam",
-          "imagesrc": "/images/innerwheel/family3.jpg"
+          "profileTitle": "Felicitation to Mrs Mamta Gupta",
+          "imagesrc": "/images/innerwheel/felicitationtoMrsMamta.jpg"
         },
         {
-          "profileTitle": "With Family",
-          "imagesrc": "/images/innerwheel/family4.jpg"
+          "profileTitle": "My sweet family",
+          "imagesrc": "/images/innerwheel/withfamily.jpeg"
         }
       ]
     }
@@ -39,12 +39,12 @@
     "data": {
       "twoby1data": [
         {
-          "profileTitle": "With ICI Batchmates",
-          "imagesrc": "/images/innerwheel/family5.jpg"
+          "profileTitle": "With Batchmates at ICI",
+          "imagesrc": "/images/innerwheel/icibatchmates.jpg"
         },
         {
-          "profileTitle": "With Mamta Madam",
-          "imagesrc": "/images/innerwheel/family6.jpeg"
+          "profileTitle": "With IIW President Mrs Mamta Gupta",
+          "imagesrc": "/images/innerwheel/WithMamtaMadam.jpg"
         }
       ]
     }
@@ -859,7 +859,7 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "A.FORMAT OF RESOLUTION FOR OPENING BANK ACCOUNT OF THE CLUB",
-      "pageText": "<p style='text-align:center;'>(To be typed on your Club Letter Head)</p> <p>Resolution No................ Passed at the E.C. Meeting of Inner Wheel Club of................. held at........... on............ RESOLVED that an account be opened with.........Branch of........... Bank for the year beginning from 1st July 2023 to 30th June 2024 in the name of Inner Wheel Club of .............. Administrative AICI Charity AIC. To be jointly operated by the Club Treasurer along with President or Secretary. Proposed by:............ Seconded by:................... </p> <p style='text-align:center;'>PASSED UNANIMOUSLY</p> <p style='text-align:center;'>Signed</p> <p style='margin-left:50px;'> President &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp Secretary &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbspTreasure</p><h5>B. FORMAT OF RESOLUTION FOR APPOINTING THE AUDITORS OF THE CLUB</h5> <p style='text-align:center;'>(To be typed on your Club Letter Head)</p> <p>Resolution No............. Wheel Club of Passed at the E.C.IG.B. Meeting of Inner............. held at.......... on.............. Chartered (Place)be here by appointed as RESOLVED that M/s................ Accountants,.................... the Auditors of the Club for the year beginning from1st July 2023 to 30th June 2024.</p>"
+      "pageText": "<p style='text-align:center;'>(To be typed on your Club Letter Head)</p> <p>Resolution No................ Passed at the E.C. Meeting of Inner Wheel Club of................. held at........... on............ RESOLVED that an account be opened with.........Branch of........... Bank for the year beginning from 1st July 2024 to 30th June 2025 in the name of Inner Wheel Club of .............. Administrative AICI Charity AIC. To be jointly operated by the Club Treasurer along with President or Secretary. Proposed by:............ Seconded by:................... </p> <p style='text-align:center;'>PASSED UNANIMOUSLY</p> <p style='text-align:center;'>Signed</p> <p style='margin-left:50px;'> President &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp Secretary &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbspTreasure</p><h5>B. FORMAT OF RESOLUTION FOR APPOINTING THE AUDITORS OF THE CLUB</h5> <p style='text-align:center;'>(To be typed on your Club Letter Head)</p> <p>Resolution No............. Wheel Club of Passed at the E.C.IG.B. Meeting of Inner............. held at.......... on.............. Chartered (Place)be here by appointed as RESOLVED that M/s................ Accountants,.................... the Auditors of the Club for the year beginning from 1st July 2024 to 30th June 2025.</p>"
     }
   },
   {
@@ -1076,6 +1076,48 @@
           "column5": "76-77"
         },
         {
+          "column1": 1,
+          "column2": "Raksha Mehta",
+          "column3": "Mumbai",
+          "column4": "314",
+          "column5": "76-77"
+        },
+        {
+          "column1": 1,
+          "column2": "Raksha Mehta",
+          "column3": "Mumbai",
+          "column4": "314",
+          "column5": "76-77"
+        },
+        {
+          "column1": 1,
+          "column2": "Raksha Mehta",
+          "column3": "Mumbai",
+          "column4": "314",
+          "column5": "76-77"
+        },
+        {
+          "column1": 1,
+          "column2": "Raksha Mehta",
+          "column3": "Mumbai",
+          "column4": "314",
+          "column5": "76-77"
+        },
+        {
+          "column1": 1,
+          "column2": "Raksha Mehta",
+          "column3": "Mumbai",
+          "column4": "314",
+          "column5": "76-77"
+        },
+        {
+          "column1": 1,
+          "column2": "Raksha Mehta",
+          "column3": "Mumbai",
+          "column4": "314",
+          "column5": "76-77"
+        },
+        {
           "column1": 2,
           "column2": "Sharada Bhargava",
           "column3": "----",
@@ -1133,10 +1175,186 @@
     }
   },
   {
+    "component": "FourColumnTable",
+    "data": {
+      "profileTitle": "DC VISIST",
+      "tableHeader": ["DATE", "MORNING[10AM-1.30PM]", "EVENING4.30 PM- 8PM]", "AFTERNOON[2PM -4PM]"],
+      "tableRows": [
+        {
+         "column1": "AUGUST 10TH",
+         "column2": "PANJIM",
+         "column3": "MARGAO"
+        },
+        {
+         "column1": "AUGUST 11TH",
+         "column2": "MHAPSA ELITE",
+         "column3": "PONDA",
+         "column4": "SALCETTE-GOA"
+        },
+        {
+         "column1": "SEPTEMBER 2ND",
+         "column2": "BICHOLIM",
+         "column3": "BAILHONGAL"
+        },
+        {
+         "column1": "SEPTEMBER 5TH",
+         "column2": "HUBLI NAVANAGAR",
+         "column3": "HUBLI CITY"
+        },
+        {
+         "column1": "SEPTEMBER 6TH",
+         "column2": "HUBLI WEST",
+         "column3": "SUPER NEW GEN H MT",
+         "column4": "NARGUND"
+        },
+        {
+         "column1": "SEPTEMBER 9TH",
+         "column2": "LOTE",
+         "column3": "SANGLI",
+         "column4": "ISLAMPUR"
+        },
+        {
+         "column1": "SEPTEMBER 10TH",
+         "column2": "JAYSINGPUR",
+         "column3": "KOLHAPUR MAIN",
+         "column4": "KOLHAPUR MILLIENIALS"
+        },
+        {
+         "column1": "SEPTEMBER 11TH",
+         "column2": "CHIKKODI",
+         "column3": "NIPANI",
+         "column4": "NIPANI NEW GEN GLORY"
+        },
+        {
+         "column1": "SEPTEMBER 12TH",
+         "column2": "GOKAK",
+         "column3": "RAMDURG",
+         "column4": "MUNAVALLI"
+        },
+        {
+         "column1": "SEPTEMBER 17TH",
+         "column2": "RANEBENNUR",
+         "column3": "HAVERI",
+         "column4": "HAVERI ADVITIYA NEW GEN"
+        },
+        {
+         "column1": "SEPTEMBER 18TH",
+         "column2": "LAXMESHWAR",
+         "column3": "DANDELI",
+         "column4": "BYADGI"
+        },
+        {
+         "column1": "SEPTEMBER 19TH",
+         "column2": "DHARWAD",
+         "column3": "HUBLI MT"
+        },
+        {
+         "column1": "SEPTEMBER 21ST",
+         "column2": "ATHANI",
+         "column3": "BIJAPUR NORTH",
+         "column4": "BIJAPUR WE CARE"
+        },
+        {
+         "column1": "SEPTEMBER 24TH",
+         "column2": "KOLHAPUR SUNRISE",
+         "column3": "JAYSINGPUR HERITAGE"
+        },
+        {
+         "column1": "SEPTEMBER 25TH",
+         "column2": "KOLHAPYR HERITAGE",
+         "column3": "MUDHOL"
+        },
+        {
+         "column1": "SEPTEMBER 26TH",
+         "column2": "KHANAPUR",
+         "column3": "BELGAUM",
+         "column4": "BELGAUM SHEROES"
+        },
+        {
+         "column1": "SEPTEMBER 30TH",
+         "column2": "MIRAJ",
+         "column3": "SANGLI MT SUNRISE"
+        },
+        {
+         "column1": "OCTOBER 1ST",
+         "column2": "SANGLI MT",
+         "column3": "MUNAVALLI"
+        },
+        {
+         "column1": "OCTOBER 4TH",
+         "column2": "KARWAR",
+         "column3": "SIRSI HERITAGE"
+        },
+        {
+         "column1": "OCTOBER 5TH",
+         "column2": "MUNDGOD",
+         "column3": "HUBLI MAIN"
+        },
+        {
+         "column1": "OCTOBER 15TH",
+         "column2": "VASCO DA GAMA",
+         "column3": "PONDA HT",
+         "column4": "VENGURLA"
+        },
+        {
+         "column1": "OCTOBER 6TH",
+         "column3": "HUBLI BLINGDE MT",
+         "column4": "HUBLI NEW GEN ANGELS"
+        },
+        {
+         "column1": "OCTOBER 16TH",
+         "column2": "MAPUCA",
+         "column3": "CURCHOREM"
+        },
+        {
+         "column1": "OCTOBER 17TH",
+         "column2": "RABKAVI",
+         "column3": "JAMKANDI"
+        },
+        {
+         "column1": "OCTOBER 19TH",
+         "column2": "KUDAL",
+         "column3": "BANDA",
+         "column4": "RETURN TO SAWANTWADI"
+        },
+        {
+         "column1": "OCTOBER 20TH",
+         "column2": "2ND EC MEETING",
+         "column3": "SAWANTWADI"
+        },
+        {
+         "column1": "OCTOBER  21ST",
+         "column2": "TASGAON",
+         "column3": "ICHALKARANJI"
+        },
+        {
+         "column1": "OCTOBER 23RD",
+         "column2": "GADAG MT",
+         "column3": "GADAG BETAGERI"
+        },
+        {
+         "column1": "OCTOBER 26TH",
+         "column2": "MUDDEBIHAL",
+         "column3": "BIJAPUR"
+        },
+        {
+         "column1": "OCTOBER 27TH",
+         "column2": "BILAGI",
+         "column3": "BAGALKOT",
+         "column4": "YUVIKA NEW GEN"
+        },
+        {
+         "column1": "OCTOBER 28TH",
+         "column2": "GULEDGUDD"
+        }
+       ]
+    }
+  },
+  {
     "pageNumber": "168",
     "component": "ChapterTitle",
     "data": {
-      "profileTitle": "Month Wise-Project Dairy"
+      "profileTitle": "Project Bank"
     }
   },
   {
