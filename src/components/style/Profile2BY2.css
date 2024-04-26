@@ -1,13 +1,20 @@
-.imagePhoto .profile-pic {
-    width: 70px;
-    height: 70px;
-    border-radius: 50%;
-    margin: auto;
-    position: relative;
-    top: 50%; 
-    transform: translateY(-50%); 
+.cardmove-up {
+  margin-top: -20px;
 }
-/* .district-fourthimage{
-    margin-left: 70px;
-    padding-left: 40px;
-} */
+
+.districtbox {
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: 4px;
+  padding-bottom: 2px;
+}
+@media (max-width: 767px) {
+  .district-event {
+    margin-top: 20px; /* Adjust the margin-top value as needed */
+  }
+  .cardmove-up {
+    margin-top: -30px; /* Adjust the negative margin value as needed */
+  }
+}
