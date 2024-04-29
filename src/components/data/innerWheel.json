@@ -1284,7 +1284,7 @@
     "component": "FourColumnTable",
     "data": {
       "profileTitle": "IIW PAST PRESIDENT'S & THEMES",
-      "tableHeader": ["SLNO", "Address", "District", "Place", "Year"],
+      "tableHeader": ["SLNO", "Address", "District", "Place"],
       "tableRows": [
         {
           "column1": 1,
@@ -1316,7 +1316,7 @@
   {
     "component": "FourColumnTable",
     "data": {
-      "profileTitle": "DC VISIST",
+      "profileTitle": "DISTRICT CHAIRMAN'S OFFICIAL VISITS TO CLUBS",
       "tableHeader": [
         "DATE",
         "MORNING[10AM-1.30PM]",
@@ -1402,7 +1402,21 @@
           "column1": "SEPTEMBER 24TH",
           "column2": "KOLHAPUR SUNRISE",
           "column3": "JAYSINGPUR HERITAGE"
-        },
+        }
+      ]
+    }
+  },
+  {
+    "component": "FourColumnTable",
+    "data": {
+      "profileTitle": "DISTRICT CHAIRMAN'S OFFICIAL VISITS TO CLUBS",
+      "tableHeader": [
+        "DATE",
+        "MORNING[10AM-1.30PM]",
+        "EVENING4.30 PM- 8PM]",
+        "AFTERNOON[2PM -4PM]"
+      ],
+      "tableRows": [
         {
           "column1": "SEPTEMBER 25TH",
           "column2": "KOLHAPYR HERITAGE",
@@ -1441,6 +1455,9 @@
           "column4": "VENGURLA"
         },
         {
+          "column1": "OCTOBER 6TH",
+          "column3": "HUBLI BLINGDE MT",
+          "column4": "HUBLI NEW GEN ANGELS"
           "column1": "OCTOBER 6TH",
           "column3": "HUBLI BLINGDE MT",
           "column4": "HUBLI NEW GEN ANGELS"
@@ -1494,6 +1511,7 @@
       ]
     }
   },
+
   {
     "pageNumber": "168",
     "component": "ChapterTitle",
