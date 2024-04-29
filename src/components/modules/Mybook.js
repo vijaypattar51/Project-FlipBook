@@ -14,9 +14,10 @@ const PageCover = React.forwardRef((props, ref) => {
 });
 
 const Page = React.forwardRef((props, ref) => {
+  console.log(props);
   return (
     <div className="page" ref={ref}>
-      <div className="page-content">
+      <div className={"page-content"}>
         <div className="logo-container">
           <div className="logo rounded-circle border bg-primary">
             <img
@@ -26,7 +27,15 @@ const Page = React.forwardRef((props, ref) => {
             />
           </div>
         </div>
-        <div className="page-main-content">{props.children}</div>
+        <div
+          className={`${
+            props.subbgimg
+              ? props.subbgimg + " " + "page-main-content"
+              : "page-main-content"
+          }`}
+        >
+          {props.children}
+        </div>
       </div>
 
       <div className="page-footer bg-primary">
@@ -102,13 +111,14 @@ function MyBook(props) {
 
           {pages.map((page, index) => {
             const Component = React.lazy(() => import(`./${page.component}`));
-            const singlepageStyle = page.backgroundImage
-              ? { backgroundImage: "url(/public/images/innerwheel/pagebg.png)" }
-              : { backgroundImage: "none" };
             return (
-              <Page number={page.pageNumber} key={index}>
+              <Page
+                number={page.pageNumber}
+                subbgimg={page.subbgimg}
+                key={index}
+              >
                 {/* Render the component for this page */}
-                <div style={singlepageStyle}>
+                <div>
                   <React.Suspense fallback={<div>Loading...</div>}>
                     <Component {...page.data} />
                   </React.Suspense>

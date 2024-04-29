@@ -1,6 +1,6 @@
 [
   {
-    "pageNumber": " ",
+    "pageNumber": "1",
     "component": "Indexpage",
     "data": {
       "imagesrc": "/images/innerwheel/Group 302.png",
@@ -9,11 +9,11 @@
           "title": "PARTICULARS",
           "subtitles": [
             {
-              "subtitle": "Inner Wheel Prayer",
+              "subtitle": "Inner Wheel Prayer------------------------------------------------------------",
               "pageNo": 3
             },
             {
-              "subtitle": "Founder of Inner Wheel-Mrs. Margarette Oliver Golding",
+              "subtitle": "Founder of Inner Wheel-Mrs. Margarette Oliver Golding------------",
               "pageNo": 5
             }
           ]
@@ -22,20 +22,311 @@
           "title": "CONTACTS",
           "subtitles": [
             {
-              "subtitle": "ITW Executive Committee",
+              "subtitle": "ITW Executive Committee---------------------------------------------------",
               "pageNo": 6
             },
             {
-              "subtitle": "Association Executive Committee 2023-24.",
+              "subtitle": "Association Executive Committee 2023-24.----------------------------",
               "pageNo": 8
             },
             {
-              "subtitle": "District Executive Committee 2023-24-",
+              "subtitle": "District Executive Committee 2023-24-----------------------------------",
               "pageNo": 9
             },
             {
-              "subtitle": "District CCCC Committee.",
+              "subtitle": "District CCCC Committee.-------------------------------------------------",
               "pageNo": 13
+            }
+          ]
+        },
+        {
+          "title": "PROFILES & MESSAGES",
+          "subtitles": [
+            {
+              "subtitle": "Profile of IW President-Trish Douglas.----------------------------------",
+              "pageNo": 6
+            },
+            {
+              "subtitle": "Message by IW President-Trish Douglas-------------------------------",
+              "pageNo": 8
+            },
+            {
+              "subtitle": "Profile of Association President-Preeti Gugnani----------------------",
+              "pageNo": 9
+            },
+            {
+              "subtitle": "Proffle of District Chairman-Vaishali Lokhande.----------------------",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Message by Association President-Preeti Gugnani..----------------",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Message by District Chairman-Vaishali Lokhande.------------------",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Message by Rotary District Governor.----------------------------------",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Association President Goals----------------------------------------------",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Key Persons of District Events.-------------------------------------------",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "District Events 2023-24-----------------------------------------------------",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "District Chairman 2023-24-------------------------------------------------",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Association Council Members 2023-24.--------------------------------",
+              "pageNo": 13
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "pageNumber": "2",
+    "component": "Indexpage",
+    "data": {
+      "imagesrc": "/images/innerwheel/Group 302.png",
+      "tableofcontent": [
+        {
+          "title": "DISTRICT CHAIRMAN'S VISIT",
+          "subtitles": [
+            {
+              "subtitle": "District Chairman's Official Visits to Clube------------------------------------------",
+              "pageNo": 3
+            },
+            {
+              "subtitle": "Checklist for clubs for District Chairman's Visit------------------------------------",
+              "pageNo": 5
+            }
+          ]
+        },
+        {
+          "title": "INNER WHEEL AT A GLANCE",
+          "subtitles": [
+            {
+              "subtitle": "IW Past President's & Themes.-------------------------------------------------------",
+              "pageNo": 6
+            },
+            {
+              "subtitle": "Post Association President's of India.-----------------------------------------------",
+              "pageNo": 8
+            },
+            {
+              "subtitle": "Post District Chairman of District 317.----------------------------------------------",
+              "pageNo": 9
+            },
+            {
+              "subtitle": "International inner Wheel Conventions--------------------------------------------",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Association of W Districts in india.--------------------------------------------------",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Triennial Conferences------------------------------------------------------------------",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Membership Statistics..----------------------------------------------------------------",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "District 317-State Wise Revenue District Wise Clubs.-------------------------",
+              "pageNo": 13
+            }
+          ]
+        },
+        {
+          "title": "INNER WHEEL AT A GLANCE",
+          "subtitles": [
+            {
+              "subtitle": "What is Inner Wheel?-------------------------------------------------------------------",
+              "pageNo": 6
+            },
+            {
+              "subtitle": "Significance of Inner Wheel Emblem..----------------------------------------------",
+              "pageNo": 8
+            },
+            {
+              "subtitle": "Flashback----------------------------------------------------------------------------------",
+              "pageNo": 9
+            },
+            {
+              "subtitle": "Glimpses of Inner Wheel--------------------------------------------------------------",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Journey of Inner Wheel...-------------------------------------------------------------",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Journey of IIW District 317..----------------------------------------------------------",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Inner Wheel Abbreviations.-----------------------------------------------------------",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Hierarchy of Inner Wheel-------------------------------------------------------------",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Who can become a member?-------------------------------------------------------",
+              "pageNo": 13
+            }
+          ]
+        },
+        {
+          "title": "PROTOCOL IN INNER WHEEL",
+          "subtitles": [
+            {
+              "subtitle": "Protocol Classification.------------------------------------------------------------------",
+              "pageNo": 6
+            },
+            {
+              "subtitle": "Seating arrangements at various meetings----------------------------------------",
+              "pageNo": 8
+            },
+            {
+              "subtitle": "Addressing the Inner Wheel Dignitaries--------------------------------------------",
+              "pageNo": 9
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "pageNumber": "3",
+    "component": "Indexpage",
+    "data": {
+      "imagesrc": "/images/innerwheel/Group 302.png",
+      "tableofcontent": [
+        {
+          "title": "",
+          "subtitles": [
+            {
+              "subtitle": "Protocols of Meetings-------------------------------------------------------------------",
+              "pageNo": 3
+            },
+            {
+              "subtitle": "Certain Facts for your attention...----------------------------------------------------",
+              "pageNo": 5
+            },
+            {
+              "subtitle": "Induction of New Members & Welcome Oath-------------------------------------",
+              "pageNo": 5
+            }
+          ]
+        },
+        {
+          "title": "SAMPLE FORMATS & AGENDAS",
+          "subtitles": [
+            {
+              "subtitle": "Club Bonner & Club Flag---------------------------------------------------------------",
+              "pageNo": 6
+            },
+            {
+              "subtitle": "Club Letterhead---------------------------------------------------------------------------",
+              "pageNo": 8
+            },
+            {
+              "subtitle": "Club Envelope..---------------------------------------------------------------------------",
+              "pageNo": 9
+            },
+            {
+              "subtitle": "Invitation for installation...-------------------------------------------------------------",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Agenda for Annual General Meeting-----------------------------------------------",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Agenda for Installation Ceremony..-------------------------------------------------",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Agenda for Club EC Meeting---------------------------------------------------------",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Agenda for GB Meeting----------------------------------------------------------------",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Agenda for District Chairman's Visit.-----------------------------------------------",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Charter Presentation Function Agenda.-------------------------------------------",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Elections in Inner Wheel---------------------------------------------------------------",
+              "pageNo": 13
+            }
+          ]
+        },
+        {
+          "title": "GUIDELINES, ROLES, RESPONSIBILITIES OF CLUB OFFICIALS",
+          "subtitles": [
+            {
+              "subtitle": "Guidelines for Club President.--------------------------------------------------------",
+              "pageNo": 6
+            },
+            {
+              "subtitle": "Quidelines for Club Vice President--------------------------------------------------",
+              "pageNo": 8
+            },
+            {
+              "subtitle": "Guidelines for Club Secretary---------------------------------------------------------",
+              "pageNo": 9
+            },
+            {
+              "subtitle": "Guidelines for Club Treasurer..------------------------------------------------------",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Format for Bank Resolutions.....-----------------------------------------------------",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Guidelines for Club ISO----------------------------------------------------------------",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Club Correspondent/Editor..----------------------------------------------------------",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Month Wise Project Diary.-------------------------------------------------------------",
+              "pageNo": 13
+            }
+          ]
+        },
+        {
+          "title": "CLUB DETAILS IN THE DISTRICT 317",
+          "subtitles": [
+            {
+              "subtitle": "Club-wise Officials------------------------------------------------------------------------",
+              "pageNo": 6
             }
           ]
         }
@@ -101,6 +392,7 @@
   },
   {
     "pageNumber": "2",
+    "bgimg": "page-content1",
     "component": "SingleImageProfile",
     "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
     "data": {
@@ -1261,9 +1553,26 @@
   },
   {
     "pageNumber": "180",
+
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<ul><b>1. World Environment Day Project:</b> Organize a community clean-up event on World Environment Day (June 5th) to raise awareness about the importance of protecting our planet and reducing waste.</ul><ul><b>2. Global Wellness Day Project:</b> Partner with local health organizations and fitness instructors to host a wellness fair on Global Wellness Day (June 12th) to promote healthy lifestyle choices and mental well-being.</ul><ul><b>3. International Day of Innocent Children Victims of Aggression Project:</b> Create a donation drive or fundraiser on June 4th to support orphaned children and victims of aggression around the world.</ul><ul><b>4. International Day Against Homophobia, Transphobia, and Biphobia Project:</b> Host a workshop or awareness campaign on June 17th to educate the community about the challenges faced by transgender individuals and promote inclusivity and acceptance.</ul><ul><b>5. World Elder Abuse Awareness Day Project:</b> Organize a senior citizens' day event on June 15th to raise awareness about elder abuse and provide resources and support for older adults in the community."
+    }
+  },
+  {
+    "pageNumber": "181",
+    "subbgimg": "prayerpage",
+    "component": "Prayerpage",
+    "data": {
+      "pageText": ""
+    }
+  },
+  {
+    "pageNumber": "182",
+    "subbgimg": "subbg1",
+    "component": "Prayerpage",
+    "data": {
+      "pageText": ""
     }
   }
 ]

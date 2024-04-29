@@ -1,6 +1,6 @@
 import "../style/ChapterTitle.css";
 
-function FourColumnTable({ profileTitle, index, tableRows }) {
+function FourColumnTable({ profileTitle, index, tableRows,tableHeader }) {
   return (
     <>
       <h5 style={{ marginTop: "20px" }}>{profileTitle}</h5>
@@ -8,10 +8,9 @@ function FourColumnTable({ profileTitle, index, tableRows }) {
       <table key={index}>
         <thead>
           <tr>
-            <th>SLNO</th>
-            <th>NAME</th>
-            <th>PLACE</th>
-            <th>YEAR</th>
+            {tableHeader.map((item, rowIndex) => (
+              <th key={rowIndex}>{item}</th>
+            ))}
           </tr>
         </thead>
         <tbody>
