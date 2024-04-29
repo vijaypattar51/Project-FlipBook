@@ -19,7 +19,6 @@ const Page = React.forwardRef((props, ref) => {
     backgroundImage: backgroundImage ? `url(${backgroundImage})` : "none",
   };
 
-  console.log(props);
   return (
     <div className="page" ref={ref} style={pageStyle}>
       <div className="page-content">
