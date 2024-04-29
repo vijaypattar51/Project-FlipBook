@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from "react";
+import React, { useState, useEffect, useRef } from "react";
 import HTMLFlipBook from "react-pageflip";
 import "../style/Mybook.css";
 import flipbookData from "../data/innerWheel.json";
@@ -14,13 +14,10 @@ const PageCover = React.forwardRef((props, ref) => {
 });
 
 const Page = React.forwardRef((props, ref) => {
-  const isCoverPage = props.number === "cover";
-  const isEvenPage = props.number % 2 === 0;
-
-  // Set styles based on whether it's even or odd page
-  const pageStyle = isEvenPage
-    ? { background: "#f0f0f0", color: "#333" }
-    : { background: "#ddd", color: "#555" };
+  const { backgroundImage } = props;
+  const pageStyle = {
+    backgroundImage: backgroundImage ? `url(${backgroundImage})` : "none",
+  };
 
   return (
     <div className="page" ref={ref} style={pageStyle}>
@@ -36,7 +33,6 @@ const Page = React.forwardRef((props, ref) => {
         </div>
         <div className="page-main-content">{props.children}</div>
       </div>
-
       <div className="page-footer bg-primary">
         <div className="page-number-container rounded-circle bg-light text-dark">
           <p className="page-number">{props.number}</p>
@@ -48,11 +44,38 @@ const Page = React.forwardRef((props, ref) => {
 
 function MyBook(props) {
   const [pages, setPages] = useState([]);
+  const pageFlipRef = useRef(null);
 
   useEffect(() => {
     // Fetch data from JSON file
     // Assuming flipbookData.json is an array of page objects
     setPages(flipbookData);
+
+    // Attach event listener for arrow key navigation
+    const handleKeyDown = (event) => {
+      switch (event.keyCode) {
+        case 37: // Left arrow key
+          if (pageFlipRef.current && pageFlipRef.current.pageFlip) {
+            pageFlipRef.current.pageFlip().flipPrev();
+          }
+          break;
+        case 39: // Right arrow key
+          if (pageFlipRef.current && pageFlipRef.current.pageFlip) {
+            pageFlipRef.current.pageFlip().flipNext();
+          }
+          break;
+        default:
+          break;
+      }
+    };
+
+    // Add event listener for keyboard navigation
+    window.addEventListener("keydown", handleKeyDown);
+
+    // Clean up function to remove event listener
+    return () => {
+      window.removeEventListener("keydown", handleKeyDown);
+    };
   }, []);
 
   return (
@@ -70,6 +93,7 @@ function MyBook(props) {
           style={{ margin: "0 auto", overflow: "hidden" }}
           maxShadowOpacity={0.5}
           maxOpacity={10}
+          ref={pageFlipRef}
         >
           <PageCover>
             <img
@@ -79,24 +103,16 @@ function MyBook(props) {
             />
             WELCOME TO INNERWHEEL
           </PageCover>
-          
+
           {pages.map((page, index) => {
             const Component = React.lazy(() => import(`./${page.component}`));
-            console.log(page, Component);
-            if (page.backgroundImage) {
-            }
             const singlepageStyle = page.backgroundImage
-              ? { backgroundImage: "/public/images/innerwheel/pagebg.png" }
+              ? { backgroundImage: "url(/public/images/innerwheel/pagebg.png)" }
               : { backgroundImage: "none" };
             return (
               <Page number={page.pageNumber} key={index}>
                 {/* Render the component for this page */}
-                <div
-                  style={{
-                    ...singlepageStyle,
-                    backgroundImage: `(${props.backgroundimage})`,
-                  }}
-                >
+                <div style={singlepageStyle}>
                   <React.Suspense fallback={<div>Loading...</div>}>
                     <Component {...page.data} />
                   </React.Suspense>
