@@ -14,10 +14,15 @@ const PageCover = React.forwardRef((props, ref) => {
 });
 
 const Page = React.forwardRef((props, ref) => {
+  const { backgroundImage } = props;
+  const pageStyle = {
+    backgroundImage: backgroundImage ? `url(${backgroundImage})` : "none",
+  };
+
   console.log(props);
   return (
-    <div className="page" ref={ref}>
-      <div className={"page-content"}>
+    <div className="page" ref={ref} style={pageStyle}>
+      <div className="page-content">
         <div className="logo-container">
           <div className="logo rounded-circle border bg-primary">
             <img
@@ -37,7 +42,6 @@ const Page = React.forwardRef((props, ref) => {
           {props.children}
         </div>
       </div>
-
       <div className="page-footer bg-primary">
         <div className="page-number-container rounded-circle bg-light text-dark">
           <p className="page-number">{props.number}</p>
