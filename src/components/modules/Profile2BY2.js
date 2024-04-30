@@ -28,7 +28,7 @@ const Profile2BY2 = ({
         <Row>
           {profileSubTitle1 && (
             <Col md={12} className="districtbox bg-primary">
-              <h2 className="text-secondary m-0">
+              <h2 className="text-light m-0">
                 <b> {profileSubTitle1}</b>
               </h2>
             </Col>
@@ -64,7 +64,7 @@ const Profile2BY2 = ({
             <Col key={index} md={6} xs={6} className="mb-3">
               <Profilecard
                 imageSource={info.imageSource}
-                profileTitle={`<div style="font-size: 10px; margin-top: 8px"><b>${info.profileTitle}</b></div>`}
+                profileTitle={`<div style="margin-top: 8px"><b>${info.profileTitle}</b></div>`}
                 profileSubTitle={info.profileSubTitle}
                 cardWidth={info.cardWidth}
                 cardHeight={info.cardHeight}
@@ -80,7 +80,7 @@ const Profile2BY2 = ({
             <Col xs={{ span: 6, offset: 3 }} className="text-center mb-3">
               <Profilecard
                 imageSource={imageInfos[2].imageSource}
-                profileTitle={`<div style="font-size: 10px; margin-top: 8px"><b>${imageInfos[2].profileTitle}</b></div>`}
+                profileTitle={`<div style="margin-top: 8px"><b>${imageInfos[2].profileTitle}</b></div>`}
                 profileSubTitle={imageInfos[2].profileSubTitle}
                 cardWidth={imageInfos[2].cardWidth}
                 cardHeight={imageInfos[2].cardHeight}
@@ -103,7 +103,7 @@ const Profile2BY2 = ({
                 <Profilecard
                   imageSource={info.imageSource}
                   profileTitle={`
-                    <div style="font-size: 10px; margin-top: 8px"><b>${info.profileTitle}</b></div>`}
+                    <div style="margin-top: 8px"><b>${info.profileTitle}</b></div>`}
                   profileSubTitle={info.profileSubTitle}
                   cardWidth={info.cardWidth}
                   cardHeight={info.cardHeight}
