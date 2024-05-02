@@ -1993,63 +1993,63 @@
     "pageNumber": "032",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<img src='/images/innerwheel/goalc1.png' alt='C' style='display: block; margin: 0 auto; margin-left:-35px;'/>"
+      "pageText": "<img src='/images/innerwheel/goalc1.png' alt='C' style='display: block; height: 460px;width: 435px;  margin-left:-25px;'/>"
     }
   },
   {
     "pageNumber": "033",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<img src='/images/innerwheel/goalc2.png' alt='E' style='display: block; margin: 0 auto; margin-left:-25px;'/>"
+      "pageText": "<img src='/images/innerwheel/goalc2.png' alt='E' style='display: block; height: 460px;width: 435px;  margin-left:-25px;'/>"
     }
   },
   {
     "pageNumber": "034",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<img src='/images/innerwheel/goalc3.png' alt='L' style='display: block; margin: 0 auto; margin-left:-25px;'/>"
+      "pageText": "<img src='/images/innerwheel/goalc3.png' alt='L' style='display: block; height: 460px;width: 435px;  margin-left:-25px;'/>"
     }
   },
   {
     "pageNumber": "035",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<img src='/images/innerwheel/goalc4.png' alt='E' style='display: block; margin: 0 auto; margin-left:-25px;'/>"
+      "pageText": "<img src='/images/innerwheel/goalc4.png' alt='E' style='display: block; height: 460px; width: 435px; margin-left:-25px;'/>"
     }
   },
   {
     "pageNumber": "036",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<img src='/images/innerwheel/goalc5.png' alt='B' style='display: block; margin: 0 auto; margin-left:-25px;'/>"
+      "pageText": "<img src='/images/innerwheel/goalc5.png' alt='B' style='display: block; height: 460px;width: 435px; margin-left:-25px;'/>"
     }
   },
   {
     "pageNumber": "037",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<img src='/images/innerwheel/goalc6.png' alt='R' style='display: block; margin: 0 auto; margin-left:-25px;'/>"
+      "pageText": "<img src='/images/innerwheel/goalc6.png' alt='R' style='display: block;height: 460px;width: 435px;  margin-left:-25px;'/>"
     }
   },
   {
     "pageNumber": "038",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<img src='/images/innerwheel/goalc7.png' alt='A' style='display: block; margin: 0 auto; margin-left:-25px;'/>"
+      "pageText": "<img src='/images/innerwheel/goalc7.png' alt='A' style='display: block;height: 460px;width: 435px;  margin-left:-25px;'/>"
     }
   },
   {
     "pageNumber": "039",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<img src='/images/innerwheel/goalc8.png' alt='T' style='display: block; margin: 0 auto; margin-left:-28px;'/>"
+      "pageText": "<img src='/images/innerwheel/goalc8.png' alt='T' style='display: block; height: 460px;width: 435px;  margin-left:-28px;'/>"
     }
   },
   {
     "pageNumber": "040",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<img src='/images/innerwheel/goalc9.png' alt='E' style='display: block; margin: 0 auto; margin-left:-25px;'/>"
+      "pageText": "<img src='/images/innerwheel/goalc9.png' alt='E' style='display: block;height: 460px;width: 435px;  margin-left:-25px;'/>"
     }
   }
 ]
