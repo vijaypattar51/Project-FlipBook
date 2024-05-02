@@ -45,6 +45,14 @@ h5 {
   font-weight: bold;
 }
 
+.h5 {
+  font-size: .8rem;
+}
+.h6 {
+  font-size: .7rem;
+}
+
+
 .App-header {
   background-color: #282c34;
   min-height: 100vh;
