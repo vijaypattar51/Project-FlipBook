@@ -149,7 +149,7 @@
     "pageNumber": "2",
     "component": "Indexpage",
     "data": {
-      "imagesrc": "/images/innerwheel/Group 302.png",
+      "imagesrc": "/images//Group 302.png",
       "tableofcontent": [
         {
           "title": "DISTRICT CHAIRMAN'S VISIT",
@@ -624,7 +624,7 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
-      "pageText": "<p>1.Our District has also worked at the Association level. PDC Mrs. Smita Shirgaonkar from IWC Miraj, PDC Mrs.Maneck Kapadia from IWC Belgaum and PDC Mrs. Vidyut Shah from IWC Kolhapur have served as Association Treasurer. IPDC Mrs. Ratna Behere will be elected as Association Secretary for the year 2022-23.</p> <p>2.PAT Mrs. Smita Shirgaonkar from IWC Miraj, the first lady from Dsitrict 317 who received the prestigious Margarette Golding award for the year 2019-20 for her commendable service to the community.</p><p>3. IPDC Mrs. Ratna Behere served as Association Secretary for the year 2022-23.</p> <style> .clubofficial-card::before, .clubofficial-card::after {  top: 50% !important;  }</style> <p class='clubofficial-card d-flex justify-content-center flex-column px-5' style='height:150px;width:100%;top:50%;background-color:blue;text-align:center;position:relative;overflow:hidden; text:center; margin-top:50px;'><span class='fs-4 fw-bold'><q  class='text-white' style=''>Teamwork means that you are willing to compromise when it is best for the team to advance to reach their goals.</q></span><br>Byron Pulsifer <div><img src='/images/innerwheel/pen_icon.png' alt='pen_icon image' style='padding-left:300px; position:relative; top:-200px;'/></div></p>"
+      "pageText": "<p>1.Our District has also worked at the Association level. PDC Mrs. Smita Shirgaonkar from IWC Miraj, PDC Mrs.Maneck Kapadia from IWC Belgaum and PDC Mrs. Vidyut Shah from IWC Kolhapur have served as Association Treasurer. IPDC Mrs. Ratna Behere will be elected as Association Secretary for the year 2022-23.</p> <p>2.PAT Mrs. Smita Shirgaonkar from IWC Miraj, the first lady from Dsitrict 317 who received the prestigious Margarette Golding award for the year 2019-20 for her commendable service to the community.</p><p>3. IPDC Mrs. Ratna Behere served as Association Secretary for the year 2022-23.</p> <style> .clubofficial-card::before, .clubofficial-card::after {  top: 50% !important;  }</style> <p class='clubofficial-card d-flex justify-content-center flex-column px-5' style='height:150px;width:100%;top:50%;background-color:gray;text-align:center;position:relative;overflow:hidden; text:center; margin-top:50px;'><span class='fs-4 fw-bold'><q  class='text-white' style=''>Teamwork means that you are willing to compromise when it is best for the team to advance to reach their goals.</q></span><br>Byron Pulsifer <div><img src='/images/innerwheel/pen_icon.png' alt='pen_icon image' style='padding-left:300px; position:relative; top:-200px;'/></div></p>"
     }
   },
 
@@ -716,9 +716,9 @@
         {
           "imageSource": "/images/innerwheel/Ratna.jpg",
           "profileTitle": "Mrs Ratna Behere",
-          "profileSubTitle": "Past Association Secretary",
+          "profileSubTitle": "Chief Guest",
           "cardWidth": "10rem",
-          "cardHeight": "180px",
+          "cardHeight": "190px",
           "imageWidth": "90px",
           "imageHeight": "90px"
         },
@@ -727,7 +727,7 @@
           "profileTitle": " PDC Mrs Jyoti Madiman",
           "profileSubTitle": "Presidents Trainer",
           "cardWidth": "10rem",
-          "cardHeight": "180px",
+          "cardHeight": "190px",
           "imageWidth": "90px",
           "imageHeight": "90px"
         },
@@ -736,16 +736,16 @@
           "profileTitle": "PDC Mrs Radhika Gokhale",
           "profileSubTitle": "Secretary Trainer",
           "cardWidth": "10rem",
-          "cardHeight": "180px",
+          "cardHeight": "190px",
           "imageWidth": "90px",
           "imageHeight": "90px"
         }
       ],
       "profileTitle": " District Events of 2024-2025",
-      "profileSubTitle1": "UDBHAV",
-      "profileSubTitle2": "Wings of Evolution",
+      "profileSubTitle1": "ECOTI",
+      "profileSubTitle2": "UDBHAV.. wings of Evolution",
       "profileSub1": "15th and 16th May 2024",
-      "profileSub2": "Host : Zoom Coordinator and DESO Mrs Utkarsha Patil"
+      "profileSub2": "Host : Zoom Coordinator DESO Mrs Utkarsha Patil"
     }
   },
 
@@ -759,7 +759,7 @@
           "profileTitle": "PAT Dr Vidyut Shah",
           "profileSubTitle": "Treasurer Trainer",
           "cardWidth": "10rem",
-          "cardHeight": "180px",
+          "cardHeight": "190px",
           "imageWidth": "90px",
           "imageHeight": "90px"
         },
@@ -768,25 +768,25 @@
           "profileTitle": " PDC Dipti Doshi",
           "profileSubTitle": "ISO Trainer",
           "cardWidth": "10rem",
-          "cardHeight": "180px",
+          "cardHeight": "190px",
           "imageWidth": "90px",
           "imageHeight": "90px"
         },
         {
           "imageSource": "/images/innerwheel/Baishali.jpg",
-          "profileTitle": "Mrs Baishali Lokhande",
+          "profileTitle": "Mrs Vaishali Lokhande",
           "profileSubTitle": "Editors Trainer AC member",
           "cardWidth": "10rem",
-          "cardHeight": "180px",
+          "cardHeight": "190px",
           "imageWidth": "90px",
           "imageHeight": "90px"
         }
       ],
       "profileTitle": "District Events Of 2024-2025",
-      "profileSubTitle1": "UDBHAV",
-      "profileSubTitle2": "Wings of Evolution",
+      "profileSubTitle1": "ECOTI",
+      "profileSubTitle2": "UDBHAV ...wings of Evolution",
       "profileSub1": "15th and 16th May 2024",
-      "profileSub2": "Host : Zoom Coordinator and DESO Mrs Utkarsha Patil"
+      "profileSub2": "Host : Zoom Coordinator DESO Mrs Utkarsha Patil"
     }
   },
   {
@@ -799,7 +799,7 @@
           "profileTitle": "PDC Divya Deshpande",
           "profileSubTitle": "Convener",
           "cardWidth": "10rem",
-          "cardHeight": "180px",
+          "cardHeight": "190px",
           "imageWidth": "90px",
           "imageHeight": "90px"
         },
@@ -808,7 +808,7 @@
           "profileTitle": " Mrs Rashmi Desai",
           "profileSubTitle": "Event Chairman",
           "cardWidth": "10rem",
-          "cardHeight": "180px",
+          "cardHeight": "190px",
           "imageWidth": "90px",
           "imageHeight": "90px"
         },
@@ -817,7 +817,7 @@
           "profileTitle": "Mrs Anupama Patil",
           "profileSubTitle": "Event Secretary",
           "cardWidth": "10rem",
-          "cardHeight": "180px",
+          "cardHeight": "190px",
           "imageWidth": "90px",
           "imageHeight": "90px"
         },
@@ -826,14 +826,14 @@
           "profileTitle": "Mrs Alka Malagi",
           "profileSubTitle": "Club President",
           "cardWidth": "10rem",
-          "cardHeight": "180px",
+          "cardHeight": "190px",
           "imageWidth": "90px",
           "imageHeight": "90px"
         }
       ],
       "profileTitle": "District Events Of 2024-2025",
-      "profileSubTitle1": "PDC Meet UPADESH",
-      "profileSubTitle2": "Wings of Knowledge",
+      "profileSubTitle1": "PDC MEET",
+      "profileSubTitle2": "UPADESH...wings of Knowledge",
       "profileSub1": "July 28th 2024",
       "profileSub2": "Host : IWC Jamkandhi"
     }
@@ -848,7 +848,7 @@
           "profileTitle": "PDC Dr Revati Huilgol",
           "profileSubTitle": "Convener",
           "cardWidth": "10rem",
-          "cardHeight": "180px",
+          "cardHeight": "190px",
           "imageWidth": "90px",
           "imageHeight": "90px"
         },
@@ -857,7 +857,7 @@
           "profileTitle": " Mrs Shilpa Patel",
           "profileSubTitle": "Rally Chairman",
           "cardWidth": "10rem",
-          "cardHeight": "180px",
+          "cardHeight": "190px",
           "imageWidth": "90px",
           "imageHeight": "90px"
         },
@@ -865,16 +865,16 @@
         {
           "imageSource": "/images/innerwheel/ashadas.jpg",
           "profileTitle": "Asha Das",
-          "profileSubTitle": "Rally Sect",
+          "profileSubTitle": "Rally Secretary",
           "cardWidth": "10rem",
-          "cardHeight": "180px",
+          "cardHeight": "190px",
           "imageWidth": "90px",
           "imageHeight": "90px"
         }
       ],
-      "profileTitle": "Rally Con",
-      "profileSubTitle1": "Rally Utsav",
-      "profileSubTitle2": "Wings of Happiness",
+      "profileTitle": "RALLY CON",
+      "profileSubTitle1": "Rally",
+      "profileSubTitle2": "Utsav ...wings of Happiness",
       "profileSub1": " Dec 7th 2024",
       "profileSub2": "Host : IWC BAGALKOT"
     }
@@ -889,16 +889,16 @@
           "profileTitle": "Mrs Varsha K S",
           "profileSubTitle": "Conference Chairman",
           "cardWidth": "10rem",
-          "cardHeight": "180px",
+          "cardHeight": "190px",
           "imageWidth": "90px",
           "imageHeight": "90px"
         },
         {
           "imageSource": "/images/innerwheel/umamane.jpg",
           "profileTitle": "Mrs Uma Mane",
-          "profileSubTitle": "Conf Sect",
+          "profileSubTitle": "Conference Secretary",
           "cardWidth": "10rem",
-          "cardHeight": "180px",
+          "cardHeight": "190px",
           "imageWidth": "90px",
           "imageHeight": "90px"
         },
@@ -907,14 +907,14 @@
           "profileTitle": " Mrs Shreelata Heranjal",
           "profileSubTitle": "Club President",
           "cardWidth": "10rem",
-          "cardHeight": "180px",
+          "cardHeight": "190px",
           "imageWidth": "90px",
           "imageHeight": "90px"
         }
       ],
-      "profileTitle": "Rally Con",
-      "profileSubTitle1": "Conference Unnati",
-      "profileSubTitle2": "Wings of Glory",
+      "profileTitle": "RALLY CON",
+      "profileSubTitle1": "District Conference",
+      "profileSubTitle2": "Unnati...wings of Glory",
       "profileSub1": " Dec 8th 2024",
       "profileSub2": "Host : IWC BAGALKOT"
     }
