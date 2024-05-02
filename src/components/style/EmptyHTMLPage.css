@@ -7,3 +7,16 @@
     margin-top: 10px;
   }
 }
+.prayerpage-container > div::first-letter {
+  font-size: 100%;
+  color: black;
+  margin-bottom: 0px !important;
+}
+.prayer-container > div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 100%;
+  color: black;
+  margin-bottom: 0px !important;
+}
