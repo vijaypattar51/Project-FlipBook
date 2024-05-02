@@ -1,0 +1,15 @@
+.indexpage-container {
+  position: relative;
+  height: 500px;
+  /* background-image: url("../../../public/images/innerwheel/Group\ 302.png"); */
+}
+.index-bgimg {
+  position: absolute;
+  top: 0;
+}
+.indexpage-content {
+  position: relative;
+  z-index: 10000;
+  top: 5%;
+  left: 15%;
+}
