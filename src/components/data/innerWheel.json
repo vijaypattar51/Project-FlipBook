@@ -1753,6 +1753,11 @@
       ],
       "tableRows": [
         {
+          "column1": "SEPTEMBER 24TH",
+          "column2": "KOLHAPUR SUNRISE",
+          "column3": "JAYSINGPUR HERITAGE"
+        },
+        {
           "column1": "SEPTEMBER 25TH",
           "column2": "KOLHAPYR HERITAGE",
           "column3": "MUDHOL"
@@ -1925,7 +1930,7 @@
     }
   },
 
-{
+  {
     "pageNumber": "23",
     "component": "SingleImageProfile",
     "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
