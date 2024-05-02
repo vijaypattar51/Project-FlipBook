@@ -1658,13 +1658,6 @@
         "EVENING4.30 PM- 8PM]",
         "AFTERNOON[2PM -4PM]"
       ],
-      "profileTitle": "DC VISIST",
-      "tableHeader": [
-        "DATE",
-        "MORNING[10AM-1.30PM]",
-        "EVENING4.30 PM- 8PM]",
-        "AFTERNOON[2PM -4PM]"
-      ],
       "tableRows": [
         {
           "column1": "AUGUST 10TH",
