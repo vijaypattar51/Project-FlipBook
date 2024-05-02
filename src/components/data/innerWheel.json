@@ -1,5 +1,55 @@
 [
   {
+    "pageNumber": " ",
+    "component": "TwoBy1Data",
+    "data": {
+      "twoby1data": [
+        {
+          "profileTitle": "Talent Show",
+          "imagesrc": "/images/innerwheel/talentshow.jpg"
+        },
+        {
+          "profileTitle": "Association President Mrs Sunita Jain",
+          "imagesrc": "/images/innerwheel/withpresident.jpg"
+        }
+      ]
+    }
+  },
+
+  {
+    "pageNumber": " ",
+    "component": "TwoBy1Data",
+    "data": {
+      "twoby1data": [
+        {
+          "profileTitle": "Felicitation to Mrs Mamta Gupta",
+          "imagesrc": "/images/innerwheel/felicitationtoMrsMamta.jpg"
+        },
+        {
+          "profileTitle": "My sweet family",
+          "imagesrc": "/images/innerwheel/withfamily.jpeg"
+        }
+      ]
+    }
+  },
+
+  {
+    "pageNumber": " ",
+    "component": "TwoBy1Data",
+    "data": {
+      "twoby1data": [
+        {
+          "profileTitle": "With Batchmates at ICI",
+          "imagesrc": "/images/innerwheel/icibatchmates.jpg"
+        },
+        {
+          "profileTitle": "With IIW President Mrs Mamta Gupta",
+          "imagesrc": "/images/innerwheel/WithMamtaMadam.jpg"
+        }
+      ]
+    }
+  },
+  {
     "pageNumber": "1",
     "component": "Indexpage",
     "data": {
@@ -329,56 +379,6 @@
               "pageNo": 6
             }
           ]
-        }
-      ]
-    }
-  },
-  {
-    "pageNumber": " ",
-    "component": "TwoBy1Data",
-    "data": {
-      "twoby1data": [
-        {
-          "profileTitle": "Talent Show",
-          "imagesrc": "/images/innerwheel/talentshow.jpg"
-        },
-        {
-          "profileTitle": "Association President Mrs Sunita Jain",
-          "imagesrc": "/images/innerwheel/withpresident.jpg"
-        }
-      ]
-    }
-  },
-
-  {
-    "pageNumber": " ",
-    "component": "TwoBy1Data",
-    "data": {
-      "twoby1data": [
-        {
-          "profileTitle": "Felicitation to Mrs Mamta Gupta",
-          "imagesrc": "/images/innerwheel/felicitationtoMrsMamta.jpg"
-        },
-        {
-          "profileTitle": "My sweet family",
-          "imagesrc": "/images/innerwheel/withfamily.jpeg"
-        }
-      ]
-    }
-  },
-
-  {
-    "pageNumber": " ",
-    "component": "TwoBy1Data",
-    "data": {
-      "twoby1data": [
-        {
-          "profileTitle": "With Batchmates at ICI",
-          "imagesrc": "/images/innerwheel/icibatchmates.jpg"
-        },
-        {
-          "profileTitle": "With IIW President Mrs Mamta Gupta",
-          "imagesrc": "/images/innerwheel/WithMamtaMadam.jpg"
         }
       ]
     }
@@ -1987,6 +1987,13 @@
     "component": "ChapterTitle",
     "data": {
       "profileTitle": "Goals"
+    }
+  },
+  {
+    "pageNumber": "032",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<img src='/images/innerwheel/goalstitle.jpg' alt='C' style='display: block; height: 460px;width: 435px;  margin-left:-25px;'/>"
     }
   },
   {
