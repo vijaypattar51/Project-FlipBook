@@ -1925,7 +1925,7 @@
     }
   },
 
-{
+  {
     "pageNumber": "23",
     "component": "SingleImageProfile",
     "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
@@ -1963,6 +1963,14 @@
     "data": {
       "pageTitle": "Inner Wheel Prayer",
       "pageText": " <div class='prayerpage-container'><div style='margin-left:10px;'> In still in us 'O' Lord, The true meaning of friendship </div> <div class='pb-0'> Never let us forget that, We are all Thy children </div> <div class='pb-0'> Notwithstanding the differences in our Cultures and creeds </div> <div class='pb-0'> Endow us with a desire to Serve our fellowmen </div> <div class='pb-0'>Remembering that we too often need help </div> <div class='pb-0'> Whenever or Wherever the Needs for service arises Help us to be ready to serve </div> <div class='pb-0'> Endeavouring to make our Badge of Inner Wheel worthwhile </div> <div class='pb-0'> Ensuring that we have not </div> <div class='pb-0'>Lived in vaintt.</div> <div class='pb-0'>-SILLA ARDESHIR</div> <h5 style=' textAlign: center; margin-top: 20px; margin-bottom: 20px;'> A LITTLE BACKGROUND ON HOW OUR INNER WHEEL PRAYER ORGANIZED </h5> <p class='pb-0'> Way back in 1970, Silla Ardeshir, a young member from India attended one of the meetings of a local club in Australia. At the beginning of the meeting, she heard the members recite a collect. She was impressed with that & felt why not one for her home club, Inner Wheel Club of Bombay. She brought back the collect with her and India being a diverse country, she made the changes in it to suit the country and presented it to her club. Soon the other clubs too adopted this & thus the Inner Wheel Prayer was brought to suit our Association. </p></div>"
+    }
+  },
+  {
+    "pageNumber": "48",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "Inner Wheel Prayer",
+      "pageText": "<p>मित्रभाव के सत्यधर्म को       हो सकती है यह याद रहें।</p> <p>हम सब ही है तेरे बालक       सेवा करने की जरूरते </p> <p>हम सब ही है तेरे बालक       जब भी कहीं भी आन पड़े। </p> <p>भूले न यह इतना कर दो।       सेवा करने की सब जन को </p> <p>धर्म और संस्कृति भेदों का       तत्पर हम सब डटे रहे। </p> <p>मन में नहीं स्थान रहे।       इनरव्हील की शान बढ़ायें। </p> <p>सभी मानवों की सेवा का       यह वर हमें प्रदान करो।</p> <p>हमें सदा ध्यान रहे।       मानव जीवन व्यर्थ न जाये।</p> <p>आवश्यकता हमें मदद की       प्रभु यह कृपा प्रदान करो।</p>"
     }
   },
   {
