@@ -1317,176 +1317,181 @@
     "component": "FourColumnTable",
     "data": {
       "profileTitle": "DC VISIST",
-      "tableHeader": ["DATE", "MORNING[10AM-1.30PM]", "EVENING4.30 PM- 8PM]", "AFTERNOON[2PM -4PM]"],
+      "tableHeader": [
+        "DATE",
+        "MORNING[10AM-1.30PM]",
+        "EVENING4.30 PM- 8PM]",
+        "AFTERNOON[2PM -4PM]"
+      ],
       "tableRows": [
         {
-         "column1": "AUGUST 10TH",
-         "column2": "PANJIM",
-         "column3": "MARGAO"
+          "column1": "AUGUST 10TH",
+          "column2": "PANJIM",
+          "column3": "MARGAO"
         },
         {
-         "column1": "AUGUST 11TH",
-         "column2": "MHAPSA ELITE",
-         "column3": "PONDA",
-         "column4": "SALCETTE-GOA"
+          "column1": "AUGUST 11TH",
+          "column2": "MHAPSA ELITE",
+          "column3": "PONDA",
+          "column4": "SALCETTE-GOA"
         },
         {
-         "column1": "SEPTEMBER 2ND",
-         "column2": "BICHOLIM",
-         "column3": "BAILHONGAL"
+          "column1": "SEPTEMBER 2ND",
+          "column2": "BICHOLIM",
+          "column3": "BAILHONGAL"
         },
         {
-         "column1": "SEPTEMBER 5TH",
-         "column2": "HUBLI NAVANAGAR",
-         "column3": "HUBLI CITY"
+          "column1": "SEPTEMBER 5TH",
+          "column2": "HUBLI NAVANAGAR",
+          "column3": "HUBLI CITY"
         },
         {
-         "column1": "SEPTEMBER 6TH",
-         "column2": "HUBLI WEST",
-         "column3": "SUPER NEW GEN H MT",
-         "column4": "NARGUND"
+          "column1": "SEPTEMBER 6TH",
+          "column2": "HUBLI WEST",
+          "column3": "SUPER NEW GEN H MT",
+          "column4": "NARGUND"
         },
         {
-         "column1": "SEPTEMBER 9TH",
-         "column2": "LOTE",
-         "column3": "SANGLI",
-         "column4": "ISLAMPUR"
+          "column1": "SEPTEMBER 9TH",
+          "column2": "LOTE",
+          "column3": "SANGLI",
+          "column4": "ISLAMPUR"
         },
         {
-         "column1": "SEPTEMBER 10TH",
-         "column2": "JAYSINGPUR",
-         "column3": "KOLHAPUR MAIN",
-         "column4": "KOLHAPUR MILLIENIALS"
+          "column1": "SEPTEMBER 10TH",
+          "column2": "JAYSINGPUR",
+          "column3": "KOLHAPUR MAIN",
+          "column4": "KOLHAPUR MILLIENIALS"
         },
         {
-         "column1": "SEPTEMBER 11TH",
-         "column2": "CHIKKODI",
-         "column3": "NIPANI",
-         "column4": "NIPANI NEW GEN GLORY"
+          "column1": "SEPTEMBER 11TH",
+          "column2": "CHIKKODI",
+          "column3": "NIPANI",
+          "column4": "NIPANI NEW GEN GLORY"
         },
         {
-         "column1": "SEPTEMBER 12TH",
-         "column2": "GOKAK",
-         "column3": "RAMDURG",
-         "column4": "MUNAVALLI"
+          "column1": "SEPTEMBER 12TH",
+          "column2": "GOKAK",
+          "column3": "RAMDURG",
+          "column4": "MUNAVALLI"
         },
         {
-         "column1": "SEPTEMBER 17TH",
-         "column2": "RANEBENNUR",
-         "column3": "HAVERI",
-         "column4": "HAVERI ADVITIYA NEW GEN"
+          "column1": "SEPTEMBER 17TH",
+          "column2": "RANEBENNUR",
+          "column3": "HAVERI",
+          "column4": "HAVERI ADVITIYA NEW GEN"
         },
         {
-         "column1": "SEPTEMBER 18TH",
-         "column2": "LAXMESHWAR",
-         "column3": "DANDELI",
-         "column4": "BYADGI"
+          "column1": "SEPTEMBER 18TH",
+          "column2": "LAXMESHWAR",
+          "column3": "DANDELI",
+          "column4": "BYADGI"
         },
         {
-         "column1": "SEPTEMBER 19TH",
-         "column2": "DHARWAD",
-         "column3": "HUBLI MT"
+          "column1": "SEPTEMBER 19TH",
+          "column2": "DHARWAD",
+          "column3": "HUBLI MT"
         },
         {
-         "column1": "SEPTEMBER 21ST",
-         "column2": "ATHANI",
-         "column3": "BIJAPUR NORTH",
-         "column4": "BIJAPUR WE CARE"
+          "column1": "SEPTEMBER 21ST",
+          "column2": "ATHANI",
+          "column3": "BIJAPUR NORTH",
+          "column4": "BIJAPUR WE CARE"
         },
         {
-         "column1": "SEPTEMBER 24TH",
-         "column2": "KOLHAPUR SUNRISE",
-         "column3": "JAYSINGPUR HERITAGE"
+          "column1": "SEPTEMBER 24TH",
+          "column2": "KOLHAPUR SUNRISE",
+          "column3": "JAYSINGPUR HERITAGE"
         },
         {
-         "column1": "SEPTEMBER 25TH",
-         "column2": "KOLHAPYR HERITAGE",
-         "column3": "MUDHOL"
+          "column1": "SEPTEMBER 25TH",
+          "column2": "KOLHAPYR HERITAGE",
+          "column3": "MUDHOL"
         },
         {
-         "column1": "SEPTEMBER 26TH",
-         "column2": "KHANAPUR",
-         "column3": "BELGAUM",
-         "column4": "BELGAUM SHEROES"
+          "column1": "SEPTEMBER 26TH",
+          "column2": "KHANAPUR",
+          "column3": "BELGAUM",
+          "column4": "BELGAUM SHEROES"
         },
         {
-         "column1": "SEPTEMBER 30TH",
-         "column2": "MIRAJ",
-         "column3": "SANGLI MT SUNRISE"
+          "column1": "SEPTEMBER 30TH",
+          "column2": "MIRAJ",
+          "column3": "SANGLI MT SUNRISE"
         },
         {
-         "column1": "OCTOBER 1ST",
-         "column2": "SANGLI MT",
-         "column3": "MUNAVALLI"
+          "column1": "OCTOBER 1ST",
+          "column2": "SANGLI MT",
+          "column3": "MUNAVALLI"
         },
         {
-         "column1": "OCTOBER 4TH",
-         "column2": "KARWAR",
-         "column3": "SIRSI HERITAGE"
+          "column1": "OCTOBER 4TH",
+          "column2": "KARWAR",
+          "column3": "SIRSI HERITAGE"
         },
         {
-         "column1": "OCTOBER 5TH",
-         "column2": "MUNDGOD",
-         "column3": "HUBLI MAIN"
+          "column1": "OCTOBER 5TH",
+          "column2": "MUNDGOD",
+          "column3": "HUBLI MAIN"
         },
         {
-         "column1": "OCTOBER 15TH",
-         "column2": "VASCO DA GAMA",
-         "column3": "PONDA HT",
-         "column4": "VENGURLA"
+          "column1": "OCTOBER 15TH",
+          "column2": "VASCO DA GAMA",
+          "column3": "PONDA HT",
+          "column4": "VENGURLA"
         },
         {
-         "column1": "OCTOBER 6TH",
-         "column3": "HUBLI BLINGDE MT",
-         "column4": "HUBLI NEW GEN ANGELS"
+          "column1": "OCTOBER 6TH",
+          "column3": "HUBLI BLINGDE MT",
+          "column4": "HUBLI NEW GEN ANGELS"
         },
         {
-         "column1": "OCTOBER 16TH",
-         "column2": "MAPUCA",
-         "column3": "CURCHOREM"
+          "column1": "OCTOBER 16TH",
+          "column2": "MAPUCA",
+          "column3": "CURCHOREM"
         },
         {
-         "column1": "OCTOBER 17TH",
-         "column2": "RABKAVI",
-         "column3": "JAMKANDI"
+          "column1": "OCTOBER 17TH",
+          "column2": "RABKAVI",
+          "column3": "JAMKANDI"
         },
         {
-         "column1": "OCTOBER 19TH",
-         "column2": "KUDAL",
-         "column3": "BANDA",
-         "column4": "RETURN TO SAWANTWADI"
+          "column1": "OCTOBER 19TH",
+          "column2": "KUDAL",
+          "column3": "BANDA",
+          "column4": "RETURN TO SAWANTWADI"
         },
         {
-         "column1": "OCTOBER 20TH",
-         "column2": "2ND EC MEETING",
-         "column3": "SAWANTWADI"
+          "column1": "OCTOBER 20TH",
+          "column2": "2ND EC MEETING",
+          "column3": "SAWANTWADI"
         },
         {
-         "column1": "OCTOBER  21ST",
-         "column2": "TASGAON",
-         "column3": "ICHALKARANJI"
+          "column1": "OCTOBER  21ST",
+          "column2": "TASGAON",
+          "column3": "ICHALKARANJI"
         },
         {
-         "column1": "OCTOBER 23RD",
-         "column2": "GADAG MT",
-         "column3": "GADAG BETAGERI"
+          "column1": "OCTOBER 23RD",
+          "column2": "GADAG MT",
+          "column3": "GADAG BETAGERI"
         },
         {
-         "column1": "OCTOBER 26TH",
-         "column2": "MUDDEBIHAL",
-         "column3": "BIJAPUR"
+          "column1": "OCTOBER 26TH",
+          "column2": "MUDDEBIHAL",
+          "column3": "BIJAPUR"
         },
         {
-         "column1": "OCTOBER 27TH",
-         "column2": "BILAGI",
-         "column3": "BAGALKOT",
-         "column4": "YUVIKA NEW GEN"
+          "column1": "OCTOBER 27TH",
+          "column2": "BILAGI",
+          "column3": "BAGALKOT",
+          "column4": "YUVIKA NEW GEN"
         },
         {
-         "column1": "OCTOBER 28TH",
-         "column2": "GULEDGUDD"
+          "column1": "OCTOBER 28TH",
+          "column2": "GULEDGUDD"
         }
-       ]
+      ]
     }
   },
   {
