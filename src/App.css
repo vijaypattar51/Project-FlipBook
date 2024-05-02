@@ -8,7 +8,7 @@
   pointer-events: none;
 }
 
-body{
+body {
   background-image: url("/public/images/innerwheel/websitebg.png");
 }
 
@@ -37,7 +37,7 @@ h1 {
 }
 h6 {
   font-size: 1rem;
-  color: #07e2c1;
+  color: #cf9d0a;
 }
 h5 {
   font-size: 1.15rem;
