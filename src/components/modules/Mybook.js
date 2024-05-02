@@ -31,7 +31,15 @@ const Page = React.forwardRef((props, ref) => {
             />
           </div>
         </div>
-        <div className="page-main-content">{props.children}</div>
+        <div
+          className={`${
+            props.subbgimg
+              ? props.subbgimg + " " + "page-main-content"
+              : "page-main-content"
+          }`}
+        >
+          {props.children}
+        </div>
       </div>
       <div className="page-footer bg-primary">
         <div className="page-number-container rounded-circle bg-light text-dark">
@@ -106,13 +114,14 @@ function MyBook(props) {
 
           {pages.map((page, index) => {
             const Component = React.lazy(() => import(`./${page.component}`));
-            const singlepageStyle = page.backgroundImage
-              ? { backgroundImage: "url(/public/images/innerwheel/pagebg.png)" }
-              : { backgroundImage: "none" };
             return (
-              <Page number={page.pageNumber} key={index}>
+              <Page
+                number={page.pageNumber}
+                subbgimg={page.subbgimg}
+                key={index}
+              >
                 {/* Render the component for this page */}
-                <div style={singlepageStyle}>
+                <div>
                   <React.Suspense fallback={<div>Loading...</div>}>
                     <Component {...page.data} />
                   </React.Suspense>

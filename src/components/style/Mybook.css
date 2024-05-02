@@ -1,5 +1,5 @@
 .album-web {
-  text-align: center;
+  /* text-align: center; */
   background-size: cover;
   background-repeat: no-repeat;
   height: 100%;
@@ -18,7 +18,16 @@
   width: 100%;
   background-image: url("/public/images/innerwheel/pagebg.png");
 }
-
+.subbg1 {
+  height: 85%;
+  width: 100%;
+  background-image: url("/public/images/innerwheel/Page_No4_Background.png");
+}
+.prayerpage {
+  height: 85%;
+  width: 100%;
+  background-image: url("/public/images/innerwheel/prayerpage3.png");
+}
 .page-number {
   position: absolute;
   bottom: -17px;

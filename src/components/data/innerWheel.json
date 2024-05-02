@@ -1,5 +1,339 @@
 [
   {
+    "pageNumber": "1",
+    "component": "Indexpage",
+    "data": {
+      "imagesrc": "/images/innerwheel/Group 302.png",
+      "tableofcontent": [
+        {
+          "title": "PARTICULARS",
+          "subtitles": [
+            {
+              "subtitle": "Inner Wheel Prayer------------------------------------------------------------",
+              "pageNo": 3
+            },
+            {
+              "subtitle": "Founder of Inner Wheel-Mrs. Margarette Oliver Golding------------",
+              "pageNo": 5
+            }
+          ]
+        },
+        {
+          "title": "CONTACTS",
+          "subtitles": [
+            {
+              "subtitle": "ITW Executive Committee---------------------------------------------------",
+              "pageNo": 6
+            },
+            {
+              "subtitle": "Association Executive Committee 2023-24.----------------------------",
+              "pageNo": 8
+            },
+            {
+              "subtitle": "District Executive Committee 2023-24-----------------------------------",
+              "pageNo": 9
+            },
+            {
+              "subtitle": "District CCCC Committee.-------------------------------------------------",
+              "pageNo": 13
+            }
+          ]
+        },
+        {
+          "title": "PROFILES & MESSAGES",
+          "subtitles": [
+            {
+              "subtitle": "Profile of IW President-Trish Douglas.----------------------------------",
+              "pageNo": 6
+            },
+            {
+              "subtitle": "Message by IW President-Trish Douglas-------------------------------",
+              "pageNo": 8
+            },
+            {
+              "subtitle": "Profile of Association President-Preeti Gugnani----------------------",
+              "pageNo": 9
+            },
+            {
+              "subtitle": "Proffle of District Chairman-Vaishali Lokhande.----------------------",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Message by Association President-Preeti Gugnani..----------------",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Message by District Chairman-Vaishali Lokhande.------------------",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Message by Rotary District Governor.----------------------------------",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Association President Goals----------------------------------------------",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Key Persons of District Events.-------------------------------------------",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "District Events 2023-24-----------------------------------------------------",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "District Chairman 2023-24-------------------------------------------------",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Association Council Members 2023-24.--------------------------------",
+              "pageNo": 13
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "pageNumber": "2",
+    "component": "Indexpage",
+    "data": {
+      "imagesrc": "/images/innerwheel/Group 302.png",
+      "tableofcontent": [
+        {
+          "title": "DISTRICT CHAIRMAN'S VISIT",
+          "subtitles": [
+            {
+              "subtitle": "District Chairman's Official Visits to Clube------------------------------------------",
+              "pageNo": 3
+            },
+            {
+              "subtitle": "Checklist for clubs for District Chairman's Visit------------------------------------",
+              "pageNo": 5
+            }
+          ]
+        },
+        {
+          "title": "INNER WHEEL AT A GLANCE",
+          "subtitles": [
+            {
+              "subtitle": "IW Past President's & Themes.-------------------------------------------------------",
+              "pageNo": 6
+            },
+            {
+              "subtitle": "Post Association President's of India.-----------------------------------------------",
+              "pageNo": 8
+            },
+            {
+              "subtitle": "Post District Chairman of District 317.----------------------------------------------",
+              "pageNo": 9
+            },
+            {
+              "subtitle": "International inner Wheel Conventions--------------------------------------------",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Association of W Districts in india.--------------------------------------------------",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Triennial Conferences------------------------------------------------------------------",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Membership Statistics..----------------------------------------------------------------",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "District 317-State Wise Revenue District Wise Clubs.-------------------------",
+              "pageNo": 13
+            }
+          ]
+        },
+        {
+          "title": "INNER WHEEL AT A GLANCE",
+          "subtitles": [
+            {
+              "subtitle": "What is Inner Wheel?-------------------------------------------------------------------",
+              "pageNo": 6
+            },
+            {
+              "subtitle": "Significance of Inner Wheel Emblem..----------------------------------------------",
+              "pageNo": 8
+            },
+            {
+              "subtitle": "Flashback----------------------------------------------------------------------------------",
+              "pageNo": 9
+            },
+            {
+              "subtitle": "Glimpses of Inner Wheel--------------------------------------------------------------",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Journey of Inner Wheel...-------------------------------------------------------------",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Journey of IIW District 317..----------------------------------------------------------",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Inner Wheel Abbreviations.-----------------------------------------------------------",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Hierarchy of Inner Wheel-------------------------------------------------------------",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Who can become a member?-------------------------------------------------------",
+              "pageNo": 13
+            }
+          ]
+        },
+        {
+          "title": "PROTOCOL IN INNER WHEEL",
+          "subtitles": [
+            {
+              "subtitle": "Protocol Classification.------------------------------------------------------------------",
+              "pageNo": 6
+            },
+            {
+              "subtitle": "Seating arrangements at various meetings----------------------------------------",
+              "pageNo": 8
+            },
+            {
+              "subtitle": "Addressing the Inner Wheel Dignitaries--------------------------------------------",
+              "pageNo": 9
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "pageNumber": "3",
+    "component": "Indexpage",
+    "data": {
+      "imagesrc": "/images/innerwheel/Group 302.png",
+      "tableofcontent": [
+        {
+          "title": "",
+          "subtitles": [
+            {
+              "subtitle": "Protocols of Meetings-------------------------------------------------------------------",
+              "pageNo": 3
+            },
+            {
+              "subtitle": "Certain Facts for your attention...----------------------------------------------------",
+              "pageNo": 5
+            },
+            {
+              "subtitle": "Induction of New Members & Welcome Oath-------------------------------------",
+              "pageNo": 5
+            }
+          ]
+        },
+        {
+          "title": "SAMPLE FORMATS & AGENDAS",
+          "subtitles": [
+            {
+              "subtitle": "Club Bonner & Club Flag---------------------------------------------------------------",
+              "pageNo": 6
+            },
+            {
+              "subtitle": "Club Letterhead---------------------------------------------------------------------------",
+              "pageNo": 8
+            },
+            {
+              "subtitle": "Club Envelope..---------------------------------------------------------------------------",
+              "pageNo": 9
+            },
+            {
+              "subtitle": "Invitation for installation...-------------------------------------------------------------",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Agenda for Annual General Meeting-----------------------------------------------",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Agenda for Installation Ceremony..-------------------------------------------------",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Agenda for Club EC Meeting---------------------------------------------------------",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Agenda for GB Meeting----------------------------------------------------------------",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Agenda for District Chairman's Visit.-----------------------------------------------",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Charter Presentation Function Agenda.-------------------------------------------",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Elections in Inner Wheel---------------------------------------------------------------",
+              "pageNo": 13
+            }
+          ]
+        },
+        {
+          "title": "GUIDELINES, ROLES, RESPONSIBILITIES OF CLUB OFFICIALS",
+          "subtitles": [
+            {
+              "subtitle": "Guidelines for Club President.--------------------------------------------------------",
+              "pageNo": 6
+            },
+            {
+              "subtitle": "Quidelines for Club Vice President--------------------------------------------------",
+              "pageNo": 8
+            },
+            {
+              "subtitle": "Guidelines for Club Secretary---------------------------------------------------------",
+              "pageNo": 9
+            },
+            {
+              "subtitle": "Guidelines for Club Treasurer..------------------------------------------------------",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Format for Bank Resolutions.....-----------------------------------------------------",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Guidelines for Club ISO----------------------------------------------------------------",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Club Correspondent/Editor..----------------------------------------------------------",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Month Wise Project Diary.-------------------------------------------------------------",
+              "pageNo": 13
+            }
+          ]
+        },
+        {
+          "title": "CLUB DETAILS IN THE DISTRICT 317",
+          "subtitles": [
+            {
+              "subtitle": "Club-wise Officials------------------------------------------------------------------------",
+              "pageNo": 6
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
     "pageNumber": " ",
     "component": "TwoBy1Data",
     "data": {
@@ -1591,7 +1925,7 @@
     }
   },
 
-  {
+{
     "pageNumber": "23",
     "component": "SingleImageProfile",
     "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
@@ -1609,6 +1943,26 @@
     "data": {
       "pageTitle": "",
       "pageText": "<p> At District Level she has made significant contributions.As District Editor, she sponsored 5000 books to Library in a rural School at Belgaum, As District ISO she was the coordinator of Inter District ISO EDITOR meet DOSTI AUR KALAM in WZM Milestone at Goa, As Dist Secretary, introduced Google Form for the first time in the District for Paperless Reporting, As Dist ESO added 8 new clubs to the District and As District Vice Chairman she urged the Presidents to conduct computer training to make members tech savvy.</p> <p>Beyond her professional and volunteer accomplishments, she possesses a wide range of talents and hobbies. She is a voracious reader, orator, Veena player and Bharathanatyam dancer. She is an athlete and Table tennis Player too. Her penchant for exploration makes her a hodophile and has travelled across the world and embrace beauty of diverse culture.</p> <p>Her involvement in various business is another testament to her multitasking capabilities. Currently, Mrs Das serves as the Chairman of the esteemed ACT Amrita International School. She is the Proprietor of Shri Shrinivasa Kalyan mantap , Director for Hotel Anugraha Deluxe & involved in family business. She is happily married to Er Rtn Mohan Das a leading Businessman and blessed with daughter Meghana, son in law Ankith, son Aakash and daughter in law Nirutha settled in California. </p>"
+    }
+  },
+  {
+    "pageNumber": "28",
+    "component": "SingleImageProfile",
+    "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
+    "data": {
+      "pageHeader": "<h7 class=highlight><b>Profile</b></h7>",
+      "imageSource": "/images/innerwheel/Jyoti.jpg",
+      "profileTitle": "<h8 class=text-light ><b>MRS JYOTHIKIRAN MOHAN DAS</b></h8>",
+      "profileSubTitle": "<p class='text-light' style='margin: 1px;'>DISTRICT CHAIRMAN 2024-25</p>",
+      "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p>Jyothikiran Das was born in Mysore and brought up in Bangalore. She is a dynamic and brilliant personality by herself, sweet and Smiling face and Commitment and Dedication at service. She has excelled in academics, cultural activities & sports in School and college. She has completed her MBA in Marketing Management. Her paper Presentation on Depletion of Ozone layer and Water Analysis has bagged state level Awards. She has worked as guest lecturer, Resource person for personality Development Programs, delivered many lectures on cyber crime and women safety & organized state level women conference on women empowerment. She was conferred Adarsha Mahila award and District award for her social service and entrepreneurship. Presently She is the Chairman of renowned ACT Amrita International School.</p> <p>Joining Inner Wheel in 2012-13 and as Club President in 2015-16 she completed 108 projects and her club received Moti Bhai Doshi Award, hosted 42nd District Conference of Samyukta, established open defecation Free Village, First E Shala by donating E Learning software, orchestrated Retina Implantation to an orphan blind girl, organised mass marriage, Women Rally on Save Girl Child and many more . She has attended 14th, 15th and 16th Triennial Conference as Voting delegate. She has also attended MDR Rashmita at Amritsar, virtual IIW Convention, International Conference for Past District Chairman PANORAMA at Anand, Gujarat, MDR Odyssey at Indore and National Sports meet Solasta at Belgaum.</p>"
+    }
+  },
+  {
+    "pageNumber": "35",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "Inner Wheel Prayer",
+      "pageText": " <div class='prayerpage-container'><div style='margin-left:10px;'> In still in us 'O' Lord, The true meaning of friendship </div> <div class='pb-0'> Never let us forget that, We are all Thy children </div> <div class='pb-0'> Notwithstanding the differences in our Cultures and creeds </div> <div class='pb-0'> Endow us with a desire to Serve our fellowmen </div> <div class='pb-0'>Remembering that we too often need help </div> <div class='pb-0'> Whenever or Wherever the Needs for service arises Help us to be ready to serve </div> <div class='pb-0'> Endeavouring to make our Badge of Inner Wheel worthwhile </div> <div class='pb-0'> Ensuring that we have not </div> <div class='pb-0'>Lived in vaintt.</div> <div class='pb-0'>-SILLA ARDESHIR</div> <h5 style=' textAlign: center; margin-top: 20px; margin-bottom: 20px;'> A LITTLE BACKGROUND ON HOW OUR INNER WHEEL PRAYER ORGANIZED </h5> <p class='pb-0'> Way back in 1970, Silla Ardeshir, a young member from India attended one of the meetings of a local club in Australia. At the beginning of the meeting, she heard the members recite a collect. She was impressed with that & felt why not one for her home club, Inner Wheel Club of Bombay. She brought back the collect with her and India being a diverse country, she made the changes in it to suit the country and presented it to her club. Soon the other clubs too adopted this & thus the Inner Wheel Prayer was brought to suit our Association. </p></div>"
     }
   },
   {
