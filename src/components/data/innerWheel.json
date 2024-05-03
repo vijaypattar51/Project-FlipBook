@@ -1352,7 +1352,7 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "CLUB - CORRESPONDENT / EDITOR",
-      "pageText": "<p>1. Organize programmers for children, such as various competitions in Art, Handicraft, painting and other hobbies.</p> <p>2. Send important news items of Club Projects and events for publication to Inner Wheel District Website, Rotary Club Bulletins and local Newspapers in all languages.<br> Work in close co-operation with the District Editor and take a keen interest in District publications by sending articles and advertisement for publications. Send reports of Club activities and photographs for publication.<br> Keep records, history, photographs, press cuttings of Club Activities and any other items which may help to enrich the history of the club. Inform Club Members at the meeting about personal details, important event in lives of their members, Provide geographical, historical and cultural background of their corresponding link area at the time of regular Club Meetings.</p><style> .clubofficial-card::before, .clubofficial-card::after {  top: 50% !important;  }</style> <p class='clubofficial-card d-flex justify-content-center flex-column px-5' style='height:150px;width:100%;top:50%;background-color:blue;text-align:center;position:relative;overflow:hidden; text:center; margin-top:50px;'><span class='fs-4 fw-bold'><q  class='text-white' style=''>Coming together is a beginning. Keeping together is progress. Working together is success.</q></span><br style='color:white;'>-Henry Ford-</p>"
+      "pageText": "<p>1. Organize programmers for children, such as various competitions in Art, Handicraft, painting and other hobbies.</p> <p>2. Send important news items of Club Projects and events for publication to Inner Wheel District Website, Rotary Club Bulletins and local Newspapers in all languages.<br> Work in close co-operation with the District Editor and take a keen interest in District publications by sending articles and advertisement for publications. Send reports of Club activities and photographs for publication.<br> Keep records, history, photographs, press cuttings of Club Activities and any other items which may help to enrich the history of the club. Inform Club Members at the meeting about personal details, important event in lives of their members, Provide geographical, historical and cultural background of their corresponding link area at the time of regular Club Meetings.</p><style> .clubofficial-card::before, .clubofficial-card::after {  top: 50% !important;  }</style> <p class='clubofficial-card d-flex justify-content-center flex-column px-5' style='height:150px;width:100%;top:50%;background-color:pink;text-align:center;position:relative;overflow:hidden; text:center; margin-top:50px;'><span class='fs-4 fw-bold'><q  class='text-white' style=''>Coming together is a beginning. Keeping together is progress. Working together is success.</q></span><br style='color:white;'>-Henry Ford-</p>"
     }
   },
   {
@@ -1536,9 +1536,9 @@
 
   {
     "pageNumber": "76",
-    "component": "FiveColumnTable",
+    "component": "FourColumnTable",
     "data": {
-      "profileTitle": "PAST ASSOCIATION PRESIDENT'S OF INDIA",
+      "profileTitle": "IIW PAST PRESIDENT'S & THEMES",
       "tableHeader": ["SLNO", "NAME", "District", "Place", "Year"],
       "tableRows": [
         {
@@ -1622,29 +1622,180 @@
       "tableHeader": ["SLNO", "Address", "District", "Place"],
       "tableRows": [
         {
-          "column1": 1,
-          "column2": "Raksha Mehta",
-          "column3": "314",
-          "column4": "76-77"
+          "column1":28,
+          "column2": "Mrs. Ida Dubbeldam-de-Kierk",
+          "column3": "95-96",
+          "column4": "Open your heart and your home"
         },
         {
-          "column1": 2,
-          "column2": "Sharada Bhargava",
-          "column3": "312",
-          "column4": "77-78"
+          "column1": 29,
+          "column2": "Mrs. BethMcNeil (N.Z.)",
+          "column3": "96-97",
+          "column4": "Look beyond yourself. Be Involved"
         },
         {
-          "column1": 3,
-          "column2": "Prema Ullal",
-          "column3": "318",
-          "column4": "78-79"
+          "column1": 30,
+          "column2": "Mrs. Elizabeth Jones (G.B.&l.)",
+          "column3": "97-98",
+          "column4": "Together we are stronger"
         },
         {
-          "column1": 3,
-          "column2": "Mrs. Saroj Lalwani",
-          "column3": "304",
-          "column4": "79-80"
+          "column1": 31,
+          "column2": "Mrs. Louise Richardson (Australia)",
+          "column3": "98-99",
+          "column4": "Make our world a better place. Communicate & Educate"
+        },
+        {
+          "column1":32,
+          "column2":"Mrs. Lilian Pettigrew (Canada)",
+          "column3":"99-00",
+          "column4":"Reach Out, Keep Hope Alive Turn Giving Into Living"
+        },
+        {
+          "column1":33,
+          "column2":"Mrs. Vivienne Bolton (G.B.&l.)",
+          "column3":"00-01",
+          "column4":"Strangers are Friends We have not Met."
+        },
+        {
+          "column1":34,
+          "column2":"Mrs. Carole Buchanan (Australia)",
+          "column3":"01-02",
+          "column4":"Enthusiasm Creates Action"
+        },
+        {
+          "column1":35,
+          "column2":"Mrs. Solveig Svensson (Sweden)",
+          "column3":"02-03",
+          "column4":"Care for the Future"
+        },
+        {
+          "column1":36,
+          "column2":"Mrs. Eileen Harsant (U.K.)",
+          "column3":"03-04",
+          "column4":"Make the Friendship Positive"
+        },
+        {
+          "column1":37,
+          "column2":"Mrs. Matje Hanekarp Van Dekamp",
+          "column3":"04-05",
+          "column4":"Work together and give Hope"
+        },
+        {
+          "column1":38,
+          "column2":"Mrs. Ema Fandal",
+          "column3":"05-06",
+          "column4":"Support Gives Strength"
+        },
+        {
+          "column1":39,
+          "column2":"Mrs. Janet Day (U.K.)",
+          "column3":"06-07",
+          "column4":"Show that you care through Friendship & Service"
+        },
+        {
+          "column1":40,
+          "column2":"Mrs. Kamala Ramakrishnan (India)",
+          "column3":"07-08",
+          "column4":"Communicate our Vision"
+        },
+        {
+          "column1":41,
+          "column2":"Mrs. Suzanne Nielson (Denmark)",
+          "column3":"08-09",
+          "column4":"Realise your Vision & make a difference"
+        },
+        {
+          "column1":42,
+          "column2":"Mrs. Anne Frer (U.K.)",
+          "column3":"09-10",
+          "column4":"Help bring Hope"
+        },
+        {
+          "column1":43,
+          "column2":"Dr. Mrs. Pallavi Shah (India)",
+          "column3":"10-11",
+          "column4":"Commit with Conviction, Compassion & Consistency"
+        },
+        {
+          "column1":44,
+          "column2":"Mrs. Catherine Refabert (France)",
+          "column3":"11-12",
+          "column4":"Think Ahead Aim High"
+        },
+        {
+          "column1":45,
+          "column2":"Mrs. Carole Young (New Zealand)",
+          "column3":"12-13",
+          "column4":"Be A Friend"
+        },
+        {
+          "column1":46,
+          "column2":"Mrs. Gabriella Adami (Italy)",
+          "column3":"13-14",
+          "column4":"We, For Women"
+        },
+        {
+          "column1":47,
+          "column2":"Mrs. Abha Gupta (India)",
+          "column3":"14-15",
+          "column4":"Light the Path"
+        },
+        {
+          "column1":48,
+          "column2":"Mrs.Charlotte De Vos",
+          "column3":"15-16",
+          "column4":"Uniqe and United"
+        },
+        {
+          "column1":49,
+          "column2":"Oluyemisi Alatise",
+          "column3":"16-17",
+          "column4":"Touch A Heart"
+        },
+        {
+          "column1":50,
+          "column2":"Dr.Kapila Gupta (India)",
+          "column3":"17-18",
+          "column4":"Leave a lasting legacy"
+        },
+        {
+          "column1":51,
+          "column2":"Mrs.Christine Kirby",
+          "column3":"18-19",
+          "column4":"Empower and Evolve"
+        },
+        {
+          "column1":52,
+          "column2":"Mrs.Phyllis Charter",
+          "column3":"19-20",
+          "column4":"Together We can"
+        },
+        {
+          "column1":53,
+          "column2":"Dr.Bina Vyas (India)",
+          "column3":"20-21",
+          "column4":"Lead The Change"
+        },
+        {
+          "column1":54,
+          "column2":"Ebe Panitteri Martines",
+          "column3":"21-22",
+          "column4":"Pink First"
+        },
+        {
+          "column1":55,
+          "column2":"Zenaida Y. Farcon",
+          "column3":"22-23",
+          "column4":"Work Wonders"
+        },
+        {
+          "column1":56,
+          "column2":"Trish Douglas",
+          "column3":"23-24",
+          "column4":"Shine a Light"
         }
+
       ]
     }
   },
