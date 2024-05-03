@@ -1,6 +1,6 @@
 [
   {
-    "pageNumber": "1",
+    "pageNumber": 1,
     "component": "Indexpage",
     "data": {
       "imagesrc": "/images/innerwheel/Group 302.png",
@@ -1542,60 +1542,60 @@
       "tableHeader": ["SLNO", "NAME", "YEAR", "THEME"],
       "tableRows": [
         {
-          "column1": 01,
+          "column1": 1,
           "column2": "Mrs. Lavender Weightman (G.B.&l.)",
           "column3": "67-69",
           "column4": "-----"
         },
         {
-          "column1": 02,
+          "column1": 2,
           "column2": "Mrs. Heleina Foster (G.B.&l.)",
           "column3": "69-70",
           "column4": "Action"
         },
         {
-          "column1": 03,
+          "column1": 3,
           "column2": "Mrs. Elesebeth Bagar (Sweden)",
           "column3": "70-71",
           "column4": "Participation, Engagement Activity"
         },
         {
-          "column1": 04,
+          "column1": 4,
           "column2": "Mrs. C.Sharp (G.B.&l.)",
           "column3": "71-72",
           "column4": "Unity and Understanding"
         
         },
         {
-          "column1": 05,
+          "column1": 5,
           "column2": "Mrs. Birte Fangel (Denmark)",
           "column3": "72-73",
           "column4": "-----"
           
         },
         {
-          "column1": 06,
+          "column1": 6,
           "column2": "Mrs. Agens Bulpitt (G.B.&l.)",
           "column3": "73-74",
           "column4": "Tolerance"
           
         },
         {
-          "column1": 07,
+          "column1": 7,
           "column2": "Mrs. M.Amstrong (G.B.&l.)",
           "column3": "74-75",
           "column4": "Challenge"
           
         },
         {
-          "column1": 08,
+          "column1": 8,
           "column2": "Mrs. Gwen Davies (Australia)",
           "column3": "75-76",
           "column4": "Bridging the Gap"
           
         },
         {
-          "column1": 09,
+          "column1": 9,
           "column2": "Mrs. Marie Clarie Cronstedt (Sweden) ",
           "column3": "76-77",
           "column4": "Preserve, Protect, Promote"
