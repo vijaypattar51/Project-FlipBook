@@ -5,7 +5,7 @@ function IndexPage({ imagesrc, tableofcontent, title, subtitles }) {
   return (
     <>
       <div className="indexpage-container">
-        <div className="indexpage-content">
+        <div className="indexpage-content" style={{ textAlign: "left" }}>
           <h5 className="ms-5 ps-5">
             <div className="ms-3 ps-3">INDEX</div>
           </h5>
