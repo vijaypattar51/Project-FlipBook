@@ -46,12 +46,11 @@ h5 {
 }
 
 .h5 {
-  font-size: .8rem;
+  font-size: 0.8rem;
 }
 .h6 {
-  font-size: .7rem;
+  font-size: 0.7rem;
 }
-
 
 .App-header {
   background-color: #282c34;
@@ -79,4 +78,10 @@ h5 {
 .fb-title {
   border-bottom: 2px solid pink;
   padding-bottom: 5px;
+}
+.p {
+  font-size: 12px;
+}
+.li {
+  font-size: 12px;
 }

@@ -9,7 +9,7 @@
 }
 .prayerpage-container > div::first-letter {
   font-size: 100%;
-  color: black;
+  color: blue;
   margin-bottom: 0px !important;
 }
 .prayer-container > div {
