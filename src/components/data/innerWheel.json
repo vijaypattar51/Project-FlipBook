@@ -1,5 +1,55 @@
 [
   {
+    "pageNumber": " ",
+    "component": "TwoBy1Data",
+    "data": {
+      "twoby1data": [
+        {
+          "profileTitle": "Talent Show",
+          "imagesrc": "/images/innerwheel/talentshow.jpg"
+        },
+        {
+          "profileTitle": "Association President Mrs Sunita Jain",
+          "imagesrc": "/images/innerwheel/withpresident.jpg"
+        }
+      ]
+    }
+  },
+
+  {
+    "pageNumber": " ",
+    "component": "TwoBy1Data",
+    "data": {
+      "twoby1data": [
+        {
+          "profileTitle": "Felicitation to Mrs Mamta Gupta",
+          "imagesrc": "/images/innerwheel/felicitationtoMrsMamta.jpg"
+        },
+        {
+          "profileTitle": "My sweet family",
+          "imagesrc": "/images/innerwheel/withfamily.jpeg"
+        }
+      ]
+    }
+  },
+
+  {
+    "pageNumber": " ",
+    "component": "TwoBy1Data",
+    "data": {
+      "twoby1data": [
+        {
+          "profileTitle": "With Batchmates at ICI",
+          "imagesrc": "/images/innerwheel/icibatchmates.jpg"
+        },
+        {
+          "profileTitle": "With IIW President Mrs Mamta Gupta",
+          "imagesrc": "/images/innerwheel/WithMamtaMadam.jpg"
+        }
+      ]
+    }
+  },
+  {
     "pageNumber": "1",
     "component": "Indexpage",
     "data": {
@@ -329,56 +379,6 @@
               "pageNo": 6
             }
           ]
-        }
-      ]
-    }
-  },
-  {
-    "pageNumber": " ",
-    "component": "TwoBy1Data",
-    "data": {
-      "twoby1data": [
-        {
-          "profileTitle": "Talent Show",
-          "imagesrc": "/images/innerwheel/talentshow.jpg"
-        },
-        {
-          "profileTitle": "Association President Mrs Sunita Jain",
-          "imagesrc": "/images/innerwheel/withpresident.jpg"
-        }
-      ]
-    }
-  },
-
-  {
-    "pageNumber": " ",
-    "component": "TwoBy1Data",
-    "data": {
-      "twoby1data": [
-        {
-          "profileTitle": "Felicitation to Mrs Mamta Gupta",
-          "imagesrc": "/images/innerwheel/felicitationtoMrsMamta.jpg"
-        },
-        {
-          "profileTitle": "My sweet family",
-          "imagesrc": "/images/innerwheel/withfamily.jpeg"
-        }
-      ]
-    }
-  },
-
-  {
-    "pageNumber": " ",
-    "component": "TwoBy1Data",
-    "data": {
-      "twoby1data": [
-        {
-          "profileTitle": "With Batchmates at ICI",
-          "imagesrc": "/images/innerwheel/icibatchmates.jpg"
-        },
-        {
-          "profileTitle": "With IIW President Mrs Mamta Gupta",
-          "imagesrc": "/images/innerwheel/WithMamtaMadam.jpg"
         }
       ]
     }
@@ -2043,6 +2043,83 @@
       "profileTitle": "<h8 class=text-light ><b>Rtn. Sharad Pai</b></h8>",
       "profileSubTitle": "<p class='text-light' style='margin: 1px;'>District Governor Elect 2024-25</p>",
       "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p>Dear Ms. Jyoti Kiran Das,</p><p> I am sure that this message finds you in good spirits. Allow me to take a moment to extend my heartfelt congratulations on your ascent as the District Chairman 2024-25 of IWD 317. Your dedication and leadership within our Inner Wheel District have been truly inspiring, and I have every confidence that you will excel in this new role. Your passion for service and commitment to our community are invaluable assets that will undoubtedly guide us to new heights of success and impact. As you embark on this journey, please be assured that you have my unwavering support besides the entire Inner Wheel community. We are here to assist you in any way possible and to work together to achieve our shared goals. Wishing you all the best as you assume this important responsibility. May your tenure be marked by meaningful accomplishments, fulfilling experiences, and lasting friendships. With warmest regards, <p>Rtn. Sharad Pai</p> <p>District Governor Elect</p></p>"
+    }
+  },
+  {
+    "pageNumber": "031",
+    "component": "ChapterTitle",
+    "data": {
+      "profileTitle": "Goals"
+    }
+  },
+  {
+    "pageNumber": "032",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<img src='/images/innerwheel/goalstitle.jpg' alt='C' style='display: block; height: 460px;width: 435px;  margin-left:-25px;'/>"
+    }
+  },
+  {
+    "pageNumber": "032",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<img src='/images/innerwheel/goalc1.png' alt='C' style='display: block; height: 460px;width: 435px;  margin-left:-25px;'/>"
+    }
+  },
+  {
+    "pageNumber": "033",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<img src='/images/innerwheel/goalc2.png' alt='E' style='display: block; height: 460px;width: 435px;  margin-left:-25px;'/>"
+    }
+  },
+  {
+    "pageNumber": "034",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<img src='/images/innerwheel/goalc3.png' alt='L' style='display: block; height: 460px;width: 435px;  margin-left:-25px;'/>"
+    }
+  },
+  {
+    "pageNumber": "035",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<img src='/images/innerwheel/goalc4.png' alt='E' style='display: block; height: 460px; width: 435px; margin-left:-25px;'/>"
+    }
+  },
+  {
+    "pageNumber": "036",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<img src='/images/innerwheel/goalc5.png' alt='B' style='display: block; height: 460px;width: 435px; margin-left:-25px;'/>"
+    }
+  },
+  {
+    "pageNumber": "037",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<img src='/images/innerwheel/goalc6.png' alt='R' style='display: block;height: 460px;width: 435px;  margin-left:-25px;'/>"
+    }
+  },
+  {
+    "pageNumber": "038",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<img src='/images/innerwheel/goalc7.png' alt='A' style='display: block;height: 460px;width: 435px;  margin-left:-25px;'/>"
+    }
+  },
+  {
+    "pageNumber": "039",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<img src='/images/innerwheel/goalc8.png' alt='T' style='display: block; height: 460px;width: 435px;  margin-left:-28px;'/>"
+    }
+  },
+  {
+    "pageNumber": "040",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<img src='/images/innerwheel/goalc9.png' alt='E' style='display: block;height: 460px;width: 435px;  margin-left:-25px;'/>"
     }
   }
 ]
