@@ -9,7 +9,7 @@ const SingleImageProfile = ({
   profileText,
   pageHeader,
 }) => {
-  const cardWidth1 = "12rem";
+  const cardWidth1 = "13rem";
   const cardHeight1 = "95%";
   return (
     <Container fluid className="p-0">

@@ -149,7 +149,7 @@
     "pageNumber": "2",
     "component": "Indexpage",
     "data": {
-      "imagesrc": "/images//Group 302.png",
+      "imagesrc": "/images/innerwheel/Group 302.png",
       "tableofcontent": [
         {
           "title": "DISTRICT CHAIRMAN'S VISIT",
@@ -517,8 +517,8 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "SIGNIFICANCE OF 10th JANUARY",
-      "imageSource": "/images/innerwheel/image1.jpg",
-      "pageText": "<img src='/images/innerwheel/innerwheel.png' alt='innerwheel' style='display: block; margin: 0 auto; margin-bottom:30px;' /><p>We celebrate 10th January as International Inner Wheel Day. The idea of celebrating this day wasput forth by the second IIW President Mrs. Helena Foster. She chose this special day because it was on 10th January 1924 that the first Club was formed and the name ‘INNER WHEEL' was adopted. Mrs. Helena had said \"I would like to have one day in the year whenall Inner Wheel members do something special andthink of their fellow Members around the world, to do some kind of personal service.\"</p><p>This Day has now become a wonderful opportunity for all of us, to take out the time for any worthy cause.</p>"
+      "imageSource": "",
+      "pageText": "<p>We celebrate 10th January as International Inner Wheel Day. The idea of celebrating this day wasput forth by the second IIW President Mrs. Helena Foster. She chose this special day because it was on 10th January 1924 that the first Club was formed and the name ‘INNER WHEEL' was adopted. Mrs. Helena had said \"I would like to have one day in the year whenall Inner Wheel members do something special andthink of their fellow Members around the world, to do some kind of personal service.\"</p><p>This Day has now become a wonderful opportunity for all of us, to take out the time for any worthy cause.</p>"
     }
   },
   {
@@ -526,7 +526,15 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "SIGNIFICANCE OF THE INNER WHEEL EMBLEM",
-      "pageText": "<h5 style='margin-left:60px;'>FRIENDSHIP AND SERVICE</h5><p>The official Inner Wheel emblem consists of 2gear wheels, one inside the other, with 6 spokes radiating out ward from the center hub. there are 24teeth (cogs) on both the wheels. The word INNER appears at the top and the word WHEEL appears at the bottom of the rim.</p><p>It also has <h8 style='color:#215FAB;'> official Colors.</h8> The emblem must be <h7 style='color:gold;'> golden</h7> in color and the inner and the outer wheels must be <h8 style='color:#215FAB;'>royal blue</h8> in color.The words <h7 style='color:gold;'>INNER WHEEL</h7> should be golden in color.</p><p> PDC Mrs. Jean Parkin, from District 04 says,\" The logo is obviously a gear of wheel and the <h8 style='color:#215FAB;'>TEETH</h8> on the outer side represent the <h8 style='color:#215FAB;'> CLUBs</h8> around the world. If one of these teeth breaks off, the gear may slip abit, but it continues its work.  The <h8 style='color:#215FAB;'>6 SPOKES</h8> represent the<h8 style='color:#215FAB;'> OFFICERS </h8>and service committees, even if one of these fails the movement will continue. The <h8 style='color:#215FAB;'> TEETH </h8> of inner side of the wheel represent the work we do. If one of these teeth gets broken, the rest will continue to benefit. The <h8 style='color:#215FAB;'> DOT IN THE MIDDLE </h8> is the <h8 style='color:#215FAB;'>INDIVIDUALMEMBER,</h8> if the <h8 style='color:#215FAB;'> HUB FAILS, NOTHING WILL WORK.\"</h8> so don't forget to oil the HUB, which helps to make the GEAR run smoothly.</p>"
+      "pageText": "<h5 style='margin-left:60px;'>FRIENDSHIP AND SERVICE</h5><img src='/images/innerwheel/innerwheel.png' alt='innerwheel' style='display: block; margin: 0 auto; margin-bottom:10px ' /><p>The official Inner Wheel emblem consists of 2gear wheels, one inside the other, with 6 spokes radiating out ward from the center hub. there are 24teeth (cogs) on both the wheels. The word INNER appears at the top and the word WHEEL appears at the bottom of the rim.</p><p>It also has <h8 style='color:#215FAB;'> official Colors.</h8> The emblem must be <h7 class='fw-bold fs-5' style='color:gold; '> golden</h7> in color and the inner and the outer wheels must be <h8 style='color:#215FAB;'>royal blue</h8> in color.The words <h7 class='fw-bold fs-5' style='color:gold;'>INNER WHEEL</h7> should be golden in color.</p>"
+    }
+  },
+  {
+    "pageNumber": "14",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "",
+      "pageText": "<p> PDC Mrs. Jean Parkin, from District 04 says,\" The logo is obviously a gear of wheel and the <h8 style='color:#215FAB;'>TEETH</h8> on the outer side represent the <h8 style='color:#215FAB;'> CLUBs</h8> around the world. If one of these teeth breaks off, the gear may slip abit, but it continues its work.  The <h8 style='color:#215FAB;'>6 SPOKES</h8> represent the<h8 style='color:#215FAB;'> OFFICERS </h8>and service committees, even if one of these fails the movement will continue. The <h8 style='color:#215FAB;'> TEETH </h8> of inner side of the wheel represent the work we do. If one of these teeth gets broken, the rest will continue to benefit. The <h8 style='color:#215FAB;'> DOT IN THE MIDDLE </h8> is the <h8 style='color:#215FAB;'>INDIVIDUALMEMBER,</h8> if the <h8 style='color:#215FAB;'> HUB FAILS, NOTHING WILL WORK.\"</h8> so don't forget to oil the HUB, which helps to make the GEAR run smoothly.</p>"
     }
   },
   {
@@ -656,16 +664,16 @@
     "pageNumber": "29",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageTitle": "Know Your HIERARCHY IN INNER WHEEL ",
-      "pageText": "<p>The hierarchy of Inner Wheel shows that at the apex is the International Inner Wheel under which is the association consisting of various Districts and at the end are the clubs with its members providing selfless service. Every level ofInner Wheel has its Governing Body to help smooth functioning of Inner Wheel.</p><img src='/images/innerwheel/InnerWheelFlow1.png' alt='InnerWheelFlow1 Image' style='height:200px;width:400px;'/><img src='/images/innerwheel/InnerWheelFlow2.png' alt='InnerWheelFlow2 Image' style='height:160px;width:400px;'/>"
+      "pageTitle": "KNOW YOUR HIERARCHY IN INNER WHEEL ",
+      "pageText": "<p>The hierarchy of Inner Wheel shows that at the apex is the International Inner Wheel under which is the association consisting of various Districts and at the end are the clubs with its members providing selfless service. Every level ofInner Wheel has its Governing Body to help smooth functioning of Inner Wheel.</p><img src='/images/innerwheel/InnerWheelFlow1.png' alt='InnerWheelFlow1 Image' style='height:350px;width:400px;'/>"
     }
   },
   {
     "pageNumber": "30",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageTitle": "Know Your HIERARCHY IN INNER WHEEL",
-      "pageText": "<img src='/images/innerwheel/InnerWheelFlow3.png' alt='InnerWheelFlow2 Image' style='height:200px;width:400px;'/>"
+      "pageTitle": "KNOW YOUR HIERARCHY IN INNER WHEEL",
+      "pageText": "<img src='/images/innerwheel/InnerWheelFlow2.png' alt='InnerWheelFlow2 Image' style='height:250px;width:400px;'/><img src='/images/innerwheel/InnerWheelFlow3.png' alt='InnerWheelFlow2 Image' style='height:200px;width:450px;'/>"
     }
   },
   {
@@ -1184,7 +1192,7 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
-      "pageText": "<h5 style='text-align:center;'>General Body Meeting</h5><table><tr><th>Item</th><th>Person Responsible</th></tr> <tr> <td>1. Meeting called to order </td> <td>By President</td> </tr> <tr> <td>2. Inner Wheel Prayer </td> <td>By Secretary</td> </tr> <tr> <td>3. Welcome</td> <td>By President</td> </tr> <tr> <td>4. Apologies/Messages/Condolences if any </td> <td>By Secretary</td> </tr> <tr> <td>5.Reading & Confirmation of the Minutes of the last GB Meeting</td> <td>By President</td> </tr> <tr> <td>Proposed by Seconded by Matters arising from the minutes Correspondence Received from Clubs/District</td> <td>By Secretary</td> </tr> <tr> <td>7. Association/IW</td> <td>By Treasurer</td> </tr> <tr> <td>8.Reports of the club activities of Finance / Fund raising </td> <td>By President</td> </tr> <tr> <td>9. Correspondence ReceivedBy ISO Info regarding Project planning & execution etc.</td> <td> By President </td> </tr> <tr> <td>10. Any other matters with the permission of the chair Guest lecture/Demonstration etc. Felicitation of the Guest </td> <td></td> </tr> <tr> <td>11.Greetings: Birthday, Wedding Anniversary etc.</td> <td>By President</td> </tr> <tr> <td>12. Lucky Lady Draw</td> <td>By Secretary</td> </tr> <tr> <td>13. Vote of Thanks</td> <td>By Secretary</td> </tr> <tr> <td>14. Meeting adjourned</td> <td>By President</td> </tr> </table>"
+      "pageText": "<h5 style='text-align:center;'>General Body Meeting</h5><table><tr><th>Item</th><th>Person Responsible</th></tr> <tr> <td>1. Meeting called to order </td> <td>By President</td> </tr> <tr> <td>2. Inner Wheel Prayer </td> <td>By Secretary</td> </tr> <tr> <td>3. Welcome</td> <td>By President</td> </tr> <tr> <td>4. Apologies/Messages/Condolences if any </td> <td>By Secretary</td> </tr> <tr> <td>5.Reading & Confirmation of the Minutes of the last GB Meeting Proposed by Seconded by Matters arising from the minutes Correspondence Received from Clubs/District </td> <td>By President</td> </tr> <td>6. Association/IW</td> <td>By Treasurer</td> </tr> <tr> <td>7.Reports of the club activities of Finance / Fund raising </td> <td>By President</td> </tr> <tr> <td>8. Correspondence ReceivedBy ISO Info regarding Project planning & execution etc.</td> <td> By President </td> </tr> <tr> <td>9. Any other matters with the permission of the chair Guest lecture/Demonstration etc. Felicitation of the Guest </td> <td></td> </tr> <tr> <td>10.Greetings: Birthday, Wedding Anniversary etc.</td> <td>By President</td> </tr> <tr> <td>11. Lucky Lady Draw</td> <td>By Secretary</td> </tr> <tr> <td>12. Vote of Thanks</td> <td>By Secretary</td> </tr> <tr> <td>13. Meeting adjourned</td> <td>By President</td> </tr> </table>"
     }
   },
 
@@ -2094,8 +2102,8 @@
     "pageNumber": "169",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageTitle": "MONTH WISE PROJECT DIARY",
-      "pageSubtitle": "Projects for the year 2024-2025",
+      "pageTitle": "Projects for the year 2024-2025",
+      "pageSubtitle": "",
       "pageText": "<ul><b> 1. World Population Day (July 11th) -</b>  Organize a campaign to raise awareness about overpopulation and its impact on the environment. Encourage family planning and education on sustainable living practices to help preserve the planet for future generations.</ul><ul><b> 2. International Plastic Bag Free Day (July 3rd) - </b> Host a clean-up event in your community to remove plastic bags from the environment and educate the public on the importance of reducing plastic waste. Promote the use of reusable bags and provide information on recycling options for plastic bags.</ul><ul><b> 3. World Hepatitis Day (July 28th) - </b> Partner with local health organizations to offer free hepatitis screenings and vaccinations for those at risk. Raise awareness about the causes and prevention of hepatitis, and provide resources for those living with the disease.</ul><ul><b> 4. National Orphan Week (July 17th-23rd) - </b> Coordinate activities and fundraisers to support orphanages and children in foster care. Organize volunteer opportunities to spend time with orphaned children and provide them with love and support.</ul><ul><b> 5. International Day of Friendship (July 30th) - </b> Plan a social event to connect senior citizens with members of the transgender community. Foster understanding and unity among different generations and identities through shared activities and dialogue.</ul><ul><b> 6. World Nature Conservation Day (July 28th) -</b>  Host a tree-planting event or clean-up initiative to protect the environment and preserve natural habitats for wildlife. Educate the community on the importance of conservation and sustainable living practices.</ul>"
     }
   },
@@ -2163,6 +2171,37 @@
       "pageText": "<ul><b>59. International Day Against Homophobia, Transphobia, and Biphobia Project:</b> Host a workshop or awareness campaign on June 17th to educate the community about the challenges faced by transgender individuals and promote inclusivity and acceptance.</ul><ul><b>60. World Elder Abuse Awareness Day Project:</b> Organize a senior citizens' day event on June 15th to raise awareness about elder abuse and provide resources and support for older adults in the community."
     }
   },
+  {
+    "pageNumber": "20",
+    "component": "SingleImageProfile",
+    "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
+    "data": {
+      "pageHeader": "<h7 class=highlight><b> ASSOCIATION PRESIDENT’S MESSAGE FOR SOUVENIR</b></h7>",
+      "imageSource": "/images/innerwheel/sunita jain.png",
+      "profileTitle": "<h8 class=text-light ><b>MRS Sunita Jain</b></h8>",
+      "profileSubTitle": "<p class='text-light' style='margin: 1px;'>Association President & National Representative 2024-25</p>",
+      "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p>Dear District Chairman/ Fellow IW members,<p> <p>At the outset let me congratulate you and all leaders in the District and Clubs for taking over the leadership mantle at this most exciting time in the Inner Wheel calendar. Inner Wheel year 2024-25 is a historic year as it is the first year of the new century where you will be writing the first chapter as District Chairman. </p> <p>Let the leadership be built on the value of integrity and ethics to ensure that you make a difference and set an example for the year ahead. Be a team player as together we can always achieve more. </p> <p>Our success lies in touching more lives and making a difference. Let’s be the harbingers of change. A change from the past to a change to the future and the better. <p> <p>Let us do all that we need to improve our public image. Let the world be told of the good that we do to give a ray of hope for a better tomorrow to so many whose lives we touch. Lets eschew the “I” and truly serve together as a team to build better future for our Clubs, Districts and our organizations. </p> <p>Get set to embark on a journey of a lifetime, an opportunity not to be missed and display your leadership with humility and simplicity. </p>"
+    }
+  },
+  {
+    "pageNumber": "21",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<p>Combined with Inner Wheel’s core values of friendship, Personal service and International understanding I believe integrity, diversity and leadership to be the Inner Wheel masterplan for the future. </p> <p>I look forward to us working together Celebrating Life, Celebrating Inner Wheel to ensure the continued success for our great organization. </p> <p>I am sure you will enjoy and take pride in being at the helm of your prestigious District. God bless you. </p> <p>Wish you a happening Inner Wheel year ahead !!!!!</p> <p>With Warm greetings</p> <p>Sunita Jain</p> <p>Association President & </p> <p>National Representative 2024-25 </p>"
+    }
+  },
+  {
+    "pageNumber": "21",
+    "component": "SingleImageProfile",
+    "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
+    "data": {
+      "pageHeader": "<h7 class=highlight><b>MESSAGE FOR THE DIRECTORY</b></h7>",
+      "imageSource": "/images/innerwheel/sunita jain.png",
+      "profileTitle": "<h8 class=text-light ><b>MRS Sunita Jain</b></h8>",
+      "profileSubTitle": "<p class='text-light' style='margin: 1px;'>Association President & National Representative 2024-25</p>",
+      "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p>Dear District Chairman/ Editor, </p> <p>Accept my greetings on being elected to the post of District Chairman/Editor of _______ for the year 2024-25. </p> <p>I’m happy to share thoughts with you all through your District Directory. This is the first step to show your creativity and devotion towards your post and your organization. District Directory is the most important document in Inner Wheel and very useful tool for communication. I compliment you for your initiative to publish this important tool. </p> <p>I take this opportunity with great pleasure to send good wishes to all the new team leaders and members through this very first publication. I request all Inner Wheel members to invest their time and means in big meaningful projects. May everyone’s efforts help the District to walk towards a successful journey.</p> <p>I hope and pray that the success story of your District touches every heart all over the country and spread the message of affection, friendship and compassion. May god help you to achieve great heights in all your ventures. <p> <p>With Warm Greetings and much Affection!!</p> <p>Sunita Jain</p> <p>Association President &</p> <p>National Representative 2024-25 </p>"
+    }
+  },
 
   {
     "pageNumber": "23",
@@ -2185,15 +2224,31 @@
     }
   },
   {
-    "pageNumber": "28",
+    "pageNumber": "26",
     "component": "SingleImageProfile",
     "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
     "data": {
-      "pageHeader": "<h7 class=highlight><b>Profile</b></h7>",
+      "pageHeader": "<h7 class=highlight><b>Message</b></h7>",
       "imageSource": "/images/innerwheel/Jyoti.jpg",
       "profileTitle": "<h8 class=text-light ><b>MRS JYOTHIKIRAN MOHAN DAS</b></h8>",
       "profileSubTitle": "<p class='text-light' style='margin: 1px;'>DISTRICT CHAIRMAN 2024-25</p>",
-      "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p>Jyothikiran Das was born in Mysore and brought up in Bangalore. She is a dynamic and brilliant personality by herself, sweet and Smiling face and Commitment and Dedication at service. She has excelled in academics, cultural activities & sports in School and college. She has completed her MBA in Marketing Management. Her paper Presentation on Depletion of Ozone layer and Water Analysis has bagged state level Awards. She has worked as guest lecturer, Resource person for personality Development Programs, delivered many lectures on cyber crime and women safety & organized state level women conference on women empowerment. She was conferred Adarsha Mahila award and District award for her social service and entrepreneurship. Presently She is the Chairman of renowned ACT Amrita International School.</p> <p>Joining Inner Wheel in 2012-13 and as Club President in 2015-16 she completed 108 projects and her club received Moti Bhai Doshi Award, hosted 42nd District Conference of Samyukta, established open defecation Free Village, First E Shala by donating E Learning software, orchestrated Retina Implantation to an orphan blind girl, organised mass marriage, Women Rally on Save Girl Child and many more . She has attended 14th, 15th and 16th Triennial Conference as Voting delegate. She has also attended MDR Rashmita at Amritsar, virtual IIW Convention, International Conference for Past District Chairman PANORAMA at Anand, Gujarat, MDR Odyssey at Indore and National Sports meet Solasta at Belgaum.</p>"
+      "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p>My Dear Esteemed Inner Wheel Friends,</p> <p>It is with great pleasure and pride that I address you as the chairman of our esteemed service organization. I am committed to serving our organization with dedication, passion, and integrity. I am also excited about the opportunities and challenges that lie ahead in my new role and expect to have your continued support as I embark on this new journey.</p> <p>In Inner Wheel , this year marks the beginning of New Century!!! A new Era of Hope and Positivity!!! Horizon of New dreams and Aspirations!!! Welcome The new Opportunities and Challenges!!! Friends,Birds of the same feather flock together! Give wings to your Dreams!!!!!!!!!! Sky is the limit!!!!With wings of Success and as a team with common goal let us soar high and serve the underprivileged!! Unchi Udaan hi Lakshya he!!!!!</p> <p>As we embark on a mission to make a positive impact on our community, it is imperative that we reflect upon the wise words of Mother Teresa, who emphasized the importance of love in our acts of giving. Let us approach our service with a deep sense of compassion, understanding that even the smallest gesture can have a profound effect on those in need. Remember Little drops of Water Makes a Mighty Ocean!!Every single step forward is the pathway to Success!!</p> <p>In the immortal words of Mahatma Gandhi, we are reminded that true self-discovery can be found through selfless service to others. By dedicating ourselves to the betterment of our community, we not only uplift those around us, but also find fulfillment and purpose in our own lives. Let us remember this as we continue our noble work and strive to make a </p>"
+    }
+  },
+  {
+    "pageNumber": "27",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "",
+      "pageText": "<p>meaningful difference in the world.</p> <p>As we face the challenges and obstacles that may come our way, let us draw inspiration from the words of Martin Luther who emphasized the importance of doing what is right at all times. In a world that is often plagued by injustice and inequality, it is up to us to stand for the values of justice, equality, and kindness in all that we do. Let us remain steadfast in our commitment to these ideals, knowing that our efforts will leave a lasting legacy in the world around us. </p> <p>To every IW member I want to take a moment to remind you of the incredible potential that lies within each of you. It is important to lead by example stay committed to our vision, and never lose sight of the ultimate goal.</p> <p> Together, we can create a ripple effect of positivity and change that will resonate far beyond our community. Let's work together to promote a spirit of teamwork, Encourage open communication, collaboration, camaraderie and mutual respect among our team members to strengthen the bonds within our organization. It is crucial that we stay focused on our long-term goals and work tirelessly to achieve them. </p><p>\"Believe in the power of your dreams, for they hold the key to unlocking your true potential\". With dedication, hard work, and unwavering determination, anything is possible. Success is not given, it is earned through perseverance and a relentless pursuit of greatness. Remember, success is not achieved overnight. So dream big and chase those dreams with all your heart. You have the power within you to achieve anything you set your mind to. \"Believe in yourself, and the world will be yours for the taking\".</p> <p>This Year IIW Theme “ Heartbeat of Hunanity” is a great inspiration to touch the hearts of needy!! Implant in your minds, Put it in your blood and Execute in your words and actions!! I am sure it will be a Lifetime Satisfaction!!</p>"
+    }
+  },
+  {
+    "pageNumber": "28",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "",
+      "pageText": "<p>More importantly The Association Theme “CELEBRATE” is A New Beacon of Light for all of Us!!!! Celebrate Life with the golden deeds of kindness and sympathy to needy and under privileged! The consequences of a selfless service makes you a true Angel in the Human Form!!</p> <p>One should live the attitude of a River to conquer greater Achievements.. A river joining the ocean is not about disappearing but becoming the ocean itself!!!A simple Lesson I have learnt by a sugarcane… “cut, bend, twist, squeeze, crush… the sweetness remains”. </p> <p>Friends my mantra of Life is “with a smile on your face you can walk an extra mile.” So Wear it always and try to bring it in others Too!!! I am confident that with collective expertise, passion, and dedication, we will continue to make a positive impact and create meaningful change that we wish to see in the Future World!</p> <p>Thank You<br> In Friendship, <br> JyothiKiran Mohan Das,<br> District Chairman & Deputy Association Council Member 2024-25 </p>"
     }
   },
   {
@@ -2201,7 +2256,7 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "Inner Wheel Prayer",
-      "pageText": " <div class='prayerpage-container'><div style='margin-left:10px;'> In still in us 'O' Lord, The true meaning of friendship </div> <div class='pb-0'> Never let us forget that, We are all Thy children </div> <div class='pb-0'> Notwithstanding the differences in our Cultures and creeds </div> <div class='pb-0'> Endow us with a desire to Serve our fellowmen </div> <div class='pb-0'>Remembering that we too often need help </div> <div class='pb-0'> Whenever or Wherever the Needs for service arises Help us to be ready to serve </div> <div class='pb-0'> Endeavouring to make our Badge of Inner Wheel worthwhile </div> <div class='pb-0'> Ensuring that we have not </div> <div class='pb-0'>Lived in vaintt.</div> <div class='pb-0'>-SILLA ARDESHIR</div> <h5 style=' textAlign: center; margin-top: 20px; margin-bottom: 20px;'> A LITTLE BACKGROUND ON HOW OUR INNER WHEEL PRAYER ORGANIZED </h5> <p class='pb-0'> Way back in 1970, Silla Ardeshir, a young member from India attended one of the meetings of a local club in Australia. At the beginning of the meeting, she heard the members recite a collect. She was impressed with that & felt why not one for her home club, Inner Wheel Club of Bombay. She brought back the collect with her and India being a diverse country, she made the changes in it to suit the country and presented it to her club. Soon the other clubs too adopted this & thus the Inner Wheel Prayer was brought to suit our Association. </p></div>"
+      "pageText": " <div class='prayerpage-container fw-bold'><div style='margin-left:10px;'> In still in us 'O' Lord, The true meaning of friendship </div> <div class='pb-0'> Never let us forget that, We are all Thy children </div> <div class='pb-0'> Notwithstanding the differences in our Cultures and creeds </div> <div class='pb-0'> Endow us with a desire to Serve our fellowmen </div> <div class='pb-0'>Remembering that we too often need help </div> <div class='pb-0'> Whenever or Wherever the Needs for service arises Help us to be ready to serve </div> <div class='pb-0'> Endeavouring to make our Badge of Inner Wheel worthwhile </div> <div class='pb-0'> Ensuring that we have not </div> <div class='pb-0'>Lived in vaintt.</div> <div class='pb-0'>-SILLA ARDESHIR</div> <h5 style=' textAlign: center; margin-top: 20px; margin-bottom: 20px;'> A LITTLE BACKGROUND ON HOW OUR INNER WHEEL PRAYER ORGANIZED </h5> <p class='pb-0'> Way back in 1970, Silla Ardeshir, a young member from India attended one of the meetings of a local club in Australia. At the beginning of the meeting, she heard the members recite a collect. She was impressed with that & felt why not one for her home club, Inner Wheel Club of Bombay. She brought back the collect with her and India being a diverse country, she made the changes in it to suit the country and presented it to her club. Soon the other clubs too adopted this & thus the Inner Wheel Prayer was brought to suit our Association. </p></div>"
     }
   },
   {
