@@ -728,7 +728,8 @@
       ],
       "profileTitle": " District Events of 2024-2025",
       "profileSubTitle1": "ECOTI",
-      "profileSubTitle2": "UDBHAV.. wings of Evolution",
+      "profileSubTitle2": "UDBHAV",
+      "profileSubTitle3": "Wings of Evolution",
       "profileSub1": "15th and 16th May 2024",
       "profileSub2": "Host : Zoom Coordinator DESO Mrs Utkarsha Patil"
     }
@@ -769,7 +770,8 @@
       ],
       "profileTitle": "District Events Of 2024-2025",
       "profileSubTitle1": "ECOTI",
-      "profileSubTitle2": "UDBHAV ...wings of Evolution",
+      "profileSubTitle2": "UDBHAV",
+      "profileSubTitle3": "Wings of Evolution",
       "profileSub1": "15th and 16th May 2024",
       "profileSub2": "Host : Zoom Coordinator DESO Mrs Utkarsha Patil"
     }
@@ -818,7 +820,8 @@
       ],
       "profileTitle": "District Events Of 2024-2025",
       "profileSubTitle1": "PDC MEET",
-      "profileSubTitle2": "UPADESH...wings of Knowledge",
+      "profileSubTitle2": "UPADESH",
+      "profileSubTitle3": "Wings of Knowledge",
       "profileSub1": "July 28th 2024",
       "profileSub2": "Host : IWC Jamkandhi"
     }
@@ -858,8 +861,9 @@
         }
       ],
       "profileTitle": "RALLY CON",
-      "profileSubTitle1": "Rally",
-      "profileSubTitle2": "Utsav ...wings of Happiness",
+      "profileSubTitle1": "DISTRICT RALLY",
+      "profileSubTitle2": "UTSAV",
+      "profileSubTitle3": "Wings of Evolution",
       "profileSub1": " Dec 7th 2024",
       "profileSub2": "Host : IWC BAGALKOT"
     }
@@ -898,121 +902,558 @@
         }
       ],
       "profileTitle": "RALLY CON",
-      "profileSubTitle1": "District Conference",
-      "profileSubTitle2": "Unnati...wings of Glory",
+      "profileSubTitle1": "DISTRICT RALLY",
+      "profileSubTitle2": "UNNATI",
+      "profileSubTitle3": "Wings of Glory",
       "profileSub1": " Dec 8th 2024",
       "profileSub2": "Host : IWC BAGALKOT"
     }
   },
   {
-    "pageNumber": "38",
+    "pageNumber": "179",
+    "component": "ChapterTitle",
+    "data": {
+      "profileTitle": "Club Officials of 2024-25"
+    }
+  },
+  {
+    "pageNumber": "180",
+    "component": "Clubofficial",
+    "data": {
+      "name": "IWC 317 NARGUND",
+      "tableData": [
+        { "label": "Charter Number", "value": "45321" },
+        { "label": "Date of formation", "value": "19/2/23" },
+        { "label": "Date of registration", "value": "30/3/23" },
+        { "label": "District chairman", "value": "Mrs. Nanda" },
+        { "label": "Charter president", "value": "Mrs. Anagha" },
+        { "label": "Members as on 30-4-23", "value": "16" }
+      ],
+      "presidents": [
+        {
+          "role": "President",
+          "name": "Sangeeta P Anegundi",
+          "address": "C/o S R Gudisagar TMC Road  At: Nargund  Dist: Gadag",
+          "email": "sangeetapanegundi@gmail.com",
+          "phone": "8277114005"
+        },
+        {
+          "role": "Secretary",
+          "name": "Sujata P Hasbi",
+          "address": "Bharat petrol pump opp KEB Office Vinayak Nagar. at: Nargund Dist:Gadagnear Vi",
+          "email": "sujataphasbi210@gmail.com",
+          "phone": "9591403699"
+        },
+        {
+          "role": "Treasurer",
+          "name": "Renuka C Asuti",
+          "address": "c/o C S Asuti Asuti Hospital Kasaba oni At:  Nargund Dist:Gadag",
+          "email": "renukak123pr@gmail.com",
+          "phone": "9480323698"
+        },
+        {
+          "role": "ISO",
+          "name": "Pratima M Anegundi",
+          "address": "Sri Renuka nilaya c/o Manjunath V Anegundi Kasaba oni At Nargund Dist Gadag",
+          "email": "Prathimaanegundi@gmail.com",
+          "phone": "9742537109"
+        },
+        {
+          "role": "Editor",
+          "name": "Soubhagya S Kustagi",
+          "address": "c/ o Sunil Kustagi Near patrivana math At: Nargund Dist:Gadag ",
+          "email": "soubhagya123321@gmail.com",
+          "phone": "8722028609"
+        }
+      ]
+    }
+  },
+
+  {
+    "pageNumber": "181",
+    "component": "Clubofficial",
+    "data": {
+      "name": "IWC ICHALKARANJI",
+      "tableData": [
+        { "label": "Charter Number", "value": "45321" },
+        { "label": "Date of formation", "value": "19/2/23" },
+        { "label": "Date of registration", "value": "30/3/23" },
+        { "label": "District chairman", "value": "Mrs. Nanda" },
+        { "label": "Charter president", "value": "Mrs. Anagha" },
+        { "label": "Members as on 30-4-23", "value": "16" }
+      ],
+      "presidents": [
+        {
+          "role": "President",
+          "name": "Chanda Rajendra Kothari",
+          "address": "16/120, Kothari building, First Floor, Sangram Chowk,Dist-Kolhapur, Ichalkaranji -416115",
+          "email": "crkothari14@gmail.com",
+          "phone": "9423340725"
+        },
+        {
+          "role": "Secretary",
+          "name": "Premlata Purushottam Sarda",
+          "address": "5/14,Kapad Market Housing Complex,Near Big Bazaar,Dist-Kolhapur, Ichalkaranji -416115",
+          "email": "Premlatasarada83035@gmail.com",
+          "phone": "9763358449"
+        },
+        {
+          "role": "Treasurer",
+          "name": "Archana Mandhane",
+          "address": "Yogesh building,Thorat Chowk,Apsara Textile Mills,Dist-Kolhapur, Ichalkaranji -416115",
+          "email": "archanamandhane25@gmail.com",
+          "phone": "9823219669"
+        },
+        {
+          "role": "ISO",
+          "name": "Rakhi Anil Bangad",
+          "address": "16/1578,Ramkunj,Mahesh nagar, Behind BhagyRekha Talkies,Dist-Kolhapur, Ichalkaranji -416115",
+          "email": "bangadrakhi.rb@gmail.com",
+          "phone": "9422364019"
+        },
+        {
+          "role": "Editor",
+          "name": "Vibha Sunil Patni",
+          "address": "13/324-3,Mahadevnagar, near Minakshi Residency, Dist-Kolhapur,Ichalkaranji -416115",
+          "email": "vibhapatni3@gmail.com",
+          "phone": "9371806125"
+        }
+      ]
+    }
+  },
+  {
+    "pageNumber": "118",
+    "component": "ChapterTitle",
+    "data": {
+      "profileTitle": "PROTOCOL IN INNERWHEEL"
+    }
+  },
+  {
+    "pageNumber": "119",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<h5><b>PROTOCOL IN INNERWHEEL</b></h5>Protocol, carried effectively maintains the decorum of any meeting and adds dignity. Protocol is the formal etiquette and procedure for formal ceremonies. It is a code of behavior and set of courtesies, which add grace, beauty, and dignity to any function. It also enhances the stature of all those who observe these customs and creates an ambience of goodwill and happiness all around.</p>Inner Wheel being an international organization and having different layers of administration has plenty of scope for both – the need to follow certain decorum and the desirability of observing proprieties.</p><h5><b>PROTOCOL CLASSIFICATION</b></h5> Protocol has many facets and must be applied and followed in different ways.<ul style='margin: 2px;'>1. Correspondence</ul><ul style='margin: 2px;'> 2. Seating arrangements at various meetings.</ul><ul style='margin: 2px;'>  3. Addressing the Inner Wheel Dignitaries.</ul><ul style='margin: 2px;'>  4. Visits of Inner Wheel Dignitaries.</ul>  <p><h5><b>CORRESPONDENCE</b></h5><p>Line of Communication Correspondence should be from </p><ul>Club----------->District</ul><ul> District-----------> Association</ul> <ul>Association----------->IIW </ul>Only greeting cards, invitations, newsletters can be sent directly to IIW.</>"
+    }
+  },
+  {
+    "pageNumber": "120",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<h5 class='text-secondary' style='text-align: left;'><b>SEATING ARRANGEMENTS AT VARIOUS MEETINGS CLUB LEVEL</b></h5><table border='1' style='text-align: center; width: 100%;'><tr style='height: 50px;'><th>TREA</th><th>IPP</th><th>Chief Guest</th><th>Pres</th><th>VP</th><th>Sec</th><th>ISO</th></tr></table><p><ul><li>During District Chairman's Official visit to the club, the District Chairman is the Chief Guest and thus sits where it is written Chief Guest.</li><li>For Club Projects and Programs instead of IPP Project Chairman should be seated.</li><li>If Association President or Guest of Honour is also present then they will sit between the President and Vice President.</li><li>Place of Honour is to be given on the Dais to any other Association Officer present.</li></ul></p>"
+    }
+  },
+
+  {
+    "pageNumber": "121",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<h5 class='text-secondary'><b>District Level</b></h5><p>This is to be followed at the District Meetings such as District Assembly/ Conference.</p><h5 class='text-secondary' style='text-align: left;'><b> DISTRICT CONFERENCE/ASSEMBLY – DC MEETING & BUSINESS SESSION</b></h5><table border='1' style='text-align: center; width: 100%;'><tr style='height: 50px;'><th>DIST. ISO</th><th>DIST. TREA</th><th>AC MEM</th><th>ASSN. PRES</th><th>DIST. CHMN</th><th>DIST. VC</th><th>DIST. SEC</th><th>DIST. ESO</th><th>DIST. EDIT</th></tr></table><ul><li> If Association President is not present then the seating arrangements remain the same except that Association President’s Chair is not kept.</li><li> All other Inner Wheel Dignitaries Past District Chairmen Past and Present Association Officers to be seated in the front row.</li><li>Rotary Governor is also to be seated in the front row.</li></ul></p><h5 Class='text-secondary' style='text-align: left;'><b>FOR CONFERANCE INAUGURAL SESSION/CHAIRMAN'S INSTALLATION CEREMONY</b></h5> <img src='/images/innerwheel/conferenceinaugural.png' alt='Chief Guest Image' style='width: 400px; height: 60px;'/>"
+    }
+  },
+
+  {
+    "pageNumber": "122",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<h5 style='text-align: left;'><b>ADDRESSING THE INNER WHEEL DIGNITARIES </b></h5><h5> <b>Club Function </b></h5><p><ul><li>Club President presides over all the meetings, she must be addressed first. All others including District Chairman/Chief Guest will be addressed after addressing the President.</li><li>If District Chairman is present, then she will be addressed after the Club President.</li><li>If both the Association President/District Chairman are present, then after the Club President, the Association President and then the District Chairman will be addressed.</li><li>If the District Chairman is present, she will be the Chief Guest.</li></ul></p><h5><b>District Function</b></h5> <ul><li>Chairman presides and to be addressed first.</li><li>If Association President is present, she is next.</li><li>If IIW President is present, then she will be addressed first and Association President after her.</li><li>Association President is the Chief Guest at the District Conference/ District Assembly. All others could only be guest speakers or Guests of Honour. But avoid calling others.</li><li>All PDC, Past and Present Association Officers, District EC Members (if not on the dais) are to be seated in the first row.</p>"
+    }
+  },
+  {
+    "pageNumber": "123",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<ul><li>IIW or Association Officers are addressed before District Executive, PDC, dignitaries, and Members of Inner Wheel.</li><li>The above will be addressed before acknowledging Rotary dignitaries and guests.</li><li>The spouses of the District Chairman and District Officers, if present, must be seated in the first row, and their presence to be acknowledged.</li><li>The first lady of Rotary District also must be seated in the front row, and her presence to be acknowledged.</li></ul></p><p>Inner Wheel is an International Organization based on the Motto of Friendship, Service, and International Understanding. Administratively, it functions at 4 levels. India is the 2nd largest Association. Inner Wheel is totally democratic at all levels. Every office is an elected one and every Club has a right to vote. IIW is governed by a Constitution and it is amended every 3 years at the IIW Convention. Once in three years an International Convention is held, proposals are submitted to amend the Constitution.</p> <p>A conference of the Association or the Triennial Conference is held once in three years and amendments to the bylaws of the Association of Inner Wheel Clubs in India are passed by a majority of the Voting delegates.</p>"
+    }
+  },
+
+  {
+    "pageNumber": "124",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<h5 style='text-align: left;'><b>MEETINGS CLUB LEVEL</b></h5><p>It is usual for Clubs to meet monthly although some Clubs do prefer to meet fortnightly. Where Clubs have a speaker at the meeting, the business session should be transacted before the speaker arrives.</p><h2 class='text-secondary'><b>The following is a suggested procedure:</b></h2> <ul><li>President’s opening remarks</li><li>Apologies for absence</li><li>Minutes of the previous meeting to be read, confirmed and signed.</li><li>Matters arising</li><li>Finance</li><li>Any other business</li></ul></p> <h5><b>QUORUM OF MEETING</b></h5><p>20% of the Members of the Club form Quorum for the General Body Meeting and 4 Members form Quorum for the Executive Meetings respectively. At least 10 General Body Meetings should be held in one year and Executive Meetings should be held depending on the needs of the Club.</p><h5><b>MEETINGS DISTRICT LEVEL</b></h5><p>30% of the District Committee or any Standing Committee shall constitute a Quorum. The District Committee shall meet at least twice a year (held during July Assembly and December Conference time). Meetings of the District Executive Committee shall be held as often as necessary.</p>"
+    }
+  },
+  {
+    "pageNumber": "125",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<h5 style='text-align: left;'><b>VISITS OF INNER WHEEL DIGNITARIES</b></h5> <ul><li>Club President receives the District Chairman.</li><li>District Chairman/Club President receives the Association President.</li><li>The Visiting dignitary must be seen off by District Chairman / Club President.</li></ul><h5 style='text-align: left;'><b> Certain Facts for your Attention Please</b></h5><ul><li>Be prompt in replying, especially to an invitation.</li><li>Each invitation card of Club / District must have District Number.</li><li>It must have at least one full R.S.V.P. address with Pincode and telephone number for acknowledgment.</li><li>Colour of Inner Wheel emblem, badges and collar should be uniform.</li><li>Colour of Badges and Ribbon of the Collar: Royal Blue for Clubs. Light Blue for District.</li><li>Wear your lapel pin at all meetings. If chairing a meeting, wear the Collar.</li><li>We are Members of Inner Wheel and not Inner Wheelers.</li><li>Don’t use or encourage the use of Chairperson, it is Chairman.</li><li>Don’t print International Inner Wheel on your stationary.</li></ul></p>"
+    }
+  },
+  {
+    "pageNumber": "126",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<ul><li>Use only Inner Wheel District Number and not Rotary District Number.</li><li>Use the name of the Club as it is given in the Charter.</li><li>Club Charter must be handed over at the Club Installation and preferably shown to the Chairman during her official visit.</li><li>Inner Wheel prayer to be read at the start of an Inner Wheel meeting.</li><li>Be aware of Rules, Constitutions and Bye Laws. Do not hesitate to refer to them as often as necessary.</li><li>Check that you have the latest copy and not any outdated one.</li><li>Check that the Clubs / District E.C. Members also have the latest copies.</li><li>Do not ask the invited Inner Wheel Member or guest for any contribution, sunshine or raffle.</li><li>Do not impose yourself on others, while visiting other cities, districts or countries.</li><li>Share news, views and responsibilities with your E.C. Members.</li><li>Be impartial, fair and just in case of any dispute.</li></ul></p>"
+    }
+  },
+  {
+    "pageNumber": "127",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<h5><b>INDUCTION OF NEW MEMBERS & WELCOME OATH</b></h5> <p>At the General Body Meeting, the President/Past President or any other Inner Wheel dignitary present can induct the new Member. The person inducting shall read the objects of Inner Wheel and address each of the new Members by name and say,</p><p><b> \"You have been invited to become a Member of this Inner Wheel Club because we are sure you will welcome the responsibilities if friendship and service that membership brings with it. We believe that you will enjoy being a member of our truly international organization and take a full and active part in all that this club offers. We do hope that you will feel you are among friends and enjoy participating in all the aspects of Inner Wheel. The President will call upon all present to stand and addressing the new member say, (Say name of person) _ _ _ _ _ _ _ _ _ _ _ _ _ _  on behalf of the members of the Inner Wheel club of _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ I welcome you and (addressing the club) I introduce this new member to you and ask to extend your friendship to her\". <b></p>"
+    }
+  },
+  {
+    "pageNumber": "128",
+    "component": "ChapterTitle",
+    "data": {
+      "profileTitle": "SAMPLE FORMATS & AGENDAS"
+    }
+  },
+
+  {
+    "pageNumber": "129",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "SAMPLE FOR THE CLUB BANNER",
+      "pageText": "<img src='/images/innerwheel/sampleagenda1.png' alt='flipbookagenda1 Image' style='height:50%; width:100%'><h5 style='margin-left:60px; margin-top:10px;'>SAMPLE FOR THE CLUB FLAG</h5><img src='/images/innerwheel/sampleagenda2.png' alt='innerwheelagenda1' style='height:10%; width:50%; margin-left:90px;'>"
+    }
+  },
+  {
+    "pageNumber": "130",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "Sample of Club Letter Head Format for 2024-25",
+      "pageText": "<img src='/images/innerwheel/sampleagenda3.png' alt=sampleagenda3 Image' style='height:100%; width:100%'>"
+    }
+  },
+
+  {
+    "pageNumber": "131",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "INNER WHEEL CLUB ENVELOPE",
+      "pageText": "<img src='/images/innerwheel/sampleagenda4.png' alt='sampleagenda4 Image' style='height:50%; width:50%;margin-left:90px;'>"
+    }
+  },
+  {
+    "pageNumber": "132",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "FORMAT OF THE INVITATION FOR CLUB INSTALLATION",
+      "pageText": "<img src='/images/innerwheel/sampleagenda5.png' alt='sampleagenda5' style='height:50%; width:50%;margin-left:90px;'><h5 style='margin-top:10px;'>Format Of The Invitation For District Chairman's Official Visit Public function</h5><img src='/images/innerwheel/sampleagenda6.png' alt='sampleagenda6' style='height:50%; width:50%;margin-left:90px;'>"
+    }
+  },
+  {
+    "pageNumber": "133",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "Agenda Of Annual General Meeting",
+      "pageText": "<p><ul>1.Meeting Called to order by President</ul> <ul>2. Inner Wheel Prayer by Secretary</ul> <ul>3. Apologies and Condolences if any by Secretary</ul> <ul>4. Welcome by President</ul> <ul>5. Confirmation of Minutes of previous GBM</ul. <ul>6. Matters arising out of minutes</ul> <ul>7. Finance: Club and Charity account complete details of IW Year: Treasurer (Both accounts need to be approved by members to submit to Auditor)</ul> <ul>8. Proposed Tentative Budget fornext Year Incoming Treasurer To be approved by members. Budget to be proposed and seconded by members</ul> <ul>9. Reports of Club Officers <ul>a. President Review of the year Annual Project Report Submitted to the District to be shown to members.</ul><ul> b. Secretary: Annual Report of Club Meetings, Programmes, Charter Night, guest lectures, demonstrations, picnic etc.</ul><ul> c. ISO: Annual Report submitted to District</ul><ul> d. Editor: Bulletins published, received, any report in newspaper etc.</ul><ul> e. Club CCCC </ul></p>"
+    }
+  },
+
+  {
+    "pageNumber": "134",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "",
+      "pageText": "<p><ul>10. Correspondence: President</ul> <ul>11. Resolutions: Treasurer 1) Change of Signatories ii) Appointment of auditor for all club accounts and FDR iii) Portion of fee to be transferred to Charity from Club Account iv) Resolution to appoint Club CCCC v) Resolution for FD with purpose and period (if any).</ul> <ul>12. Handover from outgoing officer to incoming officer to be noted by Club Secretary. Signatures of both on each handover entered in the Log Book. ncoming officer to check the handover as per the list given.</ul> <ul>13. Any Other Business: <ul>a) Announcements: Plans by incoming President, any other</ul> <ul>b)Planning of Installation of President Elect </ul><ul>c) Invitation to all by President Elect</ul> <ul>d) Any other important matter</ul> <p>14. Birthday Anniversaries Announcements: Club Correspondent</p> <p>15. Vote of Thanks Vice President </p> <p>16. Meeting Adjourned <p>• The Minutes of AGM should be confirmed in the first GBM of next year in July</ul> <ul>• All officers should present Annual Reports Submitted to District Officers </ul></ul></p>"
+    }
+  },
+
+  {
+    "pageNumber": "135",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "SAMPLE AGENDA FOR MEETINGS",
+      "pageText": "<img src='/images/innerwheel/sampleagenda8.png' alt='sampleagenda8' style='height:150%; width:160%; margin-left:10px;'>"
+    }
+  },
+  {
+    "pageNumber": "136",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "SAMPLE AGENDA FOR MEETINGS",
+      "pageText": "<img src='/images/innerwheel/sampleagenda10.png' alt='sampleagenda10' style='height:100%; width:90%; margin-left:35px;'>"
+    }
+  },
+  {
+    "pageNumber": "137",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "",
+      "pageText": "<h5 style='text-align:center;'>General Body Meeting</h5><table><tr><th>Item</th><th>Person Responsible</th></tr> <tr> <td>1. Meeting called to order </td> <td>By President</td> </tr> <tr> <td>2. Inner Wheel Prayer </td> <td>By Secretary</td> </tr> <tr> <td>3. Welcome</td> <td>By President</td> </tr> <tr> <td>4. Apologies/Messages/Condolences if any </td> <td>By Secretary</td> </tr> <tr> <td>5.Reading & Confirmation of the Minutes of the last GB Meeting Proposed by Seconded by Matters arising from the minutes Correspondence Received from Clubs/District </td> <td>By President</td> </tr> <td>6. Association/IW</td> <td>By Treasurer</td> </tr> <tr> <td>7.Reports of the club activities of Finance / Fund raising </td> <td>By President</td> </tr> <tr> <td>8. Correspondence ReceivedBy ISO Info regarding Project planning & execution etc.</td> <td> By President </td> </tr> <tr> <td>9. Any other matters with the permission of the chair Guest lecture/Demonstration etc. Felicitation of the Guest </td> <td></td> </tr> <tr> <td>10.Greetings: Birthday, Wedding Anniversary etc.</td> <td>By President</td> </tr> <tr> <td>11. Lucky Lady Draw</td> <td>By Secretary</td> </tr> <tr> <td>12. Vote of Thanks</td> <td>By Secretary</td> </tr> <tr> <td>13. Meeting adjourned</td> <td>By President</td> </tr> </table>"
+    }
+  },
+
+  {
+    "pageNumber": "138",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "Agenda-District Chairman's Visit",
+      "pageText": "<table><tr><th>Item</th><th>Person Responsible</th></tr><tr><td>1. Escorting the Dignitaries to the dais</td><td/></tr><tr><td>2. Adorning of Collar to the Club President</td><td>By Club Secretary</td></tr><tr><td>3. Adorning of Collar to the District Chairman and EC member if present</td><td>By Past President/ PDC</td></tr><tr><td>4. Meeting Called to Order</td><td>By Club President</td></tr><tr><td>5. Inner Wheel Prayer</td><td>By Club Secretary</td></tr><tr><td>6. Welcome Speech</td><td>By Club President</td></tr><tr><td>7. Floral Welcome</td><td>By Club President</td></tr><tr><td>8. Introduction of the Dist. Chairman</td><td>By Any Member</td></tr><tr><td>9. Club activity report</td><td>By Club Secretary</td></tr><tr><td>10. Felicitation and Awards</td><td/></tr><tr><td>11. Induction of New Members</td><td/></tr><tr><td>12. Release of Club Bulletin</td><td/></tr><tr><td>13. Speech by District Chairman</td><td/></tr><tr><td>14. Vote of Thanks</td><td>By Club Secretary</td></tr></table>"
+    }
+  },
+  {
+    "pageNumber": "139",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "CHARTER PRESENTATION FUNCTION AGENDA",
+      "pageText": "<p>(Formation of New Club)<br>Inner Wheel Club of......................................................................................<br> Inner Wheel District.........................................................................................<br> Theme:........................................................................................2024-2025 <br> Date:.............................. Time:.........................Venue:........................</p><h6 style='text-align:center;'>Master of Ceremony</h6><p>1. Meeting Called to Order: District Chairman ISponsoringRotaryIInnerWheelPresident <br> 2. InnerWheel Prayer:District ESOISponsoring InnerWheelClubSecretary<br> 3. LightingoftheLamp:Chief GuestandOtherDignitaries ontheDais.<br> 4. FloralWelcome:SponsoringRotaryI InnerWheelClubPresidentINewClub President.<br> 5. Introduction of Charter President: District ESO or President of Sponsoring Inner Wheel Club.<br> 6. Charter Presentation(alsobadgeandcollar):District Chairman and District ESO.<br> 7. Speech by Charter President:Mrs...................<br> 8. Installation of Charter Team:District Chairman and District ESO.<br> 9. Induction of New Members,if any:District Chairman and District ESO. <br>10. Felicitations, if any: Chief Guest & District Chairman <br>11. Message of Association President :Charter Secretary <br>12. Introduction of Guest of Honor: New Club Member <br>13. Address by Guest of Honor: District ESO <br>14. Introduction of Chief Guest: New Club Member <br>15. Address by the Chief Guest :District Chairman <br>16. Presentation of Mementoes: Charter president <br>17. Vote of Thanks: Charter Vice President <br>18. Secretary's Final Announcement :Charter Secretary <br>19. National Anthem <br>20. Meeting adjourned National Anthem :Charter President.</p>"
+    }
+  },
+
+  {
+    "pageNumber": "140",
+    "component": "ChapterTitle",
+    "data": {
+      "profileTitle": "ELECTIONS IN INNER WHEEL"
+    }
+  },
+  {
+    "pageNumber": "141",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "ELECTIONS IN INNER WHEEL GENERAL RULES FOR ELIGIBILITY OF MEMBER TO VOTE IN ELECTION",
+      "pageText": "<p>1. She must have paid her dues fully.</p> <p>2. Her club has paid its dues fully.</p> <p>3. She is an active member I honoured active member</p><p style='text-align:center; color:royalblue'>GENERAL RULES FOR VALID NOMINATIONS OF CANDIDATES</p><p class='fw-bold'>1. Nominated Candidate fulfills eligibility to apply for elected posts as per IIW Constitution and Handbook and Association Bye-laws rules like</p><ul>* Must have paid her Inner Wheel Dues</ul> <ul>* The club to which she belongs must have paid</ul><ul>*Must be an active member or honoured active member.</ul><p style='color:royalblue;'>1) ELECTIONS AT CLUB LEVEL:</p> <p>The Elections take place for Executive Committee (other than for IPP which a President after her tenure automatically becomes) by Secret Ballot.</p>"
+    }
+  },
+  {
+    "pageNumber": "142",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "",
+      "pageText": "<p style='color:royalblue;'>STEPS FOR ELECTIONS:</p> <ul>* Secretary take the Election Notice one month in advance (around mid-November) of the Election Meeting asking for proposals for different posts at club level.</ul> <ul>* Proposal saresentin writing duly proposed and seconded by club members along with consent letter of them ember proposed to take up the particular postto.</ul> <ul>* Secretary receives the proposals for various posts.</ul> <ul>* Secretary sends notice of Election Meeting (held in one of the General Body Meeting) which is to held preferably in December is to be circulated The notice of the election meeting should be specified as Election Meeting.</ul> <ul>* Note: Election should be completed before 31st December and lasted by 31st January to enable the new office bearers prepare well in advance of 6 months for the year and to enable flow of information regarding in coming office bearers upto International level.</ul>"
+    }
+  },
+  {
+    "pageNumber": "143",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "",
+      "pageText": "<ul>* In the Election Meeting the proposals received are readout and if no objection is raised one ligibility of the candidate, then the proposed members are duly In case proposal of more than 1 member for the same post's is received then elections take place through secret ballot. Each active member (including Honoured Active) has 1 vote and in case votes are equal then President has a casting vote. In case no proposal for a particular post's is received then election on floor too takes place for the particular post's.</ul>"
+    }
+  },
+  {
+    "pageNumber": "144",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "Sample Proposal Form For Club Elections (Not On Club Letterhead)",
+      "pageText": "<p>To<br> Ms. Secretary, <br> Inner Wheel Club of................... <p> We, the undersigned, propose the name of Mrs............................................................. for the post of............................................................................ (President/ Vice President I Secretary I Treasurer I ISO I CC | Other Executive Members) for the Inner Wheel year.................................<p> Yours in Inner Wheel <br> Proposed by: Ms........................... Signature <br> Seconded by: Ms.......................... Signature <br> <h5>Sample Form of Consent Letter of Member Nominated (Not on Club Letterhead)</h5><br> To<br> Ms. Secretary,<br> Inner Wheel Club of.................</p><p> I, Mrs............................................ the post of. hereby give my consent for nomination for the post of............................. for the Inner Wheel Year..........................................<p> Yours in Inner Wheel,<p> Signature <br> Ms..................................................</p>"
+    }
+  },
+  {
+    "pageNumber": "145",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "Now A Days, IIW ASSOCIATION And District 317 Is Practicing Electronic Balloting. Please Read The Instructions Of E Balloting",
+      "pageText": "<p style='text-align:center;'>E-BALLOTING INSTRUCTIONS AND GUIDELINES FOR VOTERS </p><p>► The election process will be conducted online by E-balloting.</p> <p>► It is mandatory that all the club President / Voting delegates should have active Email ID</p> <p>1. The E-balloting website address will be given</p> <p>2. Click on the Candidates Menu on the given webiste & see the up coming Elections & the list of Candidates who are standing for each election.</p> <p>3. Click on the Login button, which is located on the top right hand side of the website. A pop up will come and you have to enter your username and password (which you have received on the email id provided to us) and click on the login button.</p> <p>4. Click on the Candidates Menu to view the Bio-Data of the Candidates who are standing for elections. If you click on the view Bio Data button, a PDF file of the Candidate's Bio Data will open in a new window. You can print or save this file for detailed study.</p> <p>5. Click on the Online Voting Menu and view the Candidates standing for each election. To cast your vote, click on the Red coloured Vote Button next to your Candidate's name.</p> <p>6. Please Note: you have to been logged in to, be able to cast your.</p> <p>7. Once you have Voted, you will receive a voting receipt on your email id.</p> <p>8. If you have any query or problem you will get guidance from your District Chairman.</p>"
+    }
+  },
+  {
+    "pageNumber": "146",
+    "component": "ChapterTitle",
+    "data": {
+      "profileTitle": "GUIDELINES ROLES & RESPONSIBILITIES OF CLUB OFFICIALS"
+    }
+  },
+  {
+    "pageNumber": "147",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "GUIDELINES",
+      "pageText": "<h5 style='text-align:center;'>Guidelines For Club President</h5><p>1. The President presides over all Meetings, and is responsible for the interests and wellbeing of her club.</p> <p>2. She should be impartial in all matters, her aim being to promote Friendship and Service by personal contact with every Member of the Club.</p> <p>3. The IIW Constitution and Handbook (downloadable on IIW website). Association Bye-Laws, Dist. Committee Club Rules should be studied thoroughly, and refer to them without hesitation. This is better than making a mistake.</p> <p>4. If the above Rule Books are not available, an order has to be placed with District Treasurer.</p> <p>5. Accept suggestions from your Members with an open mind, and plan your activities and projects well in advance, with their co- operation.</p> <p>6. Every month, tell your Members in brief, all that has taken place in the club, during the previous month.</p> <p>7. Welcome \"New Members\" correctly, always following the procedure given in the latest IIW Constitution and Handbook.</p> <p>8. Try and increase Membership of the Club.</p> <p>9. Arrange as many \"Fellowship Programme\", as possible.</p> <p>10. Be prompt in casting the online votes to IIW Association & District</p>"
+    }
+  },
+  {
+    "pageNumber": "148",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "",
+      "pageText": "<p>11. Be prompt in your correspondence with International Inner Wheel, Association President, District Officers and Link Clubs.</p> <p>12. Encourage and persuade Members to attend Club and District Level functions in large numbers.</p> <p>13. Work in harmony with the Club Secretary, because it is she who takes the brunt.</p> <p>14. Resign yourself, to giving quite a bit of your time to Inner Wheel work, during the year.</p> <p>15. Be impartial in your decisions.</p> <p>16. Make sure of \"unity\" & \"frankness\" amongst your fellow Members.</p> <p>17. Act immediately and see that each Member is doing her bit by rendering some personal service.</p> <p>18. Offer \"hospitality\" and extend friendship to the Inner Wheel Members from other District.</p> <p>19. All letters and correspondence from the Chairman, District Executives, Association, IIW, etc., should be read to Members at the meetings.</p> <h5>GUIDELINES FOR CLUB VICE-PRESIDENT</h5> <p>The Vice President presides at the Meeting in the absence of the President but does not wear the Collar. She can gain much useful experience by helping her President in every possible way.</p>"
+    }
+  },
+  {
+    "pageNumber": "149",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "",
+      "pageText": "<h5>IMMEDIATE PAST PRESIDENT</h5> <p>The Immediate Past President provides continuity in the administration. The experience and knowledge she has gained during her tenure of office can be great value. She cannot hold any office in her Club in the year following her terms as Immediate Past President. N.B: There will be no immediate Past President for new Club in the year of inauguration.</p> <h5>GUIDELINES FOR CLUB SECRETARY</h5> <p>1. The first and foremost duty of the Secretary is to prepare the Agenda. Send out Notices for the regular Club Meetings and Executive Committee Meetings to Members at least one week before the Meeting. This should be done in consultation with the President.</p> <p>2. The Minutes of the regular meetings and Executive Committee meetings have to be prepared by the Secretary in consultation with the President. Minutes must be circulated to Members, recorded in the Minutes Book, read and confirmed at the next Meeting.</p> <p class='fw-bold'>Two separate Minutes Books should be maintained:<br> i) General Body Meeting Minutes Book <br> ii) Executive Committee Meeting Minutes Book.</p> <p>The Minutes of the General Body Meeting should then be sent to the District Chairman for her records. (This varies from District to</p>"
+    }
+  },
+  {
+    "pageNumber": "150",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "",
+      "pageText": "<p>3. Similarly, two Attendance Registers (Executive Committee Meeting and General Body Meeting) should be maintained, where the signatures of those present at the Meeting should be taken.</p> <p>4. In order to facilitate her work, the Secretary should prepare an up-to-date list of all Members, along with their mailing addresses, telephone, mobile numbers and email ID's if any, and with the portfolios they hold. This list should be distributed to all members, and changes should be notified immediately. This will help the Secretary a great deal and will also help other Members to have a better contact with each other.<br>*List of the Club Members should be sent to the District Chairman and the District Secretary, for their official records, along with the names of the District Voting Delegates.</p> <p>5. During her tenure of Office, the Secretary will receive letters and circulars from the Head Quarters of International Inner Wheel. It is the duty of the Secretary to inform the Members in the Meetings and she should respond to them properly.</p> <p>6. It is the duty of the Secretary to help the President to make Programs as interesting as possible. All effort should be made to include those items, which are of interest to ladies, so that everyone can participate. Your club should be a second home for all members.</p>"
+    }
+  },
+  {
+    "pageNumber": "151",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "",
+      "pageText": "<p>7. It is the privilege of the Secretary to get acquainted with the activities of other Clubs through their Secretaries, and thereby create better understanding between the Clubs in the District.</p> <p>8. The Secretary must extend help to newly formed Clubs and on some special occasion or celebration an effort should be made to invite other Club Officers as well as District Officers and Rotarians.</p> <p>9. A general Register of Members and Membership from including their date of Joining and Offices help in Inner Wheel should be maintained and kept up-to-date.</p> <h5>GUIDELINES FOR CLUB TREASURER ₹</h5> <p>1. Make the Club PAN Card if not made. Requirement of PAN Card - Xerox of charter Certificate; Xerox of Bye Laws and Address of any Senior Member I Past President.</p> <p>2. Opening of Accounts: The Account should be opened in Nationalized or Scheduled Bank Only. Two accounts should be opened as under.</p><ul>► Administrative A/C in which fees are to be deposited, which are used for Club Administration e.g. printing and stationary of the Club, postage and photo copies etc.</ul>"
+    }
+  },
+  {
+    "pageNumber": "152",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "",
+      "pageText": "<ul>►Charity A/C in which the donation and the fund raised amount is to be deposited which is used for projects to be done for the community. Our financial year starts from 1st July 2023 and ends on 30th June 2024. The bank accounts are to be closed on 30th June 2024 by the outgoing Treasurer. She is not entitled to operate these accounts after 30th June 2024</ul> <ul>► Under any circumstances, Amount from charity account should not be transferred to the Club Account.</ul> <p>3. Auditing: The accounts are to be audited at the end of the year and copies of the audited accounts are to be presented in the G.B. Meeting for the information of the Members. One copy of the same is to be sent to the District Treasurer before 30th September. The Club accounts are to be presented with an Income and Expenditure statement. If the Club has Fixed Deposits, then the account has to be audited with Balance sheet.</p> <p>4. Dues: It will be your duty as Club Treasurer to impress upon your Club Member that all the dues should be paid as soon as you receive the 1st Circular from the District Treasurer. Place this Circular in your E.C. and G.B. Meetings and inform the Members how important it is to pay the Membership dues in time. The Club dues should be collected in the month of July and August. If the fees are not paid promptly then the reminders are to be sent to the Members.</p>"
+    }
+  },
+  {
+    "pageNumber": "153",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "",
+      "pageText": "<p>The full year fees of all the Club Members, calculated correctly are to be sent to the District Treasurer in one instalment before 30th September 2023<p><p> Only those Members joining the Club after January 2024 will be entitled to pay half yearly fees. The fees of Honorary and Honorary Active Members are also to be sent to the District Treasurer. The fees must be sent to District Treasurer by RTGS I NEFT I DD only, payable at Canara Bank,.......................No. 317 Inner Wheel District Committee bearing A/C. No. ...........................................in the name of Administrative A/C (and not in her personal name) to the District Treasurer 2023 2024 The fees must be remitted to the District before the date given by District Treasurer Mrs. Harshada Marathe in her first circular (Details for transfer of fees) preferably by RTGS/NEFT transfer.</p> <p>The details of Fees must be sent in the format given below along with your D. D.</p> <p>5. Accounts: Two accounts must be maintained:<br> ► Club Account<br> ►Charity Account</p>"
+    }
+  },
+  {
+    "pageNumber": "154",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "",
+      "pageText": "<p>Charitable donation received from the public must be used for the purpose for which it is collected. To do otherwise it a LEDGER must be maintained manually or in a computer using a good software. All the cheques must be signed jointly by the Treasurer and the President or Secretary.</p> <p>6. Trust A/C: It can be formed only for some major projects of a permanent nature running of several years. For details you can contact the District Chairman.</p> <p>7. If your Club needs the IW Literature, place an order for it in consultation with the President and Members with the District Treasurer or District Chairman.</p> <p>8. Files: Following documents are to be maintained:</p> <ul> ►The Letters containing the details of fees sent to the District Treasurer.</ul> <ul>►The Bills and Vouchers of Payments made.</ul> <ul> ►Receipt Books.</ul> <ul>►F.D. Receipt.</ul> <ul>►Pass Books</ul> <ul>►Audited Statements of accounts (Administrative and Charity Fund A/C) of the previous year, with the signature and seal of the Auditor and duly signed by Club President Secretary and Treasurer.</ul>"
+    }
+  },
+  {
+    "pageNumber": "155",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "",
+      "pageText": "<p>9. Close the Bank A/C by 30th June 2024 and hand over the files to the incoming Treasurer. Complete the auditing of accounts at the earliest. Please contact the District Treasurer or the District Chairman in case you still have any doubts. Do not hesitate to contact them for any clarification.</p>"
+    }
+  },
+  {
+    "pageNumber": "156",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "A.FORMAT OF RESOLUTION FOR OPENING BANK ACCOUNT OF THE CLUB",
+      "pageText": "<p style='text-align:center;'>(To be typed on your Club Letter Head)</p> <p>Resolution No................ Passed at the E.C. Meeting of Inner Wheel Club of................. held at........... on............ RESOLVED that an account be opened with.........Branch of........... Bank for the year beginning from 1st July 2024 to 30th June 2025 in the name of Inner Wheel Club of .............. Administrative AICI Charity AIC. To be jointly operated by the Club Treasurer along with President or Secretary. Proposed by:............ Seconded by:................... </p> <p style='text-align:center;'>PASSED UNANIMOUSLY</p> <p style='text-align:center;'>Signed</p> <p style='margin-left:50px;'> President &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp Secretary &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbspTreasure</p><h5>B. FORMAT OF RESOLUTION FOR APPOINTING THE AUDITORS OF THE CLUB</h5> <p style='text-align:center;'>(To be typed on your Club Letter Head)</p> <p>Resolution No............. Wheel Club of Passed at the E.C.IG.B. Meeting of Inner............. held at.......... on.............. Chartered (Place)be here by appointed as RESOLVED that M/s................ Accountants,.................... the Auditors of the Club for the year beginning from 1st July 2024 to 30th June 2025.</p>"
+    }
+  },
+  {
+    "pageNumber": "157",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "GUIDELINES FOR CLUB ISO:",
+      "pageText": "<p>1. The aim of International Service in the Inner Wheel Movement, is to foster goodwill and build understanding amongst the members of Inner Wheel, helping the members throughout the world to get to know one another & for the ultimate realization of Inner Wheel objects and goals.</p> <p>2. Keep in touch with District International Service Organizer, who will arrange to get Indian and Foreign Link Clubs for the Clubs.</p> <p>3. Correspond with Link Clubs abroad and attend promptly to all letters received from other Clubs and Districts in India.</p> <p>4. Exchange Christmas and National Festival Greetings with Link Clubs.</p> <p>5. Co-ordinate your work with the District International Service Organizer, and keep a lively interest in District & Association</p> <p>6. Make proper arrangements to welcome them and be hospitable to members of other Inner Wheel Clubs visiting your town.</p>"
+    }
+  },
+  {
+    "pageNumber": "158",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "CLUB - CORRESPONDENT / EDITOR",
+      "pageText": "<p>1. Organize programmers for children, such as various competitions in Art, Handicraft, painting and other hobbies.</p> <p>2. Send important news items of Club Projects and events for publication to Inner Wheel District Website, Rotary Club Bulletins and local Newspapers in all languages.<br> Work in close co-operation with the District Editor and take a keen interest in District publications by sending articles and advertisement for publications. Send reports of Club activities and photographs for publication.<br> Keep records, history, photographs, press cuttings of Club Activities and any other items which may help to enrich the history of the club. Inform Club Members at the meeting about personal details, important event in lives of their members, Provide geographical, historical and cultural background of their corresponding link area at the time of regular Club Meetings.</p><style> .clubofficial-card::before, .clubofficial-card::after {  top: 50% !important;  }</style> <p class='clubofficial-card d-flex justify-content-center flex-column px-5' style='height:150px;width:100%;top:50%;background-color:blue;text-align:center;position:relative;overflow:hidden; text:center; margin-top:50px;'><span class='fs-4 fw-bold'><q  class='text-white' style=''>Coming together is a beginning. Keeping together is progress. Working together is success.</q></span><br style='color:white;'>-Henry Ford-</p>"
+    }
+  },
+  {
+    "pageNumber": "200",
     "component": "Profile3By3",
     "data": {
       "profileHeading": "ASSOCIATION COUNCIL MEMEBERS 2024-2025",
       "imageInfos": [
         {
-          "imageSource": "/images/innerwheel/Meenakshi.jpg",
-          "profileTitle": "<b>PDC Mrs. Jyoti Madiman</b>",
-          "address": "Madiman Complex, Next to Canara Bank, Deshpande Nagar Neeligin Road, Hubballi, Karnataka - 580029",
-          "district": "<b>IWC Hubbali MT</b>",
-          "contactNo": "9986160566",
-          "emailId": "madimanjyoti@gmail.com",
+          "imageSource": "/images/innerwheel/Selviilango.jpg",
+          "profileTitle": "<b>Mrs. Selviilango</b>",
+          "address": "Kumbakonam, Tanjore District Tamilnadu - 612001, India",
+          "district": "<b>District 298</b>",
+          "contactNo": "8148489686",
+          "emailId": " selviilango01@gmail.com",
           "cardWidth": "8rem",
           "cardHeight": "175px",
           "imageWidth": "80px",
           "imageHeight": "80px"
         },
         {
-          "imageSource": "/images/innerwheel/Meenakshi.jpg",
-          "profileTitle": "<b>PDC Mrs. Jyoti Madiman</b>",
-          "address": "Madiman Complex, Next to Canara Bank, Deshpande Nagar Neeligin Road, Hubballi, Karnataka - 580029",
-          "district": "<b>IWC Hubbali MT</b>",
-          "contactNo": "9986160566",
-          "emailId": "madimanjyoti@gmail.com",
+          "imageSource": "/images/innerwheel/ManishaKaushik301.jpg",
+          "profileTitle": "<b>Dr Manisha Kaushik</b>",
+          "address": "601 Sapphire Court, Essel Towers. MG Road, Opp Metro Pillar No. 124. Gurgaon-122002",
+          "district": "<b>District 301</b>",
+          "contactNo": "9811429077",
+          "emailId": " dcmanisha2425iwd301@gmail.com",
           "cardWidth": "8rem",
           "cardHeight": "175px",
           "imageWidth": "80px",
           "imageHeight": "80px"
         },
         {
-          "imageSource": "/images/innerwheel/Meenakshi.jpg",
-          "profileTitle": "<b>PDC Mrs. Jyoti Madiman</b>",
-          "address": "Madiman Complex, Next to Canara Bank, Deshpande Nagar Neeligin Road, Hubballi, Karnataka - 580029",
-          "district": "<b>IWC Hubbali MT</b>",
-          "contactNo": "9986160566",
-          "emailId": "madimanjyoti@gmail.com",
+          "imageSource": "/images/innerwheel/LaxmiSriniwas302.jpg",
+          "profileTitle": "<b>A. Lakshmi Srinivas</b>",
+          "address": "Flat No.201, Sri Aditya Kondapalli Residency, Near Krishi Bhavan R&B junction, Vizianagaram, Ap -535001",
+          "district": "<b>District 302</b>",
+          "contactNo": "9703308530",
+          "emailId": " laxmirsetty@gmail.com",
           "cardWidth": "8rem",
           "cardHeight": "175px",
           "imageWidth": "80px",
           "imageHeight": "80px"
         },
         {
-          "imageSource": "/images/innerwheel/Meenakshi.jpg",
-          "profileTitle": "<b>PDC Mrs. Jyoti Madiman</b>",
-          "address": "Madiman Complex, Next to Canara Bank, Deshpande Nagar Neeligin Road, Hubballi, Karnataka - 580029",
-          "district": "<b>IWC Hubbali MT</b>",
-          "contactNo": "9986160566",
-          "emailId": "madimanjyoti@gmail.com",
+          "imageSource": "/images/innerwheel/JayshreePhophale303.jpg",
+          "profileTitle": "<b>Jayshree Pophale</b>",
+          "address": "Vijayshree Bungalow, Plot no. 11, Satana Naka, Soygoan, Malegaon - 423203, District Nashik, Maharashtra",
+          "district": "<b>District 303</b>",
+          "contactNo": "8208259527",
+          "emailId": " jvpophale@gmail.com",
           "cardWidth": "8rem",
           "cardHeight": "175px",
           "imageWidth": "80px",
           "imageHeight": "80px"
         },
         {
-          "imageSource": "/images/innerwheel/Meenakshi.jpg",
-          "profileTitle": "<b>PDC Mrs. Jyoti Madiman</b>",
-          "address": "Madiman Complex, Next to Canara Bank, Deshpande Nagar Neeligin Road, Hubballi, Karnataka - 580029",
-          "district": "<b>IWC Hubbali MT</b>",
-          "contactNo": "9986160566",
-          "emailId": "madimanjyoti@gmail.com",
+          "imageSource": "/images/innerwheel/MeenakshiSharma304.jpg",
+          "profileTitle": "<b>Meenakshi Sharma</b>",
+          "address": "80, Anurag Nagar Near Shalimar Township, A B Road, Indore MP 452010",
+          "district": "<b>District 304</b>",
+          "contactNo": "9893593383",
+          "emailId": "meenakshi51068@gmail.com",
           "cardWidth": "8rem",
           "cardHeight": "175px",
           "imageWidth": "80px",
           "imageHeight": "80px"
         },
         {
-          "imageSource": "/images/innerwheel/Meenakshi.jpg",
-          "profileTitle": "<b>PDC Mrs. Jyoti Madiman</b>",
-          "address": "Madiman Complex, Next to Canara Bank, Deshpande Nagar Neeligin Road, Hubballi, Karnataka - 580029",
-          "district": "<b>IWC Hubbali MT</b>",
-          "contactNo": "9986160566",
-          "emailId": "madimanjyoti@gmail.com",
+          "imageSource": "/images/innerwheel/SwatiGupta305.jpg",
+          "profileTitle": "<b>Swati Gupta</b>",
+          "address": "E-44, RIICO Chambal Industrial Area, KITA -324003 Rajasthan",
+          "district": "<b>District 305</b>",
+          "contactNo": "9413732444",
+          "emailId": ": swatisunilgupta@gmail.com ",
           "cardWidth": "8rem",
           "cardHeight": "175px",
           "imageWidth": "80px",
           "imageHeight": "80px"
         },
         {
-          "imageSource": "/images/innerwheel/Meenakshi.jpg",
-          "profileTitle": "<b>PDC Mrs. Jyoti Madiman</b>",
-          "address": "Madiman Complex, Next to Canara Bank, Deshpande Nagar Neeligin Road, Hubballi, Karnataka - 580029",
-          "district": "<b>IWC Hubbali MT</b>",
-          "contactNo": "9986160566",
-          "emailId": "madimanjyoti@gmail.com",
+          "imageSource": "/images/innerwheel/BhavitaDeore306.jpg",
+          "profileTitle": "<b>Bhavita Deore</b>",
+          "address": "62/Pramod Nagar, Sector no 2, Opp Utkarsh Dairy,Deopur, Dhule-424002 Maharashtra",
+          "district": "<b>District 306</b>",
+          "contactNo": "7588736351",
+          "emailId": "bhavitadeore75@gmail",
           "cardWidth": "8rem",
           "cardHeight": "175px",
           "imageWidth": "80px",
           "imageHeight": "80px"
         },
         {
-          "imageSource": "/images/innerwheel/Meenakshi.jpg",
-          "profileTitle": "<b>PDC Mrs. Jyoti Madiman</b>",
-          "address": "Madiman Complex, Next to Canara Bank, Deshpande Nagar Neeligin Road, Hubballi, Karnataka - 580029",
-          "district": "<b>IWC Hubbali MT</b>",
-          "contactNo": "9986160566",
-          "emailId": "madimanjyoti@gmail.com",
+          "imageSource": "/images/innerwheel/ManmohanSuri307.jpg",
+          "profileTitle": "<b>Manmohan Suri</b>",
+          "address": "RV Industries GT Road Goraya-144409, District Jalandhar, Punjab ",
+          "district": "<b>District 307</b>",
+          "contactNo": "9988863191",
+          "emailId": " monasuri2001@yahoo.com",
           "cardWidth": "8rem",
           "cardHeight": "175px",
           "imageWidth": "80px",
           "imageHeight": "80px"
         },
         {
-          "imageSource": "/images/innerwheel/Meenakshi.jpg",
-          "profileTitle": "<b>PDC Mrs. Jyoti Madiman</b>",
-          "address": "Madiman Complex, Next to Canara Bank, Deshpande Nagar Neeligin Road, Hubballi, Karnataka - 580029",
-          "district": "<b>IWC Hubbali MT</b>",
-          "contactNo": "9986160566",
-          "emailId": "madimanjyoti@gmail.com",
+          "imageSource": "/images/innerwheel/SujataAhuja308.jpg",
+          "profileTitle": "<b>Sujata Ahuja</b>",
+          "address": "32 Civil Lines, Behind Roadways Bus stand, Roorkee, 247667 Dist Haridwar, Uttarakhand",
+          "district": "<b>District 308</b>",
+          "contactNo": "9897046113",
+          "emailId": " sujataahuja1960@gmail.com",
           "cardWidth": "8rem",
           "cardHeight": "175px",
           "imageWidth": "80px",
@@ -1023,8 +1464,242 @@
   },
 
   {
-    "pageNumber": "44",
-    "component": "FourColumnTable",
+    "pageNumber": "201",
+    "component": "Profile3By3",
+    "data": {
+      "profileHeading": "ASSOCIATION COUNCIL MEMEBERS 2024-2025",
+      "imageInfos": [
+        {
+          "imageSource": "/images/innerwheel/SumanGupta309.jpg",
+          "profileTitle": "<b>DR. Suman Gupta</b>",
+          "address": "Vaishali, Behind Chahal palace, Near Bhakra Bridge, Nabha Road, Patiala- 147001 Punjab",
+          "district": "<b>District 309</b>",
+          "contactNo": "9779016600",
+          "emailId": "sgholo@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "175px",
+          "imageWidth": "80px",
+          "imageHeight": "80px"
+        },
+        {
+          "imageSource": "/images/innerwheel/VishalPriyaTandon310.jpg",
+          "profileTitle": "<b>Vishalpriya Tandon</b>",
+          "address": "Vishal Mansion Opposite Rana International School Kailsa Road Amroha UP - 244221",
+          "district": "<b>District 310</b>",
+          "contactNo": "7088022462",
+          "emailId": "priyatandon748@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "175px",
+          "imageWidth": "80px",
+          "imageHeight": "80px"
+        },
+        {
+          "imageSource": "/images/innerwheel/NeeluDhakrey311.jpg",
+          "profileTitle": "<b>Neelu Singh Dhakrey</b>",
+          "address": "38B/1D/13F, Vishnu Vihar colony, Sewla Sarai, Gwalior Road, Agra 282009",
+          "district": "<b>District 311</b>",
+          "contactNo": "8273526497",
+          "emailId": "neeludhakrey@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "175px",
+          "imageWidth": "80px",
+          "imageHeight": "80px"
+        },
+        {
+          "imageSource": "/images/innerwheel/AshaAgarwal312.jpg",
+          "profileTitle": "<b>Asha Agarwal</b>",
+          "address": "B1/87E, Goenka Kothi, Goenka Lane, Assi, Varanasi-221005",
+          "district": "<b>District 312</b>",
+          "contactNo": "9936924463",
+          "emailId": "umasha1953@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "175px",
+          "imageWidth": "80px",
+          "imageHeight": "80px"
+        },
+        {
+          "imageSource": "/images/innerwheel/ShobhnaPalekar313.jpg",
+          "profileTitle": "<b>DR Shobhana Palekar</b>",
+          "address": "A302 Vasant Vihar, MCCH SOC Plot no 66, Panvel 410206, Maharashtra ",
+          "district": "<b>District 313</b>",
+          "contactNo": "9322591139",
+          "emailId": "drshobhanapalekar@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "175px",
+          "imageWidth": "80px",
+          "imageHeight": "80px"
+        },
+        {
+          "imageSource": "/images/innerwheel/PreranaRaichur314.jpg",
+          "profileTitle": "<b>Prerana Raichur</b>",
+          "address": "701/702, Paramount, Hiranandani Estate, Ghodbunder Road, Thane (West) Pin - 400607",
+          "district": "<b>District 314</b>",
+          "contactNo": "9833929626",
+          "emailId": "preranadist314@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "175px",
+          "imageWidth": "80px",
+          "imageHeight": "80px"
+        },
+        {
+          "imageSource": "/images/innerwheel/MPremlatha315.jpg",
+          "profileTitle": "<b>M Premalatha</b>",
+          "address": "5-6-208, Saraswati Nagar, Nizamabad 503001",
+          "district": "<b>District 315</b>",
+          "contactNo": "9948502121",
+          "emailId": "latha_prasanna@yahoo.co.in",
+          "cardWidth": "8rem",
+          "cardHeight": "175px",
+          "imageWidth": "80px",
+          "imageHeight": "80px"
+        },
+        {
+          "imageSource": "/images/innerwheel/SushmaPatangay316.jpg",
+          "profileTitle": "<b>Sushma Patangay</b>",
+          "address": "Sri. Lakshmi Venkateshwar Nilaya, H.No. 7-5-186, Jawahar Nagar, Raichur...584103",
+          "district": "<b>District 316</b>",
+          "contactNo": "9945562867",
+          "emailId": "sushamapatangay@gmail.com ",
+          "cardWidth": "8rem",
+          "cardHeight": "175px",
+          "imageWidth": "80px",
+          "imageHeight": "80px"
+        },
+        {
+          "imageSource": "/images/innerwheel/JyotiKiranDas317.jpg",
+          "profileTitle": "<b>Jyothikiran Das</b>",
+          "address": "Hotel Anugraha Deluxe, Near Bus stand and Railway Station, BAGALKOT 587101, KARNATAKA",
+          "district": "<b>District 317</b>",
+          "contactNo": "9945519932",
+          "emailId": "jkmdas@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "175px",
+          "imageWidth": "80px",
+          "imageHeight": "80px"
+        }
+      ]
+    }
+  },
+  {
+    "pageNumber": "202",
+    "component": "Profile3By3",
+    "data": {
+      "profileHeading": "ASSOCIATION COUNCIL MEMEBERS 2024-2025",
+      "imageInfos": [
+        {
+          "imageSource": "/images/innerwheel/VaishaliKudwa318.jpg",
+          "profileTitle": "<b>Vaishali V Kudva</b>",
+          "address": "Home Club - IWC Balehonnur. Kudva Nivas Koppa Road Balehonnur -577112 Chickmaglur Dist Karnataka",
+          "district": "<b>District 318</b>",
+          "contactNo": "9902203622",
+          "emailId": "vaishali.kudva@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "175px",
+          "imageWidth": "80px",
+          "imageHeight": "80px"
+        },
+        {
+          "imageSource": "/images/innerwheel/SrimathiMaster319.jpg",
+          "profileTitle": "<b>Srimathi Master</b>",
+          "address": "447, 22nd Cross, 11th Main, Banashankari 2nd Stage, Bangalore - 560 070",
+          "district": "<b>District 319</b>",
+          "contactNo": "9845615114",
+          "emailId": "siree14@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "175px",
+          "imageWidth": "80px",
+          "imageHeight": "80px"
+        },
+        {
+          "imageSource": "/images/innerwheel/JagrutiAswin320.jpg",
+          "profileTitle": "<b>Jagruthi Asvin</b>",
+          "address": "Home Club - IWC Tirupur No 23 .Bungalow road .Tirupur 641602 Tamil Nadu",
+          "district": "<b>District 320</b>",
+          "contactNo": "9894712101",
+          "emailId": "jaguasvin@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "175px",
+          "imageWidth": "80px",
+          "imageHeight": "80px"
+        },
+        {
+          "imageSource": "/images/innerwheel/Swaranlatha321.jpg",
+          "profileTitle": "<b>Dr Swarnalatha Arunachalam</b>",
+          "address": "Home Club – IWC Tirunelveli A18, 3rd Street Municipal Colony, Maharaja Nagar Tirunrlveli -627011",
+          "district": "<b>District 321</b>",
+          "contactNo": "9442139953",
+          "emailId": "swarna.district321@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "175px",
+          "imageWidth": "80px",
+          "imageHeight": "80px"
+        },
+        {
+          "imageSource": "/images/innerwheel/Nasira323.jpg",
+          "profileTitle": "<b>Fathima Nasira</b>",
+          "address": "Home Club- IWC Madras North B4 Rajparis Ishwaryam No 6 A Ranjit Road Kotturpuram Chennai 600085 Tamilnadu",
+          "district": "<b>District 323</b>",
+          "contactNo": "9841235139",
+          "emailId": "fnasirahadi@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "175px",
+          "imageWidth": "80px",
+          "imageHeight": "80px"
+        },
+        {
+          "imageSource": "/images/innerwheel/AninditaDeyPal324.jpg",
+          "profileTitle": "<b>Anindita Dey</b>",
+          "address": "Home Club – IWC Silchar 5A, Block A, Eureka Heights Silpukhuri, Guwahati 781003",
+          "district": "<b>District 324</b>",
+          "contactNo": "9435073153",
+          "emailId": "anniedey5@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "175px",
+          "imageWidth": "80px",
+          "imageHeight": "80px"
+        },
+        {
+          "imageSource": "/images/innerwheel/AlaknandaBaksi325.jpg",
+          "profileTitle": "<b>Alakananda Baksi</b>",
+          "address": "3421, Nalmala block, Vijaya Heritage, Phase 6th & 7th Off to Marine Drive, Jamshedpur, Jharkhand - 831005",
+          "district": "<b>District 325</b>",
+          "contactNo": "9204787644",
+          "emailId": "alakananda.bakshi@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "175px",
+          "imageWidth": "80px",
+          "imageHeight": "80px"
+        },
+        {
+          "imageSource": "/images/innerwheel/SandhyaRaniMishra326.jpg",
+          "profileTitle": "<b>Sandhyarani Mishra</b>",
+          "address": "Home Club -IWC Bhubaneswar Ekarma D-7 112 Kendriya Vihar PO Tamando Bhubaneswar -751028 Odisha",
+          "district": "<b>District 326</b>",
+          "contactNo": "9337106288",
+          "emailId": "sandhyamishra2002@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "175px",
+          "imageWidth": "80px",
+          "imageHeight": "80px"
+        },
+        {
+          "imageSource": "/images/innerwheel/IndraniBasuMalik329.jpg",
+          "profileTitle": "<b>Dr. Indrani Basu Mallik</b>",
+          "address": "Home Club- IWC Calcutta North East P.185, C.I.T Road Scheme 6 M Kolkata 700054 West Bengal",
+          "district": "<b>District 329</b>",
+          "contactNo": "9830015660",
+          "emailId": "indranibasumallik@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "175px",
+          "imageWidth": "80px",
+          "imageHeight": "80px"
+        }
+      ]
+    }
+  },
+  {
+    "pageNumber": "204",
+    "component": "OnebyFourProfile",
     "data": {
       "profileTitle": "DISTRICT CHAIRMAN'S OFFICIAL VISITS TO CLUBS",
       "tableHeader": [
