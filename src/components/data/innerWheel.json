@@ -751,7 +751,8 @@
       ],
       "profileTitle": " District Events of 2024-2025",
       "profileSubTitle1": "ECOTI",
-      "profileSubTitle2": "UDBHAV.. wings of Evolution",
+      "profileSubTitle2": "UDBHAV",
+      "profileSubTitle3": "Wings of Evolution",
       "profileSub1": "15th and 16th May 2024",
       "profileSub2": "Host : Zoom Coordinator DESO Mrs Utkarsha Patil"
     }
@@ -792,7 +793,8 @@
       ],
       "profileTitle": "District Events Of 2024-2025",
       "profileSubTitle1": "ECOTI",
-      "profileSubTitle2": "UDBHAV ...wings of Evolution",
+      "profileSubTitle2": "UDBHAV",
+      "profileSubTitle3": "Wings of Evolution",
       "profileSub1": "15th and 16th May 2024",
       "profileSub2": "Host : Zoom Coordinator DESO Mrs Utkarsha Patil"
     }
@@ -841,7 +843,8 @@
       ],
       "profileTitle": "District Events Of 2024-2025",
       "profileSubTitle1": "PDC MEET",
-      "profileSubTitle2": "UPADESH...wings of Knowledge",
+      "profileSubTitle2": "UPADESH",
+      "profileSubTitle3": "Wings of Knowledge",
       "profileSub1": "July 28th 2024",
       "profileSub2": "Host : IWC Jamkandhi"
     }
@@ -881,8 +884,9 @@
         }
       ],
       "profileTitle": "RALLY CON",
-      "profileSubTitle1": "Rally",
-      "profileSubTitle2": "Utsav ...wings of Happiness",
+      "profileSubTitle1": "DISTRICT RALLY",
+      "profileSubTitle2": "UTSAV",
+      "profileSubTitle3": "Wings of Evolution",
       "profileSub1": " Dec 7th 2024",
       "profileSub2": "Host : IWC BAGALKOT"
     }
@@ -921,8 +925,9 @@
         }
       ],
       "profileTitle": "RALLY CON",
-      "profileSubTitle1": "District Conference",
-      "profileSubTitle2": "Unnati...wings of Glory",
+      "profileSubTitle1": "DISTRICT RALLY",
+      "profileSubTitle2": "UNNATI",
+      "profileSubTitle3": "Wings of Glory",
       "profileSub1": " Dec 8th 2024",
       "profileSub2": "Host : IWC BAGALKOT"
     }
@@ -1057,7 +1062,7 @@
     "pageNumber": "120",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<h5 class='text-secondary' style='text-align: left;'><b>SEATING ARRANGEMENTS AT VARIOUS MEETINGS CLUB LEVEL</b></h5><img src='/images/innerwheel/chieftable.png' alt='Chief Guest Image' style='width: 400px; height: auto;'/><p><ul><li > During District Chairman's Official visit to the club, the District Chairman is the Chief Guest and thus sits where it is written Chief Guest.</li><li>For Club Projects and Programs instead of IPP Project Chairman should be seated.</li><li> If Association President or Guest of Honour is also present then they will sit between the President and Vice President.</li><li>Place of Honour is to be given on the Dais to any other Association Officer present.</li></p>"
+      "pageText": "<h5 class='text-secondary' style='text-align: left;'><b>SEATING ARRANGEMENTS AT VARIOUS MEETINGS CLUB LEVEL</b></h5><table border='1' style='text-align: center; width: 100%;'><tr style='height: 50px;'><th>TREA</th><th>IPP</th><th>Chief Guest</th><th>Pres</th><th>VP</th><th>Sec</th><th>ISO</th></tr></table><p><ul><li>During District Chairman's Official visit to the club, the District Chairman is the Chief Guest and thus sits where it is written Chief Guest.</li><li>For Club Projects and Programs instead of IPP Project Chairman should be seated.</li><li>If Association President or Guest of Honour is also present then they will sit between the President and Vice President.</li><li>Place of Honour is to be given on the Dais to any other Association Officer present.</li></ul></p>"
     }
   },
 
@@ -1065,7 +1070,7 @@
     "pageNumber": "121",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<h5 class='text-secondary'><b>District Level</b></h5><p>This is to be followed at the District Meetings such as District Assembly/ Conference.</p><h5 class='text-secondary' style='text-align: left;'><b> DISTRICT CONFERENCE/ASSEMBLY – DC MEETING & BUSINESS SESSION</b></h5><img src='/images/innerwheel/districtconference.png' alt='District conference' style='width: 400px; height: auto;'/><ul><li> If Association President is not present then the seating arrangements remain the same except that Association President’s Chair is not kept.</li><li> All other Inner Wheel Dignitaries Past District Chairmen Past and Present Association Officers to be seated in the front row.</li><li>Rotary Governor is also to be seated in the front row.</li></ul></p><h5 Class='text-secondary' style='text-align: left;'><b>FOR CONFERANCE INAUGURAL SESSION/CHAIRMAN'S INSTALLATION CEREMONY</b></h5> <img src='/images/innerwheel/conferenceinaugural.png' alt='Chief Guest Image' style='width: 400px; height: auto;'/>"
+      "pageText": "<h5 class='text-secondary'><b>District Level</b></h5><p>This is to be followed at the District Meetings such as District Assembly/ Conference.</p><h5 class='text-secondary' style='text-align: left;'><b> DISTRICT CONFERENCE/ASSEMBLY – DC MEETING & BUSINESS SESSION</b></h5><table border='1' style='text-align: center; width: 100%;'><tr style='height: 50px;'><th>DIST. ISO</th><th>DIST. TREA</th><th>AC MEM</th><th>ASSN. PRES</th><th>DIST. CHMN</th><th>DIST. VC</th><th>DIST. SEC</th><th>DIST. ESO</th><th>DIST. EDIT</th></tr></table><ul><li> If Association President is not present then the seating arrangements remain the same except that Association President’s Chair is not kept.</li><li> All other Inner Wheel Dignitaries Past District Chairmen Past and Present Association Officers to be seated in the front row.</li><li>Rotary Governor is also to be seated in the front row.</li></ul></p><h5 Class='text-secondary' style='text-align: left;'><b>FOR CONFERANCE INAUGURAL SESSION/CHAIRMAN'S INSTALLATION CEREMONY</b></h5> <img src='/images/innerwheel/conferenceinaugural.png' alt='Chief Guest Image' style='width: 400px; height: 60px;'/>"
     }
   },
 
