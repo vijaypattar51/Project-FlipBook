@@ -13,14 +13,19 @@ const ProfileCardAddress = ({
   cardHeight,
   pageHeader,
   pageSubHeader,
+  imageWidth,
+  imageHeight,
 }) => {
   const cardStyle = {
     width: cardWidth || "10rem",
     height: cardHeight || "45%",
+
+    imageWidth: imageWidth || "80px",
+    imageHeight: imageHeight || "80px",
   };
 
   // Function to create HTML content with dangerouslySetInnerHTML
-  const createMarkup = (content) => ({ __html: content });
+  const createMarkup = (content) => (content ? { __html: content } : null);
 
   return (
     <Container>
@@ -40,6 +45,11 @@ const ProfileCardAddress = ({
               variant="top"
               src={process.env.PUBLIC_URL + imageSource}
               className="custom-profile-pic bg-primary"
+              style={{
+                width: cardStyle.imageWidth,
+                height: cardStyle.imageHeight,
+              }}
+              alt="Profile Image"
             />
             <Card.Body className="custom-profile-text-layout bg-primary text-light">
               {profileTitle && (
