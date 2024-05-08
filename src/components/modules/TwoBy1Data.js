@@ -8,13 +8,12 @@ const TwoBy1Data = ({ twoby1data, profileTitle, item }) => {
   }, []);
   return (
     <>
-     
       <Container>
         {/* Loop through data -> fourby1data */}
-        <h5 style={{ marginTop: "10px" }}>{profileTitle}</h5>
+        <h5 style={{ marginTop: "-10px" }}>{profileTitle}</h5>
         {twoby1data.map((item, index) => {
           return (
-            <Row style={{ height: "250px" }}>
+            <Row className="twoby1data-row" style={{ height: "250px" }}>
               {" "}
               <div className="dotpoint"></div>
               <div className="parentdiv" style={{ height: "250px" }}>
