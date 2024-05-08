@@ -1699,7 +1699,7 @@
   },
   {
     "pageNumber": "204",
-    "component": "OnebyFourProfile",
+    "component": "FourColumnTable",
     "data": {
       "profileTitle": "DISTRICT CHAIRMAN'S OFFICIAL VISITS TO CLUBS",
       "tableHeader": [
