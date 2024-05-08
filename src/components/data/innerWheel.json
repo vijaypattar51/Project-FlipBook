@@ -149,7 +149,7 @@
     "pageNumber": "2",
     "component": "Indexpage",
     "data": {
-      "imagesrc": "/images//Group 302.png",
+      "imagesrc": "/images/innerwheel/Group 302.png",
       "tableofcontent": [
         {
           "title": "DISTRICT CHAIRMAN'S VISIT",
@@ -384,105 +384,19 @@
     }
   },
   {
-    "pageNumber": "1",
-    "component": "ChapterTitle",
-    "data": {
-      "profileTitle": "Profiles & Messages"
-    }
-  },
-  {
-    "pageNumber": "2",
-    "component": "SingleImageProfile",
-    "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
-    "data": {
-      "pageHeader": "<h7 class=highlight><b>Profile</b></h7>",
-      "imageSource": "/images/innerwheel/Trish.jpg",
-      "profileTitle": "<h8 class=text-light><b>Trish Douglas</b></h8>",
-      "profileSubTitle": "<p class='text-light' style='margin: 1px;'>GB &I</p><p class='text-light' style='margin: 1px;'>IIW presidents- 2023-24</p>",
-      "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p>Trish Douglas, Club: Montrose, District: 1, Country: GB&I, Approx. members 11900. As a successful hotelier for over 30 years, I would describe myself as a people person with a caring attitude. My 34 years membership of Inner Wheel have taught me how important these qualities are. I lead from the front yet firmly believe in teamwork in Inner Wheel as in business. Inner Wheel has given me many positive experiences, especially through my involvement in International Service - my absolute passion. I was delighted to be invited to join the Committee organizing the new IIW Covid 19 Charity, had the honor of serving as your Vice President, I would use all this experience for the advancement of Inner Wheel.</p><p>The unprecedented worldwide pandemic with its many restrictions has only served to underline how important our ideals of personal service are. Working together in friendship and with International Understanding we have, through the dedication, kindness and generosity of members proved that Together We Can. Indeed, our first virtual International Inner Wheel Convention demonstrated our commitment to Lead the Change, encouraging us to embrace the three-year social project for the empowerment of women and girls everywhere.</p><p>Strong Women, Stronger World.</p><p>In 1924, 27 forward-thinking, determined, dedicated ladies wishing to serve, were inspired to found our great organization. With that same determination, dedication, and ambition, I will be inspired to pick up the baton and move resolutely towards an inviting new century of Inner Wheel.</p>"
-    }
-  },
-  {
-    "pageNumber": "3",
-    "component": "SingleImageProfile",
-    "data": {
-      "pageHeader": "<h7><b>Message</b></h7>",
-      "imageSource": "/images/innerwheel/Trish.jpg",
-      "profileTitle": "<h8 class='text-light'><b>Trish Douglas</b></h8>",
-      "profileSubTitle": "<p class='text-light' style='margin: 1px;'>GB &I</p><p class='text-light' style='margin: 1px;'>IIW presidents- 2023-24</p>",
-      "profileText": "<style>.profile-text p { margin: 0 0 5px; }</style><p>My Dear Friends,</p> <p>It is with a great sense of honour that I take over the role of International Inner Wheel President for our Centennial Year, a year in which, with your help, we can 'Shine a Light' on all the amazing work that we do in the name of Inner Wheel around the world.</p><p> I chose 'Shine a Light' because sometimes the light does not 'Shine' on all the marvelous projects we are involved in. This past year we have been asked to 'Work Wonders,' and now we have to 'Shine a Light' on all the work wonders we have done and will be doing in this very special year ahead.</p><p> An action goal for 'Shine a Light' - Support mental health and well-being. The action goal is to raise awareness about mental health, provide support and resources for those struggling with mental health issues and promote a culture of self-care, empathy, and compassion.</p><p> 'Project Brighten Lives' A centenary project to celebrate 100 years of Inner Wheel.</p><p> An environmental project to fit with the resources of clubs or districts - 'Shine a Light' on improving public areas for community enjoyment; raising money to refresh or rebuild community facilities (money can be raised by clubs and districts to fund larger projects such as these)</p>"
-    }
-  },
-
-  {
     "pageNumber": "4",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<p>Simple projects to 'Shine a Light on providing and maintaining gardens for public use or for enjoyment of residents in retirement homes, I'm sure all of us have a retirement home in our town, or a YMCA garden that needs refreshed, let us all 'Brighten Lives'.</p><p>In some countries Inner Wheel could 'Shine a Light' on school projects, ie planting trees, this helps our environment as our climate is changing rapidly- from unseasonal heatwaves and torrential rain to extreme floods,storms, wildfires and prolonged droughts.</p><p> My dear fellow members I wish you all well in this our Centennial Year, I know that you will all 'Shine a Light' throughout the world in the name of our wonderful organisation - Inner Wheel!</p><p> My love to you all </p><p> Trish x</p>"
+      "pageTitle": "Inner Wheel Prayer",
+      "pageText": " <div class='prayerpage-container fw-bold'><div style='margin-left:10px;'> In still in us 'O' Lord, The true meaning of friendship </div> <div class='pb-0'> Never let us forget that, We are all Thy children </div> <div class='pb-0'> Notwithstanding the differences in our Cultures and creeds </div> <div class='pb-0'> Endow us with a desire to Serve our fellowmen </div> <div class='pb-0'>Remembering that we too often need help </div> <div class='pb-0'> Whenever or Wherever the Needs for service arises Help us to be ready to serve </div> <div class='pb-0'> Endeavouring to make our Badge of Inner Wheel worthwhile </div> <div class='pb-0'> Ensuring that we have not </div> <div class='pb-0'>Lived in vaintt.</div> <div class='pb-0' style='margin-left:270px;'>-SILLA ARDESHIR</div> <h5 style=' textAlign: center; margin-top: 20px; margin-bottom: 20px;'> A LITTLE BACKGROUND ON HOW OUR INNER WHEEL PRAYER ORGANIZED </h5> <p class='pb-0'> Way back in 1970, Silla Ardeshir, a young member from India attended one of the meetings of a local club in Australia. At the beginning of the meeting, she heard the members recite a collect. She was impressed with that & felt why not one for her home club, Inner Wheel Club of Bombay. She brought back the collect with her and India being a diverse country, she made the changes in it to suit the country and presented it to her club. Soon the other clubs too adopted this & thus the Inner Wheel Prayer was brought to suit our Association. </p></div>"
     }
   },
   {
     "pageNumber": "5",
-    "component": "GoalsModule",
-    "backgroundimage": "image/innerwheel/Trish.jpg",
+    "component": "EmptyHTMLPage",
     "data": {
-      "pageTitle": "Educate, Elevate & Evolve",
-      "pageSubTitle": "AIM",
-      "goalsmodule": [
-        "Create Mentorship Programme to connect girls with successful women in different fields.",
-        "Distribute educational material to promote positive self-image. Focus on countering negative media influences.",
-        "Digital Literacy Programmes for girls in overlooked communities",
-        "Workshops and Training Sessions for skills and knowledge to pursue career in non-traditional fields.",
-        "Education and Job Training for women in overlooked communities aiming economic independence.",
-        "Collaborate with organisations/companies for Skill Development and Training. Training in self defence.",
-        "Extensive projects on Health Checkups & Awareness of Health & Hygiene"
-      ]
-    }
-  },
-  {
-    "pageNumber": "6",
-    "component": "TextWithPoints",
-    "data": {
-      "pageTitle": "CHECK LIST FOR CLUBS FOR DISTRICT",
-      "pageSubTitle": "CHAIRMAN'S VISIT",
-      "imageSource": "/images/innerwheel/checkmark.png",
-      "textwithpoints": [
-        "Collar and Pins (President, Secretary, Treasurer and ISO) Gong and Gavel.",
-        "IIW Constitution and Association Byelaws Book.",
-        "Association Guidelines Book.",
-        "District Directory (With new addition and Corrections)",
-        "Original Club Charter (Framed) and 1 or 2 photo copies.",
-        "Attendance Register and Minutes Book for Executive Committee Meeting.",
-        "Attendance Register and Minutes Book for General Body Meeting.",
-        "Correspondence Files: From Club, District, Association & IIW Maintained by:  ⭐President ⭐Secretary ⭐Treasurer ⭐ISO ",
-        "Attendance Register and Minutes Book for General Body Meeting."
-      ]
-    }
-  },
-  {
-    "pageNumber": "7",
-    "component":"EmptyHTMLPage",
-    "data": {
-      "pageText": "<img src='images/innerwheel/page 07.jpg'alt='t' style='height:450px;width:400px;'/>"
-    }
-  },
-  {
-    "pageNumber": "7",
-    "component": "TextWithPoints",
-    "data": {
-      "pageTitle": "CHECK LIST FOR CLUBS FOR DISTRICT",
-      "pageSubTitle": "CHAIRMAN'S VISIT",
-
-      "textwithpoints": [
-        "Club History",
-        "Newspaper Cuttings File",
-        "Chairman's Remarks Book",
-        "Club Property Book",
-        "Photo Album",
-        "Club Flag",
-        "A visit to project site can be arranged.",
-        "Letter Head, Envelope and Club Stamps "
-      ]
+      "pageTitle": "इनरव्हील प्रार्थना",
+      "pageText": "<div class='prayer-container'><div>मित्रभाव के सत्यधर्म को &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  हो सकती है यह याद रहें।</div> <div>हम सब ही है तेरे बालक &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; सेवा करने की जरूरते </div> <div>हम सब ही है तेरे बालक &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; जब भी कहीं भी आन पड़े। </div> <div>भूले न यह इतना कर दो। &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; सेवा करने की सब जन को </div> <div>धर्म और संस्कृति भेदों का &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; तत्पर हम सब डटे रहे। </div> <div>मन में नहीं स्थान रहे। &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; इनरव्हील की शान बढ़ायें। </div> <div>सभी मानवों की सेवा का &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;यह वर हमें प्रदान करो।</div> <div>हमें सदा ध्यान रहे। &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; मानव जीवन व्यर्थ न जाये।</div> <div>आवश्यकता हमें मदद की &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; प्रभु यह कृपा प्रदान करो।</div><h5 style='margin-top:20px;  display: flex;align-items: center; justify-content: center;'>इनरव्हील प्रार्थना</h5><div>हे परमेश्वरा ! मैत्रीचा खरा अर्थ तू आमच्या अंतःकरणात ओतप्रोत भर,</div><div> आम्ही सर्व तुझी लोकरे आहोत याचे आम्हाला कदापि विस्मरण होऊ देऊ नकोस</div> <div style='margin-top:8px;'>आपापसातील वांशिक व सांस्कृतिक भिन्नता विसरुन</div><div> मानवजातीची सेवा करण्याची प्रेरणा आम्हाला दे.</div> <div style='margin-top:8px;'>सर्वांना नेहमी मदतीची गरज असते हि जाणीव ठेवून </div><div> मदतीचा हात सतत पुढे करण्यास प्रवृत्त कर.</div> <div style='margin-top:8px;'>हे प्रभो! आम्ही नेहमी सेवातत्पर राहावे</div> <div>म्हणून तू आमच्या पाठीशी राहा.</div> <div style='margin-top:8px;'>आपल्या जीवनाचे सार्थक झाल्याची प्रचिती यावी</div> <div>आणि इनर व्हालीच्या बोधचिन्हाच्या सन्मान राहावा</div> <div>यासाठी आम्हाला सतत प्रयत्नशील ठेव.</div></div>"
     }
   },
   {
@@ -493,196 +407,7 @@
     }
   },
   {
-    "pageNumber": "8",
-    "component": "ChapterTitle",
-    "data": {
-      "profileTitle": "KNOW YOUR INNER WHEEL"
-    }
-  },
-  {
     "pageNumber": "9",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageTitle": "WHAT IS INNER WHEEL?",
-      "imageSource": "/images/innerwheel/image1.jpg",
-      "pageText": "<img src='/images/innerwheel/innerwheel.png' alt='innerwheel' style='display: block; margin: 0 auto; margin-bottom:30px;'  /><p>Inner Wheel is the Largest women's voluntary service organization. It is a recognized voluntary non-governmental organization to help and serve the needy and underprivileged sections of the society. In recognition of its social service, it has got representation in the united nations economic and social council for matters on women and child welfare.</p><p>The Inner Wheel concentrates upon FRIENDSHIP AND PERSONAL SERVICE. Each club selects its own charities and channels of service. One of the greatest features of Inner Wheel is the opportunity given to its members the world over to get to know one another, thus contributing to International Friendship and Understanding. The Inner Wheel Logo has Friendship & Service which are its two basic doctrines.</p>"
-    }
-  },
-  {
-    "pageNumber": "10",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageTitle": "WHY JOIN INNER WHEEL?",
-      "pageText": "<h6>1. Friendship:</h6><p> Inner Wheel provides one of the most basic human needs, the need for friends and fellowship.</p> <h6>2. Personal Growth and Development:</h6><p> Membership in Inner Wheel continues one's growth and education in human relations and personal development.</p> <h6>3. Leadership Development:</h6><p> Inner Wheel is an organization of service minded and capable personalities. Serving in Inner Wheel positions is like a College education in leadership, learning how to motivate, influence and lead people from different walks of life.</p> <h6>4. Fun:</h6><p> Inner Wheel is fun. A lot of fun. Each meeting is fun. The Club projects are fun. Social activities are fun and the service in fun.</p> <h6>5. Public speaking skills:</h6><p> Many individuals who joined Inner Wheel were afraid to speak in public earlier. Inner Wheel develops confidence and skills and provides an opportunity in public communication,</p>"
-    }
-  },
-  {
-    "pageNumber": "11",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageTitle": "WHY JOIN INNER WHEEL?",
-      "pageText": "<h6>6.Citizenship in the world:</h6><p> Every Inner Wheel member proudly wears a pin that says inner wheel which isspread in 103 Nations worldwide.</p> <h6>7. Entertainment:</h6><p> Inner Wheel has conferences conventions,Assemblies, Institutes and workshops that provide entertainment in addition to Inner Wheel Information, education and service.</p> <h6>8. Cultural Awareness:</h6><p> Around the world, practically every religion, country, culture, race, creed, political persuasion, language, colour and ethnic identity is found in Inner Wheel. It is a cross section of the world's most prominent citizens from every background. Inner Wheel Members become aware of other cultures and learn to live and work with people every where. They become better citizens of the country they belong to in the process.</p> <h6>9. Nice People:</h6><p> Inner Wheel Members above all are nicest People on the face of the earth. Of course they are the most important people, but they realize that it is more important to be nice.</p> <h6>10. The Opportunity to Serve:</h6><p> Inner Wheel is a Service Organization. It provides ample opportunities and varieties in the field of service to the community.</p>"
-    }
-  },
-
-  {
-    "pageNumber": "12",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageTitle": "SIGNIFICANCE OF 10th JANUARY",
-      "imageSource": "/images/innerwheel/image1.jpg",
-      "pageText": "<img src='/images/innerwheel/innerwheel.png' alt='innerwheel' style='display: block; margin: 0 auto; margin-bottom:30px;' /><p>We celebrate 10th January as International Inner Wheel Day. The idea of celebrating this day wasput forth by the second IIW President Mrs. Helena Foster. She chose this special day because it was on 10th January 1924 that the first Club was formed and the name ‘INNER WHEEL' was adopted. Mrs. Helena had said \"I would like to have one day in the year whenall Inner Wheel members do something special andthink of their fellow Members around the world, to do some kind of personal service.\"</p><p>This Day has now become a wonderful opportunity for all of us, to take out the time for any worthy cause.</p>"
-    }
-  },
-  {
-    "pageNumber": "13",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageTitle": "SIGNIFICANCE OF THE INNER WHEEL EMBLEM",
-      "pageText": "<h5 style='margin-left:60px;'>FRIENDSHIP AND SERVICE</h5><p>The official Inner Wheel emblem consists of 2gear wheels, one inside the other, with 6 spokes radiating out ward from the center hub. there are 24teeth (cogs) on both the wheels. The word INNER appears at the top and the word WHEEL appears at the bottom of the rim.</p><p>It also has <h8 style='color:#215FAB;'> official Colors.</h8> The emblem must be <h7 style='color:gold;'> golden</h7> in color and the inner and the outer wheels must be <h8 style='color:#215FAB;'>royal blue</h8> in color.The words <h7 style='color:gold;'>INNER WHEEL</h7> should be golden in color.</p><p> PDC Mrs. Jean Parkin, from District 04 says,\" The logo is obviously a gear of wheel and the <h8 style='color:#215FAB;'>TEETH</h8> on the outer side represent the <h8 style='color:#215FAB;'> CLUBs</h8> around the world. If one of these teeth breaks off, the gear may slip abit, but it continues its work.  The <h8 style='color:#215FAB;'>6 SPOKES</h8> represent the<h8 style='color:#215FAB;'> OFFICERS </h8>and service committees, even if one of these fails the movement will continue. The <h8 style='color:#215FAB;'> TEETH </h8> of inner side of the wheel represent the work we do. If one of these teeth gets broken, the rest will continue to benefit. The <h8 style='color:#215FAB;'> DOT IN THE MIDDLE </h8> is the <h8 style='color:#215FAB;'>INDIVIDUALMEMBER,</h8> if the <h8 style='color:#215FAB;'> HUB FAILS, NOTHING WILL WORK.\"</h8> so don't forget to oil the HUB, which helps to make the GEAR run smoothly.</p>"
-    }
-  },
-  {
-    "pageNumber": "14",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageTitle": "FLASH BACK",
-      "pageText": "<p>As we all know, Inner Wheel came to India in 1955. It has been along journey from the day the first Inner Wheel Club was formed in Manchester in 1924.</p><p> The Inner Wheel movement slowly gathered momentum and soon acquired a stature and semblance of maturity 1955 to 1968 was a period when efforts were made to give India place of importance on the international Inner Wheel map and finally India was given the privilege of having a National Council of Inner Wheel Clubs in India and Sri Lanka. As the clubs in India increased, it was a necessary step that a National Council would look after the working of the clubs in India and Sri Lanka and its head would be known as IIWR (International Inner WheelRepresentative). In 1968, when the National Council was formed, Dr. (Mrs.)Malati Rana of Naysari, Gujarat became the first IWR. She held this office for two years. She was able to consolidate the clubs and take the initial steps to give a firm direction to Inner Wheel in India.</p><p> As the time moved on, Dr. Dipika Shah of Ahmedabad became the IIWR in 1970-1971. She continued the efforts to give a strong foundation to Inner Wheel. Unfortunately, she is no more with us.</p>"
-    }
-  },
-  {
-    "pageNumber": "15",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageTitle": "",
-      "pageText": "<p>In 1971 Mrs. Malathi Rama Krishna Rao from Bangalore took over as the IIWR. She was a firm disciplinarian and many of us have very fond memories of her leadership. From 1972-1974, we had a very petite, graceful and wonderful leader Mrs. Meher N.Framjee, who lived in Agra physically, but actually lived in the hearts of all, with her immense charm and rapport with so many of us. She led the country for two years and then moved to Mumbai from Agra. A Role Model to most of us, she was extremely active and was seen at most of the Triennial Conferences.</p><p> Mrs. Asma Mascati was a very quiet and sober personality,extremely talented and versatile. She lived in Surat and was our IIWR in 1974-1975. In 1975 Mrs. Nagamani Chandrashekhar took over as the IIWR. She hailed from Bangalore and looked after the National Council in its final phase because in 1976 we were honoured to have our Association of Inner Wheel Clubs in India and Sri Lanka. These stalwarts sowed the seeds of Inner Wheel in India and gave our country a tremendous leadership and a semblance of stature and dignity.</p><span class= 'fw-bold text-center'><p> We hail and salute these Shining Stars Our Past IIWRS.<br> (Credit: Past IIW President Mrs. MinnaKapur)</p></span>"
-    }
-  },
-  {
-    "pageNumber": "16",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageTitle": "GLIMPSES OF INNER WHEEL HISTORY",
-      "pageText": "<ul>1.The First Inner Wheel Club of the world - The Manchester Club (England) - was born on the 10th January 1924.This day is observed as the Inner Wheel Day.</ul><ul>2.The inaugural meeting was held in Manchester on 15th Nov.1923, attended by 27 members.</ul><ul>3. The First Inner Wheel District No. 5 (England) was born in 1928.</ul> <ul>4.The First Overseas Club was born in Ballarat, Australia in 1931.</ul> <ul>5.The First Overseas Inner Wheel District - The Netherlands District, was formed in 1948. Later the same was numbered as District 26.</ul> <ul>6. On 6th May 1934 the Association of Inner Wheel Clubs inGreat Britain and Ireland came into existence.</ul><ul>7. In 1967, International Inner Wheel was formed, The First Conference was held at Brighton and Mrs. L. Weightman became the First President of International Inner Wheel.</ul><ul>8. The First IW Convention was held at The Hauge,Netherlands.</ul>"
-    }
-  },
-  {
-    "pageNumber": "17",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageTitle": "",
-      "pageText": "<ul>9. In 1949 it was decided to appoint a full time salaried Secretary meet the needs of the business side of the Association of GB & Mrs. Elizabeth Eaton was the First Secretary.</ul> <ul>10. In 1936 it was decided to mark the occasion of a Club's formation by granting a Certificate of Membership which is now called \"Charter\".</ul> <ul>11. The First Club in India, Inner Wheel Club of Anmedabad was formed in 1956.</ul> <ul>12. Mrs. Minnie Camma was the Charter President of Inner Wheel Club of Ahmedabad and the First Club President of India.</ul><ul>13.The First Inner Wheel District in India was formed in 1965.The District at First was numbered 75 and later as District 305.</ul> <ul>14. Mrs. Malati Rana was appointed the First IW Representative 1968.</ul> <ul>15. The Association of Inner Wheel Clubs in India and Sri Lanka was born in 1976. Mrs. Raksha Mehta was the First President of the Association.</ul>"
-    }
-  },
-  {
-    "pageNumber": "18",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageTitle": "",
-      "pageText": "<ul>16. From India there have been six ladies to honour the highest office of International Inner Wheel President</ul><span class='fw-bold '><ul>1986-87 -Mrs. Minna Kapur</ul><ul>1993-94 -Mrs. Anita Agarwal</ul><ul>2007-08 -Mrs. Kamla Ramakrishnan</ul><ul> 2010-11- Mrs. Pallavi Shah</ul><ul> 2014-15 -Mrs. Abha Gupta</ul><ul> 2017-18- Dr. Mrs. Kapila Gupta</ul><ul> 2020-21- Dr. Mrs. Bina Vyas</ul></span> <ul>17. The First Conference of the Association was held in the year 1977 in Mumbai </ul><ul>18.Sri Lanka and Bangladesh are no more in the Association of Inner Wheel Clubs in India.</ul> <ul>19. Inner Wheel Club of Port Blair is the First Club in the Union Territory of Andaman and Nicobar Islands added to the Association of Inner Wheel Clubs in India in 1993-1994 by District 329.</ul>"
-    }
-  },
-  {
-    "pageNumber": "19",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageTitle": "",
-      "pageText": "<ul>20. A book of practical guidelines for Association, District and Clubs were prepared and printed on behalf of Association of Inner Wheel Clubs in India by Past Association President Dr. Saroj Lalwani in the year 1979-1980 (First Edition), and the revised guidelines in the year 2006-2007 (Second Edition) and (Third Edition) in 2015-2016.</ul> <ul>21. PAP Dr. Kapila Gupta was elected as IIW Treasurer. She is the first Indian to be elected as IW Treasurer from period of 2013-2016.</ul><ul>22.Dr. Kapila Gupta after finishing her term as IIW Treasurer got elected as IIW Vice-President. She is first from India to be elected for IIW Executive Committee in prime post in 2nd consecutive term in continuity. She was IIW President for the year 2017-18.</ul> <ul>23. PAP Azhaghu Annamalai second Indian lady to be elected as International IW Treasurer and hold the post for 3 Consecutive years.</ul> <ul>24. PIIWP Kamala Ramkrishnan was 1st to be elected as IIW Editor in 2003-04.</ul> <ul>25. PAP Gomathi Vishwanathan was IIW Editor for the year 2010-11.</ul><ul>26. Association has now got its own office premises. The address is 963, Avinashi Road, Kalaikathir Buildings, Pappenaickenpalayam, Coimbatore 641037.</ul>"
-    }
-  },
-  {
-    "pageNumber": "20",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageTitle": "",
-      "pageText": "<ul>27. PAP Mrs. Bina Vyas was elected as IIW President for the year 2020-21.</ul> <ul>28. The 18th IIW Convention was hosted by India for the first time and also was chaired by a IIW President Dr. Mrs. Bina Vyas from India, at Jaipur on virtual Platform from 3rd to 6th March 2021.</ul> <ul>29. PAP Mrs. Sarita Lunani, the third Indian lady to be elected as International Inner Wheel Treasurer for the year 2021-22. And elected for the next consecutive year 2022-23.</ul> <ul>30. PAP Mrs. Prabha Raghunandan , the third Indian lady to be elected as IIW Editor for the year 2022-23.</ul><ul>31. IIW centenary celebration and nineteenth IIW convention was held at Manchester UK from May 7th to 10th 2024.</ul>"
-    }
-  },
-
-  {
-    "pageNumber": "21",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageTitle": "JOURNEY OF INNER WHEEL",
-      "pageText": "<p>Mrs. Margarette Oliver Golding (Nee MargaretteOwen) took the first step in 1923 to from an organization,which is today considered as one of the largest organizations of women in the world.</p><p>The wives of Rotarians in Great Britain and Ireland worked together with their husbands to help them in their Rotary projects and social service. As a result, the wives became acquainted with the projects and the friendship which resulted in the Club formation. In 1924 Mrs.Margarette, started the First Inner Wheel Club in Manchester in England.</p> <p>From the carefully preserved Minutes, we come to know that 27 Members were present for the first inauguralMeeting of the first IW Club in the world. The Objects were clearly defined as FRIENDSHIP AND SERVICE.</p> <p>Mrs. Gladys Mabel Nixon, the first Secretary and the back room girl, shouldered all the responsibilities but never got any recognition and shunned the limelight. She ably assisted Mrs. Margarette Oliver Golding. She was the founder Secretary of IWC of Manchester and of District 05 and was appointed as Association Secretary in 1935.</P>"
-    }
-  },
-  {
-    "pageNumber": "22",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageTitle": "",
-      "pageText": "<p>Mrs. Margarette Oliver Golding never dreamt of sucha huge organisation spread all over the world with lakhs of Inner Wheel Members fulfilling her dream of ‘Friendship and Service’. She passed away on 2nd May 1939.</p> <p>In 1949 the First Association of Inner Wheel Clubs was formed with Mrs. Millicent Gaskell, a member of CloneClub, District 19 as its President. The first Annual Conference was held in Blackpool in 1966. It was decided that an International Association should be formed to operate from 1st July 1967. And hence, the formation of Clubs, Districts.Association and International Inner Wheel took place.The aims and objectives remained the same. They are:</p> <span class='fw-bold'><ul>To Promote Friendship</ul> <ul>To Encourage the Ideals of Personal Service</ul> <ul>To Foster International Understanding.</ul></span> <p>In 1967, Mrs. Lavender Weightman became the first IIW President at the Brighton Conference. The Constitution was framed and the tradition of IIW Convention was started.</p><p>The global movement of Inner Wheel entered India in the year 1955, The first Inner Wheel Club was Formed in Ahmedabad (Gujarat). In 1964, 20 IW Clubs with 75 representatives met in the historic city of Surat.</p>"
-    }
-  },
-  {
-    "pageNumber": "23",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageTitle": "",
-      "pageText": "<p>Where Mrs.Dorothy Hitching graced the occasion, within two years the No. of IW Clubs in India became 27 and in 1965, the movement gave birth to the First District No. 75 with Mrs.Asma Mascati as its founder chairman (1965-66). This District was later numbered as District 305. The Second District in India was District 315 and the Founder Chairman was Mrs. Purviz H. Banarjee (1966).</p><p> The Third District in India was our District 317 formed in 1967 in Old Mysore State with Mrs. Malati Rao as its founder District Chairman and the Fourth District in India was District 310, with Mrs. MeherFramjee as its Founder Chairman.</p> <p>Mrs. Weightman visited India in December 1968 and conveyed the idea of forming the National Council for Inner Wheel Clubs in India. The Preliminary Meeting was held in Bombay, which was attended by the IW Members from Districts 305, 315, 317 and 310. The Association of Inner Wheel Clubs in India and Sri. Lanka was formed in 1976.</p>"
-    }
-  },
-  {
-    "pageNumber": "24",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageTitle": "JOURNEY OF IW DISTRICT 317",
-      "pageText": "<p>Though District 317 came into existence later Inner Wheel Club of Sangli was the First Club to be formed on 30th May 1967. It was then a Non-Districted Club. In April1968, our District was formed with Clubs in Bangalore,Mysore and Tumkur. From 1970 to 1973, IWC of Sirsi,Panjim, Raichur, Hubli, Hospet and Bellary were formed. In 1974, all these Clubs were joined to form the new Inner Wheel District 317. <h8 style='color:#215FAB;'> Mrs. Kamala lyengar from IWC Hubli took the initiative in bringing all the Clubs together and forming New Inner Wheel District 317.</h8> In 1977 and 1984,our District was bifurcated and some of the Clubs from our District were transferred to other Districts like District 316,318 and 313.</p> <p>Now our District comprises of <h8 style='color:#215FAB;'> Northern part of Karnataka Southern part of Maharashtra and entire state of Goa,</h8> with Members from 74 Clubs. Our District is now 50 years old. <h8 style='color:#215FAB;'>49 Past District Chairmen </h8> of our District have served the District with great ability and efficiency. All of them have tried to expand our District. Inner Wheel Members in our District come from different castes, communities and religions, wearing different clothes and speaking different languages, but all are bound together with the strong bond of FRIENDSHIP, It represents the best example of Unity in Diversity. The Clubs in our District are serving the community by undertaking various Projects for the betterment of the community, which depicts the best example of SERVICE.</p>"
-    }
-  },
-
-  {
-    "pageNumber": "25",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageTitle": "",
-      "pageText": "<p>1.Our District has also worked at the Association level. PDC Mrs. Smita Shirgaonkar from IWC Miraj, PDC Mrs.Maneck Kapadia from IWC Belgaum and PDC Mrs. Vidyut Shah from IWC Kolhapur have served as Association Treasurer. PDC Mrs. Ratna Behere will be elected as Association Secretary for the year 2022-23.</p> <p>2.PAT Mrs. Smita Shirgaonkar from IWC Miraj, the first lady from Dsitrict 317 who received the prestigious Margarette Golding award for the year 2019-20 for her commendable service to the community.</p><p>3. IPDC Mrs. Ratna Behere served as Association Secretary for the year 2022-23.</p> <style> .clubofficial-card::before, .clubofficial-card::after {  top: 50% !important;  }</style> <p class='clubofficial-card d-flex justify-content-center flex-column px-5' style='height:150px;width:100%;top:50%;background-color:gray;text-align:center;position:relative;overflow:hidden; text:center; margin-top:50px;'><span class='fs-4 fw-bold'><q  class='text-white' style=''>Teamwork means that you are willing to compromise when it is best for the team to advance to reach their goals.</q></span><br>Byron Pulsifer <div><img src='/images/innerwheel/pen_icon.png' alt='pen_icon image' style='padding-left:300px; position:relative; top:-200px;'/></div></p>"
-    }
-  },
-
-  {
-    "pageNumber": "26",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageTitle": "Who Can Become a Member?",
-      "pageText": "<p><p>A female above 18 years can take up membership which is classified into 3 Catagories.</p><ul>1. Active Membership</ul> <ul>2. Honoured Active Membership</ul> <ul>3. Honorary Membership</ul><p>A Member May Belong to 1 Club only.</p><h5>1.Active Membership can be taken up by</h5><ul>a. Women related to present or former Inner Wheel Member.</ul> <ul>b. Women related to Rotarians, Rotractor’s or former Rotarians.</ul> <ul>c. Women who have been invited to join-provided that a majority of the Club members agree.</ul><p>Note: In clubs where the majority of members are from Inner Wheel or Rotary families, any member proposing a new invited member should give the proposed members biodata to the club president who will present it in club EC meeting and if they agree then in the coming general body meeting President will announce and hold a secret ballot. For the proposed member to become a member, she must get minimum 2/3rd majority. For clubs opened with members invited to join Inner Wheel, this process need not be followed.</p></p>"
-    }
-  },
-  {
-    "pageNumber": "27",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageTitle": "",
-      "pageText": "<h5>2.Honoured Active Membership:</h5><p>A Club may confer Honoured Active Membership on an Active Member who has given outstanding service to Inner Wheel. The Club will pay the Member’s due for the year in which Honoured Active Membership is awarded. In the following years, she retains Honoured Active Status but pays all her own dues. Such a Member retains all the rights of Active Membership for life or until she leaves Inner Wheel.</p><h5>3. Honorary Membership:</h5><p>Clubs may invite up to 4 female Members whom they wish to honor to become Honorary Members. Honorary Members have no vote and cannot hold office in a Club. Such member shall be subject to nomination and election annually. Having served for at least 2 years within a Club, Honorary Members may be offered Membership as Active Members providing the majority of the Club agrees. These Members shall then have Active Members rights. This category of Membership must not exceed 4 at any given time. Members who transfer to other Clubs will be admitted as Active Members of those Clubs.</p>"
-    }
-  },
-  {
-    "pageNumber": "28",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageTitle": "INNER WHEEL ABBREVIATIONS",
-      "pageText": "<style>table { border-collapse: collapse; width: 100%; } th, td { border: 1px solid black; padding: 0px; padding-left:5px } th { background-color: #f2f2f2; }</style><table > <tr> <td>IIW</td> <td>International Inner Wheel</td> </tr> <tr> <td>IWC</td> <td>Inner Wheel Club</td> </tr> <tr> <td>IWD</td> <td>Inner Wheel District</td> </tr> <tr> <td>DC</td> <td>District Chairman</td> </tr> <tr> <td>PDC</td> <td>Past District Chairman</td> </tr> <tr> <td>PP</td> <td>Past President</td> </tr> <tr> <td>IPP</td> <td>Immediate Past President</td> </tr> <tr> <td>ASSN.</td> <td>Association</td> </tr> <tr> <td>AC Member</td> <td>Association Council Member</td> </tr> <tr> <td>PAP</td> <td>Past Association President</td> </tr> <tr> <td>SEC</td> <td>Secretary</td> </tr> <tr> <td>Jt.SEC.</td> <td>Joint Secretary</td> </tr> <tr> <td>TRE</td> <td>Treasurer</td> </tr> <tr> <td>VP</td> <td>Vice President</td> </tr> <tr> <td>IPAP</td> <td>Immediate Past Association President</td> </tr> <tr> <td>ISO</td> <td>International Service Organizer</td> </tr> <tr> <td>ESO</td> <td>Extension Service Organizer</td> </tr> <tr> <td>CCCC</td> <td>Constitution & Credential Committee Chairman</td> </tr> <tr> <td>NR</td> <td>National Representative</td> </tr> <tr> <td>Dy. NR</td> <td>Deputy National Representative</td> </tr> <tr> <td>IIWR</td> <td>International Inner Wheel Representative</td> </tr> <tr> <td>Dist</td> <td>District</td> </tr> <tr> <td>DEC</td> <td>District Executive Committee</td> </tr> <tr> <td>DCM</td> <td>District Committee Meeting</td> </tr> <tr> <td>GBM</td> <td>General Body Meeting</td> </tr> <tr> <td>COTI</td> <td>Club Officer’s Training Institute</td> </tr> <tr> <td>PIIWP</td> <td>Past International Inner Wheel President</td> </tr> <tr> <td>PIIWBD</td> <td>Past International Inner Wheel Board of Directors</td> </tr> <tr> <td>IPIIWP</td> <td>Immediate Past International Inner Wheel President</td> </tr> </table>"
-    }
-  },
-  {
-    "pageNumber": "29",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageTitle": "Know Your HIERARCHY IN INNER WHEEL ",
-      "pageText": "<p>The hierarchy of Inner Wheel shows that at the apex is the International Inner Wheel under which is the association consisting of various Districts and at the end are the clubs with its members providing selfless service. Every level ofInner Wheel has its Governing Body to help smooth functioning of Inner Wheel.</p><img src='/images/innerwheel/InnerWheelFlow1.png' alt='InnerWheelFlow1 Image' style='height:200px;width:400px;'/><img src='/images/innerwheel/InnerWheelFlow2.png' alt='InnerWheelFlow2 Image' style='height:160px;width:400px;'/>"
-    }
-  },
-  {
-    "pageNumber": "30",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageTitle": "Know Your HIERARCHY IN INNER WHEEL",
-      "pageText": "<img src='/images/innerwheel/InnerWheelFlow3.png' alt='InnerWheelFlow2 Image' style='height:200px;width:400px;'/>"
-    }
-  },
-  {
-    "pageNumber": "31",
     "component": "FourBy1Data",
     "data": {
       "pageTitle": "Association Executive Committee 2023-24",
@@ -715,14 +440,268 @@
     }
   },
   {
-    "pageNumber": "47",
+    "pageNumber": "13",
+    "component": "OnebyFourProfile",
+    "data": {
+      "pageHeader": "District Constitutional & Credential Committee",
+      "pageSubHeader": "Constitutional & Credential Committee Chairman",
+      "imageSource": "/images/innerwheel/image1.jpg",
+      "profileTitle": "PDC Mrs. Jyoti Madiman",
+      "address": "Madiman Complex, Next to Canara Bank, Deshpande Nagar Neeligin Road, Hubballi, Karnataka - 580029",
+      "district": "<b>IWC Hubbali MT</b>",
+      "contactNo": "9986160566",
+      "emailId": "madimanjyoti@gmail.com",
+      "cardWidth": "300px",
+      "cardHeight": "255px",
+      "profileData": [
+        {
+          "imageSource": "/images/innerwheel/Jyoti.jpg",
+          "profileTitle": "<div style='font-size: 8px;'>PDC Mrs. Radhika Gokhale</div>",
+          "profileSubTitle": "<p  class='text-light' style='margin: 1px;'>IWC Hubbali Midtown</p><p class='text-light' style='margin: 1px;'>9448053337</p>",
+          "cardWidth": "6rem",
+          "cardHeight": "180px",
+          "imageWidth": "80px",
+          "imageHeight": "80px"
+        },
+        {
+          "imageSource": "/images/innerwheel/Meenakshi.jpg",
+          "profileTitle": "<div style='font-size: 8px;'>PDC Dr. Sayali Prabhu</div>",
+          "profileSubTitle": "<p  class='text-light' style='margin: 1px;'>IWC Kudal</p><p  class='text-light' style='margin: 1px;'>9422434365</p>",
+          "cardWidth": "6rem",
+          "cardHeight": "180px",
+          "imageWidth": "80px",
+          "imageHeight": "80px"
+        },
+        {
+          "imageSource": "/images/innerwheel/Laxmi.jpg",
+          "profileTitle": "<div style='font-size: 8px;'>IWC Dr. Vanita Talaulikar</div>",
+          "profileSubTitle": "<p  class='text-light' style='margin: 1px;'>IWC Ponda Hillitown</p><p  class='text-light' style='margin: 1px;'>9422593623</p>",
+          "cardWidth": "6rem",
+          "cardHeight": "180px",
+          "imageWidth": "80px",
+          "imageHeight": "80px"
+        },
+        {
+          "imageSource": "/images/innerwheel/Indrani.jpg",
+          "profileTitle": "<div style='font-size: 8px;'>PDC Lata Kittur</div>",
+          "profileSubTitle": "<p  class='text-light' style='margin: 1px;'>IWC Belgaum</p><p  class='text-light' style='margin: 1px;'>9449505836</p>",
+          "cardWidth": "6rem",
+          "cardHeight": "180px",
+          "imageWidth": "80px",
+          "imageHeight": "80px"
+        }
+      ]
+    }
+  },
+  {
+    "pageNumber": "14",
+    "component": "ChapterTitle",
+    "data": {
+      "profileTitle": "Profiles & Messages"
+    }
+  },
+  {
+    "pageNumber": "15",
+    "component": "SingleImageProfile",
+    "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
+    "data": {
+      "pageHeader": "<h7 class=highlight><b>Profile</b></h7>",
+      "imageSource": "/images/innerwheel/Trish.jpg",
+      "profileTitle": "<h8 class=text-light><b>Trish Douglas</b></h8>",
+      "profileSubTitle": "<p class='text-light' style='margin: 1px;'>GB &I</p><p class='text-light' style='margin: 1px;'>IIW presidents- 2023-24</p>",
+      "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p>Trish Douglas, Club: Montrose, District: 1, Country: GB&I, Approx. members 11900. As a successful hotelier for over 30 years, I would describe myself as a people person with a caring attitude. My 34 years membership of Inner Wheel have taught me how important these qualities are. I lead from the front yet firmly believe in teamwork in Inner Wheel as in business. Inner Wheel has given me many positive experiences, especially through my involvement in International Service - my absolute passion. I was delighted to be invited to join the Committee organizing the new IIW Covid 19 Charity, had the honor of serving as your Vice President, I would use all this experience for the advancement of Inner Wheel.</p><p>The unprecedented worldwide pandemic with its many restrictions has only served to underline how important our ideals of personal service are. Working together in friendship and with International Understanding we have, through the dedication, kindness and generosity of members proved that Together We Can. Indeed, our first virtual International Inner Wheel Convention demonstrated our commitment to Lead the Change, encouraging us to embrace the three-year social project for the empowerment of women and girls everywhere.</p><p>Strong Women, Stronger World.</p><p>In 1924, 27 forward-thinking, determined, dedicated ladies wishing to serve, were inspired to found our great organization. With that same determination, dedication, and ambition, I will be inspired to pick up the baton and move resolutely towards an inviting new century of Inner Wheel.</p>"
+    }
+  },
+  {
+    "pageNumber": "16",
+    "component": "SingleImageProfile",
+    "data": {
+      "pageHeader": "<h7><b>Message</b></h7>",
+      "imageSource": "/images/innerwheel/Trish.jpg",
+      "profileTitle": "<h8 class='text-light'><b>Trish Douglas</b></h8>",
+      "profileSubTitle": "<p class='text-light' style='margin: 1px;'>GB &I</p><p class='text-light' style='margin: 1px;'>IIW presidents- 2023-24</p>",
+      "profileText": "<style>.profile-text p { margin: 0 0 5px; }</style><p>My Dear Friends,</p> <p>It is with a great sense of honour that I take over the role of International Inner Wheel President for our Centennial Year, a year in which, with your help, we can 'Shine a Light' on all the amazing work that we do in the name of Inner Wheel around the world.</p><p> I chose 'Shine a Light' because sometimes the light does not 'Shine' on all the marvelous projects we are involved in. This past year we have been asked to 'Work Wonders,' and now we have to 'Shine a Light' on all the work wonders we have done and will be doing in this very special year ahead.</p><p> An action goal for 'Shine a Light' - Support mental health and well-being. The action goal is to raise awareness about mental health, provide support and resources for those struggling with mental health issues and promote a culture of self-care, empathy, and compassion.</p><p> 'Project Brighten Lives' A centenary project to celebrate 100 years of Inner Wheel.</p><p> An environmental project to fit with the resources of clubs or districts - 'Shine a Light' on improving public areas for community enjoyment; raising money to refresh or rebuild community facilities (money can be raised by clubs and districts to fund larger projects such as these)</p>"
+    }
+  },
+
+  {
+    "pageNumber": "17",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<p>Simple projects to 'Shine a Light on providing and maintaining gardens for public use or for enjoyment of residents in retirement homes, I'm sure all of us have a retirement home in our town, or a YMCA garden that needs refreshed, let us all 'Brighten Lives'.</p><p>In some countries Inner Wheel could 'Shine a Light' on school projects, ie planting trees, this helps our environment as our climate is changing rapidly- from unseasonal heatwaves and torrential rain to extreme floods,storms, wildfires and prolonged droughts.</p><p> My dear fellow members I wish you all well in this our Centennial Year, I know that you will all 'Shine a Light' throughout the world in the name of our wonderful organisation - Inner Wheel!</p><p> My love to you all </p><p> Trish x</p>"
+    }
+  },
+  {
+    "pageNumber": "18",
+    "component": "SingleImageProfile",
+    "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
+    "data": {
+      "pageHeader": "<h7 class=highlight><b> ASSOCIATION PRESIDENT’S MESSAGE FOR SOUVENIR</b></h7>",
+      "imageSource": "/images/innerwheel/sunita jain.png",
+      "profileTitle": "<h8 class=text-light ><b>MRS Sunita Jain</b></h8>",
+      "profileSubTitle": "<p class='text-light' style='margin: 1px;'>Association President & National Representative 2024-25</p>",
+      "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p>Dear District Chairman/ Fellow IW members,<p> <p>At the outset let me congratulate you and all leaders in the District and Clubs for taking over the leadership mantle at this most exciting time in the Inner Wheel calendar. Inner Wheel year 2024-25 is a historic year as it is the first year of the new century where you will be writing the first chapter as District Chairman. </p> <p>Let the leadership be built on the value of integrity and ethics to ensure that you make a difference and set an example for the year ahead. Be a team player as together we can always achieve more. </p> <p>Our success lies in touching more lives and making a difference. Let’s be the harbingers of change. A change from the past to a change to the future and the better. <p> <p>Let us do all that we need to improve our public image. Let the world be told of the good that we do to give a ray of hope for a better tomorrow to so many whose lives we touch. Lets eschew the “I” and truly serve together as a team to build better future for our Clubs, Districts and our organizations. </p> <p>Get set to embark on a journey of a lifetime, an opportunity not to be missed and display your leadership with humility and simplicity. </p>"
+    }
+  },
+  {
+    "pageNumber": "19",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<p>Combined with Inner Wheel’s core values of friendship, Personal service and International understanding I believe integrity, diversity and leadership to be the Inner Wheel masterplan for the future. </p> <p>I look forward to us working together Celebrating Life, Celebrating Inner Wheel to ensure the continued success for our great organization. </p> <p>I am sure you will enjoy and take pride in being at the helm of your prestigious District. God bless you. </p> <p>Wish you a happening Inner Wheel year ahead !!!!!</p> <p>With Warm greetings</p> <p>Sunita Jain</p> <p>Association President & </p> <p>National Representative 2024-25 </p>"
+    }
+  },
+  {
+    "pageNumber": "20",
+    "component": "SingleImageProfile",
+    "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
+    "data": {
+      "pageHeader": "<h7 class=highlight><b>MESSAGE FOR THE DIRECTORY</b></h7>",
+      "imageSource": "/images/innerwheel/sunita jain.png",
+      "profileTitle": "<h8 class=text-light ><b>MRS Sunita Jain</b></h8>",
+      "profileSubTitle": "<p class='text-light' style='margin: 1px;'>Association President & National Representative 2024-25</p>",
+      "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p>Dear District Chairman/ Editor, </p> <p>Accept my greetings on being elected to the post of District Chairman/Editor of _______ for the year 2024-25. </p> <p>I’m happy to share thoughts with you all through your District Directory. This is the first step to show your creativity and devotion towards your post and your organization. District Directory is the most important document in Inner Wheel and very useful tool for communication. I compliment you for your initiative to publish this important tool. </p> <p>I take this opportunity with great pleasure to send good wishes to all the new team leaders and members through this very first publication. I request all Inner Wheel members to invest their time and means in big meaningful projects. May everyone’s efforts help the District to walk towards a successful journey.</p> <p>I hope and pray that the success story of your District touches every heart all over the country and spread the message of affection, friendship and compassion. May god help you to achieve great heights in all your ventures. <p> <p>With Warm Greetings and much Affection!!</p> <p>Sunita Jain</p> <p>Association President &</p> <p>National Representative 2024-25 </p>"
+    }
+  },
+
+  {
+    "pageNumber": "21",
+    "component": "SingleImageProfile",
+    "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
+    "data": {
+      "pageHeader": "<h7 class=highlight><b>Profile</b></h7>",
+      "imageSource": "/images/innerwheel/Jyoti.jpg",
+      "profileTitle": "<h8 class=text-light ><b>MRS JYOTHIKIRAN MOHAN DAS</b></h8>",
+      "profileSubTitle": "<p class='text-light' style='margin: 1px;'>DISTRICT CHAIRMAN 2024-25</p>",
+      "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p>Jyothikiran Das was born in Mysore and brought up in Bangalore. She is a dynamic and brilliant personality by herself, sweet and Smiling face and Commitment and Dedication at service. She has excelled in academics, cultural activities & sports in School and college. She has completed her MBA in Marketing Management. Her paper Presentation on Depletion of Ozone layer and Water Analysis has bagged state level Awards. She has worked as guest lecturer, Resource person for personality Development Programs, delivered many lectures on cyber crime and women safety & organized state level women conference on women empowerment. She was conferred Adarsha Mahila award and District award for her social service and entrepreneurship. Presently She is the Chairman of renowned ACT Amrita International School.</p> <p>Joining Inner Wheel in 2012-13 and as Club President in 2015-16 she completed 108 projects and her club received Moti Bhai Doshi Award, hosted 42nd District Conference of Samyukta, established open defecation Free Village, First E Shala by donating E Learning software, orchestrated Retina Implantation to an orphan blind girl, organised mass marriage, Women Rally on Save Girl Child and many more . She has attended 14th, 15th and 16th Triennial Conference as Voting delegate. She has also attended MDR Rashmita at Amritsar, virtual IIW Convention, International Conference for Past District Chairman PANORAMA at Anand, Gujarat, MDR Odyssey at Indore and National Sports meet Solasta at Belgaum.</p>"
+    }
+  },
+  {
+    "pageNumber": "23",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "",
+      "pageText": "<p> At District Level she has made significant contributions.As District Editor, she sponsored 5000 books to Library in a rural School at Belgaum, As District ISO she was the coordinator of Inter District ISO EDITOR meet DOSTI AUR KALAM in WZM Milestone at Goa, As Dist Secretary, introduced Google Form for the first time in the District for Paperless Reporting, As Dist ESO added 8 new clubs to the District and As District Vice Chairman she urged the Presidents to conduct computer training to make members tech savvy.</p> <p>Beyond her professional and volunteer accomplishments, she possesses a wide range of talents and hobbies. She is a voracious reader, orator, Veena player and Bharathanatyam dancer. She is an athlete and Table tennis Player too. Her penchant for exploration makes her a hodophile and has travelled across the world and embrace beauty of diverse culture.</p> <p>Her involvement in various business is another testament to her multitasking capabilities. Currently, Mrs Das serves as the Chairman of the esteemed ACT Amrita International School. She is the Proprietor of Shri Shrinivasa Kalyan mantap , Director for Hotel Anugraha Deluxe & involved in family business. She is happily married to Er Rtn Mohan Das a leading Businessman and blessed with daughter Meghana, son in law Ankith, son Aakash and daughter in law Nirutha settled in California. </p>"
+    }
+  },
+  {
+    "pageNumber": "24",
+    "component": "SingleImageProfile",
+    "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
+    "data": {
+      "pageHeader": "<h7 class=highlight><b>Message</b></h7>",
+      "imageSource": "/images/innerwheel/Jyoti.jpg",
+      "profileTitle": "<h8 class=text-light ><b>MRS JYOTHIKIRAN MOHAN DAS</b></h8>",
+      "profileSubTitle": "<p class='text-light' style='margin: 1px;'>DISTRICT CHAIRMAN 2024-25</p>",
+      "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p>My Dear Esteemed Inner Wheel Friends,</p> <p>It is with great pleasure and pride that I address you as the chairman of our esteemed service organization. I am committed to serving our organization with dedication, passion, and integrity. I am also excited about the opportunities and challenges that lie ahead in my new role and expect to have your continued support as I embark on this new journey.</p> <p>In Inner Wheel , this year marks the beginning of New Century!!! A new Era of Hope and Positivity!!! Horizon of New dreams and Aspirations!!! Welcome The new Opportunities and Challenges!!! Friends,Birds of the same feather flock together! Give wings to your Dreams!!!!!!!!!! Sky is the limit!!!!With wings of Success and as a team with common goal let us soar high and serve the underprivileged!! Unchi Udaan hi Lakshya he!!!!!</p> <p>As we embark on a mission to make a positive impact on our community, it is imperative that we reflect upon the wise words of Mother Teresa, who emphasized the importance of love in our acts of giving. Let us approach our service with a deep sense of compassion, understanding that even the smallest gesture can have a profound effect on those in need. Remember Little drops of Water Makes a Mighty Ocean!!Every single step forward is the pathway to Success!!</p> <p>In the immortal words of Mahatma Gandhi, we are reminded that true self-discovery can be found through selfless service to others. By dedicating ourselves to the betterment of our community, we not only uplift those around us, but also find fulfillment and purpose in our own lives. Let us remember this as we continue our noble work and strive to make a </p>"
+    }
+  },
+  {
+    "pageNumber": "25",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "",
+      "pageText": "<p>meaningful difference in the world.</p> <p>As we face the challenges and obstacles that may come our way, let us draw inspiration from the words of Martin Luther who emphasized the importance of doing what is right at all times. In a world that is often plagued by injustice and inequality, it is up to us to stand for the values of justice, equality, and kindness in all that we do. Let us remain steadfast in our commitment to these ideals, knowing that our efforts will leave a lasting legacy in the world around us. </p> <p>To every IW member I want to take a moment to remind you of the incredible potential that lies within each of you. It is important to lead by example stay committed to our vision, and never lose sight of the ultimate goal.</p> <p> Together, we can create a ripple effect of positivity and change that will resonate far beyond our community. Let's work together to promote a spirit of teamwork, Encourage open communication, collaboration, camaraderie and mutual respect among our team members to strengthen the bonds within our organization. It is crucial that we stay focused on our long-term goals and work tirelessly to achieve them. </p><p>\"Believe in the power of your dreams, for they hold the key to unlocking your true potential\". With dedication, hard work, and unwavering determination, anything is possible. Success is not given, it is earned through perseverance and a relentless pursuit of greatness. Remember, success is not achieved overnight. So dream big and chase those dreams with all your heart. You have the power within you to achieve anything you set your mind to. \"Believe in yourself, and the world will be yours for the taking\".</p> <p>This Year IIW Theme “ Heartbeat of Hunanity” is a great inspiration to touch the hearts of needy!! Implant in your minds, Put it in your blood and Execute in your words and actions!! I am sure it will be a Lifetime Satisfaction!!</p>"
+    }
+  },
+  {
+    "pageNumber": "26",
+    "component": "SingleImageProfile",
+    "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
+    "data": {
+      "pageHeader": "<h7 class=highlight><b>Profile</b></h7>",
+      "imageSource": "/images/innerwheel/DGPhoto.jpg",
+      "profileTitle": "<h8 class=text-light ><b>Rtn. Sharad Pai</b></h8>",
+      "profileSubTitle": "<p class='text-light' style='margin: 1px;'>District Governor Elect 2024-25</p>",
+      "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p>Dear Ms. Jyoti Kiran Das,</p><p> I am sure that this message finds you in good spirits. Allow me to take a moment to extend my heartfelt congratulations on your ascent as the District Chairman 2024-25 of IWD 317. Your dedication and leadership within our Inner Wheel District have been truly inspiring, and I have every confidence that you will excel in this new role. Your passion for service and commitment to our community are invaluable assets that will undoubtedly guide us to new heights of success and impact. As you embark on this journey, please be assured that you have my unwavering support besides the entire Inner Wheel community. We are here to assist you in any way possible and to work together to achieve our shared goals. Wishing you all the best as you assume this important responsibility. May your tenure be marked by meaningful accomplishments, fulfilling experiences, and lasting friendships. With warmest regards, <p>Rtn. Sharad Pai</p> <p>District Governor Elect</p></p>"
+    }
+  },
+  {
+    "pageNumber": "27",
+    "component": "ChapterTitle",
+    "data": {
+      "profileTitle": "Association Goals   Trailblazer"
+    }
+  },
+  {
+    "pageNumber": "28",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<img src='/images/innerwheel/goalstitle.jpg' alt='C' style='display: block; height: 460px;width: 435px;  margin-left:-25px;'/>"
+    }
+  },
+  {
+    "pageNumber": "29",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<img src='/images/innerwheel/goalc1.png' alt='C' style='display: block; height: 460px;width: 435px;  margin-left:-25px;'/>"
+    }
+  },
+  {
+    "pageNumber": "30",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<img src='/images/innerwheel/goalc2.png' alt='E' style='display: block; height: 460px;width: 435px;  margin-left:-25px;'/>"
+    }
+  },
+  {
+    "pageNumber": "31",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<img src='/images/innerwheel/goalc3.png' alt='L' style='display: block; height: 460px;width: 435px;  margin-left:-25px;'/>"
+    }
+  },
+  {
+    "pageNumber": "32",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<img src='/images/innerwheel/goalc4.png' alt='E' style='display: block; height: 460px; width: 435px; margin-left:-25px;'/>"
+    }
+  },
+  {
+    "pageNumber": "33",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<img src='/images/innerwheel/goalc5.png' alt='B' style='display: block; height: 460px;width: 435px; margin-left:-25px;'/>"
+    }
+  },
+  {
+    "pageNumber": "34",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<img src='/images/innerwheel/goalc6.png' alt='R' style='display: block;height: 460px;width: 435px;  margin-left:-25px;'/>"
+    }
+  },
+  {
+    "pageNumber": "35",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<img src='/images/innerwheel/goalc7.png' alt='A' style='display: block;height: 460px;width: 435px;  margin-left:-25px;'/>"
+    }
+  },
+  {
+    "pageNumber": "36",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<img src='/images/innerwheel/goalc8.png' alt='T' style='display: block; height: 460px;width: 435px;  margin-left:-28px;'/>"
+    }
+  },
+  {
+    "pageNumber": "37",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<img src='/images/innerwheel/goalc9.png' alt='E' style='display: block;height: 460px;width: 435px;  margin-left:-25px;'/>"
+    }
+  },
+
+  {
+    "pageNumber": "38",
     "component": "ChapterTitle",
     "data": {
       "profileTitle": "DISTRICT EVENTS OF 2024"
     }
   },
   {
-    "pageNumber": "48",
+    "pageNumber": "39",
     "component": "Profile2BY2",
     "data": {
       "imageInfos": [
@@ -756,14 +735,15 @@
       ],
       "profileTitle": " District Events of 2024-2025",
       "profileSubTitle1": "ECOTI",
-      "profileSubTitle2": "UDBHAV.. wings of Evolution",
+      "profileSubTitle2": "UDBHAV",
+      "profileSubTitle3": "Wings of Evolution",
       "profileSub1": "15th and 16th May 2024",
       "profileSub2": "Host : Zoom Coordinator DESO Mrs Utkarsha Patil"
     }
   },
 
   {
-    "pageNumber": "49",
+    "pageNumber": "40",
     "component": "Profile2BY2",
     "data": {
       "imageInfos": [
@@ -797,13 +777,14 @@
       ],
       "profileTitle": "District Events Of 2024-2025",
       "profileSubTitle1": "ECOTI",
-      "profileSubTitle2": "UDBHAV ...wings of Evolution",
+      "profileSubTitle2": "UDBHAV",
+      "profileSubTitle3": "Wings of Evolution",
       "profileSub1": "15th and 16th May 2024",
       "profileSub2": "Host : Zoom Coordinator DESO Mrs Utkarsha Patil"
     }
   },
   {
-    "pageNumber": "50",
+    "pageNumber": "41",
     "component": "Profile2BY2",
     "data": {
       "imageInfos": [
@@ -846,13 +827,14 @@
       ],
       "profileTitle": "District Events Of 2024-2025",
       "profileSubTitle1": "PDC MEET",
-      "profileSubTitle2": "UPADESH...wings of Knowledge",
+      "profileSubTitle2": "UPADESH",
+      "profileSubTitle3": "Wings of Knowledge",
       "profileSub1": "July 28th 2024",
       "profileSub2": "Host : IWC Jamkandhi"
     }
   },
   {
-    "pageNumber": "52",
+    "pageNumber": "42",
     "component": "Profile2BY2",
     "data": {
       "imageInfos": [
@@ -886,14 +868,15 @@
         }
       ],
       "profileTitle": "RALLY CON",
-      "profileSubTitle1": "Rally",
-      "profileSubTitle2": "Utsav ...wings of Happiness",
+      "profileSubTitle1": "DISTRICT RALLY",
+      "profileSubTitle2": "UTSAV",
+      "profileSubTitle3": "Wings of Evolution",
       "profileSub1": " Dec 7th 2024",
       "profileSub2": "Host : IWC BAGALKOT"
     }
   },
   {
-    "pageNumber": "53",
+    "pageNumber": "43",
     "component": "Profile2BY2",
     "data": {
       "imageInfos": [
@@ -926,124 +909,927 @@
         }
       ],
       "profileTitle": "RALLY CON",
-      "profileSubTitle1": "District Conference",
-      "profileSubTitle2": "Unnati...wings of Glory",
+      "profileSubTitle1": "DISTRICT RALLY",
+      "profileSubTitle2": "UNNATI",
+      "profileSubTitle3": "Wings of Glory",
       "profileSub1": " Dec 8th 2024",
       "profileSub2": "Host : IWC BAGALKOT"
     }
   },
   {
-    "pageNumber": "179",
-    "component": "ChapterTitle",
+    "pageNumber": "64",
+    "component": "Profile3By3",
     "data": {
-      "profileTitle": "Club Officials of 2024-25"
-    }
-  },
-  {
-    "pageNumber": "180",
-    "component": "Clubofficial",
-    "data": {
-      "name": "IWC 317 NARGUND",
-      "tableData": [
-        { "label": "Charter Number", "value": "45321" },
-        { "label": "Date of formation", "value": "19/2/23" },
-        { "label": "Date of registration", "value": "30/3/23" },
-        { "label": "District chairman", "value": "Mrs. Nanda" },
-        { "label": "Charter president", "value": "Mrs. Anagha" },
-        { "label": "Members as on 30-4-23", "value": "16" }
-      ],
-      "presidents": [
+      "profileHeading": "ASSOCIATION COUNCIL MEMEBERS 2024-2025",
+      "imageInfos": [
         {
-          "role": "President",
-          "name": "Sangeeta P Anegundi",
-          "address": "C/o S R Gudisagar TMC Road  At: Nargund  Dist: Gadag",
-          "email": "sangeetapanegundi@gmail.com",
-          "phone": "8277114005"
+          "imageSource": "/images/innerwheel/Selviilango.jpg",
+          "profileTitle": "<b>Mrs. Selviilango</b>",
+          "address": "Kumbakonam, Tanjore District Tamilnadu - 612001, India",
+          "district": "<b>District 298</b>",
+          "contactNo": "8148489686",
+          "emailId": " selviilango01@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
         },
         {
-          "role": "Secretary",
-          "name": "Sujata P Hasbi",
-          "address": "Bharat petrol pump opp KEB Office Vinayak Nagar. at: Nargund Dist:Gadagnear Vi",
-          "email": "sujataphasbi210@gmail.com",
-          "phone": "9591403699"
+          "imageSource": "/images/innerwheel/ManishaKaushik301.jpg",
+          "profileTitle": "<b>Dr Manisha Kaushik</b>",
+          "address": "601 Sapphire Court, Essel Towers. MG Road, Opp Metro Pillar No. 124. Gurgaon-122002",
+          "district": "<b>District 301</b>",
+          "contactNo": "9811429077",
+          "emailId": " dcmanisha2425iwd301@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
         },
         {
-          "role": "Treasurer",
-          "name": "Renuka C Asuti",
-          "address": "c/o C S Asuti Asuti Hospital Kasaba oni At:  Nargund Dist:Gadag",
-          "email": "renukak123pr@gmail.com",
-          "phone": "9480323698"
+          "imageSource": "/images/innerwheel/LaxmiSriniwas302.jpg",
+          "profileTitle": "<b>A. Lakshmi Srinivas</b>",
+          "address": "Flat No.201, Sri Aditya Kondapalli Residency, Near Krishi Bhavan R&B junction, Vizianagaram, Ap -535001",
+          "district": "<b>District 302</b>",
+          "contactNo": "9703308530",
+          "emailId": " laxmirsetty@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
         },
         {
-          "role": "ISO",
-          "name": "Pratima M Anegundi",
-          "address": "Sri Renuka nilaya c/o Manjunath V Anegundi Kasaba oni At Nargund Dist Gadag",
-          "email": "Prathimaanegundi@gmail.com",
-          "phone": "9742537109"
+          "imageSource": "/images/innerwheel/JayshreePhophale303.jpg",
+          "profileTitle": "<b>Jayshree Pophale</b>",
+          "address": "Vijayshree Bungalow, Plot no. 11, Satana Naka, Malegaon - 423203, Dst Nashik, Maharashtra",
+          "district": "<b>District 303</b>",
+          "contactNo": "8208259527",
+          "emailId": " jvpophale@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
         },
         {
-          "role": "Editor",
-          "name": "Soubhagya S Kustagi",
-          "address": "c/ o Sunil Kustagi Near patrivana math At: Nargund Dist:Gadag ",
-          "email": "soubhagya123321@gmail.com",
-          "phone": "8722028609"
+          "imageSource": "/images/innerwheel/MeenakshiSharma304.jpg",
+          "profileTitle": "<b>Meenakshi Sharma</b>",
+          "address": "80, Anurag Nagar Near Shalimar Township, A B Road, Indore MP 452010",
+          "district": "<b>District 304</b>",
+          "contactNo": "9893593383",
+          "emailId": "meenakshi51068@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
+        },
+        {
+          "imageSource": "/images/innerwheel/SwatiGupta305.jpg",
+          "profileTitle": "<b>Swati Gupta</b>",
+          "address": "E-44, RIICO Chambal Industrial Area, KITA -324003 Rajasthan",
+          "district": "<b>District 305</b>",
+          "contactNo": "9413732444",
+          "emailId": "swatisunilgupta@gmail.com ",
+          "cardWidth": "8rem",
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
+        },
+        {
+          "imageSource": "/images/innerwheel/BhavitaDeore306.jpg",
+          "profileTitle": "<b>Bhavita Deore</b>",
+          "address": "62/Pramod Nagar, Sector no 2, Opp Utkarsh Dairy,Deopur, Dhule-424002 Maharashtra",
+          "district": "<b>District 306</b>",
+          "contactNo": "7588736351",
+          "emailId": "bhavitadeore75@gmail",
+          "cardWidth": "8rem",
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
+        },
+        {
+          "imageSource": "/images/innerwheel/ManmohanSuri307.jpg",
+          "profileTitle": "<b>Manmohan Suri</b>",
+          "address": "RV Industries GT Road Goraya-144409, District Jalandhar, Punjab ",
+          "district": "<b>District 307</b>",
+          "contactNo": "9988863191",
+          "emailId": " monasuri2001@yahoo.com",
+          "cardWidth": "8rem",
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
+        },
+        {
+          "imageSource": "/images/innerwheel/SujataAhuja308.jpg",
+          "profileTitle": "<b>Sujata Ahuja</b>",
+          "address": "32 Civil Lines, Behind Roadways Bus stand, Roorkee, 247667 Dist Haridwar, Uttarakhand",
+          "district": "<b>District 308</b>",
+          "contactNo": "9897046113",
+          "emailId": " sujataahuja1960@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
         }
       ]
     }
   },
 
   {
-    "pageNumber": "181",
-    "component": "Clubofficial",
+    "pageNumber": "65",
+    "component": "Profile3By3",
     "data": {
-      "name": "IWC ICHALKARANJI",
-      "tableData": [
-        { "label": "Charter Number", "value": "45321" },
-        { "label": "Date of formation", "value": "19/2/23" },
-        { "label": "Date of registration", "value": "30/3/23" },
-        { "label": "District chairman", "value": "Mrs. Nanda" },
-        { "label": "Charter president", "value": "Mrs. Anagha" },
-        { "label": "Members as on 30-4-23", "value": "16" }
-      ],
-      "presidents": [
+      "profileHeading": "ASSOCIATION COUNCIL MEMEBERS 2024-2025",
+      "imageInfos": [
         {
-          "role": "President",
-          "name": "Chanda Rajendra Kothari",
-          "address": "16/120, Kothari building, First Floor, Sangram Chowk,Dist-Kolhapur, Ichalkaranji -416115",
-          "email": "crkothari14@gmail.com",
-          "phone": "9423340725"
+          "imageSource": "/images/innerwheel/SumanGupta309.jpg",
+          "profileTitle": "<b>DR. Suman Gupta</b>",
+          "address": "Vaishali, Behind Chahal palace, Near Bhakra Bridge, Nabha Road, Patiala- 147001 Punjab",
+          "district": "<b>District 309</b>",
+          "contactNo": "9779016600",
+          "emailId": "sgholo@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
         },
         {
-          "role": "Secretary",
-          "name": "Premlata Purushottam Sarda",
-          "address": "5/14,Kapad Market Housing Complex,Near Big Bazaar,Dist-Kolhapur, Ichalkaranji -416115",
-          "email": "Premlatasarada83035@gmail.com",
-          "phone": "9763358449"
+          "imageSource": "/images/innerwheel/VishalPriyaTandon310.jpg",
+          "profileTitle": "<b>Vishalpriya Tandon</b>",
+          "address": "Vishal Mansion Opposite Rana International School Kailsa Road Amroha UP - 244221",
+          "district": "<b>District 310</b>",
+          "contactNo": "7088022462",
+          "emailId": "priyatandon748@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
         },
         {
-          "role": "Treasurer",
-          "name": "Archana Mandhane",
-          "address": "Yogesh building,Thorat Chowk,Apsara Textile Mills,Dist-Kolhapur, Ichalkaranji -416115",
-          "email": "archanamandhane25@gmail.com",
-          "phone": "9823219669"
+          "imageSource": "/images/innerwheel/NeeluDhakrey311.jpg",
+          "profileTitle": "<b>Neelu Singh Dhakrey</b>",
+          "address": "38B/1D/13F, Vishnu Vihar colony, Sewla Sarai, Gwalior Road, Agra 282009",
+          "district": "<b>District 311</b>",
+          "contactNo": "8273526497",
+          "emailId": "neeludhakrey@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
         },
         {
-          "role": "ISO",
-          "name": "Rakhi Anil Bangad",
-          "address": "16/1578,Ramkunj,Mahesh nagar, Behind BhagyRekha Talkies,Dist-Kolhapur, Ichalkaranji -416115",
-          "email": "bangadrakhi.rb@gmail.com",
-          "phone": "9422364019"
+          "imageSource": "/images/innerwheel/AshaAgarwal312.jpg",
+          "profileTitle": "<b>Asha Agarwal</b>",
+          "address": "B1/87E, Goenka Kothi, Goenka Lane, Assi, Varanasi-221005",
+          "district": "<b>District 312</b>",
+          "contactNo": "9936924463",
+          "emailId": "umasha1953@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
         },
         {
-          "role": "Editor",
-          "name": "Vibha Sunil Patni",
-          "address": "13/324-3,Mahadevnagar, near Minakshi Residency, Dist-Kolhapur,Ichalkaranji -416115",
-          "email": "vibhapatni3@gmail.com",
-          "phone": "9371806125"
+          "imageSource": "/images/innerwheel/ShobhnaPalekar313.jpg",
+          "profileTitle": "<b>DR Shobhana Palekar</b>",
+          "address": "A302 Vasant Vihar, MCCH SOC Plot no 66, Panvel 410206, Maharashtra ",
+          "district": "<b>District 313</b>",
+          "contactNo": "9322591139",
+          "emailId": "drshobhanapalekar@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
+        },
+        {
+          "imageSource": "/images/innerwheel/PreranaRaichur314.jpg",
+          "profileTitle": "<b>Prerana Raichur</b>",
+          "address": "701/702, Paramount, Hiranandani Estate, Ghodbunder Road, Thane (West) Pin - 400607",
+          "district": "<b>District 314</b>",
+          "contactNo": "9833929626",
+          "emailId": "preranadist314@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
+        },
+        {
+          "imageSource": "/images/innerwheel/MPremlatha315.jpg",
+          "profileTitle": "<b>M Premalatha</b>",
+          "address": "5-6-208, Saraswati Nagar, Nizamabad 503001",
+          "district": "<b>District 315</b>",
+          "contactNo": "9948502121",
+          "emailId": "latha_prasanna@yahoo.co.in",
+          "cardWidth": "8rem",
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
+        },
+        {
+          "imageSource": "/images/innerwheel/SushmaPatangay316.jpg",
+          "profileTitle": "<b>Sushma Patangay</b>",
+          "address": "Sri. Lakshmi Venkateshwar Nilaya, H.No. 7-5-186, Jawahar Nagar, Raichur...584103",
+          "district": "<b>District 316</b>",
+          "contactNo": "9945562867",
+          "emailId": "sushamapatangay@gmail.com ",
+          "cardWidth": "8rem",
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
+        },
+        {
+          "imageSource": "/images/innerwheel/JyotiKiranDas317.jpg",
+          "profileTitle": "<b>Jyothikiran Das</b>",
+          "address": "Hotel Anugraha Deluxe, Near Bus stand and Railway Station, BAGALKOT 587101, KARNATAKA",
+          "district": "<b>District 317</b>",
+          "contactNo": "9945519932",
+          "emailId": "jkmdas@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
         }
       ]
     }
   },
+  {
+    "pageNumber": "66",
+    "component": "Profile3By3",
+    "data": {
+      "profileHeading": "ASSOCIATION COUNCIL MEMEBERS 2024-2025",
+      "imageInfos": [
+        {
+          "imageSource": "/images/innerwheel/VaishaliKudwa318.jpg",
+          "profileTitle": "<b>Vaishali V Kudva</b>",
+          "address": "Kudva Nivas Koppa Road Balehonnur -577112 Chickmaglur",
+          "district": "<b>District 318</b>",
+          "contactNo": "9902203622",
+          "emailId": "vaishali.kudva@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
+        },
+        {
+          "imageSource": "/images/innerwheel/SrimathiMaster319.jpg",
+          "profileTitle": "<b>Srimathi Master</b>",
+          "address": "447, 22nd Cross, 11th Main, Banashankari 2nd Stage, Bangalore - 560 070",
+          "district": "<b>District 319</b>",
+          "contactNo": "9845615114",
+          "emailId": "siree14@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
+        },
+        {
+          "imageSource": "/images/innerwheel/JagrutiAswin320.jpg",
+          "profileTitle": "<b>Jagruthi Asvin</b>",
+          "address": "Home Club - IWC Tirupur No 23 .Bungalow road .Tirupur 641602 Tamil Nadu",
+          "district": "<b>District 320</b>",
+          "contactNo": "9894712101",
+          "emailId": "jaguasvin@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
+        },
+        {
+          "imageSource": "/images/innerwheel/Swaranlatha321.jpg",
+          "profileTitle": "<b>Dr Swarnalatha Arunachalam</b>",
+          "address": "Tirunelveli A18, 3rd Street Municipal Colony, Maharaja Nagar Tirunrlveli -627011",
+          "district": "<b>District 321</b>",
+          "contactNo": "9442139953",
+          "emailId": "swarna.district321@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
+        },
+        {
+          "imageSource": "/images/innerwheel/Nasira323.jpg",
+          "profileTitle": "<b>Fathima Nasira</b>",
+          "address": "Home Club- IWC Madras North B4 Rajparis Ishwaryam No 6 A Ranjit Road Chennai 600085 Tamilnadu",
+          "district": "<b>District 323</b>",
+          "contactNo": "9841235139",
+          "emailId": "fnasirahadi@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
+        },
+        {
+          "imageSource": "/images/innerwheel/AninditaDeyPal324.jpg",
+          "profileTitle": "<b>Anindita Dey</b>",
+          "address": "Home Club – IWC Silchar 5A, Block A, Eureka Heights Silpukhuri, Guwahati 781003",
+          "district": "<b>District 324</b>",
+          "contactNo": "9435073153",
+          "emailId": "anniedey5@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
+        },
+        {
+          "imageSource": "/images/innerwheel/AlaknandaBaksi325.jpg",
+          "profileTitle": "<b>Alakananda Baksi</b>",
+          "address": "Nalmala block, Vijaya Heritage, Phase 6th & 7th Off to Marine Drive, Jamshedpur, Jharkhand - 831005",
+          "district": "<b>District 325</b>",
+          "contactNo": "9204787644",
+          "emailId": "alakananda.bakshi@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
+        },
+        {
+          "imageSource": "/images/innerwheel/SandhyaRaniMishra326.jpg",
+          "profileTitle": "<b>Sandhyarani Mishra</b>",
+          "address": "Home Club -IWC Bhubaneswar Ekarma D-7 112 Kendriya Vihar PO Bhubaneswar -751028 Odisha",
+          "district": "<b>District 326</b>",
+          "contactNo": "9337106288",
+          "emailId": "sandhyamishra2002@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
+        },
+        {
+          "imageSource": "/images/innerwheel/IndraniBasuMalik329.jpg",
+          "profileTitle": "<b>Dr. Indrani Basu Mallik</b>",
+          "address": "Home Club- IWC Calcutta North East P.185, C.I.T Road Scheme 6 M Kolkata 700054 West Bengal",
+          "district": "<b>District 329</b>",
+          "contactNo": "9830015660",
+          "emailId": "indranibasumallik@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
+        }
+      ]
+    }
+  },
+
+  {
+    "pageNumber": "70",
+    "component": "FourColumnTable",
+    "data": {
+      "profileTitle": "DISTRICT CHAIRMAN'S OFFICIAL VISITS TO CLUBS",
+      "tableHeader": [
+        "DATE",
+        "MORNING[10AM-1.30PM]",
+        "EVENING4.30 PM- 8PM]",
+        "AFTERNOON[2PM -4PM]"
+      ],
+      "tableRows": [
+        {
+          "column1": "AUGUST 10TH",
+          "column2": "PANJIM",
+          "column3": "MARGAO"
+        },
+        {
+          "column1": "AUGUST 11TH",
+          "column2": "MHAPSA ELITE",
+          "column3": "PONDA",
+          "column4": "SALCETTE-GOA"
+        },
+        {
+          "column1": "SEPTEMBER 2ND",
+          "column2": "BICHOLIM",
+          "column3": "BAILHONGAL"
+        },
+        {
+          "column1": "SEPTEMBER 5TH",
+          "column2": "HUBLI NAVANAGAR",
+          "column3": "HUBLI CITY"
+        },
+        {
+          "column1": "SEPTEMBER 6TH",
+          "column2": "HUBLI WEST",
+          "column3": "SUPER NEW GEN H MT",
+          "column4": "NARGUND"
+        },
+        {
+          "column1": "SEPTEMBER 9TH",
+          "column2": "LOTE",
+          "column3": "SANGLI",
+          "column4": "ISLAMPUR"
+        },
+        {
+          "column1": "SEPTEMBER 10TH",
+          "column2": "JAYSINGPUR",
+          "column3": "KOLHAPUR MAIN",
+          "column4": "KOLHAPUR MILLIENIALS"
+        },
+        {
+          "column1": "SEPTEMBER 11TH",
+          "column2": "CHIKKODI",
+          "column3": "NIPANI",
+          "column4": "NIPANI NEW GEN GLORY"
+        },
+        {
+          "column1": "SEPTEMBER 12TH",
+          "column2": "GOKAK",
+          "column3": "RAMDURG",
+          "column4": "MUNAVALLI"
+        },
+        {
+          "column1": "SEPTEMBER 17TH",
+          "column2": "RANEBENNUR",
+          "column3": "HAVERI",
+          "column4": "HAVERI ADVITIYA NEW GEN"
+        },
+        {
+          "column1": "SEPTEMBER 18TH",
+          "column2": "LAXMESHWAR",
+          "column3": "DANDELI",
+          "column4": "BYADGI"
+        },
+        {
+          "column1": "SEPTEMBER 19TH",
+          "column2": "DHARWAD",
+          "column3": "HUBLI MT"
+        },
+        {
+          "column1": "SEPTEMBER 21ST",
+          "column2": "ATHANI",
+          "column3": "BIJAPUR NORTH",
+          "column4": "BIJAPUR WE CARE"
+        },
+        {
+          "column1": "SEPTEMBER 24TH",
+          "column2": "KOLHAPUR SUNRISE",
+          "column3": "JAYSINGPUR HERITAGE"
+        }
+      ]
+    }
+  },
+  {
+    "pageNumber": "71",
+    "component": "FourColumnTable",
+    "data": {
+      "profileTitle": "DISTRICT CHAIRMAN'S OFFICIAL VISITS TO CLUBS",
+      "tableHeader": [
+        "DATE",
+        "MORNING[10AM-1.30PM]",
+        "EVENING4.30 PM- 8PM]",
+        "AFTERNOON[2PM -4PM]"
+      ],
+      "tableRows": [
+        {
+          "column1": "SEPTEMBER 24TH",
+          "column2": "KOLHAPUR SUNRISE",
+          "column3": "JAYSINGPUR HERITAGE"
+        },
+        {
+          "column1": "SEPTEMBER 25TH",
+          "column2": "KOLHAPYR HERITAGE",
+          "column3": "MUDHOL"
+        },
+        {
+          "column1": "SEPTEMBER 26TH",
+          "column2": "KHANAPUR",
+          "column3": "BELGAUM",
+          "column4": "BELGAUM SHEROES"
+        },
+        {
+          "column1": "SEPTEMBER 30TH",
+          "column2": "MIRAJ",
+          "column3": "SANGLI MT SUNRISE"
+        },
+        {
+          "column1": "OCTOBER 1ST",
+          "column2": "SANGLI MT",
+          "column3": "MUNAVALLI"
+        },
+        {
+          "column1": "OCTOBER 4TH",
+          "column2": "KARWAR",
+          "column3": "SIRSI HERITAGE"
+        },
+        {
+          "column1": "OCTOBER 5TH",
+          "column2": "MUNDGOD",
+          "column3": "HUBLI MAIN"
+        },
+        {
+          "column1": "OCTOBER 15TH",
+          "column2": "VASCO DA GAMA",
+          "column3": "PONDA HT",
+          "column4": "VENGURLA"
+        },
+        {
+          "column1": "OCTOBER 6TH",
+          "column3": "HUBLI BLINGDE MT",
+          "column4": "HUBLI NEW GEN ANGELS"
+        },
+        {
+          "column1": "OCTOBER 16TH",
+          "column2": "MAPUCA",
+          "column3": "CURCHOREM"
+        },
+        {
+          "column1": "OCTOBER 17TH",
+          "column2": "RABKAVI",
+          "column3": "JAMKANDI"
+        },
+        {
+          "column1": "OCTOBER 19TH",
+          "column2": "KUDAL",
+          "column3": "BANDA",
+          "column4": "RETURN TO SAWANTWADI"
+        },
+        {
+          "column1": "OCTOBER 20TH",
+          "column2": "2ND EC MEETING",
+          "column3": "SAWANTWADI"
+        },
+        {
+          "column1": "OCTOBER  21ST",
+          "column2": "TASGAON",
+          "column3": "ICHALKARANJI"
+        },
+        {
+          "column1": "OCTOBER 23RD",
+          "column2": "GADAG MT",
+          "column3": "GADAG BETAGERI"
+        },
+        {
+          "column1": "OCTOBER 26TH",
+          "column2": "MUDDEBIHAL",
+          "column3": "BIJAPUR"
+        },
+        {
+          "column1": "OCTOBER 27TH",
+          "column2": "BILAGI",
+          "column3": "BAGALKOT",
+          "column4": "YUVIKA NEW GEN"
+        },
+        {
+          "column1": "OCTOBER 28TH",
+          "column2": "GULEDGUDD"
+        }
+      ]
+    }
+  },
+  {
+    "pageNumber": "72",
+    "component": "TextWithPoints",
+    "data": {
+      "pageTitle": "CHECK LIST FOR CLUBS FOR DISTRICT",
+      "pageSubTitle": "CHAIRMAN'S VISIT",
+      "imageSource": "/images/innerwheel/checkmark.png",
+      "textwithpoints": [
+        "Collar and Pins (President, Secretary, Treasurer and ISO) Gong and Gavel.",
+        "IIW Constitution and Association Byelaws Book.",
+        "Association Guidelines Book.",
+        "District Directory (With new addition and Corrections)",
+        "Original Club Charter (Framed) and 1 or 2 photo copies.",
+        "Attendance Register and Minutes Book for Executive Committee Meeting.",
+        "Attendance Register and Minutes Book for General Body Meeting.",
+        "Correspondence Files: From Club, District, Association & IIW Maintained by:  ⭐President ⭐Secretary ⭐Treasurer ⭐ISO ",
+        "Attendance Register and Minutes Book for General Body Meeting."
+      ]
+    }
+  },
+  {
+    "pageNumber": "73",
+    "component": "TextWithPoints",
+    "data": {
+      "pageTitle": "CHECK LIST FOR CLUBS FOR DISTRICT",
+      "pageSubTitle": "CHAIRMAN'S VISIT",
+
+      "textwithpoints": [
+        "Club History",
+        "Newspaper Cuttings File",
+        "Chairman's Remarks Book",
+        "Club Property Book",
+        "Photo Album",
+        "Club Flag",
+        "A visit to project site can be arranged.",
+        "Letter Head, Envelope and Club Stamps "
+      ]
+    }
+  },
+  {
+    "pageNumber": "74",
+    "component": "ChapterTitle",
+    "data": {
+      "profileTitle": "Inner Wheel At Glance"
+    }
+  },
+
+  {
+    "pageNumber": "76",
+    "component": "FiveColumnTable",
+    "data": {
+      "profileTitle": "PAST ASSOCIATION PRESIDENT'S OF INDIA",
+      "tableHeader": ["SLNO", "NAME", "District", "Place", "Year"],
+      "tableRows": [
+        {
+          "column1": 1,
+          "column2": "Raksha Mehta",
+          "column3": "Mumbai",
+          "column4": "314",
+          "column5": "76-77"
+        },
+        {
+          "column1": 1,
+          "column2": "Raksha Mehta",
+          "column3": "Mumbai",
+          "column4": "314",
+          "column5": "76-77"
+        },
+        {
+          "column1": 1,
+          "column2": "Raksha Mehta",
+          "column3": "Mumbai",
+          "column4": "314",
+          "column5": "76-77"
+        },
+        {
+          "column1": 1,
+          "column2": "Raksha Mehta",
+          "column3": "Mumbai",
+          "column4": "314",
+          "column5": "76-77"
+        },
+        {
+          "column1": 1,
+          "column2": "Raksha Mehta",
+          "column3": "Mumbai",
+          "column4": "314",
+          "column5": "76-77"
+        },
+        {
+          "column1": 1,
+          "column2": "Raksha Mehta",
+          "column3": "Mumbai",
+          "column4": "314",
+          "column5": "76-77"
+        },
+        {
+          "column1": 1,
+          "column2": "Raksha Mehta",
+          "column3": "Mumbai",
+          "column4": "314",
+          "column5": "76-77"
+        },
+        {
+          "column1": 2,
+          "column2": "Sharada Bhargava",
+          "column3": "----",
+          "column4": "312",
+          "column5": "77-78"
+        },
+        {
+          "column1": 3,
+          "column2": "Prema Ullal",
+          "column3": "Bangalore",
+          "column4": "318",
+          "column5": "78-79"
+        },
+        {
+          "column1": 3,
+          "column2": "Mrs. Saroj Lalwani",
+          "column3": "Bhopal",
+          "column4": "304",
+          "column5": "79-80"
+        }
+      ]
+    }
+  },
+  {
+    "pageNumber": "77",
+    "component": "FourColumnTable",
+    "data": {
+      "profileTitle": "IIW PAST PRESIDENT'S & THEMES",
+      "tableHeader": ["SLNO", "Address", "District", "Place"],
+      "tableRows": [
+        {
+          "column1": 1,
+          "column2": "Raksha Mehta",
+          "column3": "314",
+          "column4": "76-77"
+        },
+        {
+          "column1": 2,
+          "column2": "Sharada Bhargava",
+          "column3": "312",
+          "column4": "77-78"
+        },
+        {
+          "column1": 3,
+          "column2": "Prema Ullal",
+          "column3": "318",
+          "column4": "78-79"
+        },
+        {
+          "column1": 3,
+          "column2": "Mrs. Saroj Lalwani",
+          "column3": "304",
+          "column4": "79-80"
+        }
+      ]
+    }
+  },
+  {
+    "pageNumber": "94",
+    "component": "ChapterTitle",
+    "data": {
+      "profileTitle": "KNOW YOUR INNER WHEEL"
+    }
+  },
+  {
+    "pageNumber": "95",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "WHAT IS INNER WHEEL?",
+      "imageSource": "/images/innerwheel/image1.jpg",
+      "pageText": "<img src='/images/innerwheel/innerwheel.png' alt='innerwheel' style='display: block; margin: 0 auto; margin-bottom:30px;'  /><p>Inner Wheel is the Largest women's voluntary service organization. It is a recognized voluntary non-governmental organization to help and serve the needy and underprivileged sections of the society. In recognition of its social service, it has got representation in the united nations economic and social council for matters on women and child welfare.</p><p>The Inner Wheel concentrates upon FRIENDSHIP AND PERSONAL SERVICE. Each club selects its own charities and channels of service. One of the greatest features of Inner Wheel is the opportunity given to its members the world over to get to know one another, thus contributing to International Friendship and Understanding. The Inner Wheel Logo has Friendship & Service which are its two basic doctrines.</p>"
+    }
+  },
+  {
+    "pageNumber": "96",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "WHY JOIN INNER WHEEL?",
+      "pageText": "<h6>1. Friendship:</h6><p> Inner Wheel provides one of the most basic human needs, the need for friends and fellowship.</p> <h6>2. Personal Growth and Development:</h6><p> Membership in Inner Wheel continues one's growth and education in human relations and personal development.</p> <h6>3. Leadership Development:</h6><p> Inner Wheel is an organization of service minded and capable personalities. Serving in Inner Wheel positions is like a College education in leadership, learning how to motivate, influence and lead people from different walks of life.</p> <h6>4. Fun:</h6><p> Inner Wheel is fun. A lot of fun. Each meeting is fun. The Club projects are fun. Social activities are fun and the service in fun.</p> <h6>5. Public speaking skills:</h6><p> Many individuals who joined Inner Wheel were afraid to speak in public earlier. Inner Wheel develops confidence and skills and provides an opportunity in public communication,</p>"
+    }
+  },
+  {
+    "pageNumber": "97",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "WHY JOIN INNER WHEEL?",
+      "pageText": "<h6>6.Citizenship in the world:</h6><p> Every Inner Wheel member proudly wears a pin that says inner wheel which isspread in 103 Nations worldwide.</p> <h6>7. Entertainment:</h6><p> Inner Wheel has conferences conventions,Assemblies, Institutes and workshops that provide entertainment in addition to Inner Wheel Information, education and service.</p> <h6>8. Cultural Awareness:</h6><p> Around the world, practically every religion, country, culture, race, creed, political persuasion, language, colour and ethnic identity is found in Inner Wheel. It is a cross section of the world's most prominent citizens from every background. Inner Wheel Members become aware of other cultures and learn to live and work with people every where. They become better citizens of the country they belong to in the process.</p> <h6>9. Nice People:</h6><p> Inner Wheel Members above all are nicest People on the face of the earth. Of course they are the most important people, but they realize that it is more important to be nice.</p> <h6>10. The Opportunity to Serve:</h6><p> Inner Wheel is a Service Organization. It provides ample opportunities and varieties in the field of service to the community.</p>"
+    }
+  },
+
+  {
+    "pageNumber": "98",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "SIGNIFICANCE OF 10th JANUARY",
+      "imageSource": "",
+      "pageText": "<p>We celebrate 10th January as International Inner Wheel Day. The idea of celebrating this day wasput forth by the second IIW President Mrs. Helena Foster. She chose this special day because it was on 10th January 1924 that the first Club was formed and the name ‘INNER WHEEL' was adopted. Mrs. Helena had said \"I would like to have one day in the year whenall Inner Wheel members do something special andthink of their fellow Members around the world, to do some kind of personal service.\"</p><p>This Day has now become a wonderful opportunity for all of us, to take out the time for any worthy cause.</p>"
+    }
+  },
+  {
+    "pageNumber": "99",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "SIGNIFICANCE OF THE INNER WHEEL EMBLEM",
+      "pageText": "<h5 style='margin-left:60px;'>FRIENDSHIP AND SERVICE</h5><img src='/images/innerwheel/innerwheel.png' alt='innerwheel' style='display: block; margin: 0 auto; margin-bottom:10px ' /><p>The official Inner Wheel emblem consists of 2gear wheels, one inside the other, with 6 spokes radiating out ward from the center hub. there are 24teeth (cogs) on both the wheels. The word INNER appears at the top and the word WHEEL appears at the bottom of the rim.</p><p>It also has <h8 style='color:#215FAB;'> official Colors.</h8> The emblem must be <h7 class='fw-bold fs-5' style='color:gold; '> golden</h7> in color and the inner and the outer wheels must be <h8 style='color:#215FAB;'>royal blue</h8> in color.The words <h7 class='fw-bold fs-5' style='color:gold;'>INNER WHEEL</h7> should be golden in color.</p>"
+    }
+  },
+  {
+    "pageNumber": "100",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "",
+      "pageText": "<p> PDC Mrs. Jean Parkin, from District 04 says,\" The logo is obviously a gear of wheel and the <h8 style='color:#215FAB;'>TEETH</h8> on the outer side represent the <h8 style='color:#215FAB;'> CLUBs</h8> around the world. If one of these teeth breaks off, the gear may slip abit, but it continues its work.  The <h8 style='color:#215FAB;'>6 SPOKES</h8> represent the<h8 style='color:#215FAB;'> OFFICERS </h8>and service committees, even if one of these fails the movement will continue. The <h8 style='color:#215FAB;'> TEETH </h8> of inner side of the wheel represent the work we do. If one of these teeth gets broken, the rest will continue to benefit. The <h8 style='color:#215FAB;'> DOT IN THE MIDDLE </h8> is the <h8 style='color:#215FAB;'>INDIVIDUALMEMBER,</h8> if the <h8 style='color:#215FAB;'> HUB FAILS, NOTHING WILL WORK.\"</h8> so don't forget to oil the HUB, which helps to make the GEAR run smoothly.</p>"
+    }
+  },
+  {
+    "pageNumber": "101",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "FLASH BACK",
+      "pageText": "<p>As we all know, Inner Wheel came to India in 1955. It has been along journey from the day the first Inner Wheel Club was formed in Manchester in 1924.</p><p> The Inner Wheel movement slowly gathered momentum and soon acquired a stature and semblance of maturity 1955 to 1968 was a period when efforts were made to give India place of importance on the international Inner Wheel map and finally India was given the privilege of having a National Council of Inner Wheel Clubs in India and Sri Lanka. As the clubs in India increased, it was a necessary step that a National Council would look after the working of the clubs in India and Sri Lanka and its head would be known as IIWR (International Inner WheelRepresentative). In 1968, when the National Council was formed, Dr. (Mrs.)Malati Rana of Naysari, Gujarat became the first IWR. She held this office for two years. She was able to consolidate the clubs and take the initial steps to give a firm direction to Inner Wheel in India.</p><p> As the time moved on, Dr. Dipika Shah of Ahmedabad became the IIWR in 1970-1971. She continued the efforts to give a strong foundation to Inner Wheel. Unfortunately, she is no more with us.</p>"
+    }
+  },
+  {
+    "pageNumber": "102",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "",
+      "pageText": "<p>In 1971 Mrs. Malathi Rama Krishna Rao from Bangalore took over as the IIWR. She was a firm disciplinarian and many of us have very fond memories of her leadership. From 1972-1974, we had a very petite, graceful and wonderful leader Mrs. Meher N.Framjee, who lived in Agra physically, but actually lived in the hearts of all, with her immense charm and rapport with so many of us. She led the country for two years and then moved to Mumbai from Agra. A Role Model to most of us, she was extremely active and was seen at most of the Triennial Conferences.</p><p> Mrs. Asma Mascati was a very quiet and sober personality,extremely talented and versatile. She lived in Surat and was our IIWR in 1974-1975. In 1975 Mrs. Nagamani Chandrashekhar took over as the IIWR. She hailed from Bangalore and looked after the National Council in its final phase because in 1976 we were honoured to have our Association of Inner Wheel Clubs in India and Sri Lanka. These stalwarts sowed the seeds of Inner Wheel in India and gave our country a tremendous leadership and a semblance of stature and dignity.</p><span class= 'fw-bold text-center'><p> We hail and salute these Shining Stars Our Past IIWRS.<br> (Credit: Past IIW President Mrs. MinnaKapur)</p></span>"
+    }
+  },
+  {
+    "pageNumber": "103",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "GLIMPSES OF INNER WHEEL HISTORY",
+      "pageText": "<ul>1.The First Inner Wheel Club of the world - The Manchester Club (England) - was born on the 10th January 1924.This day is observed as the Inner Wheel Day.</ul><ul>2.The inaugural meeting was held in Manchester on 15th Nov.1923, attended by 27 members.</ul><ul>3. The First Inner Wheel District No. 5 (England) was born in 1928.</ul> <ul>4.The First Overseas Club was born in Ballarat, Australia in 1931.</ul> <ul>5.The First Overseas Inner Wheel District - The Netherlands District, was formed in 1948. Later the same was numbered as District 26.</ul> <ul>6. On 6th May 1934 the Association of Inner Wheel Clubs inGreat Britain and Ireland came into existence.</ul><ul>7. In 1967, International Inner Wheel was formed, The First Conference was held at Brighton and Mrs. L. Weightman became the First President of International Inner Wheel.</ul><ul>8. The First IW Convention was held at The Hauge,Netherlands.</ul>"
+    }
+  },
+  {
+    "pageNumber": "104",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "",
+      "pageText": "<ul>9. In 1949 it was decided to appoint a full time salaried Secretary meet the needs of the business side of the Association of GB & Mrs. Elizabeth Eaton was the First Secretary.</ul> <ul>10. In 1936 it was decided to mark the occasion of a Club's formation by granting a Certificate of Membership which is now called \"Charter\".</ul> <ul>11. The First Club in India, Inner Wheel Club of Anmedabad was formed in 1956.</ul> <ul>12. Mrs. Minnie Camma was the Charter President of Inner Wheel Club of Ahmedabad and the First Club President of India.</ul><ul>13.The First Inner Wheel District in India was formed in 1965.The District at First was numbered 75 and later as District 305.</ul> <ul>14. Mrs. Malati Rana was appointed the First IW Representative 1968.</ul> <ul>15. The Association of Inner Wheel Clubs in India and Sri Lanka was born in 1976. Mrs. Raksha Mehta was the First President of the Association.</ul>"
+    }
+  },
+  {
+    "pageNumber": "105",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "",
+      "pageText": "<ul>16. From India there have been six ladies to honour the highest office of International Inner Wheel President</ul><span class='fw-bold '><ul>1986-87 -Mrs. Minna Kapur</ul><ul>1993-94 -Mrs. Anita Agarwal</ul><ul>2007-08 -Mrs. Kamla Ramakrishnan</ul><ul> 2010-11- Mrs. Pallavi Shah</ul><ul> 2014-15 -Mrs. Abha Gupta</ul><ul> 2017-18- Dr. Mrs. Kapila Gupta</ul><ul> 2020-21- Dr. Mrs. Bina Vyas</ul></span> <ul>17. The First Conference of the Association was held in the year 1977 in Mumbai </ul><ul>18.Sri Lanka and Bangladesh are no more in the Association of Inner Wheel Clubs in India.</ul> <ul>19. Inner Wheel Club of Port Blair is the First Club in the Union Territory of Andaman and Nicobar Islands added to the Association of Inner Wheel Clubs in India in 1993-1994 by District 329.</ul>"
+    }
+  },
+  {
+    "pageNumber": "106",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "",
+      "pageText": "<ul>20. A book of practical guidelines for Association, District and Clubs were prepared and printed on behalf of Association of Inner Wheel Clubs in India by Past Association President Dr. Saroj Lalwani in the year 1979-1980 (First Edition), and the revised guidelines in the year 2006-2007 (Second Edition) and (Third Edition) in 2015-2016.</ul> <ul>21. PAP Dr. Kapila Gupta was elected as IIW Treasurer. She is the first Indian to be elected as IW Treasurer from period of 2013-2016.</ul><ul>22.Dr. Kapila Gupta after finishing her term as IIW Treasurer got elected as IIW Vice-President. She is first from India to be elected for IIW Executive Committee in prime post in 2nd consecutive term in continuity. She was IIW President for the year 2017-18.</ul> <ul>23. PAP Azhaghu Annamalai second Indian lady to be elected as International IW Treasurer and hold the post for 3 Consecutive years.</ul> <ul>24. PIIWP Kamala Ramkrishnan was 1st to be elected as IIW Editor in 2003-04.</ul> <ul>25. PAP Gomathi Vishwanathan was IIW Editor for the year 2010-11.</ul><ul>26. Association has now got its own office premises. The address is 963, Avinashi Road, Kalaikathir Buildings, Pappenaickenpalayam, Coimbatore 641037.</ul>"
+    }
+  },
+  {
+    "pageNumber": "107",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "",
+      "pageText": "<ul>27. PAP Mrs. Bina Vyas was elected as IIW President for the year 2020-21.</ul> <ul>28. The 18th IIW Convention was hosted by India for the first time and also was chaired by a IIW President Dr. Mrs. Bina Vyas from India, at Jaipur on virtual Platform from 3rd to 6th March 2021.</ul> <ul>29. PAP Mrs. Sarita Lunani, the third Indian lady to be elected as International Inner Wheel Treasurer for the year 2021-22. And elected for the next consecutive year 2022-23.</ul> <ul>30. PAP Mrs. Prabha Raghunandan , the third Indian lady to be elected as IIW Editor for the year 2022-23.</ul><ul>31. IIW centenary celebration and nineteenth IIW convention was held at Manchester UK from May 7th to 10th 2024.</ul>"
+    }
+  },
+
+  {
+    "pageNumber": "108",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "JOURNEY OF INNER WHEEL",
+      "pageText": "<p>Mrs. Margarette Oliver Golding (Nee MargaretteOwen) took the first step in 1923 to from an organization,which is today considered as one of the largest organizations of women in the world.</p><p>The wives of Rotarians in Great Britain and Ireland worked together with their husbands to help them in their Rotary projects and social service. As a result, the wives became acquainted with the projects and the friendship which resulted in the Club formation. In 1924 Mrs.Margarette, started the First Inner Wheel Club in Manchester in England.</p> <p>From the carefully preserved Minutes, we come to know that 27 Members were present for the first inauguralMeeting of the first IW Club in the world. The Objects were clearly defined as FRIENDSHIP AND SERVICE.</p> <p>Mrs. Gladys Mabel Nixon, the first Secretary and the back room girl, shouldered all the responsibilities but never got any recognition and shunned the limelight. She ably assisted Mrs. Margarette Oliver Golding. She was the founder Secretary of IWC of Manchester and of District 05 and was appointed as Association Secretary in 1935.</P>"
+    }
+  },
+  {
+    "pageNumber": "109",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "",
+      "pageText": "<p>Mrs. Margarette Oliver Golding never dreamt of sucha huge organisation spread all over the world with lakhs of Inner Wheel Members fulfilling her dream of ‘Friendship and Service’. She passed away on 2nd May 1939.</p> <p>In 1949 the First Association of Inner Wheel Clubs was formed with Mrs. Millicent Gaskell, a member of CloneClub, District 19 as its President. The first Annual Conference was held in Blackpool in 1966. It was decided that an International Association should be formed to operate from 1st July 1967. And hence, the formation of Clubs, Districts.Association and International Inner Wheel took place.The aims and objectives remained the same. They are:</p> <span class='fw-bold'><ul>To Promote Friendship</ul> <ul>To Encourage the Ideals of Personal Service</ul> <ul>To Foster International Understanding.</ul></span> <p>In 1967, Mrs. Lavender Weightman became the first IIW President at the Brighton Conference. The Constitution was framed and the tradition of IIW Convention was started.</p><p>The global movement of Inner Wheel entered India in the year 1955, The first Inner Wheel Club was Formed in Ahmedabad (Gujarat). In 1964, 20 IW Clubs with 75 representatives met in the historic city of Surat.</p>"
+    }
+  },
+  {
+    "pageNumber": "110",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "",
+      "pageText": "<p>Where Mrs.Dorothy Hitching graced the occasion, within two years the No. of IW Clubs in India became 27 and in 1965, the movement gave birth to the First District No. 75 with Mrs.Asma Mascati as its founder chairman (1965-66). This District was later numbered as District 305. The Second District in India was District 315 and the Founder Chairman was Mrs. Purviz H. Banarjee (1966).</p><p> The Third District in India was our District 317 formed in 1967 in Old Mysore State with Mrs. Malati Rao as its founder District Chairman and the Fourth District in India was District 310, with Mrs. MeherFramjee as its Founder Chairman.</p> <p>Mrs. Weightman visited India in December 1968 and conveyed the idea of forming the National Council for Inner Wheel Clubs in India. The Preliminary Meeting was held in Bombay, which was attended by the IW Members from Districts 305, 315, 317 and 310. The Association of Inner Wheel Clubs in India and Sri. Lanka was formed in 1976.</p>"
+    }
+  },
+  {
+    "pageNumber": "111",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "JOURNEY OF IW DISTRICT 317",
+      "pageText": "<p>Though District 317 came into existence later Inner Wheel Club of Sangli was the First Club to be formed on 30th May 1967. It was then a Non-Districted Club. In April1968, our District was formed with Clubs in Bangalore,Mysore and Tumkur. From 1970 to 1973, IWC of Sirsi,Panjim, Raichur, Hubli, Hospet and Bellary were formed. In 1974, all these Clubs were joined to form the new Inner Wheel District 317. <h8 style='color:#215FAB;'> Mrs. Kamala lyengar from IWC Hubli took the initiative in bringing all the Clubs together and forming New Inner Wheel District 317.</h8> In 1977 and 1984,our District was bifurcated and some of the Clubs from our District were transferred to other Districts like District 316,318 and 313.</p> <p>Now our District comprises of <h8 style='color:#215FAB;'> Northern part of Karnataka Southern part of Maharashtra and entire state of Goa,</h8> with Members from 74 Clubs. Our District is now 50 years old. <h8 style='color:#215FAB;'>49 Past District Chairmen </h8> of our District have served the District with great ability and efficiency. All of them have tried to expand our District. Inner Wheel Members in our District come from different castes, communities and religions, wearing different clothes and speaking different languages, but all are bound together with the strong bond of FRIENDSHIP, It represents the best example of Unity in Diversity. The Clubs in our District are serving the community by undertaking various Projects for the betterment of the community, which depicts the best example of SERVICE.</p>"
+    }
+  },
+
+  {
+    "pageNumber": "112",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "",
+      "pageText": "<p>1.Our District has also worked at the Association level. PDC Mrs. Smita Shirgaonkar from IWC Miraj, PDC Mrs.Maneck Kapadia from IWC Belgaum and PDC Mrs. Vidyut Shah from IWC Kolhapur have served as Association Treasurer. PDC Mrs. Ratna Behere will be elected as Association Secretary for the year 2022-23.</p> <p>2.PAT Mrs. Smita Shirgaonkar from IWC Miraj, the first lady from Dsitrict 317 who received the prestigious Margarette Golding award for the year 2019-20 for her commendable service to the community.</p><p>3. IPDC Mrs. Ratna Behere served as Association Secretary for the year 2022-23.</p> <style> .clubofficial-card::before, .clubofficial-card::after {  top: 50% !important;  }</style> <p class='clubofficial-card d-flex justify-content-center flex-column px-5' style='height:150px;width:100%;top:50%;background-color:gray;text-align:center;position:relative;overflow:hidden; text:center; margin-top:50px;'><span class='fs-4 fw-bold'><q  class='text-white' style=''>Teamwork means that you are willing to compromise when it is best for the team to advance to reach their goals.</q></span><br>Byron Pulsifer <div><img src='/images/innerwheel/pen_icon.png' alt='pen_icon image' style='padding-left:300px; position:relative; top:-200px;'/></div></p>"
+    }
+  },
+
+  {
+    "pageNumber": "113",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "INNER WHEEL ABBREVIATIONS",
+      "pageText": "<style>table { border-collapse: collapse; width: 100%; } th, td { border: 1px solid black; padding: 0px; padding-left:5px } th { background-color: #f2f2f2; }</style><table > <tr> <td>IIW</td> <td>International Inner Wheel</td> </tr> <tr> <td>IWC</td> <td>Inner Wheel Club</td> </tr> <tr> <td>IWD</td> <td>Inner Wheel District</td> </tr> <tr> <td>DC</td> <td>District Chairman</td> </tr> <tr> <td>PDC</td> <td>Past District Chairman</td> </tr> <tr> <td>PP</td> <td>Past President</td> </tr> <tr> <td>IPP</td> <td>Immediate Past President</td> </tr> <tr> <td>ASSN.</td> <td>Association</td> </tr> <tr> <td>AC Member</td> <td>Association Council Member</td> </tr> <tr> <td>PAP</td> <td>Past Association President</td> </tr> <tr> <td>SEC</td> <td>Secretary</td> </tr> <tr> <td>Jt.SEC.</td> <td>Joint Secretary</td> </tr> <tr> <td>TRE</td> <td>Treasurer</td> </tr> <tr> <td>VP</td> <td>Vice President</td> </tr> <tr> <td>IPAP</td> <td>Immediate Past Association President</td> </tr> <tr> <td>ISO</td> <td>International Service Organizer</td> </tr> <tr> <td>ESO</td> <td>Extension Service Organizer</td> </tr> <tr> <td>CCCC</td> <td>Constitution & Credential Committee Chairman</td> </tr> <tr> <td>NR</td> <td>National Representative</td> </tr> <tr> <td>Dy. NR</td> <td>Deputy National Representative</td> </tr> <tr> <td>IIWR</td> <td>International Inner Wheel Representative</td> </tr> <tr> <td>Dist</td> <td>District</td> </tr> <tr> <td>DEC</td> <td>District Executive Committee</td> </tr> <tr> <td>DCM</td> <td>District Committee Meeting</td> </tr> <tr> <td>GBM</td> <td>General Body Meeting</td> </tr> <tr> <td>COTI</td> <td>Club Officer’s Training Institute</td> </tr> <tr> <td>PIIWP</td> <td>Past International Inner Wheel President</td> </tr> <tr> <td>PIIWBD</td> <td>Past International Inner Wheel Board of Directors</td> </tr> <tr> <td>IPIIWP</td> <td>Immediate Past International Inner Wheel President</td> </tr> </table>"
+    }
+  },
+  {
+    "pageNumber": "114",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "KNOW YOUR HIERARCHY IN INNER WHEEL ",
+      "pageText": "<p>The hierarchy of Inner Wheel shows that at the apex is the International Inner Wheel under which is the association consisting of various Districts and at the end are the clubs with its members providing selfless service. Every level ofInner Wheel has its Governing Body to help smooth functioning of Inner Wheel.</p><img src='/images/innerwheel/InnerWheelFlow1.png' alt='InnerWheelFlow1 Image' style='height:350px;width:400px;'/>"
+    }
+  },
+  {
+    "pageNumber": "115",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "KNOW YOUR HIERARCHY IN INNER WHEEL",
+      "pageText": "<img src='/images/innerwheel/InnerWheelFlow2.png' alt='InnerWheelFlow2 Image' style='height:250px;width:400px;'/><img src='/images/innerwheel/InnerWheelFlow3.png' alt='InnerWheelFlow2 Image' style='height:200px;width:450px;'/>"
+    }
+  },
+  {
+    "pageNumber": "116",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "Who Can Become a Member?",
+      "pageText": "<p><p>A female above 18 years can take up membership which is classified into 3 Catagories.</p><ul>1. Active Membership</ul> <ul>2. Honoured Active Membership</ul> <ul>3. Honorary Membership</ul><p>A Member May Belong to 1 Club only.</p><h5>1.Active Membership can be taken up by</h5><ul>a. Women related to present or former Inner Wheel Member.</ul> <ul>b. Women related to Rotarians, Rotractor’s or former Rotarians.</ul> <ul>c. Women who have been invited to join-provided that a majority of the Club members agree.</ul><p>Note: In clubs where the majority of members are from Inner Wheel or Rotary families, any member proposing a new invited member should give the proposed members biodata to the club president who will present it in club EC meeting and if they agree then in the coming general body meeting President will announce and hold a secret ballot. For the proposed member to become a member, she must get minimum 2/3rd majority. For clubs opened with members invited to join Inner Wheel, this process need not be followed.</p></p>"
+    }
+  },
+  {
+    "pageNumber": "117",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "",
+      "pageText": "<h5>2.Honoured Active Membership:</h5><p>A Club may confer Honoured Active Membership on an Active Member who has given outstanding service to Inner Wheel. The Club will pay the Member’s due for the year in which Honoured Active Membership is awarded. In the following years, she retains Honoured Active Status but pays all her own dues. Such a Member retains all the rights of Active Membership for life or until she leaves Inner Wheel.</p><h5>3. Honorary Membership:</h5><p>Clubs may invite up to 4 female Members whom they wish to honor to become Honorary Members. Honorary Members have no vote and cannot hold office in a Club. Such member shall be subject to nomination and election annually. Having served for at least 2 years within a Club, Honorary Members may be offered Membership as Active Members providing the majority of the Club agrees. These Members shall then have Active Members rights. This category of Membership must not exceed 4 at any given time. Members who transfer to other Clubs will be admitted as Active Members of those Clubs.</p>"
+    }
+  },
+
   {
     "pageNumber": "118",
     "component": "ChapterTitle",
@@ -1062,7 +1848,7 @@
     "pageNumber": "120",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<h5 class='text-secondary' style='text-align: left;'><b>SEATING ARRANGEMENTS AT VARIOUS MEETINGS CLUB LEVEL</b></h5><img src='/images/innerwheel/chieftable.png' alt='Chief Guest Image' style='width: 400px; height: auto;'/><p><ul><li > During District Chairman's Official visit to the club, the District Chairman is the Chief Guest and thus sits where it is written Chief Guest.</li><li>For Club Projects and Programs instead of IPP Project Chairman should be seated.</li><li> If Association President or Guest of Honour is also present then they will sit between the President and Vice President.</li><li>Place of Honour is to be given on the Dais to any other Association Officer present.</li></p>"
+      "pageText": "<h5 class='text-secondary' style='text-align: left;'><b>SEATING ARRANGEMENTS AT VARIOUS MEETINGS CLUB LEVEL</b></h5><table border='1' style='text-align: center; width: 100%;'><tr style='height: 50px;'><th>TREA</th><th>IPP</th><th>Chief Guest</th><th>Pres</th><th>VP</th><th>Sec</th><th>ISO</th></tr></table><p><ul><li>During District Chairman's Official visit to the club, the District Chairman is the Chief Guest and thus sits where it is written Chief Guest.</li><li>For Club Projects and Programs instead of IPP Project Chairman should be seated.</li><li>If Association President or Guest of Honour is also present then they will sit between the President and Vice President.</li><li>Place of Honour is to be given on the Dais to any other Association Officer present.</li></ul></p>"
     }
   },
 
@@ -1070,7 +1856,7 @@
     "pageNumber": "121",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<h5 class='text-secondary'><b>District Level</b></h5><p>This is to be followed at the District Meetings such as District Assembly/ Conference.</p><h5 class='text-secondary' style='text-align: left;'><b> DISTRICT CONFERENCE/ASSEMBLY – DC MEETING & BUSINESS SESSION</b></h5><img src='/images/innerwheel/districtconference.png' alt='District conference' style='width: 400px; height: auto;'/><ul><li> If Association President is not present then the seating arrangements remain the same except that Association President’s Chair is not kept.</li><li> All other Inner Wheel Dignitaries Past District Chairmen Past and Present Association Officers to be seated in the front row.</li><li>Rotary Governor is also to be seated in the front row.</li></ul></p><h5 Class='text-secondary' style='text-align: left;'><b>FOR CONFERANCE INAUGURAL SESSION/CHAIRMAN'S INSTALLATION CEREMONY</b></h5> <img src='/images/innerwheel/conferenceinaugural.png' alt='Chief Guest Image' style='width: 400px; height: auto;'/>"
+      "pageText": "<h5 class='text-secondary'><b>District Level</b></h5><p>This is to be followed at the District Meetings such as District Assembly/ Conference.</p><h5 class='text-secondary' style='text-align: left;'><b> DISTRICT CONFERENCE/ASSEMBLY – DC MEETING & BUSINESS SESSION</b></h5><table border='1' style='text-align: center; width: 100%;'><tr style='height: 50px;'><th>DIST. ISO</th><th>DIST. TREA</th><th>AC MEM</th><th>ASSN. PRES</th><th>DIST. CHMN</th><th>DIST. VC</th><th>DIST. SEC</th><th>DIST. ESO</th><th>DIST. EDIT</th></tr></table><ul><li> If Association President is not present then the seating arrangements remain the same except that Association President’s Chair is not kept.</li><li> All other Inner Wheel Dignitaries Past District Chairmen Past and Present Association Officers to be seated in the front row.</li><li>Rotary Governor is also to be seated in the front row.</li></ul></p><h5 Class='text-secondary' style='text-align: left;'><b>FOR CONFERANCE INAUGURAL SESSION/CHAIRMAN'S INSTALLATION CEREMONY</b></h5> <img src='/images/innerwheel/conferenceinaugural.png' alt='Chief Guest Image' style='width: 400px; height: 60px;'/>"
     }
   },
 
@@ -1197,7 +1983,7 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
-      "pageText": "<h5 style='text-align:center;'>General Body Meeting</h5><table><tr><th>Item</th><th>Person Responsible</th></tr> <tr> <td>1. Meeting called to order </td> <td>By President</td> </tr> <tr> <td>2. Inner Wheel Prayer </td> <td>By Secretary</td> </tr> <tr> <td>3. Welcome</td> <td>By President</td> </tr> <tr> <td>4. Apologies/Messages/Condolences if any </td> <td>By Secretary</td> </tr> <tr> <td>5.Reading & Confirmation of the Minutes of the last GB Meeting</td> <td>By President</td> </tr> <tr> <td>Proposed by Seconded by Matters arising from the minutes Correspondence Received from Clubs/District</td> <td>By Secretary</td> </tr> <tr> <td>7. Association/IW</td> <td>By Treasurer</td> </tr> <tr> <td>8.Reports of the club activities of Finance / Fund raising </td> <td>By President</td> </tr> <tr> <td>9. Correspondence ReceivedBy ISO Info regarding Project planning & execution etc.</td> <td> By President </td> </tr> <tr> <td>10. Any other matters with the permission of the chair Guest lecture/Demonstration etc. Felicitation of the Guest </td> <td></td> </tr> <tr> <td>11.Greetings: Birthday, Wedding Anniversary etc.</td> <td>By President</td> </tr> <tr> <td>12. Lucky Lady Draw</td> <td>By Secretary</td> </tr> <tr> <td>13. Vote of Thanks</td> <td>By Secretary</td> </tr> <tr> <td>14. Meeting adjourned</td> <td>By President</td> </tr> </table>"
+      "pageText": "<h5 style='text-align:center;'>General Body Meeting</h5><table><tr><th>Item</th><th>Person Responsible</th></tr> <tr> <td>1. Meeting called to order </td> <td>By President</td> </tr> <tr> <td>2. Inner Wheel Prayer </td> <td>By Secretary</td> </tr> <tr> <td>3. Welcome</td> <td>By President</td> </tr> <tr> <td>4. Apologies/Messages/Condolences if any </td> <td>By Secretary</td> </tr> <tr> <td>5.Reading & Confirmation of the Minutes of the last GB Meeting Proposed by Seconded by Matters arising from the minutes Correspondence Received from Clubs/District </td> <td>By President</td> </tr> <td>6. Association/IW</td> <td>By Treasurer</td> </tr> <tr> <td>7.Reports of the club activities of Finance / Fund raising </td> <td>By President</td> </tr> <tr> <td>8. Correspondence ReceivedBy ISO Info regarding Project planning & execution etc.</td> <td> By President </td> </tr> <tr> <td>9. Any other matters with the permission of the chair Guest lecture/Demonstration etc. Felicitation of the Guest </td> <td></td> </tr> <tr> <td>10.Greetings: Birthday, Wedding Anniversary etc.</td> <td>By President</td> </tr> <tr> <td>11. Lucky Lady Draw</td> <td>By Secretary</td> </tr> <tr> <td>12. Vote of Thanks</td> <td>By Secretary</td> </tr> <tr> <td>13. Meeting adjourned</td> <td>By President</td> </tr> </table>"
     }
   },
 
@@ -1267,13 +2053,21 @@
   },
   {
     "pageNumber": "146",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "",
+      "pageText": "<p >7. Once you have Voted, you will receive a voting receipt on your email id</p><p>8. If you have any query or problem you will get guidance from your District Chairman.</p>"
+    }
+  },
+  {
+    "pageNumber": "147",
     "component": "ChapterTitle",
     "data": {
       "profileTitle": "GUIDELINES ROLES & RESPONSIBILITIES OF CLUB OFFICIALS"
     }
   },
   {
-    "pageNumber": "147",
+    "pageNumber": "148",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "GUIDELINES",
@@ -1281,7 +2075,7 @@
     }
   },
   {
-    "pageNumber": "148",
+    "pageNumber": "149",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
@@ -1289,7 +2083,7 @@
     }
   },
   {
-    "pageNumber": "149",
+    "pageNumber": "150",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
@@ -1297,7 +2091,7 @@
     }
   },
   {
-    "pageNumber": "150",
+    "pageNumber": "151",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
@@ -1305,7 +2099,7 @@
     }
   },
   {
-    "pageNumber": "151",
+    "pageNumber": "152",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
@@ -1313,7 +2107,7 @@
     }
   },
   {
-    "pageNumber": "152",
+    "pageNumber": "153",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
@@ -1321,7 +2115,7 @@
     }
   },
   {
-    "pageNumber": "153",
+    "pageNumber": "154",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
@@ -1329,7 +2123,7 @@
     }
   },
   {
-    "pageNumber": "154",
+    "pageNumber": "155",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
@@ -1337,7 +2131,7 @@
     }
   },
   {
-    "pageNumber": "155",
+    "pageNumber": "156",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
@@ -1345,7 +2139,7 @@
     }
   },
   {
-    "pageNumber": "156",
+    "pageNumber": "157",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "A.FORMAT OF RESOLUTION FOR OPENING BANK ACCOUNT OF THE CLUB",
@@ -1353,7 +2147,7 @@
     }
   },
   {
-    "pageNumber": "157",
+    "pageNumber": "158",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "GUIDELINES FOR CLUB ISO:",
@@ -1361,7 +2155,7 @@
     }
   },
   {
-    "pageNumber": "158",
+    "pageNumber": "159",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "CLUB - CORRESPONDENT / EDITOR",
@@ -1369,538 +2163,44 @@
     }
   },
   {
-    "pageNumber": "200",
-    "component": "Profile3By3",
-    "data": {
-      "profileHeading": "ASSOCIATION COUNCIL MEMEBERS 2024-2025",
-      "imageInfos": [
-        {
-          "imageSource": "/images/innerwheel/Meenakshi.jpg",
-          "profileTitle": "<b>PDC Mrs. Jyoti Madiman</b>",
-          "address": "Madiman Complex, Next to Canara Bank, Deshpande Nagar Neeligin Road, Hubballi, Karnataka - 580029",
-          "district": "<b>IWC Hubbali MT</b>",
-          "contactNo": "9986160566",
-          "emailId": "madimanjyoti@gmail.com",
-          "cardWidth": "8rem",
-          "cardHeight": "175px",
-          "imageWidth": "80px",
-          "imageHeight": "80px"
-        },
-        {
-          "imageSource": "/images/innerwheel/Meenakshi.jpg",
-          "profileTitle": "<b>PDC Mrs. Jyoti Madiman</b>",
-          "address": "Madiman Complex, Next to Canara Bank, Deshpande Nagar Neeligin Road, Hubballi, Karnataka - 580029",
-          "district": "<b>IWC Hubbali MT</b>",
-          "contactNo": "9986160566",
-          "emailId": "madimanjyoti@gmail.com",
-          "cardWidth": "8rem",
-          "cardHeight": "175px",
-          "imageWidth": "80px",
-          "imageHeight": "80px"
-        },
-        {
-          "imageSource": "/images/innerwheel/Meenakshi.jpg",
-          "profileTitle": "<b>PDC Mrs. Jyoti Madiman</b>",
-          "address": "Madiman Complex, Next to Canara Bank, Deshpande Nagar Neeligin Road, Hubballi, Karnataka - 580029",
-          "district": "<b>IWC Hubbali MT</b>",
-          "contactNo": "9986160566",
-          "emailId": "madimanjyoti@gmail.com",
-          "cardWidth": "8rem",
-          "cardHeight": "175px",
-          "imageWidth": "80px",
-          "imageHeight": "80px"
-        },
-        {
-          "imageSource": "/images/innerwheel/Meenakshi.jpg",
-          "profileTitle": "<b>PDC Mrs. Jyoti Madiman</b>",
-          "address": "Madiman Complex, Next to Canara Bank, Deshpande Nagar Neeligin Road, Hubballi, Karnataka - 580029",
-          "district": "<b>IWC Hubbali MT</b>",
-          "contactNo": "9986160566",
-          "emailId": "madimanjyoti@gmail.com",
-          "cardWidth": "8rem",
-          "cardHeight": "175px",
-          "imageWidth": "80px",
-          "imageHeight": "80px"
-        },
-        {
-          "imageSource": "/images/innerwheel/Meenakshi.jpg",
-          "profileTitle": "<b>PDC Mrs. Jyoti Madiman</b>",
-          "address": "Madiman Complex, Next to Canara Bank, Deshpande Nagar Neeligin Road, Hubballi, Karnataka - 580029",
-          "district": "<b>IWC Hubbali MT</b>",
-          "contactNo": "9986160566",
-          "emailId": "madimanjyoti@gmail.com",
-          "cardWidth": "8rem",
-          "cardHeight": "175px",
-          "imageWidth": "80px",
-          "imageHeight": "80px"
-        },
-        {
-          "imageSource": "/images/innerwheel/Meenakshi.jpg",
-          "profileTitle": "<b>PDC Mrs. Jyoti Madiman</b>",
-          "address": "Madiman Complex, Next to Canara Bank, Deshpande Nagar Neeligin Road, Hubballi, Karnataka - 580029",
-          "district": "<b>IWC Hubbali MT</b>",
-          "contactNo": "9986160566",
-          "emailId": "madimanjyoti@gmail.com",
-          "cardWidth": "8rem",
-          "cardHeight": "175px",
-          "imageWidth": "80px",
-          "imageHeight": "80px"
-        },
-        {
-          "imageSource": "/images/innerwheel/Meenakshi.jpg",
-          "profileTitle": "<b>PDC Mrs. Jyoti Madiman</b>",
-          "address": "Madiman Complex, Next to Canara Bank, Deshpande Nagar Neeligin Road, Hubballi, Karnataka - 580029",
-          "district": "<b>IWC Hubbali MT</b>",
-          "contactNo": "9986160566",
-          "emailId": "madimanjyoti@gmail.com",
-          "cardWidth": "8rem",
-          "cardHeight": "175px",
-          "imageWidth": "80px",
-          "imageHeight": "80px"
-        },
-        {
-          "imageSource": "/images/innerwheel/Meenakshi.jpg",
-          "profileTitle": "<b>PDC Mrs. Jyoti Madiman</b>",
-          "address": "Madiman Complex, Next to Canara Bank, Deshpande Nagar Neeligin Road, Hubballi, Karnataka - 580029",
-          "district": "<b>IWC Hubbali MT</b>",
-          "contactNo": "9986160566",
-          "emailId": "madimanjyoti@gmail.com",
-          "cardWidth": "8rem",
-          "cardHeight": "175px",
-          "imageWidth": "80px",
-          "imageHeight": "80px"
-        },
-        {
-          "imageSource": "/images/innerwheel/Meenakshi.jpg",
-          "profileTitle": "<b>PDC Mrs. Jyoti Madiman</b>",
-          "address": "Madiman Complex, Next to Canara Bank, Deshpande Nagar Neeligin Road, Hubballi, Karnataka - 580029",
-          "district": "<b>IWC Hubbali MT</b>",
-          "contactNo": "9986160566",
-          "emailId": "madimanjyoti@gmail.com",
-          "cardWidth": "8rem",
-          "cardHeight": "175px",
-          "imageWidth": "80px",
-          "imageHeight": "80px"
-        }
-      ]
-    }
-  },
-  {
-    "pageNumber": "200",
-    "component": "OnebyFourProfile",
-    "data": {
-      "pageHeader": "District Constitutional & Credential Committee",
-      "pageSubHeader": "Constitutional & Credential Committee Chairman",
-      "imageSource": "/images/innerwheel/image1.jpg",
-      "profileTitle": "PDC Mrs. Jyoti Madiman",
-      "address": "Madiman Complex, Next to Canara Bank, Deshpande Nagar Neeligin Road, Hubballi, Karnataka - 580029",
-      "district": "<b>IWC Hubbali MT</b>",
-      "contactNo": "9986160566",
-      "emailId": "madimanjyoti@gmail.com",
-      "cardWidth": "300px",
-      "cardHeight": "255px",
-      "profileData": [
-        {
-          "imageSource": "/images/innerwheel/Jyoti.jpg",
-          "profileTitle": "<div style='font-size: 8px;'>PDC Mrs. Radhika Gokhale</div>",
-          "profileSubTitle": "<p  class='text-light' style='margin: 1px;'>IWC Hubbali Midtown</p><p class='text-light' style='margin: 1px;'>9448053337</p>",
-          "cardWidth": "6rem",
-          "cardHeight": "180px",
-          "imageWidth": "80px",
-          "imageHeight": "80px"
-        },
-        {
-          "imageSource": "/images/innerwheel/Meenakshi.jpg",
-          "profileTitle": "<div style='font-size: 8px;'>PDC Dr. Sayali Prabhu</div>",
-          "profileSubTitle": "<p  class='text-light' style='margin: 1px;'>IWC Kudal</p><p  class='text-light' style='margin: 1px;'>9422434365</p>",
-          "cardWidth": "6rem",
-          "cardHeight": "180px",
-          "imageWidth": "80px",
-          "imageHeight": "80px"
-        },
-        {
-          "imageSource": "/images/innerwheel/Laxmi.jpg",
-          "profileTitle": "<div style='font-size: 8px;'>IWC Dr. Vanita Talaulikar</div>",
-          "profileSubTitle": "<p  class='text-light' style='margin: 1px;'>IWC Ponda Hillitown</p><p  class='text-light' style='margin: 1px;'>9422593623</p>",
-          "cardWidth": "6rem",
-          "cardHeight": "180px",
-          "imageWidth": "80px",
-          "imageHeight": "80px"
-        },
-        {
-          "imageSource": "/images/innerwheel/Indrani.jpg",
-          "profileTitle": "<div style='font-size: 8px;'>PDC Lata Kittur</div>",
-          "profileSubTitle": "<p  class='text-light' style='margin: 1px;'>IWC Belgaum</p><p  class='text-light' style='margin: 1px;'>9449505836</p>",
-          "cardWidth": "6rem",
-          "cardHeight": "180px",
-          "imageWidth": "80px",
-          "imageHeight": "80px"
-        }
-      ]
-    }
-  },
-  {
-    "pageNumber": "75",
-    "component": "ChapterTitle",
-    "data": {
-      "profileTitle": "Inner Wheel At Glance"
-    }
-  },
-
-  {
-    "pageNumber": "76",
-    "component": "FiveColumnTable",
-    "data": {
-      "profileTitle": "PAST ASSOCIATION PRESIDENT'S OF INDIA",
-      "tableHeader": ["SLNO", "NAME", "District", "Place", "Year"],
-      "tableRows": [
-        {
-          "column1": 1,
-          "column2": "Raksha Mehta",
-          "column3": "Mumbai",
-          "column4": "314",
-          "column5": "76-77"
-        },
-        {
-          "column1": 1,
-          "column2": "Raksha Mehta",
-          "column3": "Mumbai",
-          "column4": "314",
-          "column5": "76-77"
-        },
-        {
-          "column1": 1,
-          "column2": "Raksha Mehta",
-          "column3": "Mumbai",
-          "column4": "314",
-          "column5": "76-77"
-        },
-        {
-          "column1": 1,
-          "column2": "Raksha Mehta",
-          "column3": "Mumbai",
-          "column4": "314",
-          "column5": "76-77"
-        },
-        {
-          "column1": 1,
-          "column2": "Raksha Mehta",
-          "column3": "Mumbai",
-          "column4": "314",
-          "column5": "76-77"
-        },
-        {
-          "column1": 1,
-          "column2": "Raksha Mehta",
-          "column3": "Mumbai",
-          "column4": "314",
-          "column5": "76-77"
-        },
-        {
-          "column1": 1,
-          "column2": "Raksha Mehta",
-          "column3": "Mumbai",
-          "column4": "314",
-          "column5": "76-77"
-        },
-        {
-          "column1": 2,
-          "column2": "Sharada Bhargava",
-          "column3": "----",
-          "column4": "312",
-          "column5": "77-78"
-        },
-        {
-          "column1": 3,
-          "column2": "Prema Ullal",
-          "column3": "Bangalore",
-          "column4": "318",
-          "column5": "78-79"
-        },
-        {
-          "column1": 3,
-          "column2": "Mrs. Saroj Lalwani",
-          "column3": "Bhopal",
-          "column4": "304",
-          "column5": "79-80"
-        }
-      ]
-    }
-  },
-  {
-    "pageNumber": "77",
-    "component": "FourColumnTable",
-    "data": {
-      "profileTitle": "IIW PAST PRESIDENT'S & THEMES",
-      "tableHeader": ["SLNO", "Address", "District", "Place"],
-      "tableRows": [
-        {
-          "column1": 1,
-          "column2": "Raksha Mehta",
-          "column3": "314",
-          "column4": "76-77"
-        },
-        {
-          "column1": 2,
-          "column2": "Sharada Bhargava",
-          "column3": "312",
-          "column4": "77-78"
-        },
-        {
-          "column1": 3,
-          "column2": "Prema Ullal",
-          "column3": "318",
-          "column4": "78-79"
-        },
-        {
-          "column1": 3,
-          "column2": "Mrs. Saroj Lalwani",
-          "column3": "304",
-          "column4": "79-80"
-        }
-      ]
-    }
-  },
-  {
-    "component": "FourColumnTable",
-    "data": {
-      "profileTitle": "DISTRICT CHAIRMAN'S OFFICIAL VISITS TO CLUBS",
-      "tableHeader": [
-        "DATE",
-        "MORNING[10AM-1.30PM]",
-        "EVENING4.30 PM- 8PM]",
-        "AFTERNOON[2PM -4PM]"
-      ],
-      "tableRows": [
-        {
-          "column1": "AUGUST 10TH",
-          "column2": "PANJIM",
-          "column3": "MARGAO"
-        },
-        {
-          "column1": "AUGUST 11TH",
-          "column2": "MHAPSA ELITE",
-          "column3": "PONDA",
-          "column4": "SALCETTE-GOA"
-        },
-        {
-          "column1": "SEPTEMBER 2ND",
-          "column2": "BICHOLIM",
-          "column3": "BAILHONGAL"
-        },
-        {
-          "column1": "SEPTEMBER 5TH",
-          "column2": "HUBLI NAVANAGAR",
-          "column3": "HUBLI CITY"
-        },
-        {
-          "column1": "SEPTEMBER 6TH",
-          "column2": "HUBLI WEST",
-          "column3": "SUPER NEW GEN H MT",
-          "column4": "NARGUND"
-        },
-        {
-          "column1": "SEPTEMBER 9TH",
-          "column2": "LOTE",
-          "column3": "SANGLI",
-          "column4": "ISLAMPUR"
-        },
-        {
-          "column1": "SEPTEMBER 10TH",
-          "column2": "JAYSINGPUR",
-          "column3": "KOLHAPUR MAIN",
-          "column4": "KOLHAPUR MILLIENIALS"
-        },
-        {
-          "column1": "SEPTEMBER 11TH",
-          "column2": "CHIKKODI",
-          "column3": "NIPANI",
-          "column4": "NIPANI NEW GEN GLORY"
-        },
-        {
-          "column1": "SEPTEMBER 12TH",
-          "column2": "GOKAK",
-          "column3": "RAMDURG",
-          "column4": "MUNAVALLI"
-        },
-        {
-          "column1": "SEPTEMBER 17TH",
-          "column2": "RANEBENNUR",
-          "column3": "HAVERI",
-          "column4": "HAVERI ADVITIYA NEW GEN"
-        },
-        {
-          "column1": "SEPTEMBER 18TH",
-          "column2": "LAXMESHWAR",
-          "column3": "DANDELI",
-          "column4": "BYADGI"
-        },
-        {
-          "column1": "SEPTEMBER 19TH",
-          "column2": "DHARWAD",
-          "column3": "HUBLI MT"
-        },
-        {
-          "column1": "SEPTEMBER 21ST",
-          "column2": "ATHANI",
-          "column3": "BIJAPUR NORTH",
-          "column4": "BIJAPUR WE CARE"
-        },
-        {
-          "column1": "SEPTEMBER 24TH",
-          "column2": "KOLHAPUR SUNRISE",
-          "column3": "JAYSINGPUR HERITAGE"
-        }
-      ]
-    }
-  },
-  {
-    "component": "FourColumnTable",
-    "data": {
-      "profileTitle": "DISTRICT CHAIRMAN'S OFFICIAL VISITS TO CLUBS",
-      "tableHeader": [
-        "DATE",
-        "MORNING[10AM-1.30PM]",
-        "EVENING4.30 PM- 8PM]",
-        "AFTERNOON[2PM -4PM]"
-      ],
-      "tableRows": [
-        {
-          "column1": "SEPTEMBER 24TH",
-          "column2": "KOLHAPUR SUNRISE",
-          "column3": "JAYSINGPUR HERITAGE"
-        },
-        {
-          "column1": "SEPTEMBER 25TH",
-          "column2": "KOLHAPYR HERITAGE",
-          "column3": "MUDHOL"
-        },
-        {
-          "column1": "SEPTEMBER 26TH",
-          "column2": "KHANAPUR",
-          "column3": "BELGAUM",
-          "column4": "BELGAUM SHEROES"
-        },
-        {
-          "column1": "SEPTEMBER 30TH",
-          "column2": "MIRAJ",
-          "column3": "SANGLI MT SUNRISE"
-        },
-        {
-          "column1": "OCTOBER 1ST",
-          "column2": "SANGLI MT",
-          "column3": "MUNAVALLI"
-        },
-        {
-          "column1": "OCTOBER 4TH",
-          "column2": "KARWAR",
-          "column3": "SIRSI HERITAGE"
-        },
-        {
-          "column1": "OCTOBER 5TH",
-          "column2": "MUNDGOD",
-          "column3": "HUBLI MAIN"
-        },
-        {
-          "column1": "OCTOBER 15TH",
-          "column2": "VASCO DA GAMA",
-          "column3": "PONDA HT",
-          "column4": "VENGURLA"
-        },
-        {
-          "column1": "OCTOBER 6TH",
-          "column3": "HUBLI BLINGDE MT",
-          "column4": "HUBLI NEW GEN ANGELS"
-        },
-        {
-          "column1": "OCTOBER 16TH",
-          "column2": "MAPUCA",
-          "column3": "CURCHOREM"
-        },
-        {
-          "column1": "OCTOBER 17TH",
-          "column2": "RABKAVI",
-          "column3": "JAMKANDI"
-        },
-        {
-          "column1": "OCTOBER 19TH",
-          "column2": "KUDAL",
-          "column3": "BANDA",
-          "column4": "RETURN TO SAWANTWADI"
-        },
-        {
-          "column1": "OCTOBER 20TH",
-          "column2": "2ND EC MEETING",
-          "column3": "SAWANTWADI"
-        },
-        {
-          "column1": "OCTOBER  21ST",
-          "column2": "TASGAON",
-          "column3": "ICHALKARANJI"
-        },
-        {
-          "column1": "OCTOBER 23RD",
-          "column2": "GADAG MT",
-          "column3": "GADAG BETAGERI"
-        },
-        {
-          "column1": "OCTOBER 26TH",
-          "column2": "MUDDEBIHAL",
-          "column3": "BIJAPUR"
-        },
-        {
-          "column1": "OCTOBER 27TH",
-          "column2": "BILAGI",
-          "column3": "BAGALKOT",
-          "column4": "YUVIKA NEW GEN"
-        },
-        {
-          "column1": "OCTOBER 28TH",
-          "column2": "GULEDGUDD"
-        }
-      ]
-    }
-  },
-
-  {
-    "pageNumber": "168",
+    "pageNumber": "160",
     "component": "ChapterTitle",
     "data": {
       "profileTitle": "Project Bank"
     }
   },
   {
-    "pageNumber": "169",
+    "pageNumber": "161",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageTitle": "MONTH WISE PROJECT DIARY",
-      "pageSubtitle": "Projects for the year 2024-2025",
+      "pageTitle": "Projects for the year 2024-2025",
+      "pageSubtitle": "",
       "pageText": "<ul><b> 1. World Population Day (July 11th) -</b>  Organize a campaign to raise awareness about overpopulation and its impact on the environment. Encourage family planning and education on sustainable living practices to help preserve the planet for future generations.</ul><ul><b> 2. International Plastic Bag Free Day (July 3rd) - </b> Host a clean-up event in your community to remove plastic bags from the environment and educate the public on the importance of reducing plastic waste. Promote the use of reusable bags and provide information on recycling options for plastic bags.</ul><ul><b> 3. World Hepatitis Day (July 28th) - </b> Partner with local health organizations to offer free hepatitis screenings and vaccinations for those at risk. Raise awareness about the causes and prevention of hepatitis, and provide resources for those living with the disease.</ul><ul><b> 4. National Orphan Week (July 17th-23rd) - </b> Coordinate activities and fundraisers to support orphanages and children in foster care. Organize volunteer opportunities to spend time with orphaned children and provide them with love and support.</ul><ul><b> 5. International Day of Friendship (July 30th) - </b> Plan a social event to connect senior citizens with members of the transgender community. Foster understanding and unity among different generations and identities through shared activities and dialogue.</ul><ul><b> 6. World Nature Conservation Day (July 28th) -</b>  Host a tree-planting event or clean-up initiative to protect the environment and preserve natural habitats for wildlife. Educate the community on the importance of conservation and sustainable living practices.</ul>"
     }
   },
   {
-    "pageNumber": "170",
+    "pageNumber": "162",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<ul><b>7. World Senior Citizens Day (August 21st) -</b> <li>Organize a community event to celebrate senior citizens in your area. This could include providing a meal, entertainment, and companionship for seniors who may be lonely or isolated.</li><li> Offer free health check-ups and medical consultations for senior citizens, focusing on issues that affect their age group such as arthritis, osteoporosis, and dementia.</li><li>Create a mentoring program where young people are paired with senior citizens to learn from their wisdom and life experiences.</li></ul><ul><b>8. International Youth Day (August 12th)- </b><li>Conduct a workshop or seminar on mental health awareness and self-care for young people, focusing on the unique challenges they face in today's society.</li><li> Organize a fundraising event to support orphaned youth, providing them with educational opportunities, mentorship, and emotional support.</li><li>Invite transgender individuals to share their stories and experiences with young people, raising awareness and promoting acceptance and inclusion.</li></ul><ul><b>9. National Dog Day (August 26th)-</b><li> Partner with local animal shelters to promote pet adoption and responsible pet ownership, encouraging people to consider adopting a senior dog in need of a loving home.</li><li> Host a dog-friendly community event, such as a dog walk or agility competition, to raise awareness about the benefits of having a furry companion and the importance of caring for animals.</li><li>Arrange a pet therapy session at a senior living facility or orphanage, bringing joy and comfort to residents and children through interactions with trained therapy dogs.</li>"
     }
   },
   {
-    "pageNumber": "171",
+    "pageNumber": "163",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<ul><b>10. International Day of Charity (September 5th) -</b> Organize a charity drive to collect donations for orphanages or organizations supporting vulnerable populations, such as orphans, transgender individuals, and senior citizens.</ul><ul><b>11. World Suicide Prevention Day (September 10th) -</b> Host a mental health awareness event focusing on suicide prevention and support resources for individuals in need, including seniors who may be at risk.</ul><ul><b>12. International Day of Peace (September 21st) - </b>Organize a community cleanup or environmental conservation project to promote peace and harmony among different groups, including orphans, transgender individuals, and senior citizens.</ul><ul><b>13. World Rivers Day (last Sunday in September) - </b>Raise awareness about the importance of clean waterways for health and the environment by organizing a river cleaning event or educational program for seniors, orphans, and transgender individuals.</ul><ul><b>14. International Day of Older Persons (October 1st) - </b>Host a senior citizen appreciation event with activities, workshops, and resources to promote health and well-being in the elderly population, including support for LGBTQ+ seniors.</ul><ul><b>15. World Habitat Day (October 4th) -</b> A project focusing on creating sustainable and healthy living environments for all, including marginalized groups like orphans and senior citizens. This could involve building affordable housing, creating community gardens, and improving access to healthcare and social services.</ul><ul><b>16. International Day of the Girl Child (October 11th) -</b> A project empowering orphaned girls and transgender youth through education, mentorship, and leadership development opportunities. This could involve organizing workshops on self-esteem, career planning, and sexual health, as well as advocating for their rights and access to resources.</ul>"
     }
   },
   {
-    "pageNumber": "172",
+    "pageNumber": "164",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<ul><b>17. World Food Day (October 16th) - </b>A project addressing food insecurity among senior citizens and orphans by organizing food drives, meal delivery services, and community gardens. This could also involve educating the community about the importance of sustainable food practices and reducing food waste.</ul><ul><b>18. International Day for the Eradication of Poverty (October 17th) -</b> A project supporting marginalized groups like orphans, senior citizens, and transgender individuals by providing access to education, skills training, and employment opportunities. This could involve partnerships with local businesses and organizations to create job placement programs and entrepreneurship initiatives.</ul><ul><b>19. International Day of Older Persons (October 1st) - </b>A project promoting the health and well-being of senior citizens through fitness classes, wellness workshops, and social activities. This could also involve advocating for policies that protect and support the rights of older adults, including access to healthcare and social services.</ul><ul><b>20. World Diabetes Day (November 14) -</b> A project focused on promoting education and awareness about diabetes, healthy lifestyle choices, and the importance of regular health check-ups for prevention and management of the disease.</ul><ul><b>21. National Adoption Day (November 20) -</b> A project aimed at raising awareness about the importance of adopting orphaned children and providing them with a loving and nurturing family environment.</ul><ul><b>22. Transgender Day of Remembrance (November 20) - </b>A project focused on honoring and remembering transgender individuals who have lost their lives due to hate crimes and discrimination, while also promoting acceptance and support for the transgender community.</ul>"
     }
   },
   {
-    "pageNumber": "173",
+    "pageNumber": "165",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<ul><b>23. International Day of Solidarity with the Palestinian People (November 29) - </b>A project focused on raising awareness about the plight of Palestinian refugees and supporting initiatives that provide humanitarian aid, education, and healthcare services to vulnerable populations in Palestine.</ul><ul><b>24. Thanksgiving (November 25) -</b> A project focused on organizing events and activities to show appreciation and support for senior citizens in the community, such as hosting a Thanksgiving meal or organizing a volunteer day to help with household chores or gardening tasks for elderly individuals.</ul><ul><b>25. World Soil Day (December 5th) - </b>Create a project focused on raising awareness about sustainable soil management practices and the importance of healthy soil for food security and environmental conservation.</ul><ul><b>26. International Day of Persons with Disabilities (December 3rd) -</b> Develop a project that promotes inclusivity and accessibility for persons with disabilities, such as organizing a workshop on disability rights and advocating for equal opportunities in education and employment.</ul><ul><b>27. International Volunteer Day (December 5th) - </b>Encourage participation in volunteer activities that benefit marginalized communities, such as organizing a clean-up campaign in a local park or volunteering at a shelter for homeless individuals.</ul><ul><b>28. International Day of Older Persons (December 1st) -</b> Plan a project that celebrates and honors senior citizens, such as hosting an intergenerational event that brings together older adults and youth for mutual learning and sharing.</ul><ul><b>29. Human Rights Day (December 10th) -</b> Organize a project that highlights the rights of marginalized groups, such as hosting a panel discussion on LGBTQ+ rights and advocating for greater acceptance and equality for transgender individuals.</ul>"
@@ -1908,35 +2208,35 @@
   },
 
   {
-    "pageNumber": "174",
+    "pageNumber": "166",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<ul><b>30. World Wetlands Day (February 2nd) - </b>A project focused on educating people about the importance of wetlands in maintaining a healthy environment and preserving biodiversity.</ul><ul><b>31. World Cancer Day (February 4th) - </b>A project that raises awareness about cancer prevention, detection, and treatment options, particularly for marginalized communities and disadvantaged populations.</ul><ul><b>32. National Orphan Day (February 6th) -</b> A project that provides support and resources for orphaned children, including education, healthcare, and emotional support.</ul><ul><b>33. International Day of Women and Girls in Science (February 11th) -</b> A project that promotes gender equality in STEM fields and encourages young girls to pursue careers in science, technology, engineering, and mathematics.</ul><ul><b>34. World Day of Social Justice (February 20th) -</b> A project that addresses social inequalities and injustices, with a focus on marginalized groups such as transgender individuals, senior citizens, and orphaned children.</ul><ul><b>35. World Rare Disease Day (February 28th) -</b> A project that raises awareness about rare diseases and advocates for better healthcare and treatment options for individuals affected by them.</ul><ul><b>36. World Wetlands Day - </b>Create a campaign to raise awareness about the importance of wetlands in maintaining biodiversity and mitigating climate change. This project can include educational workshops, clean-up activities, and advocacy for wetland conservation.</ul>"
     }
   },
   {
-    "pageNumber": "175",
+    "pageNumber": "167",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<ul><b>37. National Heart Month - </b>Organize a health fair focused on educating the community about heart health, promoting healthy lifestyle choices, and offering free health screenings. This project can also include fundraising for organizations that support research and treatment of heart disease.</ul><ul><b>38. National Orphan's Day -</b> Partner with local orphanages and organizations that support orphaned children to provide educational and recreational activities for them. This project can also include fundraising to support the basic needs and education of orphaned children.</ul><ul><b>39. International Day of Zero Tolerance for Female Genital Mutilation - </b>Organize a workshop or panel discussion to educate the community about the harmful effects of female genital mutilation and advocate for its elimination. This project can also include outreach to at-risk communities and collaboration with organizations working to end this practice.</ul><ul><b>40. National Senior Citizens Day -</b> Plan a day of appreciation for senior citizens in the community, including activities such as a senior prom, health and wellness workshops, and volunteer opportunities for seniors. This project can also include advocating for better healthcare and social services for seniors.</ul><ul><b>41. World Water Day Project -</b> Educate communities on water conservation strategies and the importance of clean water for health and the environment</ul><ul><b>42. International Women's Day Project -</b> focus on supporting orphaned girls and providing them with opportunities for education and empowerment</ul><ul><b>43. International Day of Forests Project -</b> organize tree planting events in senior citizen communities to promote environmental conservation and improve air quality</ul>"
     }
   },
   {
-    "pageNumber": "176",
+    "pageNumber": "168",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": " <ul><b>44. World Health Day Project - </b>provide health education and resources to transgender individuals, who often face barriers to accessing healthcare services</ul><ul><b>45. International Day for the Elimination of Racial Discrimination Project -</b> organize intergenerational workshops and events to promote understanding and acceptance of transgender individuals among senior citizens.</ul><ul><b>46. Earth Day Clean-up Project (April 22nd) -</b> Organize a community clean-up event on Earth Day to remove litter and improve the environment in your local area.</ul><ul><b>47. Health and Wellness Fair (National Public Health Week in April) -</b> Host a health and wellness fair featuring educational workshops, free health screenings, and information on healthy living for the community.</ul><ul><b>48. Orphanage Volunteer Day (National Child Abuse Prevention Month in April) -</b> Volunteer at a local orphanage to spend time with and support orphaned children in need of love and care.</ul><ul><b>49. Transgender Awareness Training (International Transgender Day of Visibility on April 1st) -</b> Hold a training session for the community to raise awareness and promote understanding of transgender rights and issues.</ul><ul><b>50. Senior Citizens' Social Inclusion Project (National Volunteer Week in April) -</b> Organize social outings, activities, and companionship for senior citizens in assisted living facilities to combat feelings of loneliness and isolation.</ul><ul><b>51. World Environment Day:</b> Organize a clean-up event in your community or start a recycling program to raise awareness about the importance of preserving our environment.</ul>"
     }
   },
   {
-    "pageNumber": "177",
+    "pageNumber": "169",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<ul><b>52. World Health Day:</b> Host a health fair with free screenings and information on various health topics, or organize a fundraiser to support a local health clinic or organization.</ul><ul><b>53. International Day of Families:</b> Create a mentoring program for orphaned children or host a family fun day for senior citizens and their families to promote intergenerational bonding.</ul><ul><b>54. International Day Against Homophobia, Transphobia and Biphobia:</b> Organize a panel discussion or workshop on LGBTQ+ rights and issues, or host a fundraiser for an organization that supports transgender individuals.</ul><ul><b>55. International Day of Older Persons:</b> Plan a day of activities and entertainment for senior citizens in your community, or volunteer at a nursing home to provide companionship and support for elderly residents.</ul><ul><b>56. World Environment Day Project:</b> Organize a community clean-up event on World Environment Day (June 5th) to raise awareness about the importance of protecting our planet and reducing waste.</ul><ul><b>57. Global Wellness Day Project:</b> Partner with local health organizations and fitness instructors to host a wellness fair on Global Wellness Day (June 12th) to promote healthy lifestyle choices and mental well-being.</ul><ul><b>58. International Day of Innocent Children Victims of Aggression Project:</b> Create a donation drive or fundraiser on June 4th to support orphaned children and victims of aggression around the world.</ul>"
     }
   },
   {
-    "pageNumber": "178",
+    "pageNumber": "170",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<ul><b>59. International Day Against Homophobia, Transphobia, and Biphobia Project:</b> Host a workshop or awareness campaign on June 17th to educate the community about the challenges faced by transgender individuals and promote inclusivity and acceptance.</ul><ul><b>60. World Elder Abuse Awareness Day Project:</b> Organize a senior citizens' day event on June 15th to raise awareness about elder abuse and provide resources and support for older adults in the community."
@@ -1944,132 +2244,115 @@
   },
 
   {
-    "pageNumber": "23",
-    "component": "SingleImageProfile",
-    "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
-    "data": {
-      "pageHeader": "<h7 class=highlight><b>Profile</b></h7>",
-      "imageSource": "/images/innerwheel/Jyoti.jpg",
-      "profileTitle": "<h8 class=text-light ><b>MRS JYOTHIKIRAN MOHAN DAS</b></h8>",
-      "profileSubTitle": "<p class='text-light' style='margin: 1px;'>DISTRICT CHAIRMAN 2024-25</p>",
-      "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p>Jyothikiran Das was born in Mysore and brought up in Bangalore. She is a dynamic and brilliant personality by herself, sweet and Smiling face and Commitment and Dedication at service. She has excelled in academics, cultural activities & sports in School and college. She has completed her MBA in Marketing Management. Her paper Presentation on Depletion of Ozone layer and Water Analysis has bagged state level Awards. She has worked as guest lecturer, Resource person for personality Development Programs, delivered many lectures on cyber crime and women safety & organized state level women conference on women empowerment. She was conferred Adarsha Mahila award and District award for her social service and entrepreneurship. Presently She is the Chairman of renowned ACT Amrita International School.</p> <p>Joining Inner Wheel in 2012-13 and as Club President in 2015-16 she completed 108 projects and her club received Moti Bhai Doshi Award, hosted 42nd District Conference of Samyukta, established open defecation Free Village, First E Shala by donating E Learning software, orchestrated Retina Implantation to an orphan blind girl, organised mass marriage, Women Rally on Save Girl Child and many more . She has attended 14th, 15th and 16th Triennial Conference as Voting delegate. She has also attended MDR Rashmita at Amritsar, virtual IIW Convention, International Conference for Past District Chairman PANORAMA at Anand, Gujarat, MDR Odyssey at Indore and National Sports meet Solasta at Belgaum.</p>"
-    }
-  },
-  {
-    "pageNumber": "24",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageTitle": "",
-      "pageText": "<p> At District Level she has made significant contributions.As District Editor, she sponsored 5000 books to Library in a rural School at Belgaum, As District ISO she was the coordinator of Inter District ISO EDITOR meet DOSTI AUR KALAM in WZM Milestone at Goa, As Dist Secretary, introduced Google Form for the first time in the District for Paperless Reporting, As Dist ESO added 8 new clubs to the District and As District Vice Chairman she urged the Presidents to conduct computer training to make members tech savvy.</p> <p>Beyond her professional and volunteer accomplishments, she possesses a wide range of talents and hobbies. She is a voracious reader, orator, Veena player and Bharathanatyam dancer. She is an athlete and Table tennis Player too. Her penchant for exploration makes her a hodophile and has travelled across the world and embrace beauty of diverse culture.</p> <p>Her involvement in various business is another testament to her multitasking capabilities. Currently, Mrs Das serves as the Chairman of the esteemed ACT Amrita International School. She is the Proprietor of Shri Shrinivasa Kalyan mantap , Director for Hotel Anugraha Deluxe & involved in family business. She is happily married to Er Rtn Mohan Das a leading Businessman and blessed with daughter Meghana, son in law Ankith, son Aakash and daughter in law Nirutha settled in California. </p>"
-    }
-  },
-  {
-    "pageNumber": "28",
-    "component": "SingleImageProfile",
-    "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
-    "data": {
-      "pageHeader": "<h7 class=highlight><b>Profile</b></h7>",
-      "imageSource": "/images/innerwheel/Jyoti.jpg",
-      "profileTitle": "<h8 class=text-light ><b>MRS JYOTHIKIRAN MOHAN DAS</b></h8>",
-      "profileSubTitle": "<p class='text-light' style='margin: 1px;'>DISTRICT CHAIRMAN 2024-25</p>",
-      "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p>Jyothikiran Das was born in Mysore and brought up in Bangalore. She is a dynamic and brilliant personality by herself, sweet and Smiling face and Commitment and Dedication at service. She has excelled in academics, cultural activities & sports in School and college. She has completed her MBA in Marketing Management. Her paper Presentation on Depletion of Ozone layer and Water Analysis has bagged state level Awards. She has worked as guest lecturer, Resource person for personality Development Programs, delivered many lectures on cyber crime and women safety & organized state level women conference on women empowerment. She was conferred Adarsha Mahila award and District award for her social service and entrepreneurship. Presently She is the Chairman of renowned ACT Amrita International School.</p> <p>Joining Inner Wheel in 2012-13 and as Club President in 2015-16 she completed 108 projects and her club received Moti Bhai Doshi Award, hosted 42nd District Conference of Samyukta, established open defecation Free Village, First E Shala by donating E Learning software, orchestrated Retina Implantation to an orphan blind girl, organised mass marriage, Women Rally on Save Girl Child and many more . She has attended 14th, 15th and 16th Triennial Conference as Voting delegate. She has also attended MDR Rashmita at Amritsar, virtual IIW Convention, International Conference for Past District Chairman PANORAMA at Anand, Gujarat, MDR Odyssey at Indore and National Sports meet Solasta at Belgaum.</p>"
-    }
-  },
-  {
-    "pageNumber": "35",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageTitle": "Inner Wheel Prayer",
-      "pageText": " <div class='prayerpage-container'><div style='margin-left:10px;'> In still in us 'O' Lord, The true meaning of friendship </div> <div class='pb-0'> Never let us forget that, We are all Thy children </div> <div class='pb-0'> Notwithstanding the differences in our Cultures and creeds </div> <div class='pb-0'> Endow us with a desire to Serve our fellowmen </div> <div class='pb-0'>Remembering that we too often need help </div> <div class='pb-0'> Whenever or Wherever the Needs for service arises Help us to be ready to serve </div> <div class='pb-0'> Endeavouring to make our Badge of Inner Wheel worthwhile </div> <div class='pb-0'> Ensuring that we have not </div> <div class='pb-0'>Lived in vaintt.</div> <div class='pb-0'>-SILLA ARDESHIR</div> <h5 style=' textAlign: center; margin-top: 20px; margin-bottom: 20px;'> A LITTLE BACKGROUND ON HOW OUR INNER WHEEL PRAYER ORGANIZED </h5> <p class='pb-0'> Way back in 1970, Silla Ardeshir, a young member from India attended one of the meetings of a local club in Australia. At the beginning of the meeting, she heard the members recite a collect. She was impressed with that & felt why not one for her home club, Inner Wheel Club of Bombay. She brought back the collect with her and India being a diverse country, she made the changes in it to suit the country and presented it to her club. Soon the other clubs too adopted this & thus the Inner Wheel Prayer was brought to suit our Association. </p></div>"
-    }
-  },
-  {
-    "pageNumber": "28",
-    "component": "SingleImageProfile",
-    "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
-    "data": {
-      "pageHeader": "<h7 class=highlight><b>Profile</b></h7>",
-      "imageSource": "/images/innerwheel/DGPhoto.jpg",
-      "profileTitle": "<h8 class=text-light ><b>Rtn. Sharad Pai</b></h8>",
-      "profileSubTitle": "<p class='text-light' style='margin: 1px;'>District Governor Elect 2024-25</p>",
-      "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p>Dear Ms. Jyoti Kiran Das,</p><p> I am sure that this message finds you in good spirits. Allow me to take a moment to extend my heartfelt congratulations on your ascent as the District Chairman 2024-25 of IWD 317. Your dedication and leadership within our Inner Wheel District have been truly inspiring, and I have every confidence that you will excel in this new role. Your passion for service and commitment to our community are invaluable assets that will undoubtedly guide us to new heights of success and impact. As you embark on this journey, please be assured that you have my unwavering support besides the entire Inner Wheel community. We are here to assist you in any way possible and to work together to achieve our shared goals. Wishing you all the best as you assume this important responsibility. May your tenure be marked by meaningful accomplishments, fulfilling experiences, and lasting friendships. With warmest regards, <p>Rtn. Sharad Pai</p> <p>District Governor Elect</p></p>"
-    }
-  },
-  {
-    "pageNumber": "031",
+    "pageNumber": "179",
     "component": "ChapterTitle",
     "data": {
-      "profileTitle": "Goals"
+      "profileTitle": "Club Officials of 2024-25"
     }
   },
   {
-    "pageNumber": "032",
-    "component": "EmptyHTMLPage",
+    "pageNumber": "180",
+    "component": "Clubofficial",
     "data": {
-      "pageText": "<img src='/images/innerwheel/goalstitle.jpg' alt='C' style='display: block; height: 460px;width: 435px;  margin-left:-25px;'/>"
+      "name": "IWC 317 NARGUND",
+      "tableData": [
+        { "label": "Charter Number", "value": "45321" },
+        { "label": "Date of formation", "value": "19/2/23" },
+        { "label": "Date of registration", "value": "30/3/23" },
+        { "label": "District chairman", "value": "Mrs. Nanda" },
+        { "label": "Charter president", "value": "Mrs. Anagha" },
+        { "label": "Members as on 30-4-23", "value": "16" }
+      ],
+      "presidents": [
+        {
+          "role": "President",
+          "name": "Sangeeta P Anegundi",
+          "address": "C/o S R Gudisagar TMC Road  At: Nargund  Dist: Gadag",
+          "email": "sangeetapanegundi@gmail.com",
+          "phone": "8277114005"
+        },
+        {
+          "role": "Secretary",
+          "name": "Sujata P Hasbi",
+          "address": "Bharat petrol pump opp KEB Office Vinayak Nagar. at: Nargund Dist:Gadagnear Vi",
+          "email": "sujataphasbi210@gmail.com",
+          "phone": "9591403699"
+        },
+        {
+          "role": "Treasurer",
+          "name": "Renuka C Asuti",
+          "address": "c/o C S Asuti Asuti Hospital Kasaba oni At:  Nargund Dist:Gadag",
+          "email": "renukak123pr@gmail.com",
+          "phone": "9480323698"
+        },
+        {
+          "role": "ISO",
+          "name": "Pratima M Anegundi",
+          "address": "Sri Renuka nilaya c/o Manjunath V Anegundi Kasaba oni At Nargund Dist Gadag",
+          "email": "Prathimaanegundi@gmail.com",
+          "phone": "9742537109"
+        },
+        {
+          "role": "Editor",
+          "name": "Soubhagya S Kustagi",
+          "address": "c/ o Sunil Kustagi Near patrivana math At: Nargund Dist:Gadag ",
+          "email": "soubhagya123321@gmail.com",
+          "phone": "8722028609"
+        }
+      ]
     }
   },
+
   {
-    "pageNumber": "032",
-    "component": "EmptyHTMLPage",
+    "pageNumber": "181",
+    "component": "Clubofficial",
     "data": {
-      "pageText": "<img src='/images/innerwheel/goalc1.png' alt='C' style='display: block; height: 460px;width: 435px;  margin-left:-25px;'/>"
-    }
-  },
-  {
-    "pageNumber": "033",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageText": "<img src='/images/innerwheel/goalc2.png' alt='E' style='display: block; height: 460px;width: 435px;  margin-left:-25px;'/>"
-    }
-  },
-  {
-    "pageNumber": "034",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageText": "<img src='/images/innerwheel/goalc3.png' alt='L' style='display: block; height: 460px;width: 435px;  margin-left:-25px;'/>"
-    }
-  },
-  {
-    "pageNumber": "035",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageText": "<img src='/images/innerwheel/goalc4.png' alt='E' style='display: block; height: 460px; width: 435px; margin-left:-25px;'/>"
-    }
-  },
-  {
-    "pageNumber": "036",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageText": "<img src='/images/innerwheel/goalc5.png' alt='B' style='display: block; height: 460px;width: 435px; margin-left:-25px;'/>"
-    }
-  },
-  {
-    "pageNumber": "037",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageText": "<img src='/images/innerwheel/goalc6.png' alt='R' style='display: block;height: 460px;width: 435px;  margin-left:-25px;'/>"
-    }
-  },
-  {
-    "pageNumber": "038",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageText": "<img src='/images/innerwheel/goalc7.png' alt='A' style='display: block;height: 460px;width: 435px;  margin-left:-25px;'/>"
-    }
-  },
-  {
-    "pageNumber": "039",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageText": "<img src='/images/innerwheel/goalc8.png' alt='T' style='display: block; height: 460px;width: 435px;  margin-left:-28px;'/>"
-    }
-  },
-  {
-    "pageNumber": "040",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageText": "<img src='/images/innerwheel/goalc9.png' alt='E' style='display: block;height: 460px;width: 435px;  margin-left:-25px;'/>"
+      "name": "IWC ICHALKARANJI",
+      "tableData": [
+        { "label": "Charter Number", "value": "45321" },
+        { "label": "Date of formation", "value": "19/2/23" },
+        { "label": "Date of registration", "value": "30/3/23" },
+        { "label": "District chairman", "value": "Mrs. Nanda" },
+        { "label": "Charter president", "value": "Mrs. Anagha" },
+        { "label": "Members as on 30-4-23", "value": "16" }
+      ],
+      "presidents": [
+        {
+          "role": "President",
+          "name": "Chanda Rajendra Kothari",
+          "address": "16/120, Kothari building, First Floor, Sangram Chowk,Dist-Kolhapur, Ichalkaranji -416115",
+          "email": "crkothari14@gmail.com",
+          "phone": "9423340725"
+        },
+        {
+          "role": "Secretary",
+          "name": "Premlata Purushottam Sarda",
+          "address": "5/14,Kapad Market Housing Complex,Near Big Bazaar,Dist-Kolhapur, Ichalkaranji -416115",
+          "email": "Premlatasarada83035@gmail.com",
+          "phone": "9763358449"
+        },
+        {
+          "role": "Treasurer",
+          "name": "Archana Mandhane",
+          "address": "Yogesh building,Thorat Chowk,Apsara Textile Mills,Dist-Kolhapur, Ichalkaranji -416115",
+          "email": "archanamandhane25@gmail.com",
+          "phone": "9823219669"
+        },
+        {
+          "role": "ISO",
+          "name": "Rakhi Anil Bangad",
+          "address": "16/1578,Ramkunj,Mahesh nagar, Behind BhagyRekha Talkies,Dist-Kolhapur, Ichalkaranji -416115",
+          "email": "bangadrakhi.rb@gmail.com",
+          "phone": "9422364019"
+        },
+        {
+          "role": "Editor",
+          "name": "Vibha Sunil Patni",
+          "address": "13/324-3,Mahadevnagar, near Minakshi Residency, Dist-Kolhapur,Ichalkaranji -416115",
+          "email": "vibhapatni3@gmail.com",
+          "phone": "9371806125"
+        }
+      ]
     }
   }
 ]

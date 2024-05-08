@@ -8,6 +8,7 @@ const Profile2BY2 = ({
   profileTitle,
   profileSubTitle1,
   profileSubTitle2,
+  profileSubTitle3,
   profileSub1,
   profileSub2,
   imageWidth,
@@ -35,16 +36,24 @@ const Profile2BY2 = ({
           )}
 
           {profileSubTitle2 && (
-            <Col md={12}>
+            <Col md={12} xs={6}>
               <h2 className="text-secondary">
                 <b>{profileSubTitle2}</b>
               </h2>
             </Col>
           )}
 
+          {profileSubTitle3 && (
+            <Col md={12} xs={6}>
+              <h3 className="text-secondary">
+                <b>{profileSubTitle3}</b>
+              </h3>
+            </Col>
+          )}
+
           {profileSub1 && (
             <Col md={6} xs={12}>
-              <h4 className="text-warning">
+              <h4 className="text-secondary">
                 <b>{profileSub1}</b>
               </h4>
             </Col>
@@ -52,14 +61,14 @@ const Profile2BY2 = ({
 
           {profileSub2 && (
             <Col md={6} xs={12}>
-              <h4 className="text-warning">
+              <h4 className="text-secondary">
                 <b>{profileSub2}</b>
               </h4>
             </Col>
           )}
         </Row>
 
-        <Row style={{ marginTop: "-35px" }}>
+        <Row style={{ marginTop: "-40px" }}>
           {imageInfos.slice(0, 2).map((info, index) => (
             <Col key={index} md={6} xs={6} className="mb-3">
               <Profilecard
@@ -102,8 +111,7 @@ const Profile2BY2 = ({
               >
                 <Profilecard
                   imageSource={info.imageSource}
-                  profileTitle={`
-                    <div style="margin-top: 8px"><b>${info.profileTitle}</b></div>`}
+                  profileTitle={`<div style="margin-top: 8px"><b>${info.profileTitle}</b></div>`}
                   profileSubTitle={info.profileSubTitle}
                   cardWidth={info.cardWidth}
                   cardHeight={info.cardHeight}
