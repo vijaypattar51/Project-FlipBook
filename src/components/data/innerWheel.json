@@ -485,11 +485,13 @@
       ]
     }
   },
-  "pageNumber":" 8",
-   "component":"EmptyHTMLPage",
-   "data": {
+  {
+    "pageNumber": " 8",
+    "component": "EmptyHTMLPage",
+    "data": {
       "pageText": "<img src='images/innerwheel/page08.jpg'alt='t' style='height:450px;width:400px;'/>"
-   },
+    }
+  },
   {
     "pageNumber": "8",
     "component": "ChapterTitle",
