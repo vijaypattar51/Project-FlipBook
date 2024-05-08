@@ -15,7 +15,7 @@ const FourBy1Data = ({ fourby1data, pageTitle, item }) => {
         {fourby1data.map((item, index) => {
           return (
             <Row
-              style={{ height: "100px", marginBottom: "4%" }}
+              style={{ height: "90px", marginBottom: "22px" }}
               className="px-2"
             >
               <div className="flipbookimage col-2">
