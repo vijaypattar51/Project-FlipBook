@@ -461,7 +461,7 @@
   },
   {
     "pageNumber": "7",
-    "component": "EmptyHTMLPage",
+    "component":"EmptyHTMLPage",
     "data": {
       "pageText": "<img src='images/innerwheel/page 07.jpg'alt='t' style='height:450px;width:400px;'/>"
     }
