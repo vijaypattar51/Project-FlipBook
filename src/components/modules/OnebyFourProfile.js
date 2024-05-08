@@ -43,7 +43,7 @@ const OnebyFourProfile = ({
       </Row>
       {/* Second row */}
       <Row className="four-profilecards">
-        {profileData.map((profile, index) => (
+        {profileData?.map((profile, index) => (
           <Col key={index} md={3} style={{ marginTop: "5px" }} xs={3}>
             <Profilecard
               imageSource={profile.imageSource}
