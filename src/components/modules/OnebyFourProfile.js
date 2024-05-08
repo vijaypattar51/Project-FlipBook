@@ -43,7 +43,7 @@ const OnebyFourProfile = ({
       </Row>
       {/* Second row */}
       <Row className="four-profilecards">
-        {Array.isArray(profileData) && profileData.length > 0 ? ( // Check if profileData is an array and not empty
+        {profileData &&
           profileData.map((profile, index) => (
             <Col key={index} md={3} style={{ marginTop: "5px" }} xs={3}>
               <Profilecard
@@ -56,10 +56,7 @@ const OnebyFourProfile = ({
                 imageHeight={profile.imageHeight}
               />
             </Col>
-          ))
-        ) : (
-          <p>No profile data available</p> // Render a message if profileData is empty or not an array
-        )}
+          ))}
       </Row>
     </Container>
   );
