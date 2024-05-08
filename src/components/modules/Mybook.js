@@ -3,11 +3,16 @@ import HTMLFlipBook from "react-pageflip";
 import "../style/Mybook.css";
 import flipbookData from "../data/innerWheel.json";
 
-const PageCover = React.forwardRef((props, ref) => {
+const PageCover = React.forwardRef(({ imageSource, children }, ref) => {
   return (
-    <div className="cover bg-primary" ref={ref} data-density="hard">
+    <div className="cover" ref={ref} data-density="hard">
+      <img
+        src={imageSource}
+        alt="Cover"
+        style={{ width: "100%", height: "100%" }}
+      />
       <div>
-        <h2>{props.children}</h2>
+        <h2>{children}</h2>
       </div>
     </div>
   );
@@ -26,7 +31,7 @@ const Page = React.forwardRef((props, ref) => {
           <div className="logo rounded-circle border bg-primary">
             <img
               className="logo rounded-circle border bg-primary"
-              src="/images/innerwheel/logo.png"
+              src="/images/innerwheel/logonew.jpg"
               alt="Logo"
             />
           </div>
@@ -105,14 +110,7 @@ function MyBook(props) {
           maxOpacity={10}
           ref={pageFlipRef}
         >
-          <PageCover>
-            <img
-              className="logo rounded-circle border bg-primary"
-              src="/images/innerwheel/logo.jpg"
-              alt="Logo"
-            />
-            WELCOME TO INNERWHEEL
-          </PageCover>
+          <PageCover imageSource="/images/innerwheel/coverpage.png"></PageCover>
 
           {pages.map((page, index) => {
             const Component = React.lazy(() => import(`./${page.component}`));
@@ -120,6 +118,7 @@ function MyBook(props) {
               <Page
                 number={page.pageNumber}
                 subbgimg={page.subbgimg}
+                backgroundImage={page.backgroundImage}
                 key={index}
               >
                 {/* Render the component for this page */}
