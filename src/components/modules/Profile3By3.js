@@ -11,14 +11,14 @@ const Profile3By3 = ({ profileHeading, imageInfos }) => {
             <b>{profileHeading}</b>
           </h5>
         )}
-        <Row style={{ fontSize: "4px" }}>
+        <Row style={{ fontSize: "6px" }}>
           {imageInfos.map((info, index) => (
-            <Col key={index} md={4} style={{ marginBottom: "10px" }} xs={4}>
+            <Col key={index} md={4} style={{ marginBottom: "14px" }} xs={4}>
               <ProfileCardAddress
                 imageSource={info.imageSource}
                 district={info.district}
-                profileTitle={`<div style="font-size: 6px; margin-top: -15px"><b>${info.profileTitle}</b></div>`}
-                address={`<div style="font-size: 4px; margin-top: -8px">${info.address}</div>`}
+                profileTitle={`<div style="font-size: 8px; margin-top: -10px"><b>${info.profileTitle}</b></div>`}
+                address={`<div style="font-size: 6px; margin-top: -2px">${info.address}</div>`}
                 contactNo={info.contactNo}
                 emailId={info.emailId}
                 cardWidth={info.cardWidth}
