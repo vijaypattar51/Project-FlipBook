@@ -21,3 +21,15 @@
 .minimize {
   font-weight: 300;
 }
+
+@media (max-width: 767px) {
+  .card-container {
+    height: 100px;
+    margin-top: -8px;
+  }
+  .flipbooktext {
+    font-size: 6px;
+    font-family: Arial, Helvetica, sans-serif;
+    padding-left: 20px !important;
+  }
+}

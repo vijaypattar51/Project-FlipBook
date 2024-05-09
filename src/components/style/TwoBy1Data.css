@@ -5,11 +5,11 @@
 }
 .imageborder {
   border-radius: 10px 10px 10px 10px;
-  box-shadow: -4px 3px 0px 1px rgb(0, 142, 212);
+  box-shadow: -4px 3px 0px 1px rgb(233, 147, 193);
 }
 .parentdiv:focus .imageborder,
-.parentdiv:hover .imageborder{
-  transform: scale(1.03); 
+.parentdiv:hover .imageborder {
+  transform: scale(1.03);
   box-shadow: 0 0 50px rgb(233, 147, 193);
 }
 .dotpoint {
@@ -20,5 +20,11 @@
   top: 130px;
   border-radius: 50%;
   position: relative;
-  background-color: blue;
+  background-color: rgb(233, 147, 193);
+}
+/* Adjustments for mobile view */
+@media (max-width: 767px) {
+  .twoby1data-row {
+    margin-bottom: -12px;
+  }
 }
