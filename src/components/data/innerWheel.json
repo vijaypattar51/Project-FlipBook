@@ -400,6 +400,20 @@
     }
   },
   {
+    "pageNumber": "7",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<img src='images/innerwheel/page 07.jpg'alt='t' style='height:450px;width:400px;'/>"
+    }
+  },
+  {
+    "pageNumber": " 8",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<img src='images/innerwheel/page08.jpg'alt='t' style='height:450px;width:400px;'/>"
+    }
+  },
+  {
     "pageNumber": "9",
     "component": "FourBy1Data",
     "data": {
