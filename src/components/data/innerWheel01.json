@@ -1,0 +1,18 @@
+[
+  {
+    "pageNumber": "1000",
+    "component": "TwoBy1Data",
+    "data": {
+      "twoby1data": [
+        {
+          "profileTitle": "Talent Show",
+          "imagesrc": "/images/innerwheel/talentshow.jpg"
+        },
+        {
+          "profileTitle": "Association President Mrs Sunita Jain",
+          "imagesrc": "/images/innerwheel/withpresident.jpg"
+        }
+      ]
+    }
+  }
+]

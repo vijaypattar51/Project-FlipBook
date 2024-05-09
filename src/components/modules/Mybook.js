@@ -4,6 +4,8 @@ import html2canvas from "html2canvas";
 import jsPDF from "jspdf";
 import "../style/Mybook.css";
 import flipbookData from "../data/innerWheel.json";
+import flipbookData01 from "../data/innerWheel01.json";
+import flipbookData02 from "../data/innerWheel02.json";
 
 const PageCover = React.forwardRef(({ imageSource, children }, ref) => {
   return (
@@ -33,7 +35,7 @@ const Page = React.forwardRef((props, ref) => {
           <div className="logo rounded-circle border bg-primary">
             <img
               className="logo rounded-circle border bg-primary"
-              src="/images/innerwheel/logonew.jpg"
+              src="/images/innerwheel/logo.png"
               alt="Logo"
             />
           </div>
@@ -66,7 +68,13 @@ function MyBook(props) {
   useEffect(() => {
     // Fetch data from JSON file
     // Assuming flipbookData.json is an array of page objects
-    setPages(flipbookData);
+    // three array club flipbookData,flipbookData01 & flipbookData02
+    const fullflipbookData = flipbookData.concat(
+      flipbookData01,
+      flipbookData02
+    );
+
+    setPages(fullflipbookData);
 
     // Attach event listener for arrow key navigation
     const handleKeyDown = (event) => {

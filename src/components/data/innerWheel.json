@@ -503,26 +503,33 @@
       "imageSource": "/images/innerwheel/Trish.jpg",
       "profileTitle": "<h8 class=text-light><b>Trish Douglas</b></h8>",
       "profileSubTitle": "<p class='text-light' style='margin: 1px;'>GB &I</p><p class='text-light' style='margin: 1px;'>IIW presidents- 2023-24</p>",
-      "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p>Trish Douglas, Club: Montrose, District: 1, Country: GB&I, Approx. members 11900. As a successful hotelier for over 30 years, I would describe myself as a people person with a caring attitude. My 34 years membership of Inner Wheel have taught me how important these qualities are. I lead from the front yet firmly believe in teamwork in Inner Wheel as in business. Inner Wheel has given me many positive experiences, especially through my involvement in International Service - my absolute passion. I was delighted to be invited to join the Committee organizing the new IIW Covid 19 Charity, had the honor of serving as your Vice President, I would use all this experience for the advancement of Inner Wheel.</p><p>The unprecedented worldwide pandemic with its many restrictions has only served to underline how important our ideals of personal service are. Working together in friendship and with International Understanding we have, through the dedication, kindness and generosity of members proved that Together We Can. Indeed, our first virtual International Inner Wheel Convention demonstrated our commitment to Lead the Change, encouraging us to embrace the three-year social project for the empowerment of women and girls everywhere.</p><p>Strong Women, Stronger World.</p><p>In 1924, 27 forward-thinking, determined, dedicated ladies wishing to serve, were inspired to found our great organization. With that same determination, dedication, and ambition, I will be inspired to pick up the baton and move resolutely towards an inviting new century of Inner Wheel.</p>"
+      "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p>Trish Douglas, Club: Montrose, District: 1, Country: GB&I, Approx. members 11900. As a successful hotelier for over 30 years, I would describe myself as a people person with a caring attitude. My 34 years membership of Inner Wheel have taught me how important these qualities are. I lead from the front yet firmly believe in teamwork in Inner Wheel as in business. Inner Wheel has given me many positive experiences, especially through my involvement in International Service - my absolute passion. I was delighted to be invited to join the Committee organizing the new IIW Covid 19 Charity, had the honor of serving as your Vice President, I would use all this experience for the advancement of Inner Wheel.</p><p>The unprecedented worldwide pandemic with its many restrictions has only served to underline how important our ideals of personal service are. Working together in friendship and with International Understanding we have, through the dedication, kindness and generosity of members proved that Together We Can. Indeed, our first virtual International Inner Wheel Convention demonstrated our commitment to Lead the Change, encouraging us to embrace the three-year social project for the empowerment of women and girls everywhere.</p>"
     }
   },
   {
     "pageNumber": "16",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<p>Strong Women, Stronger World.</p><p>In 1924, 27 forward-thinking, determined, dedicated ladies wishing to serve, were inspired to found our great organization. With that same determination, dedication, and ambition, I will be inspired to pick up the baton and move resolutely towards an inviting new century of Inner Wheel.</p>"
+    }
+  },
+  {
+    "pageNumber": "17",
     "component": "SingleImageProfile",
     "data": {
       "pageHeader": "<h7><b>Message</b></h7>",
       "imageSource": "/images/innerwheel/Trish.jpg",
       "profileTitle": "<h8 class='text-light'><b>Trish Douglas</b></h8>",
       "profileSubTitle": "<p class='text-light' style='margin: 1px;'>GB &I</p><p class='text-light' style='margin: 1px;'>IIW presidents- 2023-24</p>",
-      "profileText": "<style>.profile-text p { margin: 0 0 5px; }</style><p>My Dear Friends,</p> <p>It is with a great sense of honour that I take over the role of International Inner Wheel President for our Centennial Year, a year in which, with your help, we can 'Shine a Light' on all the amazing work that we do in the name of Inner Wheel around the world.</p><p> I chose 'Shine a Light' because sometimes the light does not 'Shine' on all the marvelous projects we are involved in. This past year we have been asked to 'Work Wonders,' and now we have to 'Shine a Light' on all the work wonders we have done and will be doing in this very special year ahead.</p><p> An action goal for 'Shine a Light' - Support mental health and well-being. The action goal is to raise awareness about mental health, provide support and resources for those struggling with mental health issues and promote a culture of self-care, empathy, and compassion.</p><p> 'Project Brighten Lives' A centenary project to celebrate 100 years of Inner Wheel.</p><p> An environmental project to fit with the resources of clubs or districts - 'Shine a Light' on improving public areas for community enjoyment; raising money to refresh or rebuild community facilities (money can be raised by clubs and districts to fund larger projects such as these)</p>"
+      "profileText": "<style>.profile-text p { margin: 0 0 5px; }</style><p>My Dear Friends,</p> <p>It is with a great sense of honour that I take over the role of International Inner Wheel President for our Centennial Year, a year in which, with your help, we can 'Shine a Light' on all the amazing work that we do in the name of Inner Wheel around the world.</p><p> I chose 'Shine a Light' because sometimes the light does not 'Shine' on all the marvelous projects we are involved in. This past year we have been asked to 'Work Wonders,' and now we have to 'Shine a Light' on all the work wonders we have done and will be doing in this very special year ahead.</p><p> An action goal for 'Shine a Light' - Support mental health and well-being. The action goal is to raise awareness about mental health, provide support and resources for those struggling with mental health issues and promote a culture of self-care, empathy, and compassion.</p><p> 'Project Brighten Lives' A centenary project to celebrate 100 years of Inner Wheel.</p>"
     }
   },
 
   {
-    "pageNumber": "17",
+    "pageNumber": "18",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<p>Simple projects to 'Shine a Light on providing and maintaining gardens for public use or for enjoyment of residents in retirement homes, I'm sure all of us have a retirement home in our town, or a YMCA garden that needs refreshed, let us all 'Brighten Lives'.</p><p>In some countries Inner Wheel could 'Shine a Light' on school projects, ie planting trees, this helps our environment as our climate is changing rapidly- from unseasonal heatwaves and torrential rain to extreme floods,storms, wildfires and prolonged droughts.</p><p> My dear fellow members I wish you all well in this our Centennial Year, I know that you will all 'Shine a Light' throughout the world in the name of our wonderful organisation - Inner Wheel!</p><p> My love to you all </p><p> Trish x</p>"
+      "pageText": "<p> An environmental project to fit with the resources of clubs or districts - 'Shine a Light' on improving public areas for community enjoyment; raising money to refresh or rebuild community facilities (money can be raised by clubs and districts to fund larger projects such as these)</p><p>Simple projects to 'Shine a Light on providing and maintaining gardens for public use or for enjoyment of residents in retirement homes, I'm sure all of us have a retirement home in our town, or a YMCA garden that needs refreshed, let us all 'Brighten Lives'.</p><p>In some countries Inner Wheel could 'Shine a Light' on school projects, ie planting trees, this helps our environment as our climate is changing rapidly- from unseasonal heatwaves and torrential rain to extreme floods,storms, wildfires and prolonged droughts.</p><p> My dear fellow members I wish you all well in this our Centennial Year, I know that you will all 'Shine a Light' throughout the world in the name of our wonderful organisation - Inner Wheel!</p><p> My love to you all </p><p> Trish x</p>"
     }
   },
   {
@@ -534,14 +541,14 @@
       "imageSource": "/images/innerwheel/sunita jain.png",
       "profileTitle": "<h8 class=text-light ><b>MRS Sunita Jain</b></h8>",
       "profileSubTitle": "<p class='text-light' style='margin: 1px;'>Association President & National Representative 2024-25</p>",
-      "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p>Dear District Chairman/ Fellow IW members,<p> <p>At the outset let me congratulate you and all leaders in the District and Clubs for taking over the leadership mantle at this most exciting time in the Inner Wheel calendar. Inner Wheel year 2024-25 is a historic year as it is the first year of the new century where you will be writing the first chapter as District Chairman. </p> <p>Let the leadership be built on the value of integrity and ethics to ensure that you make a difference and set an example for the year ahead. Be a team player as together we can always achieve more. </p> <p>Our success lies in touching more lives and making a difference. Let’s be the harbingers of change. A change from the past to a change to the future and the better. <p> <p>Let us do all that we need to improve our public image. Let the world be told of the good that we do to give a ray of hope for a better tomorrow to so many whose lives we touch. Lets eschew the “I” and truly serve together as a team to build better future for our Clubs, Districts and our organizations. </p> <p>Get set to embark on a journey of a lifetime, an opportunity not to be missed and display your leadership with humility and simplicity. </p>"
+      "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p>Dear District Chairman/ Fellow IW members,<p> <p>At the outset let me congratulate you and all leaders in the District and Clubs for taking over the leadership mantle at this most exciting time in the Inner Wheel calendar. Inner Wheel year 2024-25 is a historic year as it is the first year of the new century where you will be writing the first chapter as District Chairman. </p> <p>Let the leadership be built on the value of integrity and ethics to ensure that you make a difference and set an example for the year ahead. Be a team player as together we can always achieve more. </p> <p>Our success lies in touching more lives and making a difference. Let’s be the harbingers of change. A change from the past to a change to the future and the better. <p> <p>Let us do all that we need to improve our public image. Let the world be told of the good that we do to give a ray of hope for a better tomorrow to so many whose lives we touch. </p>"
     }
   },
   {
     "pageNumber": "19",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<p>Combined with Inner Wheel’s core values of friendship, Personal service and International understanding I believe integrity, diversity and leadership to be the Inner Wheel masterplan for the future. </p> <p>I look forward to us working together Celebrating Life, Celebrating Inner Wheel to ensure the continued success for our great organization. </p> <p>I am sure you will enjoy and take pride in being at the helm of your prestigious District. God bless you. </p> <p>Wish you a happening Inner Wheel year ahead !!!!!</p> <p>With Warm greetings</p> <p>Sunita Jain</p> <p>Association President & </p> <p>National Representative 2024-25 </p>"
+      "pageText": "<p>Lets eschew the “I” and truly serve together as a team to build better future for our Clubs, Districts and our organizations. </p> <p>Get set to embark on a journey of a lifetime, an opportunity not to be missed and display your leadership with humility and simplicity. </p><p>Combined with Inner Wheel’s core values of friendship, Personal service and International understanding I believe integrity, diversity and leadership to be the Inner Wheel masterplan for the future. </p> <p>I look forward to us working together Celebrating Life, Celebrating Inner Wheel to ensure the continued success for our great organization. </p> <p>I am sure you will enjoy and take pride in being at the helm of your prestigious District. God bless you. </p> <p>Wish you a happening Inner Wheel year ahead !!!!!</p> <p>With Warm greetings</p> <p>Sunita Jain</p>"
     }
   },
   {
@@ -553,12 +560,19 @@
       "imageSource": "/images/innerwheel/sunita jain.png",
       "profileTitle": "<h8 class=text-light ><b>MRS Sunita Jain</b></h8>",
       "profileSubTitle": "<p class='text-light' style='margin: 1px;'>Association President & National Representative 2024-25</p>",
-      "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p>Dear District Chairman/ Editor, </p> <p>Accept my greetings on being elected to the post of District Chairman/Editor of _______ for the year 2024-25. </p> <p>I’m happy to share thoughts with you all through your District Directory. This is the first step to show your creativity and devotion towards your post and your organization. District Directory is the most important document in Inner Wheel and very useful tool for communication. I compliment you for your initiative to publish this important tool. </p> <p>I take this opportunity with great pleasure to send good wishes to all the new team leaders and members through this very first publication. I request all Inner Wheel members to invest their time and means in big meaningful projects. May everyone’s efforts help the District to walk towards a successful journey.</p> <p>I hope and pray that the success story of your District touches every heart all over the country and spread the message of affection, friendship and compassion. May god help you to achieve great heights in all your ventures. <p> <p>With Warm Greetings and much Affection!!</p> <p>Sunita Jain</p> <p>Association President &</p> <p>National Representative 2024-25 </p>"
+      "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p>Dear District Chairman/ Editor, </p> <p>Accept my greetings on being elected to the post of District Chairman/Editor of _______ for the year 2024-25. </p> <p>I’m happy to share thoughts with you all through your District Directory. This is the first step to show your creativity and devotion towards your post and your organization. District Directory is the most important document in Inner Wheel and very useful tool for communication. I compliment you for your initiative to publish this important tool. </p> <p>I take this opportunity with great pleasure to send good wishes to all the new team leaders and members through this very first publication. I request all Inner Wheel members to invest their time and means in big meaningful projects. May everyone’s efforts help the District to walk towards a successful journey.</p> <p>I hope and pray that the success story of your District touches every heart all over the country and spread the message of affection, friendship and compassion. May god help you to achieve great heights in all your ventures. <p> "
     }
   },
-
   {
     "pageNumber": "21",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "",
+      "pageText": "<p>With Warm Greetings and much Affection!!</p> <p>Sunita Jain</p> <p>Association President &</p> <p>National Representative 2024-25</p>"
+    }
+  },
+  {
+    "pageNumber": "22",
     "component": "SingleImageProfile",
     "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
     "data": {
@@ -566,7 +580,7 @@
       "imageSource": "/images/innerwheel/Jyoti.jpg",
       "profileTitle": "<h8 class=text-light ><b>MRS JYOTHIKIRAN MOHAN DAS</b></h8>",
       "profileSubTitle": "<p class='text-light' style='margin: 1px;'>DISTRICT CHAIRMAN 2024-25</p>",
-      "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p>Jyothikiran Das was born in Mysore and brought up in Bangalore. She is a dynamic and brilliant personality by herself, sweet and Smiling face and Commitment and Dedication at service. She has excelled in academics, cultural activities & sports in School and college. She has completed her MBA in Marketing Management. Her paper Presentation on Depletion of Ozone layer and Water Analysis has bagged state level Awards. She has worked as guest lecturer, Resource person for personality Development Programs, delivered many lectures on cyber crime and women safety & organized state level women conference on women empowerment. She was conferred Adarsha Mahila award and District award for her social service and entrepreneurship. Presently She is the Chairman of renowned ACT Amrita International School.</p> <p>Joining Inner Wheel in 2012-13 and as Club President in 2015-16 she completed 108 projects and her club received Moti Bhai Doshi Award, hosted 42nd District Conference of Samyukta, established open defecation Free Village, First E Shala by donating E Learning software, orchestrated Retina Implantation to an orphan blind girl, organised mass marriage, Women Rally on Save Girl Child and many more . She has attended 14th, 15th and 16th Triennial Conference as Voting delegate. She has also attended MDR Rashmita at Amritsar, virtual IIW Convention, International Conference for Past District Chairman PANORAMA at Anand, Gujarat, MDR Odyssey at Indore and National Sports meet Solasta at Belgaum.</p>"
+      "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p>Jyothikiran Das was born in Mysore and brought up in Bangalore. She is a dynamic and brilliant personality by herself, sweet and Smiling face and Commitment and Dedication at service. She has excelled in academics, cultural activities & sports in School and college. She has completed her MBA in Marketing Management. Her paper Presentation on Depletion of Ozone layer and Water Analysis has bagged state level Awards. She has worked as guest lecturer, Resource person for personality Development Programs, delivered many lectures on cyber crime and women safety & organized state level women conference on women empowerment. She was conferred Adarsha Mahila award and District award for her social service and entrepreneurship. Presently She is the Chairman of renowned ACT Amrita International School.</p> <p>Joining Inner Wheel in 2012-13 and as Club President in 2015-16 she completed 108 projects and her club received Moti Bhai Doshi Award, hosted 42nd District Conference of Samyukta, established open defecation Free Village, First E Shala by donating E Learning software, orchestrated Retina Implantation to an orphan blind girl, organised mass marriage, Women Rally on Save Girl Child and many more ."
     }
   },
   {
@@ -574,7 +588,7 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
-      "pageText": "<p> At District Level she has made significant contributions.As District Editor, she sponsored 5000 books to Library in a rural School at Belgaum, As District ISO she was the coordinator of Inter District ISO EDITOR meet DOSTI AUR KALAM in WZM Milestone at Goa, As Dist Secretary, introduced Google Form for the first time in the District for Paperless Reporting, As Dist ESO added 8 new clubs to the District and As District Vice Chairman she urged the Presidents to conduct computer training to make members tech savvy.</p> <p>Beyond her professional and volunteer accomplishments, she possesses a wide range of talents and hobbies. She is a voracious reader, orator, Veena player and Bharathanatyam dancer. She is an athlete and Table tennis Player too. Her penchant for exploration makes her a hodophile and has travelled across the world and embrace beauty of diverse culture.</p> <p>Her involvement in various business is another testament to her multitasking capabilities. Currently, Mrs Das serves as the Chairman of the esteemed ACT Amrita International School. She is the Proprietor of Shri Shrinivasa Kalyan mantap , Director for Hotel Anugraha Deluxe & involved in family business. She is happily married to Er Rtn Mohan Das a leading Businessman and blessed with daughter Meghana, son in law Ankith, son Aakash and daughter in law Nirutha settled in California. </p>"
+      "pageText": "<p>She has attended 14th, 15th and 16th Triennial Conference as Voting delegate. She has also attended MDR Rashmita at Amritsar, virtual IIW Convention, International Conference for Past District Chairman PANORAMA at Anand, Gujarat, MDR Odyssey at Indore and National Sports meet Solasta at Belgaum.</p><p> At District Level she has made significant contributions.As District Editor, she sponsored 5000 books to Library in a rural School at Belgaum, As District ISO she was the coordinator of Inter District ISO EDITOR meet DOSTI AUR KALAM in WZM Milestone at Goa, As Dist Secretary, introduced Google Form for the first time in the District for Paperless Reporting, As Dist ESO added 8 new clubs to the District and As District Vice Chairman she urged the Presidents to conduct computer training to make members tech savvy.</p> <p>Beyond her professional and volunteer accomplishments, she possesses a wide range of talents and hobbies. She is a voracious reader, orator, Veena player and Bharathanatyam dancer. She is an athlete and Table tennis Player too. Her penchant for exploration makes her a hodophile and has travelled across the world and embrace beauty of diverse culture.</p> <p>Her involvement in various business is another testament to her multitasking capabilities. Currently, Mrs Das serves as the Chairman of the esteemed ACT Amrita International School. She is the Proprietor of Shri Shrinivasa Kalyan mantap, Director for Hotel Anugraha Deluxe & involved in family business. She is happily married to Er Rtn Mohan Das a leading Businessman and blessed with daughter Meghana, son in law Ankith, son Aakash and daughter in law Nirutha settled in California. </p>"
     }
   },
   {
@@ -586,7 +600,7 @@
       "imageSource": "/images/innerwheel/Jyoti.jpg",
       "profileTitle": "<h8 class=text-light ><b>MRS JYOTHIKIRAN MOHAN DAS</b></h8>",
       "profileSubTitle": "<p class='text-light' style='margin: 1px;'>DISTRICT CHAIRMAN 2024-25</p>",
-      "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p>My Dear Esteemed Inner Wheel Friends,</p> <p>It is with great pleasure and pride that I address you as the chairman of our esteemed service organization. I am committed to serving our organization with dedication, passion, and integrity. I am also excited about the opportunities and challenges that lie ahead in my new role and expect to have your continued support as I embark on this new journey.</p> <p>In Inner Wheel , this year marks the beginning of New Century!!! A new Era of Hope and Positivity!!! Horizon of New dreams and Aspirations!!! Welcome The new Opportunities and Challenges!!! Friends,Birds of the same feather flock together! Give wings to your Dreams!!!!!!!!!! Sky is the limit!!!!With wings of Success and as a team with common goal let us soar high and serve the underprivileged!! Unchi Udaan hi Lakshya he!!!!!</p> <p>As we embark on a mission to make a positive impact on our community, it is imperative that we reflect upon the wise words of Mother Teresa, who emphasized the importance of love in our acts of giving. Let us approach our service with a deep sense of compassion, understanding that even the smallest gesture can have a profound effect on those in need. Remember Little drops of Water Makes a Mighty Ocean!!Every single step forward is the pathway to Success!!</p> <p>In the immortal words of Mahatma Gandhi, we are reminded that true self-discovery can be found through selfless service to others. By dedicating ourselves to the betterment of our community, we not only uplift those around us, but also find fulfillment and purpose in our own lives. Let us remember this as we continue our noble work and strive to make a </p>"
+      "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p>My Dear Esteemed Inner Wheel Friends,</p> <p>It is with great pleasure and pride that I address you as the chairman of our esteemed service organization. I am committed to serving our organization with dedication, passion, and integrity. I am also excited about the opportunities and challenges that lie ahead in my new role and expect to have your continued support as I embark on this new journey.</p> <p>In Inner Wheel , this year marks the beginning of New Century!!! A new Era of Hope and Positivity!!! Horizon of New dreams and Aspirations!!! Welcome The new Opportunities and Challenges!!! Friends,Birds of the same feather flock together! Give wings to your Dreams!!!!!!!!!! Sky is the limit!!!!With wings of Success and as a team with common goal let us soar high and serve the underprivileged!! Unchi Udaan hi Lakshya he!!!!!</p> <p>As we embark on a mission to make a positive impact on our community, it is imperative that we reflect upon the wise words of Mother Teresa, who emphasized the importance of love in our acts of giving.</p>"
     }
   },
   {
@@ -594,11 +608,19 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
-      "pageText": "<p>meaningful difference in the world.</p> <p>As we face the challenges and obstacles that may come our way, let us draw inspiration from the words of Martin Luther who emphasized the importance of doing what is right at all times. In a world that is often plagued by injustice and inequality, it is up to us to stand for the values of justice, equality, and kindness in all that we do. Let us remain steadfast in our commitment to these ideals, knowing that our efforts will leave a lasting legacy in the world around us. </p> <p>To every IW member I want to take a moment to remind you of the incredible potential that lies within each of you. It is important to lead by example stay committed to our vision, and never lose sight of the ultimate goal.</p> <p> Together, we can create a ripple effect of positivity and change that will resonate far beyond our community. Let's work together to promote a spirit of teamwork, Encourage open communication, collaboration, camaraderie and mutual respect among our team members to strengthen the bonds within our organization. It is crucial that we stay focused on our long-term goals and work tirelessly to achieve them. </p><p>\"Believe in the power of your dreams, for they hold the key to unlocking your true potential\". With dedication, hard work, and unwavering determination, anything is possible. Success is not given, it is earned through perseverance and a relentless pursuit of greatness. Remember, success is not achieved overnight. So dream big and chase those dreams with all your heart. You have the power within you to achieve anything you set your mind to. \"Believe in yourself, and the world will be yours for the taking\".</p> <p>This Year IIW Theme “ Heartbeat of Hunanity” is a great inspiration to touch the hearts of needy!! Implant in your minds, Put it in your blood and Execute in your words and actions!! I am sure it will be a Lifetime Satisfaction!!</p>"
+      "pageText": "<p>Let us approach our service with a deep sense of compassion, understanding that even the smallest gesture can have a profound effect on those in need. Remember Little drops of Water Makes a Mighty Ocean!!Every single step forward is the pathway to Success!!</p> <meaningful>In the immortal words of Mahatma Gandhi, we are reminded that true self-discovery can be found through selfless service to others. By dedicating ourselves to the betterment of our community, we not only uplift those around us, but also find fulfillment and purpose in our own lives. Let us remember this as we continue our noble work and strive to make a meaningful difference in the world.</p> <p>As we face the challenges and obstacles that may come our way, let us draw inspiration from the words of Martin Luther who emphasized the importance of doing what is right at all times. In a world that is often plagued by injustice and inequality, it is up to us to stand for the values of justice, equality, and kindness in all that we do. Let us remain steadfast in our commitment to these ideals, knowing that our efforts will leave a lasting legacy in the world around us. </p> <p>To every IW member I want to take a moment to remind you of the incredible potential that lies within each of you. It is important to lead by example stay committed to our vision, and never lose sight of the ultimate goal.</p> <p> Together, we can create a ripple effect of positivity and change that will resonate far beyond our community. Let's work together to promote a spirit of teamwork, Encourage open communication, collaboration, camaraderie and mutual respect among our team members to strengthen the bonds within our organization. It is crucial that we stay focused on our long-term goals and work tirelessly to achieve them. </p>"
     }
   },
   {
     "pageNumber": "26",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "",
+      "pageText": "<p>\"Believe in the power of your dreams, for they hold the key to unlocking your true potential\". With dedication, hard work, and unwavering determination, anything is possible. Success is not given, it is earned through perseverance and a relentless pursuit of greatness. Remember, success is not achieved overnight. So dream big and chase those dreams with all your heart. You have the power within you to achieve anything you set your mind to. \"Believe in yourself, and the world will be yours for the taking\".</p> <p>This Year IIW Theme “ Heartbeat of Hunanity” is a great inspiration to touch the hearts of needy!! Implant in your minds, Put it in your blood and Execute in your words and actions!! I am sure it will be a Lifetime Satisfaction!!</p>"
+    }
+  },
+  {
+    "pageNumber": "27",
     "component": "SingleImageProfile",
     "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
     "data": {
@@ -610,92 +632,91 @@
     }
   },
   {
-    "pageNumber": "27",
+    "pageNumber": "28",
     "component": "ChapterTitle",
     "data": {
       "profileTitle": "Association Goals Trailblazer"
     }
   },
   {
-    "pageNumber": "28",
+    "pageNumber": "29",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<img src='/images/innerwheel/goalstitle.jpg' alt='C' style='display: block; height: 450px;width: 435px;  margin-left:-25px;'/>"
     }
   },
   {
-    "pageNumber": "29",
+    "pageNumber": "30",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<img src='/images/innerwheel/goalc1.png' alt='C' style='display: block; height: 450px;width: 435px;  margin-left:-25px;'/>"
     }
   },
   {
-    "pageNumber": "30",
+    "pageNumber": "31",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<img src='/images/innerwheel/goalc2.png' alt='E' style='display: block; height: 450px;width: 435px;  margin-left:-25px;'/>"
     }
   },
   {
-    "pageNumber": "31",
+    "pageNumber": "32",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<img src='/images/innerwheel/goalc3.png' alt='L' style='display: block; height: 450px;width: 435px;  margin-left:-25px;'/>"
     }
   },
   {
-    "pageNumber": "32",
+    "pageNumber": "33",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<img src='/images/innerwheel/goalc4.png' alt='E' style='display: block; height: 450px; width: 435px; margin-left:-25px;'/>"
     }
   },
   {
-    "pageNumber": "33",
+    "pageNumber": "34",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<img src='/images/innerwheel/goalc5.png' alt='B' style='display: block; height: 450px;width: 435px; margin-left:-25px;'/>"
     }
   },
   {
-    "pageNumber": "34",
+    "pageNumber": "35",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<img src='/images/innerwheel/goalc6.png' alt='R' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
     }
   },
   {
-    "pageNumber": "35",
+    "pageNumber": "36",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<img src='/images/innerwheel/goalc7.png' alt='A' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
     }
   },
   {
-    "pageNumber": "36",
+    "pageNumber": "37",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<img src='/images/innerwheel/goalc8.png' alt='T' style='display: block; height: 450px;width: 435px;  margin-left:-28px;'/>"
     }
   },
   {
-    "pageNumber": "37",
+    "pageNumber": "38",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<img src='/images/innerwheel/goalc9.png' alt='E' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
     }
   },
-
   {
-    "pageNumber": "38",
+    "pageNumber": "39",
     "component": "ChapterTitle",
     "data": {
       "profileTitle": "DISTRICT EVENTS OF 2024"
     }
   },
   {
-    "pageNumber": "39",
+    "pageNumber": "40",
     "component": "Profile2BY2",
     "data": {
       "imageInfos": [
@@ -914,7 +935,7 @@
     "pageNumber": "64",
     "component": "Profile3By3",
     "data": {
-      "profileHeading": "ASSOCIATION COUNCIL MEMEBERS 2024-2025",
+      "profileHeading": "DISTRICT CHAIRMAN 2024-2025",
       "imageInfos": [
         {
           "imageSource": "/images/innerwheel/Selviilango.jpg",
@@ -1032,7 +1053,7 @@
     "pageNumber": "65",
     "component": "Profile3By3",
     "data": {
-      "profileHeading": "ASSOCIATION COUNCIL MEMEBERS 2024-2025",
+      "profileHeading": "DISTRICT CHAIRMAN 2024-2025",
       "imageInfos": [
         {
           "imageSource": "/images/innerwheel/SumanGupta309.jpg",
@@ -1149,7 +1170,7 @@
     "pageNumber": "66",
     "component": "Profile3By3",
     "data": {
-      "profileHeading": "ASSOCIATION COUNCIL MEMEBERS 2024-2025",
+      "profileHeading": "DISTRICT CHAIRMAN 2024-2025",
       "imageInfos": [
         {
           "imageSource": "/images/innerwheel/VaishaliKudwa318.jpg",
@@ -1541,42 +1562,36 @@
           "column2": "Mrs. C.Sharp (G.B.&l.)",
           "column3": "71-72",
           "column4": "Unity and Understanding"
-        
         },
         {
           "column1": "05",
           "column2": "Mrs. Birte Fangel (Denmark)",
           "column3": "72-73",
           "column4": "-----"
-          
         },
         {
           "column1": "06",
           "column2": "Mrs. Agens Bulpitt (G.B.&l.)",
           "column3": "73-74",
           "column4": "Tolerance"
-          
         },
         {
           "column1": "07",
           "column2": "Mrs. M.Amstrong (G.B.&l.)",
           "column3": "74-75",
           "column4": "Challenge"
-          
         },
         {
           "column1": "08",
           "column2": "Mrs. Gwen Davies (Australia)",
           "column3": "75-76",
           "column4": "Bridging the Gap"
-          
         },
         {
           "column1": "09",
           "column2": "Mrs. Marie Clarie Cronstedt (Sweden) ",
           "column3": "76-77",
           "column4": "Preserve, Protect, Promote"
-          
         },
         {
           "column1": 10,
@@ -1585,28 +1600,28 @@
           "column4": "Survival, Be Involved"
         },
         {
-          "column1":11,
-          "column2":"Mrs. Elizabeth Vier-Reitsma",
-          "column3":"78-79",
-          "column4":"Work for Peace through(The Netherlands) Love"
+          "column1": 11,
+          "column2": "Mrs. Elizabeth Vier-Reitsma",
+          "column3": "78-79",
+          "column4": "Work for Peace through(The Netherlands) Love"
         },
         {
-          "column1":12,
-          "column2":"Mrs. John Pyke (G.B.&l.)",
-          "column3":"79-80",
-          "column4":"Help Children Smile"
+          "column1": 12,
+          "column2": "Mrs. John Pyke (G.B.&l.)",
+          "column3": "79-80",
+          "column4": "Help Children Smile"
         },
         {
-          "column1":13,
-          "column2":"Mrs. Anne Lebeau (Belgium)",
-          "column3":"80-81",
-          "column4":"Open your heart"
+          "column1": 13,
+          "column2": "Mrs. Anne Lebeau (Belgium)",
+          "column3": "80-81",
+          "column4": "Open your heart"
         },
         {
-          "column1":14,
-          "column2":"Mrs. W.Petittu (G.B.&l.)",
-          "column3":"81-82",
-          "column4":"Be Concerned"
+          "column1": 14,
+          "column2": "Mrs. W.Petittu (G.B.&l.)",
+          "column3": "81-82",
+          "column4": "Be Concerned"
         }
       ]
     }
@@ -1619,84 +1634,83 @@
       "tableHeader": ["SLNO", "NAME", "YEAR", "THEME"],
       "tableRows": [
         {
-          "column1":15,
-          "column2":"Mrs. Britt Fejellander (Sweden)",
-          "column3":"82-83",
-          "column4":"Understanding & Peace"
+          "column1": 15,
+          "column2": "Mrs. Britt Fejellander (Sweden)",
+          "column3": "82-83",
+          "column4": "Understanding & Peace"
         },
         {
-          "column1":16,
-          "column2":"Mrs. Esther Vibale (The Philippines)",
-          "column3":"83-84",
-          "column4":"Continuing search for Peace"
+          "column1": 16,
+          "column2": "Mrs. Esther Vibale (The Philippines)",
+          "column3": "83-84",
+          "column4": "Continuing search for Peace"
         },
         {
-          "column1":17,
-          "column2":"Mrs. Rangnhild Oglaend (Norway)",
-          "column3":"84-85",
-          "column4":"Communicate"
+          "column1": 17,
+          "column2": "Mrs. Rangnhild Oglaend (Norway)",
+          "column3": "84-85",
+          "column4": "Communicate"
         },
         {
-          "column1":18,
-          "column2":"Mrs. Doris Browne (G.B.&l.)",
-          "column3":"85-86",
-          "column4":"Co-operate"
+          "column1": 18,
+          "column2": "Mrs. Doris Browne (G.B.&l.)",
+          "column3": "85-86",
+          "column4": "Co-operate"
         },
         {
-          "column1":19,
-          "column2":"Mrs. Minna Kapur (India)",
-          "column3":"86-87",
-          "column4":"Identity"
+          "column1": 19,
+          "column2": "Mrs. Minna Kapur (India)",
+          "column3": "86-87",
+          "column4": "Identity"
         },
         {
-          "column1":20,
-          "column2":"Mrs. Dora Bailey (G.B.&l.)",
-          "column3":"87-88",
-          "column4":"Have Patience"
+          "column1": 20,
+          "column2": "Mrs. Dora Bailey (G.B.&l.)",
+          "column3": "87-88",
+          "column4": "Have Patience"
         },
         {
-          "column1":21,
-          "column2":"Mrs. Alison Dowson (N.Z)",
-          "column3":"88-89",
-          "column4":"Protect Children They are the Future"
+          "column1": 21,
+          "column2": "Mrs. Alison Dowson (N.Z)",
+          "column3": "88-89",
+          "column4": "Protect Children They are the Future"
         },
         {
-          "column1":22,
-          "column2":"Mrs. Brenda Taylor (G.B.&l.)",
-          "column3":"89-90",
-          "column4":"Put your heart into it."
+          "column1": 22,
+          "column2": "Mrs. Brenda Taylor (G.B.&l.)",
+          "column3": "89-90",
+          "column4": "Put your heart into it."
         },
         {
-          "column1":23,
-          "column2":" Mrs. Margerate Spenning (Norway)",
-          "column3":"90-91",
-          "column4":"Give our World a Future"
+          "column1": 23,
+          "column2": " Mrs. Margerate Spenning (Norway)",
+          "column3": "90-91",
+          "column4": "Give our World a Future"
         },
         {
-          "column1":24,
-          "column2":"Mrs. Isabel McKnight (G.B.&l.)",
-          "column3":"91-92",
-          "column4":"Take-Time"
+          "column1": 24,
+          "column2": "Mrs. Isabel McKnight (G.B.&l.)",
+          "column3": "91-92",
+          "column4": "Take-Time"
         },
         {
-          "column1":25,
-          "column2":"Mrs. Gwedolen Bowman (Australia)",
-          "column3":"92-93",
-          "column4":"Understanding"
+          "column1": 25,
+          "column2": "Mrs. Gwedolen Bowman (Australia)",
+          "column3": "92-93",
+          "column4": "Understanding"
         },
         {
-          "column1":26,
-          "column2":"Mrs. Anita Agarwal (India)",
-          "column3":"93-94",
-          "column4":"Expand to serve better"
+          "column1": 26,
+          "column2": "Mrs. Anita Agarwal (India)",
+          "column3": "93-94",
+          "column4": "Expand to serve better"
         },
         {
-          "column1":27,
-          "column2":"Mrs. Barbara Bennett (G.B.&l.)",
-          "column3":"94-95",
-          "column4":"Widen your horizons"
+          "column1": 27,
+          "column2": "Mrs. Barbara Bennett (G.B.&l.)",
+          "column3": "94-95",
+          "column4": "Widen your horizons"
         }
-
       ]
     }
   },
@@ -1708,7 +1722,7 @@
       "tableHeader": ["SLNO", "Address", "District", "Place"],
       "tableRows": [
         {
-          "column1":28,
+          "column1": 28,
           "column2": "Mrs. Ida Dubbeldam-de-Kierk",
           "column3": "95-96",
           "column4": "Open your heart and your home"
@@ -1732,82 +1746,82 @@
           "column4": "Make our world a better place. Communicate & Educate"
         },
         {
-          "column1":32,
-          "column2":"Mrs. Lilian Pettigrew (Canada)",
-          "column3":"99-00",
-          "column4":"Reach Out, Keep Hope Alive Turn Giving Into Living"
+          "column1": 32,
+          "column2": "Mrs. Lilian Pettigrew (Canada)",
+          "column3": "99-00",
+          "column4": "Reach Out, Keep Hope Alive Turn Giving Into Living"
         },
         {
-          "column1":33,
-          "column2":"Mrs. Vivienne Bolton (G.B.&l.)",
-          "column3":"00-01",
-          "column4":"Strangers are Friends We have not Met."
+          "column1": 33,
+          "column2": "Mrs. Vivienne Bolton (G.B.&l.)",
+          "column3": "00-01",
+          "column4": "Strangers are Friends We have not Met."
         },
         {
-          "column1":34,
-          "column2":"Mrs. Carole Buchanan (Australia)",
-          "column3":"01-02",
-          "column4":"Enthusiasm Creates Action"
+          "column1": 34,
+          "column2": "Mrs. Carole Buchanan (Australia)",
+          "column3": "01-02",
+          "column4": "Enthusiasm Creates Action"
         },
         {
-          "column1":35,
-          "column2":"Mrs. Solveig Svensson (Sweden)",
-          "column3":"02-03",
-          "column4":"Care for the Future"
+          "column1": 35,
+          "column2": "Mrs. Solveig Svensson (Sweden)",
+          "column3": "02-03",
+          "column4": "Care for the Future"
         },
         {
-          "column1":36,
-          "column2":"Mrs. Eileen Harsant (U.K.)",
-          "column3":"03-04",
-          "column4":"Make the Friendship Positive"
+          "column1": 36,
+          "column2": "Mrs. Eileen Harsant (U.K.)",
+          "column3": "03-04",
+          "column4": "Make the Friendship Positive"
         },
         {
-          "column1":37,
-          "column2":"Mrs. Matje Hanekarp Van Dekamp",
-          "column3":"04-05",
-          "column4":"Work together and give Hope"
+          "column1": 37,
+          "column2": "Mrs. Matje Hanekarp Van Dekamp",
+          "column3": "04-05",
+          "column4": "Work together and give Hope"
         },
         {
-          "column1":38,
-          "column2":"Mrs. Ema Fandal",
-          "column3":"05-06",
-          "column4":"Support Gives Strength"
+          "column1": 38,
+          "column2": "Mrs. Ema Fandal",
+          "column3": "05-06",
+          "column4": "Support Gives Strength"
         },
         {
-          "column1":39,
-          "column2":"Mrs. Janet Day (U.K.)",
-          "column3":"06-07",
-          "column4":"Show that you care through Friendship & Service"
+          "column1": 39,
+          "column2": "Mrs. Janet Day (U.K.)",
+          "column3": "06-07",
+          "column4": "Show that you care through Friendship & Service"
         },
         {
-          "column1":40,
-          "column2":"Mrs. Kamala Ramakrishnan (India)",
-          "column3":"07-08",
-          "column4":"Communicate our Vision"
+          "column1": 40,
+          "column2": "Mrs. Kamala Ramakrishnan (India)",
+          "column3": "07-08",
+          "column4": "Communicate our Vision"
         },
         {
-          "column1":41,
-          "column2":"Mrs. Suzanne Nielson (Denmark)",
-          "column3":"08-09",
-          "column4":"Realise your Vision & make a difference"
+          "column1": 41,
+          "column2": "Mrs. Suzanne Nielson (Denmark)",
+          "column3": "08-09",
+          "column4": "Realise your Vision & make a difference"
         },
         {
-          "column1":42,
-          "column2":"Mrs. Anne Frer (U.K.)",
-          "column3":"09-10",
-          "column4":"Help bring Hope"
+          "column1": 42,
+          "column2": "Mrs. Anne Frer (U.K.)",
+          "column3": "09-10",
+          "column4": "Help bring Hope"
         },
         {
-          "column1":43,
-          "column2":"Dr. Mrs. Pallavi Shah (India)",
-          "column3":"10-11",
-          "column4":"Commit with Conviction, Compassion & Consistency"
+          "column1": 43,
+          "column2": "Dr. Mrs. Pallavi Shah (India)",
+          "column3": "10-11",
+          "column4": "Commit with Conviction, Compassion & Consistency"
         },
         {
-          "column1":44,
-          "column2":"Mrs. Catherine Refabert (France)",
-          "column3":"11-12",
-          "column4":"Think Ahead Aim High"
+          "column1": 44,
+          "column2": "Mrs. Catherine Refabert (France)",
+          "column3": "11-12",
+          "column4": "Think Ahead Aim High"
         }
       ]
     }
@@ -1820,78 +1834,77 @@
       "tableHeader": ["SLNO", "NAME", "YEAR", "THEME"],
       "tableRows": [
         {
-          "column1":45,
-          "column2":"Mrs. Carole Young (New Zealand)",
-          "column3":"12-13",
-          "column4":"Be A Friend"
+          "column1": 45,
+          "column2": "Mrs. Carole Young (New Zealand)",
+          "column3": "12-13",
+          "column4": "Be A Friend"
         },
         {
-          "column1":46,
-          "column2":"Mrs. Gabriella Adami (Italy)",
-          "column3":"13-14",
-          "column4":"We, For Women"
+          "column1": 46,
+          "column2": "Mrs. Gabriella Adami (Italy)",
+          "column3": "13-14",
+          "column4": "We, For Women"
         },
         {
-          "column1":47,
-          "column2":"Mrs. Abha Gupta (India)",
-          "column3":"14-15",
-          "column4":"Light the Path"
+          "column1": 47,
+          "column2": "Mrs. Abha Gupta (India)",
+          "column3": "14-15",
+          "column4": "Light the Path"
         },
         {
-          "column1":48,
-          "column2":"Mrs.Charlotte De Vos",
-          "column3":"15-16",
-          "column4":"Uniqe and United"
+          "column1": 48,
+          "column2": "Mrs.Charlotte De Vos",
+          "column3": "15-16",
+          "column4": "Uniqe and United"
         },
         {
-          "column1":49,
-          "column2":"Oluyemisi Alatise",
-          "column3":"16-17",
-          "column4":"Touch A Heart"
+          "column1": 49,
+          "column2": "Oluyemisi Alatise",
+          "column3": "16-17",
+          "column4": "Touch A Heart"
         },
         {
-          "column1":50,
-          "column2":"Dr.Kapila Gupta (India)",
-          "column3":"17-18",
-          "column4":"Leave a lasting legacy"
+          "column1": 50,
+          "column2": "Dr.Kapila Gupta (India)",
+          "column3": "17-18",
+          "column4": "Leave a lasting legacy"
         },
         {
-          "column1":51,
-          "column2":"Mrs.Christine Kirby",
-          "column3":"18-19",
-          "column4":"Empower and Evolve"
+          "column1": 51,
+          "column2": "Mrs.Christine Kirby",
+          "column3": "18-19",
+          "column4": "Empower and Evolve"
         },
         {
-          "column1":52,
-          "column2":"Mrs.Phyllis Charter",
-          "column3":"19-20",
-          "column4":"Together We can"
+          "column1": 52,
+          "column2": "Mrs.Phyllis Charter",
+          "column3": "19-20",
+          "column4": "Together We can"
         },
         {
-          "column1":53,
-          "column2":"Dr.Bina Vyas (India)",
-          "column3":"20-21",
-          "column4":"Lead The Change"
+          "column1": 53,
+          "column2": "Dr.Bina Vyas (India)",
+          "column3": "20-21",
+          "column4": "Lead The Change"
         },
         {
-          "column1":54,
-          "column2":"Ebe Panitteri Martines",
-          "column3":"21-22",
-          "column4":"Pink First"
+          "column1": 54,
+          "column2": "Ebe Panitteri Martines",
+          "column3": "21-22",
+          "column4": "Pink First"
         },
         {
-          "column1":55,
-          "column2":"Zenaida Y. Farcon",
-          "column3":"22-23",
-          "column4":"Work Wonders"
+          "column1": 55,
+          "column2": "Zenaida Y. Farcon",
+          "column3": "22-23",
+          "column4": "Work Wonders"
         },
         {
-          "column1":56,
-          "column2":"Trish Douglas",
-          "column3":"23-24",
-          "column4":"Shine a Light"
+          "column1": 56,
+          "column2": "Trish Douglas",
+          "column3": "23-24",
+          "column4": "Shine a Light"
         }
-
       ]
     }
   },
@@ -2039,7 +2052,15 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "WHY JOIN INNER WHEEL?",
-      "pageText": "<h6>6.Citizenship in the world:</h6><p> Every Inner Wheel member proudly wears a pin that says inner wheel which isspread in 103 Nations worldwide.</p> <h6>7. Entertainment:</h6><p> Inner Wheel has conferences conventions,Assemblies, Institutes and workshops that provide entertainment in addition to Inner Wheel Information, education and service.</p> <h6>8. Cultural Awareness:</h6><p> Around the world, practically every religion, country, culture, race, creed, political persuasion, language, colour and ethnic identity is found in Inner Wheel. It is a cross section of the world's most prominent citizens from every background. Inner Wheel Members become aware of other cultures and learn to live and work with people every where. They become better citizens of the country they belong to in the process.</p> <h6>9. Nice People:</h6><p> Inner Wheel Members above all are nicest People on the face of the earth. Of course they are the most important people, but they realize that it is more important to be nice.</p> <h6>10. The Opportunity to Serve:</h6><p> Inner Wheel is a Service Organization. It provides ample opportunities and varieties in the field of service to the community.</p>"
+      "pageText": "<h6>6.Citizenship in the world:</h6><p> Every Inner Wheel member proudly wears a pin that says inner wheel which isspread in 103 Nations worldwide.</p> <h6>7. Entertainment:</h6><p> Inner Wheel has conferences conventions,Assemblies, Institutes and workshops that provide entertainment in addition to Inner Wheel Information, education and service.</p> <h6>8. Cultural Awareness:</h6><p> Around the world, practically every religion, country, culture, race, creed, political persuasion, language, colour and ethnic identity is found in Inner Wheel. It is a cross section of the world's most prominent citizens from every background. Inner Wheel Members become aware of other cultures and learn to live and work with people every where. They become better citizens of the country they belong to in the process.</p> <h6>9. Nice People:</h6><p> Inner Wheel Members above all are nicest People on the face of the earth. Of course they are the most important people, but they realize that it is more important to be nice.</p> "
+    }
+  },
+  {
+    "pageNumber": "98",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "",
+      "pageText": "<h6>10. The Opportunity to Serve:</h6><p> Inner Wheel is a Service Organization. It provides ample opportunities and varieties in the field of service to the community.</p>"
     }
   },
 
@@ -2196,7 +2217,7 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "Who Can Become a Member?",
-      "pageText": "<p><p>A female above 18 years can take up membership which is classified into 3 Catagories.</p><ul>1. Active Membership</ul> <ul>2. Honoured Active Membership</ul> <ul>3. Honorary Membership</ul><p>A Member May Belong to 1 Club only.</p><h5>1.Active Membership can be taken up by</h5><ul>a. Women related to present or former Inner Wheel Member.</ul> <ul>b. Women related to Rotarians, Rotractor’s or former Rotarians.</ul> <ul>c. Women who have been invited to join-provided that a majority of the Club members agree.</ul><p>Note: In clubs where the majority of members are from Inner Wheel or Rotary families, any member proposing a new invited member should give the proposed members biodata to the club president who will present it in club EC meeting and if they agree then in the coming general body meeting President will announce and hold a secret ballot. For the proposed member to become a member, she must get minimum 2/3rd majority. For clubs opened with members invited to join Inner Wheel, this process need not be followed.</p></p>"
+      "pageText": "<p><p>A female above 18 years can take up membership which is classified into 3 Catagories.</p><ul>1. Active Membership</ul> <ul>2. Honoured Active Membership</ul> <ul>3. Honorary Membership</ul><p>A Member May Belong to 1 Club only.</p><h5>1.Active Membership can be taken up by</h5><ul>a. Women related to present or former Inner Wheel Member.</ul> <ul>b. Women related to Rotarians, Rotractor’s or former Rotarians.</ul> <ul>c. Women who have been invited to join-provided that a majority of the Club members agree.</ul><p>Note: In clubs where the majority of members are from Inner Wheel or Rotary families, any member proposing a new invited member should give the proposed members biodata to the club president who will present it in club EC meeting and if they agree then in the coming general body meeting President will announce and hold a secret ballot.</p>"
     }
   },
   {
@@ -2204,7 +2225,7 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
-      "pageText": "<h5>2.Honoured Active Membership:</h5><p>A Club may confer Honoured Active Membership on an Active Member who has given outstanding service to Inner Wheel. The Club will pay the Member’s due for the year in which Honoured Active Membership is awarded. In the following years, she retains Honoured Active Status but pays all her own dues. Such a Member retains all the rights of Active Membership for life or until she leaves Inner Wheel.</p><h5>3. Honorary Membership:</h5><p>Clubs may invite up to 4 female Members whom they wish to honor to become Honorary Members. Honorary Members have no vote and cannot hold office in a Club. Such member shall be subject to nomination and election annually. Having served for at least 2 years within a Club, Honorary Members may be offered Membership as Active Members providing the majority of the Club agrees. These Members shall then have Active Members rights. This category of Membership must not exceed 4 at any given time. Members who transfer to other Clubs will be admitted as Active Members of those Clubs.</p>"
+      "pageText": "<p> For the proposed member to become a member, she must get minimum 2/3rd majority. For clubs opened with members invited to join Inner Wheel, this process need not be followed.</p><h5>2.Honoured Active Membership:</h5><p>A Club may confer Honoured Active Membership on an Active Member who has given outstanding service to Inner Wheel. The Club will pay the Member’s due for the year in which Honoured Active Membership is awarded. In the following years, she retains Honoured Active Status but pays all her own dues. Such a Member retains all the rights of Active Membership for life or until she leaves Inner Wheel.</p><h5>3. Honorary Membership:</h5><p>Clubs may invite up to 4 female Members whom they wish to honor to become Honorary Members. Honorary Members have no vote and cannot hold office in a Club. Such member shall be subject to nomination and election annually. Having served for at least 2 years within a Club, Honorary Members may be offered Membership as Active Members providing the majority of the Club agrees. These Members shall then have Active Members rights. This category of Membership must not exceed 4 at any given time. Members who transfer to other Clubs will be admitted as Active Members of those Clubs.</p>"
     }
   },
 
@@ -2219,7 +2240,7 @@
     "pageNumber": "119",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<h5><b>PROTOCOL IN INNERWHEEL</b></h5><p>Protocol, carried effectively maintains the decorum of any meeting and adds dignity. Protocol is the formal etiquette and procedure for formal ceremonies. It is a code of behavior and set of courtesies, which add grace, beauty, and dignity to any function. It also enhances the stature of all those who observe these customs and creates an ambience of goodwill and happiness all around.</p><p>Inner Wheel being an international organization and having different layers of administration has plenty of scope for both – the need to follow certain decorum and the desirability of observing proprieties.</p><h5><b>PROTOCOL CLASSIFICATION</b></h5> <p style='margin-bottom: 5px;'>Protocol has many facets and must be applied and followed in different ways.</p><ul style='margin: 2px;'>1. Correspondence</ul><ul style='margin: 2px;'> 2. Seating arrangements at various meetings.</ul><ul style='margin: 2px;'>  3. Addressing the Inner Wheel Dignitaries.</ul><ul style='margin: 2px;'>  4. Visits of Inner Wheel Dignitaries.</ul>  <p><h5><b>CORRESPONDENCE</b></h5> <p style='margin-bottom: 2px;'>Line of Communication Correspondence should be from </p><ul style='margin-bottom: 2px;'>Club----------->District</ul><ul style='margin-bottom: 2px;'> District-----------> Association</ul> <ul>Association----------->IIW </ul><p style='margin-top: -8px;'>Only greeting cards, invitations, newsletters can be sent directly to IIW.</p>"
+      "pageText": "<h5><b>PROTOCOL IN INNERWHEEL</b></h5><p>Protocol, carried effectively maintains the decorum of any meeting and adds dignity. Protocol is the formal etiquette and procedure for formal ceremonies. It is a code of behavior and set of courtesies, which add grace, beauty, and dignity to any function. It also enhances the stature of all those who observe these customs and creates an ambience of goodwill and happiness all around.</p><p>Inner Wheel being an international organization and having different layers of administration has plenty of scope for both – the need to follow certain decorum and the desirability of observing proprieties.</p><h5><b>PROTOCOL CLASSIFICATION</b></h5> <p style='margin-bottom: 5px;'>Protocol has many facets and must be applied and followed in different ways.</p><ul style='margin: 2px;'>1. Correspondence</ul><ul style='margin: 2px;'> 2. Seating arrangements at various meetings.</ul><ul style='margin: 2px;'>  3. Addressing the Inner Wheel Dignitaries.</ul><ul style='margin: 2px;'>  4. Visits of Inner Wheel Dignitaries.</ul>  <p><h5><b>CORRESPONDENCE</b></h5> <p style='margin-bottom: 2px;'>Line of Communication Correspondence should be from </p><ul style='margin-bottom: 2px;'>Club----------->District</ul><ul style='margin-bottom: 2px;'> District-----------> Association</ul> <ul>Association----------->IIW </ul><p style='margin-top: -14px;'>Only greeting cards, invitations, newsletters can be sent directly to IIW.</p>"
     }
   },
   {
@@ -2242,14 +2263,14 @@
     "pageNumber": "122",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<h5 style='text-align: left;'><b>ADDRESSING THE INNER WHEEL DIGNITARIES </b></h5><h5> <b>Club Function </b></h5><p><ul><li>Club President presides over all the meetings, she must be addressed first. All others including District Chairman/Chief Guest will be addressed after addressing the President.</li><li>If District Chairman is present, then she will be addressed after the Club President.</li><li>If both the Association President/District Chairman are present, then after the Club President, the Association President and then the District Chairman will be addressed.</li><li>If the District Chairman is present, she will be the Chief Guest.</li></ul></p><h5><b>District Function</b></h5> <ul><li>Chairman presides and to be addressed first.</li><li>If Association President is present, she is next.</li><li>If IIW President is present, then she will be addressed first and Association President after her.</li><li>Association President is the Chief Guest at the District Conference/ District Assembly. All others could only be guest speakers or Guests of Honour. But avoid calling others.</li><li>All PDC, Past and Present Association Officers, District EC Members (if not on the dais) are to be seated in the first row.</p>"
+      "pageText": "<h5 style='text-align: left;'><b>ADDRESSING THE INNER WHEEL DIGNITARIES </b></h5><h5> <b>Club Function </b></h5><p><ul><li>Club President presides over all the meetings, she must be addressed first. All others including District Chairman/Chief Guest will be addressed after addressing the President.</li><li>If District Chairman is present, then she will be addressed after the Club President.</li><li>If both the Association President/District Chairman are present, then after the Club President, the Association President and then the District Chairman will be addressed.</li><li>If the District Chairman is present, she will be the Chief Guest.</li></ul></p><h5><b>District Function</b></h5> <ul><li>Chairman presides and to be addressed first.</li><li>If Association President is present, she is next.</li><li>If IIW President is present, then she will be addressed first and Association President after her.</li><li>Association President is the Chief Guest at the District Conference/ District Assembly. All others could only be guest speakers or Guests of Honour. But avoid calling others.</li></ul></p>"
     }
   },
   {
     "pageNumber": "123",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<ul><li>IIW or Association Officers are addressed before District Executive, PDC, dignitaries, and Members of Inner Wheel.</li><li>The above will be addressed before acknowledging Rotary dignitaries and guests.</li><li>The spouses of the District Chairman and District Officers, if present, must be seated in the first row, and their presence to be acknowledged.</li><li>The first lady of Rotary District also must be seated in the front row, and her presence to be acknowledged.</li></ul></p><p>Inner Wheel is an International Organization based on the Motto of Friendship, Service, and International Understanding. Administratively, it functions at 4 levels. India is the 2nd largest Association. Inner Wheel is totally democratic at all levels. Every office is an elected one and every Club has a right to vote. IIW is governed by a Constitution and it is amended every 3 years at the IIW Convention. Once in three years an International Convention is held, proposals are submitted to amend the Constitution.</p> <p>A conference of the Association or the Triennial Conference is held once in three years and amendments to the bylaws of the Association of Inner Wheel Clubs in India are passed by a majority of the Voting delegates.</p>"
+      "pageText": "<ul><li>All PDC, Past and Present Association Officers, District EC Members (if not on the dais) are to be seated in the first row.<li>IIW or Association Officers are addressed before District Executive, PDC, dignitaries, and Members of Inner Wheel.</li><li>The above will be addressed before acknowledging Rotary dignitaries and guests.</li><li>The spouses of the District Chairman and District Officers, if present, must be seated in the first row, and their presence to be acknowledged.</li><li>The first lady of Rotary District also must be seated in the front row, and her presence to be acknowledged.</li></ul></p><p>Inner Wheel is an International Organization based on the Motto of Friendship, Service, and International Understanding. Administratively, it functions at 4 levels. India is the 2nd largest Association. Inner Wheel is totally democratic at all levels. Every office is an elected one and every Club has a right to vote. IIW is governed by a Constitution and it is amended every 3 years at the IIW Convention. Once in three years an International Convention is held, proposals are submitted to amend the Constitution.</p> <p>A conference of the Association or the Triennial Conference is held once in three years and amendments to the bylaws of the Association of Inner Wheel Clubs in India are passed by a majority of the Voting delegates.</p>"
     }
   },
 
@@ -2257,21 +2278,28 @@
     "pageNumber": "124",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<h5 style='text-align: left;'><b>MEETINGS CLUB LEVEL</b></h5><p>It is usual for Clubs to meet monthly although some Clubs do prefer to meet fortnightly. Where Clubs have a speaker at the meeting, the business session should be transacted before the speaker arrives.</p><h2 class='text-secondary'><b>The following is a suggested procedure:</b></h2> <ul><li>President’s opening remarks</li><li>Apologies for absence</li><li>Minutes of the previous meeting to be read, confirmed and signed.</li><li>Matters arising</li><li>Finance</li><li>Any other business</li></ul></p> <h5><b>QUORUM OF MEETING</b></h5><p>20% of the Members of the Club form Quorum for the General Body Meeting and 4 Members form Quorum for the Executive Meetings respectively. At least 10 General Body Meetings should be held in one year and Executive Meetings should be held depending on the needs of the Club.</p><h5><b>MEETINGS DISTRICT LEVEL</b></h5><p>30% of the District Committee or any Standing Committee shall constitute a Quorum. The District Committee shall meet at least twice a year (held during July Assembly and December Conference time). Meetings of the District Executive Committee shall be held as often as necessary.</p>"
+      "pageText": "<h5 style='text-align: left;'><b>MEETINGS CLUB LEVEL</b></h5><p>It is usual for Clubs to meet monthly although some Clubs do prefer to meet fortnightly. Where Clubs have a speaker at the meeting, the business session should be transacted before the speaker arrives.</p><h2 class='text-secondary'><b>The following is a suggested procedure:</b></h2> <ul><li>President’s opening remarks</li><li>Apologies for absence</li><li>Minutes of the previous meeting to be read, confirmed and signed.</li><li>Matters arising</li><li>Finance</li><li>Any other business</li></ul></p> <h5><b>QUORUM OF MEETING</b></h5><p>20% of the Members of the Club form Quorum for the General Body Meeting and 4 Members form Quorum for the Executive Meetings respectively. At least 10 General Body Meetings should be held in one year and Executive Meetings should be held depending on the needs of the Club.</p>"
     }
   },
   {
     "pageNumber": "125",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<h5 style='text-align: left;'><b>VISITS OF INNER WHEEL DIGNITARIES</b></h5> <ul><li>Club President receives the District Chairman.</li><li>District Chairman/Club President receives the Association President.</li><li>The Visiting dignitary must be seen off by District Chairman / Club President.</li></ul><h5 style='text-align: left;'><b> Certain Facts for your Attention Please</b></h5><ul><li>Be prompt in replying, especially to an invitation.</li><li>Each invitation card of Club / District must have District Number.</li><li>It must have at least one full R.S.V.P. address with Pincode and telephone number for acknowledgment.</li><li>Colour of Inner Wheel emblem, badges and collar should be uniform.</li><li>Colour of Badges and Ribbon of the Collar: Royal Blue for Clubs. Light Blue for District.</li><li>Wear your lapel pin at all meetings. If chairing a meeting, wear the Collar.</li><li>We are Members of Inner Wheel and not Inner Wheelers.</li><li>Don’t use or encourage the use of Chairperson, it is Chairman.</li><li>Don’t print International Inner Wheel on your stationary.</li></ul></p>"
+      "pageText": "<h5><b>MEETINGS DISTRICT LEVEL</b></h5><p>30% of the District Committee or any Standing Committee shall constitute a Quorum. The District Committee shall meet at least twice a year (held during July Assembly and December Conference time). Meetings of the District Executive Committee shall be held as often as necessary.</p><h5 style='text-align: left;'><b>VISITS OF INNER WHEEL DIGNITARIES</b></h5> <ul><li>Club President receives the District Chairman.</li><li>District Chairman/Club President receives the Association President.</li><li>The Visiting dignitary must be seen off by District Chairman / Club President.</li></ul>"
+    }
+  },
+  {
+    "pageNumber": "125",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<h5 style='text-align: left;'><b> Certain Facts for your Attention Please</b></h5><ul><li>Be prompt in replying, especially to an invitation.</li><li>Each invitation card of Club / District must have District Number.</li><li>It must have at least one full R.S.V.P. address with Pincode and telephone number for acknowledgment.</li><li>Colour of Inner Wheel emblem, badges and collar should be uniform.</li><li>Colour of Badges and Ribbon of the Collar: Royal Blue for Clubs. Light Blue for District.</li><li>Wear your lapel pin at all meetings. If chairing a meeting, wear the Collar.</li><li>We are Members of Inner Wheel and not Inner Wheelers.</li><li>Don’t use or encourage the use of Chairperson, it is Chairman.</li><li>Don’t print International Inner Wheel on your stationary.</li><li>Use only Inner Wheel District Number and not Rotary District Number.</li><li>Use the name of the Club as it is given in the Charter.</li><li>Club Charter must be handed over at the Club Installation and preferably shown to the Chairman during her official visit.</li><li>Inner Wheel prayer to be read at the start of an Inner Wheel meeting.</li><li>Be aware of Rules, Constitutions and Bye Laws. Do not hesitate to refer to them as often as necessary.</li><li>Check that you have the latest copy and not any outdated one.</li><li>Check that the Clubs / District E.C. Members also have the latest copies.</li></p>"
     }
   },
   {
     "pageNumber": "126",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<ul><li>Use only Inner Wheel District Number and not Rotary District Number.</li><li>Use the name of the Club as it is given in the Charter.</li><li>Club Charter must be handed over at the Club Installation and preferably shown to the Chairman during her official visit.</li><li>Inner Wheel prayer to be read at the start of an Inner Wheel meeting.</li><li>Be aware of Rules, Constitutions and Bye Laws. Do not hesitate to refer to them as often as necessary.</li><li>Check that you have the latest copy and not any outdated one.</li><li>Check that the Clubs / District E.C. Members also have the latest copies.</li><li>Do not ask the invited Inner Wheel Member or guest for any contribution, sunshine or raffle.</li><li>Do not impose yourself on others, while visiting other cities, districts or countries.</li><li>Share news, views and responsibilities with your E.C. Members.</li><li>Be impartial, fair and just in case of any dispute.</li></ul></p>"
+      "pageText": "<ul><li>Do not ask the invited Inner Wheel Member or guest for any contribution, sunshine or raffle.</li><li>Do not impose yourself on others, while visiting other cities, districts or countries.</li><li>Share news, views and responsibilities with your E.C. Members.</li><li>Be impartial, fair and just in case of any dispute.</li></ul></p>"
     }
   },
   {
@@ -2327,16 +2355,15 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "Agenda Of Annual General Meeting",
-      "pageText": "<p><ul>1.Meeting Called to order by President</ul> <ul>2. Inner Wheel Prayer by Secretary</ul> <ul>3. Apologies and Condolences if any by Secretary</ul> <ul>4. Welcome by President</ul> <ul>5. Confirmation of Minutes of previous GBM</ul. <ul>6. Matters arising out of minutes</ul> <ul>7. Finance: Club and Charity account complete details of IW Year: Treasurer (Both accounts need to be approved by members to submit to Auditor)</ul> <ul>8. Proposed Tentative Budget fornext Year Incoming Treasurer To be approved by members. Budget to be proposed and seconded by members</ul> <ul>9. Reports of Club Officers <ul>a. President Review of the year Annual Project Report Submitted to the District to be shown to members.</ul><ul> b. Secretary: Annual Report of Club Meetings, Programmes, Charter Night, guest lectures, demonstrations, picnic etc.</ul><ul> c. ISO: Annual Report submitted to District</ul><ul> d. Editor: Bulletins published, received, any report in newspaper etc.</ul><ul> e. Club CCCC </ul></p>"
+      "pageText": "<p><ul>1.Meeting Called to order by President</ul> <ul>2. Inner Wheel Prayer by Secretary</ul> <ul>3. Apologies and Condolences if any by Secretary</ul> <ul>4. Welcome by President</ul> <ul>5. Confirmation of Minutes of previous GBM</ul. <ul>6. Matters arising out of minutes</ul> <ul>7. Finance: Club and Charity account complete details of IW Year: Treasurer (Both accounts need to be approved by members to submit to Auditor)</ul> <ul>8. Proposed Tentative Budget fornext Year Incoming Treasurer To be approved by members. Budget to be proposed and seconded by members</ul> <ul>9. Reports of Club Officers <ul>a. President Review of the year Annual Project Report Submitted to the District to be shown to members.</ul><ul> b. Secretary: Annual Report of Club Meetings, Programmes, Charter Night, guest lectures, demonstrations, picnic etc.</ul><ul> c. ISO: Annual Report submitted to District</ul>"
     }
   },
-
   {
     "pageNumber": "134",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
-      "pageText": "<p><ul>10. Correspondence: President</ul> <ul>11. Resolutions: Treasurer 1) Change of Signatories ii) Appointment of auditor for all club accounts and FDR iii) Portion of fee to be transferred to Charity from Club Account iv) Resolution to appoint Club CCCC v) Resolution for FD with purpose and period (if any).</ul> <ul>12. Handover from outgoing officer to incoming officer to be noted by Club Secretary. Signatures of both on each handover entered in the Log Book. ncoming officer to check the handover as per the list given.</ul> <ul>13. Any Other Business: <ul>a) Announcements: Plans by incoming President, any other</ul> <ul>b)Planning of Installation of President Elect </ul><ul>c) Invitation to all by President Elect</ul> <ul>d) Any other important matter</ul> <p>14. Birthday Anniversaries Announcements: Club Correspondent</p> <p>15. Vote of Thanks Vice President </p> <p>16. Meeting Adjourned <p>• The Minutes of AGM should be confirmed in the first GBM of next year in July</ul> <ul>• All officers should present Annual Reports Submitted to District Officers </ul></ul></p>"
+      "pageText": "<ul  style='margin-bottom: 2px;'> d. Editor: Bulletins published, received, any report in newspaper etc.</ul><ul> e. Club CCCC </ul><p><ul>10. Correspondence: President</ul> <ul>11. Resolutions: Treasurer 1) Change of Signatories ii) Appointment of auditor for all club accounts and FDR iii) Portion of fee to be transferred to Charity from Club Account iv) Resolution to appoint Club CCCC v) Resolution for FD with purpose and period (if any).</ul> <ul>12. Handover from outgoing officer to incoming officer to be noted by Club Secretary. Signatures of both on each handover entered in the Log Book. ncoming officer to check the handover as per the list given.</ul> <ul>13. Any Other Business: <ul>a) Announcements: Plans by incoming President, any other</ul> <ul>b)Planning of Installation of President Elect </ul><ul>c) Invitation to all by President Elect</ul> <ul>d) Any other important matter</ul> <p>14. Birthday Anniversaries Announcements: Club Correspondent</p> <p>15. Vote of Thanks Vice President </p> <p style='margin-bottom: 2px;'>16. Meeting Adjourned <ul style='margin-bottom: 2px;margin-left:-10px;'>• The Minutes of AGM should be confirmed in the first GBM of next year in July</ul> <ul style='margin-left: -10px;'>• All officers should present Annual Reports Submitted to District Officers </ul></p>"
     }
   },
 
@@ -2345,7 +2372,7 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "SAMPLE AGENDA FOR MEETINGS",
-      "pageText": "<img src='/images/innerwheel/sampleagenda8.png' alt='sampleagenda8' style='height:150%; width:160%; margin-left:10px;'>"
+      "pageText": "<img src='/images/innerwheel/sampleagenda8.png' alt='sampleagenda8' style='height:400px; width:160%; margin-left:10px;'>"
     }
   },
   {
@@ -2378,19 +2405,26 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "CHARTER PRESENTATION FUNCTION AGENDA",
-      "pageText": "<p>(Formation of New Club)<br>Inner Wheel Club of......................................................................................<br> Inner Wheel District.........................................................................................<br> Theme:........................................................................................2024-2025 <br> Date:.............................. Time:.........................Venue:........................</p><h6 style='text-align:center;'>Master of Ceremony</h6><p>1. Meeting Called to Order: District Chairman ISponsoringRotaryIInnerWheelPresident <br> 2. InnerWheel Prayer:District ESOISponsoring InnerWheelClubSecretary<br> 3. LightingoftheLamp:Chief GuestandOtherDignitaries ontheDais.<br> 4. FloralWelcome:SponsoringRotaryI InnerWheelClubPresidentINewClub President.<br> 5. Introduction of Charter President: District ESO or President of Sponsoring Inner Wheel Club.<br> 6. Charter Presentation(alsobadgeandcollar):District Chairman and District ESO.<br> 7. Speech by Charter President:Mrs...................<br> 8. Installation of Charter Team:District Chairman and District ESO.<br> 9. Induction of New Members,if any:District Chairman and District ESO. <br>10. Felicitations, if any: Chief Guest & District Chairman <br>11. Message of Association President :Charter Secretary <br>12. Introduction of Guest of Honor: New Club Member <br>13. Address by Guest of Honor: District ESO <br>14. Introduction of Chief Guest: New Club Member <br>15. Address by the Chief Guest :District Chairman <br>16. Presentation of Mementoes: Charter president <br>17. Vote of Thanks: Charter Vice President <br>18. Secretary's Final Announcement :Charter Secretary <br>19. National Anthem <br>20. Meeting adjourned National Anthem :Charter President.</p>"
+      "pageText": "<p>(Formation of New Club)<br>Inner Wheel Club of......................................................................................<br> Inner Wheel District.........................................................................................<br> Theme:........................................................................................2024-2025 <br> Date:.............................. Time:.........................Venue:........................</p><h6 style='text-align:center;'>Master of Ceremony</h6><p>1. Meeting Called to Order: District Chairman ISponsoringRotaryIInnerWheelPresident <br> 2. InnerWheel Prayer:District ESOISponsoring InnerWheelClubSecretary<br> 3. LightingoftheLamp:Chief GuestandOtherDignitaries ontheDais.<br> 4. FloralWelcome:SponsoringRotaryI InnerWheelClubPresidentINewClub President.<br> 5. Introduction of Charter President: District ESO or President of Sponsoring Inner Wheel Club.<br> 6. Charter Presentation(alsobadgeandcollar):District Chairman and District ESO.<br> 7. Speech by Charter President:Mrs...................<br> 8. Installation of Charter Team:District Chairman and District ESO.<br> 9. Induction of New Members,if any:District Chairman and District ESO. <br>10. Felicitations, if any: Chief Guest & District Chairman <br>11. Message of Association President :Charter Secretary <br>12. Introduction of Guest of Honor: New Club Member <br>13. Address by Guest of Honor: District ESO</p>"
     }
   },
-
   {
     "pageNumber": "140",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "",
+      "pageText": "<p>14. Introduction of Chief Guest: New Club Member <br>15. Address by the Chief Guest :District Chairman <br>16. Presentation of Mementoes: Charter President <br>17. Vote of Thanks: Charter Vice President <br>18. Secretary's Final Announcement :Charter Secretary <br>19. National Anthem <br>20. Meeting adjourned National Anthem :Charter President.</p>"
+    }
+  },
+  {
+    "pageNumber": "141",
     "component": "ChapterTitle",
     "data": {
       "profileTitle": "ELECTIONS IN INNER WHEEL"
     }
   },
   {
-    "pageNumber": "141",
+    "pageNumber": "142",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "ELECTIONS IN INNER WHEEL GENERAL RULES FOR ELIGIBILITY OF MEMBER TO VOTE IN ELECTION",
@@ -2398,7 +2432,7 @@
     }
   },
   {
-    "pageNumber": "142",
+    "pageNumber": "143",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
@@ -2406,7 +2440,7 @@
     }
   },
   {
-    "pageNumber": "143",
+    "pageNumber": "144",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
@@ -2414,50 +2448,50 @@
     }
   },
   {
-    "pageNumber": "144",
+    "pageNumber": "145",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "Sample Proposal Form For Club Elections (Not On Club Letterhead)",
-      "pageText": "<p>To<br> Ms. Secretary, <br> Inner Wheel Club of................... <p> We, the undersigned, propose the name of Mrs............................................................. for the post of............................................................................ (President/ Vice President I Secretary I Treasurer I ISO I CC | Other Executive Members) for the Inner Wheel year.................................<p> Yours in Inner Wheel <br> Proposed by: Ms........................... Signature <br> Seconded by: Ms.......................... Signature <br> <h5>Sample Form of Consent Letter of Member Nominated (Not on Club Letterhead)</h5><br> To<br> Ms. Secretary,<br> Inner Wheel Club of.................</p><p> I, Mrs............................................ the post of. hereby give my consent for nomination for the post of............................. for the Inner Wheel Year..........................................<p> Yours in Inner Wheel,<p> Signature <br> Ms..................................................</p>"
+      "pageText": "<p>To<br> Ms. Secretary, <br> Inner Wheel Club of................... <p> We, the undersigned, propose the name of Mrs............................................................. for the post of............................................................................ (President/ Vice President I Secretary I Treasurer I ISO I CC | Other Executive Members) for the Inner Wheel year.................................<p> Yours in Inner Wheel <br> Proposed by: Ms........................... Signature <br> Seconded by: Ms.......................... Signature <br></p>"
     }
   },
   {
     "pageNumber": "145",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageTitle": "Now A Days, IIW ASSOCIATION And District 317 Is Practicing Electronic Balloting. Please Read The Instructions Of E Balloting",
-      "pageText": "<p style='text-align:center;'>E-BALLOTING INSTRUCTIONS AND GUIDELINES FOR VOTERS </p><p>► The election process will be conducted online by E-balloting.</p> <p>► It is mandatory that all the club President / Voting delegates should have active Email ID</p> <p>1. The E-balloting website address will be given</p> <p>2. Click on the Candidates Menu on the given webiste & see the up coming Elections & the list of Candidates who are standing for each election.</p> <p>3. Click on the Login button, which is located on the top right hand side of the website. A pop up will come and you have to enter your username and password (which you have received on the email id provided to us) and click on the login button.</p> <p>4. Click on the Candidates Menu to view the Bio-Data of the Candidates who are standing for elections. If you click on the view Bio Data button, a PDF file of the Candidate's Bio Data will open in a new window. You can print or save this file for detailed study.</p> <p>5. Click on the Online Voting Menu and view the Candidates standing for each election. To cast your vote, click on the Red coloured Vote Button next to your Candidate's name.</p> <p>6. Please Note: you have to been logged in to, be able to cast your.</p> <p>7. Once you have Voted, you will receive a voting receipt on your email id.</p> <p>8. If you have any query or problem you will get guidance from your District Chairman.</p>"
+      "pageTitle": "Sample Proposal Form For Club Elections (Not On Club Letterhead)",
+      "pageText": "<h5>Sample Form of Consent Letter of Member Nominated (Not on Club Letterhead)</h5><p>To<br> Ms. Secretary,<br> Inner Wheel Club of.................</p><p> I, Mrs............................................ the post of. hereby give my consent for nomination for the post of............................. for the Inner Wheel Year..........................................<p> Yours in Inner Wheel,<p> Signature <br> Ms..................................................</p>"
     }
   },
   {
     "pageNumber": "146",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageTitle": "",
-      "pageText": "<p >7. Once you have Voted, you will receive a voting receipt on your email id</p><p>8. If you have any query or problem you will get guidance from your District Chairman.</p>"
+      "pageTitle": "Now A Days, IIW ASSOCIATION And District 317 Is Practicing Electronic Balloting. Please Read The Instructions Of E Balloting",
+      "pageText": "<p style='text-align:center;'>E-BALLOTING INSTRUCTIONS AND GUIDELINES FOR VOTERS </p><p>► The election process will be conducted online by E-balloting.</p> <p>► It is mandatory that all the club President / Voting delegates should have active Email ID</p> <p>1. The E-balloting website address will be given</p> <p>2. Click on the Candidates Menu on the given webiste & see the up coming Elections & the list of Candidates who are standing for each election.</p> <p>3. Click on the Login button, which is located on the top right hand side of the website. A pop up will come and you have to enter your username and password (which you have received on the email id provided to us) and click on the login button.</p> <p>4. Click on the Candidates Menu to view the Bio-Data of the Candidates who are standing for elections. If you click on the view Bio Data button, a PDF file of the Candidate's Bio Data will open in a new window. You can print or save this file for detailed study.</p>"
     }
   },
   {
     "pageNumber": "147",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "",
+      "pageText": "<p>5. Click on the Online Voting Menu and view the Candidates standing for each election. To cast your vote, click on the Red coloured Vote Button next to your Candidate's name.</p> <p>6. Please Note: you have to been logged in to, be able to cast your.</p> <p>7. Once you have Voted, you will receive a voting receipt on your email id.</p> <p>8. If you have any query or problem you will get guidance from your District Chairman.</p>"
+    }
+  },
+  {
+    "pageNumber": "148",
     "component": "ChapterTitle",
     "data": {
       "profileTitle": "GUIDELINES ROLES & RESPONSIBILITIES OF CLUB OFFICIALS"
     }
   },
   {
-    "pageNumber": "148",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageTitle": "GUIDELINES",
-      "pageText": "<h5 style='text-align:center;'>Guidelines For Club President</h5><p>1. The President presides over all Meetings, and is responsible for the interests and wellbeing of her club.</p> <p>2. She should be impartial in all matters, her aim being to promote Friendship and Service by personal contact with every Member of the Club.</p> <p>3. The IIW Constitution and Handbook (downloadable on IIW website). Association Bye-Laws, Dist. Committee Club Rules should be studied thoroughly, and refer to them without hesitation. This is better than making a mistake.</p> <p>4. If the above Rule Books are not available, an order has to be placed with District Treasurer.</p> <p>5. Accept suggestions from your Members with an open mind, and plan your activities and projects well in advance, with their co- operation.</p> <p>6. Every month, tell your Members in brief, all that has taken place in the club, during the previous month.</p> <p>7. Welcome \"New Members\" correctly, always following the procedure given in the latest IIW Constitution and Handbook.</p> <p>8. Try and increase Membership of the Club.</p> <p>9. Arrange as many \"Fellowship Programme\", as possible.</p> <p>10. Be prompt in casting the online votes to IIW Association & District</p>"
-    }
-  },
-  {
     "pageNumber": "149",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageTitle": "",
-      "pageText": "<p>11. Be prompt in your correspondence with International Inner Wheel, Association President, District Officers and Link Clubs.</p> <p>12. Encourage and persuade Members to attend Club and District Level functions in large numbers.</p> <p>13. Work in harmony with the Club Secretary, because it is she who takes the brunt.</p> <p>14. Resign yourself, to giving quite a bit of your time to Inner Wheel work, during the year.</p> <p>15. Be impartial in your decisions.</p> <p>16. Make sure of \"unity\" & \"frankness\" amongst your fellow Members.</p> <p>17. Act immediately and see that each Member is doing her bit by rendering some personal service.</p> <p>18. Offer \"hospitality\" and extend friendship to the Inner Wheel Members from other District.</p> <p>19. All letters and correspondence from the Chairman, District Executives, Association, IIW, etc., should be read to Members at the meetings.</p> <h5>GUIDELINES FOR CLUB VICE-PRESIDENT</h5> <p>The Vice President presides at the Meeting in the absence of the President but does not wear the Collar. She can gain much useful experience by helping her President in every possible way.</p>"
+      "pageTitle": "GUIDELINES",
+      "pageText": "<h5 style='text-align:center;'>Guidelines For Club President</h5><p>1. The President presides over all Meetings, and is responsible for the interests and wellbeing of her club.</p> <p>2. She should be impartial in all matters, her aim being to promote Friendship and Service by personal contact with every Member of the Club.</p> <p>3. The IIW Constitution and Handbook (downloadable on IIW website). Association Bye-Laws, Dist. Committee Club Rules should be studied thoroughly, and refer to them without hesitation. This is better than making a mistake.</p> <p>4. If the above Rule Books are not available, an order has to be placed with District Treasurer.</p> <p>5. Accept suggestions from your Members with an open mind, and plan your activities and projects well in advance, with their co- operation.</p> <p>6. Every month, tell your Members in brief, all that has taken place in the club, during the previous month.</p> <p>7. Welcome \"New Members\" correctly, always following the procedure given in the latest IIW Constitution and Handbook.</p> <p>8. Try and increase Membership of the Club.</p>"
     }
   },
   {
@@ -2465,7 +2499,15 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
-      "pageText": "<h5>IMMEDIATE PAST PRESIDENT</h5> <p>The Immediate Past President provides continuity in the administration. The experience and knowledge she has gained during her tenure of office can be great value. She cannot hold any office in her Club in the year following her terms as Immediate Past President. N.B: There will be no immediate Past President for new Club in the year of inauguration.</p> <h5>GUIDELINES FOR CLUB SECRETARY</h5> <p>1. The first and foremost duty of the Secretary is to prepare the Agenda. Send out Notices for the regular Club Meetings and Executive Committee Meetings to Members at least one week before the Meeting. This should be done in consultation with the President.</p> <p>2. The Minutes of the regular meetings and Executive Committee meetings have to be prepared by the Secretary in consultation with the President. Minutes must be circulated to Members, recorded in the Minutes Book, read and confirmed at the next Meeting.</p> <p class='fw-bold'>Two separate Minutes Books should be maintained:<br> i) General Body Meeting Minutes Book <br> ii) Executive Committee Meeting Minutes Book.</p> <p>The Minutes of the General Body Meeting should then be sent to the District Chairman for her records. (This varies from District to</p>"
+      "pageText": "<p>9. Arrange as many \"Fellowship Programme\", as possible.</p> <p>10. Be prompt in casting the online votes to IIW Association & District</p><p>11. Be prompt in your correspondence with International Inner Wheel, Association President, District Officers and Link Clubs.</p> <p>12. Encourage and persuade Members to attend Club and District Level functions in large numbers.</p> <p>13. Work in harmony with the Club Secretary, because it is she who takes the brunt.</p> <p>14. Resign yourself, to giving quite a bit of your time to Inner Wheel work, during the year.</p> <p>15. Be impartial in your decisions.</p> <p>16. Make sure of \"unity\" & \"frankness\" amongst your fellow Members.</p> <p>17. Act immediately and see that each Member is doing her bit by rendering some personal service.</p> <p>18. Offer \"hospitality\" and extend friendship to the Inner Wheel Members from other District.</p> <p>19. All letters and correspondence from the Chairman, District Executives, Association, IIW, etc., should be read to Members at the meetings.</p>"
+    }
+  },
+  {
+    "pageNumber": "150",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "",
+      "pageText": "<h5>GUIDELINES FOR CLUB VICE-PRESIDENT</h5> <p>The Vice President presides at the Meeting in the absence of the President but does not wear the Collar. She can gain much useful experience by helping her President in every possible way.</p><h5>IMMEDIATE PAST PRESIDENT</h5> <p>The Immediate Past President provides continuity in the administration. The experience and knowledge she has gained during her tenure of office can be great value. She cannot hold any office in her Club in the year following her terms as Immediate Past President. N.B: There will be no immediate Past President for new Club in the year of inauguration.</p> <h5>GUIDELINES FOR CLUB SECRETARY</h5> <p>1. The first and foremost duty of the Secretary is to prepare the Agenda. Send out Notices for the regular Club Meetings and Executive Committee Meetings to Members at least one week before the Meeting. This should be done in consultation with the President.</p> <p>2. The Minutes of the regular meetings and Executive Committee meetings have to be prepared by the Secretary in consultation with the President. Minutes must be circulated to Members, recorded in the Minutes Book, read and confirmed at the next Meeting.</p>"
     }
   },
   {
@@ -2473,7 +2515,7 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
-      "pageText": "<p>3. Similarly, two Attendance Registers (Executive Committee Meeting and General Body Meeting) should be maintained, where the signatures of those present at the Meeting should be taken.</p> <p>4. In order to facilitate her work, the Secretary should prepare an up-to-date list of all Members, along with their mailing addresses, telephone, mobile numbers and email ID's if any, and with the portfolios they hold. This list should be distributed to all members, and changes should be notified immediately. This will help the Secretary a great deal and will also help other Members to have a better contact with each other.<br>*List of the Club Members should be sent to the District Chairman and the District Secretary, for their official records, along with the names of the District Voting Delegates.</p> <p>5. During her tenure of Office, the Secretary will receive letters and circulars from the Head Quarters of International Inner Wheel. It is the duty of the Secretary to inform the Members in the Meetings and she should respond to them properly.</p> <p>6. It is the duty of the Secretary to help the President to make Programs as interesting as possible. All effort should be made to include those items, which are of interest to ladies, so that everyone can participate. Your club should be a second home for all members.</p>"
+      "pageText": "<p class='fw-bold'>Two separate Minutes Books should be maintained:<br> i) General Body Meeting Minutes Book <br> ii) Executive Committee Meeting Minutes Book.</p> <p>The Minutes of the General Body Meeting should then be sent to the District Chairman for her records. (This varies from District to</p><p>3. Similarly, two Attendance Registers (Executive Committee Meeting and General Body Meeting) should be maintained, where the signatures of those present at the Meeting should be taken.</p> <p>4. In order to facilitate her work, the Secretary should prepare an up-to-date list of all Members, along with their mailing addresses, telephone, mobile numbers and email ID's if any, and with the portfolios they hold. This list should be distributed to all members, and changes should be notified immediately. This will help the Secretary a great deal and will also help other Members to have a better contact with each other.<br>*List of the Club Members should be sent to the District Chairman and the District Secretary, for their official records, along with the names of the District Voting Delegates.</p> <p>5. During her tenure of Office, the Secretary will receive letters and circulars from the Head Quarters of International Inner Wheel. It is the duty of the Secretary to inform the Members in the Meetings and she should respond to them properly.</p>"
     }
   },
   {
@@ -2481,7 +2523,7 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
-      "pageText": "<p>7. It is the privilege of the Secretary to get acquainted with the activities of other Clubs through their Secretaries, and thereby create better understanding between the Clubs in the District.</p> <p>8. The Secretary must extend help to newly formed Clubs and on some special occasion or celebration an effort should be made to invite other Club Officers as well as District Officers and Rotarians.</p> <p>9. A general Register of Members and Membership from including their date of Joining and Offices help in Inner Wheel should be maintained and kept up-to-date.</p> <h5>GUIDELINES FOR CLUB TREASURER ₹</h5> <p>1. Make the Club PAN Card if not made. Requirement of PAN Card - Xerox of charter Certificate; Xerox of Bye Laws and Address of any Senior Member I Past President.</p> <p>2. Opening of Accounts: The Account should be opened in Nationalized or Scheduled Bank Only. Two accounts should be opened as under.</p><ul>► Administrative A/C in which fees are to be deposited, which are used for Club Administration e.g. printing and stationary of the Club, postage and photo copies etc.</ul>"
+      "pageText": "<p>6. It is the duty of the Secretary to help the President to make Programs as interesting as possible. All effort should be made to include those items, which are of interest to ladies, so that everyone can participate. Your club should be a second home for all members.</p><p>7. It is the privilege of the Secretary to get acquainted with the activities of other Clubs through their Secretaries, and thereby create better understanding between the Clubs in the District.</p> <p>8. The Secretary must extend help to newly formed Clubs and on some special occasion or celebration an effort should be made to invite other Club Officers as well as District Officers and Rotarians.</p> <p>9. A general Register of Members and Membership from including their date of Joining and Offices help in Inner Wheel should be maintained and kept up-to-date.</p> <h5>GUIDELINES FOR CLUB TREASURER ₹</h5> <p>1. Make the Club PAN Card if not made. Requirement of PAN Card - Xerox of charter Certificate; Xerox of Bye Laws and Address of any Senior Member I Past President.</p> <p>2. Opening of Accounts: The Account should be opened in Nationalized or Scheduled Bank Only. Two accounts should be opened as under.</p><ul>► Administrative A/C in which fees are to be deposited, which are used for Club Administration e.g. printing and stationary of the Club, postage and photo copies etc.</ul>"
     }
   },
   {
@@ -2537,7 +2579,7 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "CLUB - CORRESPONDENT / EDITOR",
-      "pageText": "<p>1. Organize programmers for children, such as various competitions in Art, Handicraft, painting and other hobbies.</p> <p>2. Send important news items of Club Projects and events for publication to Inner Wheel District Website, Rotary Club Bulletins and local Newspapers in all languages.<br> Work in close co-operation with the District Editor and take a keen interest in District publications by sending articles and advertisement for publications. Send reports of Club activities and photographs for publication.<br> Keep records, history, photographs, press cuttings of Club Activities and any other items which may help to enrich the history of the club. Inform Club Members at the meeting about personal details, important event in lives of their members, Provide geographical, historical and cultural background of their corresponding link area at the time of regular Club Meetings.</p><style> .clubofficial-card::before, .clubofficial-card::after {  top: 50% !important;  }</style> <p class='clubofficial-card d-flex justify-content-center flex-column px-5' style='height:150px;width:100%;top:50%;background-color:pink;text-align:center;position:relative;overflow:hidden; text:center; margin-top:50px;'><span class='fs-4 fw-bold'><q  class='text-white' style=''>Coming together is a beginning. Keeping together is progress. Working together is success.</q></span><br style='color:white;'>-Henry Ford-</p>"
+      "pageText": "<p>1. Organize programmers for children, such as various competitions in Art, Handicraft, painting and other hobbies.</p> <p>2. Send important news items of Club Projects and events for publication to Inner Wheel District Website, Rotary Club Bulletins and local Newspapers in all languages.<br> Work in close co-operation with the District Editor and take a keen interest in District publications by sending articles and advertisement for publications. Send reports of Club activities and photographs for publication.<br> Keep records, history, photographs, press cuttings of Club Activities and any other items which may help to enrich the history of the club. Inform Club Members at the meeting about personal details, important event in lives of their members, Provide geographical, historical and cultural background of their corresponding link area at the time of regular Club Meetings.</p><style> .clubofficial-card::before, .clubofficial-card::after {  top: 50% !important;  }</style> <p class='clubofficial-card d-flex justify-content-center flex-column px-5' style='height:150px;width:100%;top:50%;background-color:pink;text-align:center;position:relative;overflow:hidden; text:center; margin-top:-10px;margin-left: -2px;'><span class='fs-4 fw-bold'><q  class='text-white' style=''>Coming together is a beginning. Keeping together is progress. Working together is success.</q></span><br style='color:white;'>-Henry Ford-</p>"
     }
   },
   {
@@ -2553,35 +2595,35 @@
     "data": {
       "pageTitle": "Projects for the year 2024-2025",
       "pageSubtitle": "",
-      "pageText": "<ul><b> 1. World Population Day (July 11th) -</b>  Organize a campaign to raise awareness about overpopulation and its impact on the environment. Encourage family planning and education on sustainable living practices to help preserve the planet for future generations.</ul><ul><b> 2. International Plastic Bag Free Day (July 3rd) - </b> Host a clean-up event in your community to remove plastic bags from the environment and educate the public on the importance of reducing plastic waste. Promote the use of reusable bags and provide information on recycling options for plastic bags.</ul><ul><b> 3. World Hepatitis Day (July 28th) - </b> Partner with local health organizations to offer free hepatitis screenings and vaccinations for those at risk. Raise awareness about the causes and prevention of hepatitis, and provide resources for those living with the disease.</ul><ul><b> 4. National Orphan Week (July 17th-23rd) - </b> Coordinate activities and fundraisers to support orphanages and children in foster care. Organize volunteer opportunities to spend time with orphaned children and provide them with love and support.</ul><ul><b> 5. International Day of Friendship (July 30th) - </b> Plan a social event to connect senior citizens with members of the transgender community. Foster understanding and unity among different generations and identities through shared activities and dialogue.</ul><ul><b> 6. World Nature Conservation Day (July 28th) -</b>  Host a tree-planting event or clean-up initiative to protect the environment and preserve natural habitats for wildlife. Educate the community on the importance of conservation and sustainable living practices.</ul>"
+      "pageText": "<ul><b> 1. World Population Day (July 11th) -</b>  Organize a campaign to raise awareness about overpopulation and its impact on the environment. Encourage family planning and education on sustainable living practices to help preserve the planet for future generations.</ul><ul><b> 2. International Plastic Bag Free Day (July 3rd) - </b> Host a clean-up event in your community to remove plastic bags from the environment and educate the public on the importance of reducing plastic waste. Promote the use of reusable bags and provide information on recycling options for plastic bags.</ul><ul><b> 3. World Hepatitis Day (July 28th) - </b> Partner with local health organizations to offer free hepatitis screenings and vaccinations for those at risk. Raise awareness about the causes and prevention of hepatitis, and provide resources for those living with the disease.</ul><ul><b> 4. National Orphan Week (July 17th-23rd) - </b> Coordinate activities and fundraisers to support orphanages and children in foster care. Organize volunteer opportunities to spend time with orphaned children and provide them with love and support.</ul><ul><b> 5. International Day of Friendship (July 30th) - </b> Plan a social event to connect senior citizens with members of the transgender community. Foster understanding and unity among different generations and identities through shared activities and dialogue.</ul>"
     }
   },
   {
     "pageNumber": "162",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<ul><b>7. World Senior Citizens Day (August 21st) -</b> <li>Organize a community event to celebrate senior citizens in your area. This could include providing a meal, entertainment, and companionship for seniors who may be lonely or isolated.</li><li> Offer free health check-ups and medical consultations for senior citizens, focusing on issues that affect their age group such as arthritis, osteoporosis, and dementia.</li><li>Create a mentoring program where young people are paired with senior citizens to learn from their wisdom and life experiences.</li></ul><ul><b>8. International Youth Day (August 12th)- </b><li>Conduct a workshop or seminar on mental health awareness and self-care for young people, focusing on the unique challenges they face in today's society.</li><li> Organize a fundraising event to support orphaned youth, providing them with educational opportunities, mentorship, and emotional support.</li><li>Invite transgender individuals to share their stories and experiences with young people, raising awareness and promoting acceptance and inclusion.</li></ul><ul><b>9. National Dog Day (August 26th)-</b><li> Partner with local animal shelters to promote pet adoption and responsible pet ownership, encouraging people to consider adopting a senior dog in need of a loving home.</li><li> Host a dog-friendly community event, such as a dog walk or agility competition, to raise awareness about the benefits of having a furry companion and the importance of caring for animals.</li><li>Arrange a pet therapy session at a senior living facility or orphanage, bringing joy and comfort to residents and children through interactions with trained therapy dogs.</li>"
+      "pageText": "<ul><b> 6. World Nature Conservation Day (July 28th) -</b>  Host a tree-planting event or clean-up initiative to protect the environment and preserve natural habitats for wildlife. Educate the community on the importance of conservation and sustainable living practices.</ul><ul><b>7. World Senior Citizens Day (August 21st) -</b> <li>Organize a community event to celebrate senior citizens in your area. This could include providing a meal, entertainment, and companionship for seniors who may be lonely or isolated.</li><li> Offer free health check-ups and medical consultations for senior citizens, focusing on issues that affect their age group such as arthritis, osteoporosis, and dementia.</li><li>Create a mentoring program where young people are paired with senior citizens to learn from their wisdom and life experiences.</li></ul><ul><b>8. International Youth Day (August 12th)- </b><li>Conduct a workshop or seminar on mental health awareness and self-care for young people, focusing on the unique challenges they face in today's society.</li><li> Organize a fundraising event to support orphaned youth, providing them with educational opportunities, mentorship, and emotional support.</li><li>Invite transgender individuals to share their stories and experiences with young people, raising awareness and promoting acceptance and inclusion.</li></ul>"
     }
   },
   {
     "pageNumber": "163",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<ul><b>10. International Day of Charity (September 5th) -</b> Organize a charity drive to collect donations for orphanages or organizations supporting vulnerable populations, such as orphans, transgender individuals, and senior citizens.</ul><ul><b>11. World Suicide Prevention Day (September 10th) -</b> Host a mental health awareness event focusing on suicide prevention and support resources for individuals in need, including seniors who may be at risk.</ul><ul><b>12. International Day of Peace (September 21st) - </b>Organize a community cleanup or environmental conservation project to promote peace and harmony among different groups, including orphans, transgender individuals, and senior citizens.</ul><ul><b>13. World Rivers Day (last Sunday in September) - </b>Raise awareness about the importance of clean waterways for health and the environment by organizing a river cleaning event or educational program for seniors, orphans, and transgender individuals.</ul><ul><b>14. International Day of Older Persons (October 1st) - </b>Host a senior citizen appreciation event with activities, workshops, and resources to promote health and well-being in the elderly population, including support for LGBTQ+ seniors.</ul><ul><b>15. World Habitat Day (October 4th) -</b> A project focusing on creating sustainable and healthy living environments for all, including marginalized groups like orphans and senior citizens. This could involve building affordable housing, creating community gardens, and improving access to healthcare and social services.</ul><ul><b>16. International Day of the Girl Child (October 11th) -</b> A project empowering orphaned girls and transgender youth through education, mentorship, and leadership development opportunities. This could involve organizing workshops on self-esteem, career planning, and sexual health, as well as advocating for their rights and access to resources.</ul>"
+      "pageText": "<ul><b>9. National Dog Day (August 26th)-</b><li> Partner with local animal shelters to promote pet adoption and responsible pet ownership, encouraging people to consider adopting a senior dog in need of a loving home.</li><li> Host a dog-friendly community event, such as a dog walk or agility competition, to raise awareness about the benefits of having a furry companion and the importance of caring for animals.</li><li>Arrange a pet therapy session at a senior living facility or orphanage, bringing joy and comfort to residents and children through interactions with trained therapy dogs.</li></ul><ul><b>10. International Day of Charity (September 5th) -</b> Organize a charity drive to collect donations for orphanages or organizations supporting vulnerable populations, such as orphans, transgender individuals, and senior citizens.</ul><ul><b>11. World Suicide Prevention Day (September 10th) -</b> Host a mental health awareness event focusing on suicide prevention and support resources for individuals in need, including seniors who may be at risk.</ul><ul><b>12. International Day of Peace (September 21st) - </b>Organize a community cleanup or environmental conservation project to promote peace and harmony among different groups, including orphans, transgender individuals, and senior citizens.</ul>"
     }
   },
   {
     "pageNumber": "164",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<ul><b>17. World Food Day (October 16th) - </b>A project addressing food insecurity among senior citizens and orphans by organizing food drives, meal delivery services, and community gardens. This could also involve educating the community about the importance of sustainable food practices and reducing food waste.</ul><ul><b>18. International Day for the Eradication of Poverty (October 17th) -</b> A project supporting marginalized groups like orphans, senior citizens, and transgender individuals by providing access to education, skills training, and employment opportunities. This could involve partnerships with local businesses and organizations to create job placement programs and entrepreneurship initiatives.</ul><ul><b>19. International Day of Older Persons (October 1st) - </b>A project promoting the health and well-being of senior citizens through fitness classes, wellness workshops, and social activities. This could also involve advocating for policies that protect and support the rights of older adults, including access to healthcare and social services.</ul><ul><b>20. World Diabetes Day (November 14) -</b> A project focused on promoting education and awareness about diabetes, healthy lifestyle choices, and the importance of regular health check-ups for prevention and management of the disease.</ul><ul><b>21. National Adoption Day (November 20) -</b> A project aimed at raising awareness about the importance of adopting orphaned children and providing them with a loving and nurturing family environment.</ul><ul><b>22. Transgender Day of Remembrance (November 20) - </b>A project focused on honoring and remembering transgender individuals who have lost their lives due to hate crimes and discrimination, while also promoting acceptance and support for the transgender community.</ul>"
+      "pageText": "<ul><b>13. World Rivers Day (last Sunday in September) - </b>Raise awareness about the importance of clean waterways for health and the environment by organizing a river cleaning event or educational program for seniors, orphans, and transgender individuals.</ul><ul><b>14. International Day of Older Persons (October 1st) - </b>Host a senior citizen appreciation event with activities, workshops, and resources to promote health and well-being in the elderly population, including support for LGBTQ+ seniors.</ul><ul><b>15. World Habitat Day (October 4th) -</b> A project focusing on creating sustainable and healthy living environments for all, including marginalized groups like orphans and senior citizens. This could involve building affordable housing, creating community gardens, and improving access to healthcare and social services.</ul><ul><b>16. International Day of the Girl Child (October 11th) -</b> A project empowering orphaned girls and transgender youth through education, mentorship, and leadership development opportunities. This could involve organizing workshops on self-esteem, career planning, and sexual health, as well as advocating for their rights and access to resources.</ul><ul><b>17. World Food Day (October 16th) - </b>A project addressing food insecurity among senior citizens and orphans by organizing food drives, meal delivery services, and community gardens. This could also involve educating the community about the importance of sustainable food practices and reducing food waste.</ul>"
     }
   },
   {
     "pageNumber": "165",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<ul><b>23. International Day of Solidarity with the Palestinian People (November 29) - </b>A project focused on raising awareness about the plight of Palestinian refugees and supporting initiatives that provide humanitarian aid, education, and healthcare services to vulnerable populations in Palestine.</ul><ul><b>24. Thanksgiving (November 25) -</b> A project focused on organizing events and activities to show appreciation and support for senior citizens in the community, such as hosting a Thanksgiving meal or organizing a volunteer day to help with household chores or gardening tasks for elderly individuals.</ul><ul><b>25. World Soil Day (December 5th) - </b>Create a project focused on raising awareness about sustainable soil management practices and the importance of healthy soil for food security and environmental conservation.</ul><ul><b>26. International Day of Persons with Disabilities (December 3rd) -</b> Develop a project that promotes inclusivity and accessibility for persons with disabilities, such as organizing a workshop on disability rights and advocating for equal opportunities in education and employment.</ul><ul><b>27. International Volunteer Day (December 5th) - </b>Encourage participation in volunteer activities that benefit marginalized communities, such as organizing a clean-up campaign in a local park or volunteering at a shelter for homeless individuals.</ul><ul><b>28. International Day of Older Persons (December 1st) -</b> Plan a project that celebrates and honors senior citizens, such as hosting an intergenerational event that brings together older adults and youth for mutual learning and sharing.</ul><ul><b>29. Human Rights Day (December 10th) -</b> Organize a project that highlights the rights of marginalized groups, such as hosting a panel discussion on LGBTQ+ rights and advocating for greater acceptance and equality for transgender individuals.</ul>"
+      "pageText": "<ul><b>18. International Day for the Eradication of Poverty (October 17th) -</b> A project supporting marginalized groups like orphans, senior citizens, and transgender individuals by providing access to education, skills training, and employment opportunities. This could involve partnerships with local businesses and organizations to create job placement programs and entrepreneurship initiatives.</ul><ul><b>19. International Day of Older Persons (October 1st) - </b>A project promoting the health and well-being of senior citizens through fitness classes, wellness workshops, and social activities. This could also involve advocating for policies that protect and support the rights of older adults, including access to healthcare and social services.</ul><ul><b>20. World Diabetes Day (November 14) -</b> A project focused on promoting education and awareness about diabetes, healthy lifestyle choices, and the importance of regular health check-ups for prevention and management of the disease.</ul><ul><b>21. National Adoption Day (November 20) -</b> A project aimed at raising awareness about the importance of adopting orphaned children and providing them with a loving and nurturing family environment.</ul><ul><b>22. Transgender Day of Remembrance (November 20) - </b>A project focused on honoring and remembering transgender individuals who have lost their lives due to hate crimes and discrimination, while also promoting acceptance and support for the transgender community.</ul>"
     }
   },
 
@@ -2589,38 +2631,52 @@
     "pageNumber": "166",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<ul><b>30. World Wetlands Day (February 2nd) - </b>A project focused on educating people about the importance of wetlands in maintaining a healthy environment and preserving biodiversity.</ul><ul><b>31. World Cancer Day (February 4th) - </b>A project that raises awareness about cancer prevention, detection, and treatment options, particularly for marginalized communities and disadvantaged populations.</ul><ul><b>32. National Orphan Day (February 6th) -</b> A project that provides support and resources for orphaned children, including education, healthcare, and emotional support.</ul><ul><b>33. International Day of Women and Girls in Science (February 11th) -</b> A project that promotes gender equality in STEM fields and encourages young girls to pursue careers in science, technology, engineering, and mathematics.</ul><ul><b>34. World Day of Social Justice (February 20th) -</b> A project that addresses social inequalities and injustices, with a focus on marginalized groups such as transgender individuals, senior citizens, and orphaned children.</ul><ul><b>35. World Rare Disease Day (February 28th) -</b> A project that raises awareness about rare diseases and advocates for better healthcare and treatment options for individuals affected by them.</ul><ul><b>36. World Wetlands Day - </b>Create a campaign to raise awareness about the importance of wetlands in maintaining biodiversity and mitigating climate change. This project can include educational workshops, clean-up activities, and advocacy for wetland conservation.</ul>"
+      "pageText": "<ul><b>23. International Day of Solidarity with the Palestinian People (November 29) - </b>A project focused on raising awareness about the plight of Palestinian refugees and supporting initiatives that provide humanitarian aid, education, and healthcare services to vulnerable populations in Palestine.</ul><ul><b>24. Thanksgiving (November 25) -</b> A project focused on organizing events and activities to show appreciation and support for senior citizens in the community, such as hosting a Thanksgiving meal or organizing a volunteer day to help with household chores or gardening tasks for elderly individuals.</ul><ul><b>25. World Soil Day (December 5th) - </b>Create a project focused on raising awareness about sustainable soil management practices and the importance of healthy soil for food security and environmental conservation.</ul><ul><b>26. International Day of Persons with Disabilities (December 3rd) -</b> Develop a project that promotes inclusivity and accessibility for persons with disabilities, such as organizing a workshop on disability rights and advocating for equal opportunities in education and employment.</ul><ul><b>27. International Volunteer Day (December 5th) - </b>Encourage participation in volunteer activities that benefit marginalized communities, such as organizing a clean-up campaign in a local park or volunteering at a shelter for homeless individuals.</ul>"
     }
   },
   {
     "pageNumber": "167",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<ul><b>37. National Heart Month - </b>Organize a health fair focused on educating the community about heart health, promoting healthy lifestyle choices, and offering free health screenings. This project can also include fundraising for organizations that support research and treatment of heart disease.</ul><ul><b>38. National Orphan's Day -</b> Partner with local orphanages and organizations that support orphaned children to provide educational and recreational activities for them. This project can also include fundraising to support the basic needs and education of orphaned children.</ul><ul><b>39. International Day of Zero Tolerance for Female Genital Mutilation - </b>Organize a workshop or panel discussion to educate the community about the harmful effects of female genital mutilation and advocate for its elimination. This project can also include outreach to at-risk communities and collaboration with organizations working to end this practice.</ul><ul><b>40. National Senior Citizens Day -</b> Plan a day of appreciation for senior citizens in the community, including activities such as a senior prom, health and wellness workshops, and volunteer opportunities for seniors. This project can also include advocating for better healthcare and social services for seniors.</ul><ul><b>41. World Water Day Project -</b> Educate communities on water conservation strategies and the importance of clean water for health and the environment</ul><ul><b>42. International Women's Day Project -</b> focus on supporting orphaned girls and providing them with opportunities for education and empowerment</ul><ul><b>43. International Day of Forests Project -</b> organize tree planting events in senior citizen communities to promote environmental conservation and improve air quality</ul>"
+      "pageText": "<ul><b>28. International Day of Older Persons (December 1st) -</b> Plan a project that celebrates and honors senior citizens, such as hosting an intergenerational event that brings together older adults and youth for mutual learning and sharing.</ul><ul><b>29. Human Rights Day (December 10th) -</b> Organize a project that highlights the rights of marginalized groups, such as hosting a panel discussion on LGBTQ+ rights and advocating for greater acceptance and equality for transgender individuals.</ul><ul><b>30. World Wetlands Day (February 2nd) - </b>A project focused on educating people about the importance of wetlands in maintaining a healthy environment and preserving biodiversity.</ul><ul><b>31. World Cancer Day (February 4th) - </b>A project that raises awareness about cancer prevention, detection, and treatment options, particularly for marginalized communities and disadvantaged populations.</ul><ul><b>32. National Orphan Day (February 6th) -</b> A project that provides support and resources for orphaned children, including education, healthcare, and emotional support.</ul><ul><b>33. International Day of Women and Girls in Science (February 11th) -</b> A project that promotes gender equality in STEM fields and encourages young girls to pursue careers in science, technology, engineering, and mathematics.</ul>"
     }
   },
   {
     "pageNumber": "168",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": " <ul><b>44. World Health Day Project - </b>provide health education and resources to transgender individuals, who often face barriers to accessing healthcare services</ul><ul><b>45. International Day for the Elimination of Racial Discrimination Project -</b> organize intergenerational workshops and events to promote understanding and acceptance of transgender individuals among senior citizens.</ul><ul><b>46. Earth Day Clean-up Project (April 22nd) -</b> Organize a community clean-up event on Earth Day to remove litter and improve the environment in your local area.</ul><ul><b>47. Health and Wellness Fair (National Public Health Week in April) -</b> Host a health and wellness fair featuring educational workshops, free health screenings, and information on healthy living for the community.</ul><ul><b>48. Orphanage Volunteer Day (National Child Abuse Prevention Month in April) -</b> Volunteer at a local orphanage to spend time with and support orphaned children in need of love and care.</ul><ul><b>49. Transgender Awareness Training (International Transgender Day of Visibility on April 1st) -</b> Hold a training session for the community to raise awareness and promote understanding of transgender rights and issues.</ul><ul><b>50. Senior Citizens' Social Inclusion Project (National Volunteer Week in April) -</b> Organize social outings, activities, and companionship for senior citizens in assisted living facilities to combat feelings of loneliness and isolation.</ul><ul><b>51. World Environment Day:</b> Organize a clean-up event in your community or start a recycling program to raise awareness about the importance of preserving our environment.</ul>"
+      "pageText": " <ul><b>34. World Day of Social Justice (February 20th) -</b> A project that addresses social inequalities and injustices, with a focus on marginalized groups such as transgender individuals, senior citizens, and orphaned children.</ul><ul><b>35. World Rare Disease Day (February 28th) -</b> A project that raises awareness about rare diseases and advocates for better healthcare and treatment options for individuals affected by them.</ul><ul><b>36. World Wetlands Day - </b>Create a campaign to raise awareness about the importance of wetlands in maintaining biodiversity and mitigating climate change. This project can include educational workshops, clean-up activities, and advocacy for wetland conservation.</ul><ul><b>37. National Heart Month - </b>Organize a health fair focused on educating the community about heart health, promoting healthy lifestyle choices, and offering free health screenings. This project can also include fundraising for organizations that support research and treatment of heart disease.</ul><ul><b>38. National Orphan's Day -</b> Partner with local orphanages and organizations that support orphaned children to provide educational and recreational activities for them. This project can also include fundraising to support the basic needs and education of orphaned children.</ul>"
     }
   },
   {
     "pageNumber": "169",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<ul><b>52. World Health Day:</b> Host a health fair with free screenings and information on various health topics, or organize a fundraiser to support a local health clinic or organization.</ul><ul><b>53. International Day of Families:</b> Create a mentoring program for orphaned children or host a family fun day for senior citizens and their families to promote intergenerational bonding.</ul><ul><b>54. International Day Against Homophobia, Transphobia and Biphobia:</b> Organize a panel discussion or workshop on LGBTQ+ rights and issues, or host a fundraiser for an organization that supports transgender individuals.</ul><ul><b>55. International Day of Older Persons:</b> Plan a day of activities and entertainment for senior citizens in your community, or volunteer at a nursing home to provide companionship and support for elderly residents.</ul><ul><b>56. World Environment Day Project:</b> Organize a community clean-up event on World Environment Day (June 5th) to raise awareness about the importance of protecting our planet and reducing waste.</ul><ul><b>57. Global Wellness Day Project:</b> Partner with local health organizations and fitness instructors to host a wellness fair on Global Wellness Day (June 12th) to promote healthy lifestyle choices and mental well-being.</ul><ul><b>58. International Day of Innocent Children Victims of Aggression Project:</b> Create a donation drive or fundraiser on June 4th to support orphaned children and victims of aggression around the world.</ul>"
+      "pageText": "<ul><b>39. International Day of Zero Tolerance for Female Genital Mutilation - </b>Organize a workshop or panel discussion to educate the community about the harmful effects of female genital mutilation and advocate for its elimination. This project can also include outreach to at-risk communities and collaboration with organizations working to end this practice.</ul><ul><b>40. National Senior Citizens Day -</b> Plan a day of appreciation for senior citizens in the community, including activities such as a senior prom, health and wellness workshops, and volunteer opportunities for seniors. This project can also include advocating for better healthcare and social services for seniors.</ul><ul><b>41. World Water Day Project -</b> Educate communities on water conservation strategies and the importance of clean water for health and the environment</ul><ul><b>42. International Women's Day Project -</b> focus on supporting orphaned girls and providing them with opportunities for education and empowerment</ul><ul><b>43. International Day of Forests Project -</b> organize tree planting events in senior citizen communities to promote environmental conservation and improve air quality</ul><ul><b>44. World Health Day Project - </b>provide health education and resources to transgender individuals, who often face barriers to accessing healthcare services</ul>"
     }
   },
   {
     "pageNumber": "170",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<ul><b>59. International Day Against Homophobia, Transphobia, and Biphobia Project:</b> Host a workshop or awareness campaign on June 17th to educate the community about the challenges faced by transgender individuals and promote inclusivity and acceptance.</ul><ul><b>60. World Elder Abuse Awareness Day Project:</b> Organize a senior citizens' day event on June 15th to raise awareness about elder abuse and provide resources and support for older adults in the community."
+      "pageText": "<ul><b>45. International Day for the Elimination of Racial Discrimination Project -</b> organize intergenerational workshops and events to promote understanding and acceptance of transgender individuals among senior citizens.</ul><ul><b>46. Earth Day Clean-up Project (April 22nd) -</b> Organize a community clean-up event on Earth Day to remove litter and improve the environment in your local area.</ul><ul><b>47. Health and Wellness Fair (National Public Health Week in April) -</b> Host a health and wellness fair featuring educational workshops, free health screenings, and information on healthy living for the community.</ul><ul><b>48. Orphanage Volunteer Day (National Child Abuse Prevention Month in April) -</b> Volunteer at a local orphanage to spend time with and support orphaned children in need of love and care.</ul><ul><b>49. Transgender Awareness Training (International Transgender Day of Visibility on April 1st) -</b> Hold a training session for the community to raise awareness and promote understanding of transgender rights and issues.</ul><ul><b>50. Senior Citizens' Social Inclusion Project (National Volunteer Week in April) -</b> Organize social outings, activities, and companionship for senior citizens in assisted living facilities to combat feelings of loneliness and isolation.</ul>"
+    }
+  },
+  {
+    "pageNumber": "171",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<ul><b>51. World Environment Day:</b> Organize a clean-up event in your community or start a recycling program to raise awareness about the importance of preserving our environment.</ul><ul><b>52. World Health Day:</b> Host a health fair with free screenings and information on various health topics, or organize a fundraiser to support a local health clinic or organization.</ul><ul><b>53. International Day of Families:</b> Create a mentoring program for orphaned children or host a family fun day for senior citizens and their families to promote intergenerational bonding.</ul><ul><b>54. International Day Against Homophobia, Transphobia and Biphobia:</b> Organize a panel discussion or workshop on LGBTQ+ rights and issues, or host a fundraiser for an organization that supports transgender individuals.</ul><ul><b>55. International Day of Older Persons:</b> Plan a day of activities and entertainment for senior citizens in your community, or volunteer at a nursing home to provide companionship and support for elderly residents.</ul><ul><b>56. World Environment Day Project:</b> Organize a community clean-up event on World Environment Day (June 5th) to raise awareness about the importance of protecting our planet and reducing waste.</ul><ul><b>57. Global Wellness Day Project:</b> Partner with local health organizations and fitness instructors to host a wellness fair on Global Wellness Day (June 12th) to promote healthy lifestyle choices and mental well-being.</ul>"
     }
   },
 
+  {
+    "pageNumber": "171",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<ul><b>58. International Day of Innocent Children Victims of Aggression Project:</b> Create a donation drive or fundraiser on June 4th to support orphaned children and victims of aggression around the world.</ul><ul><b>59. International Day Against Homophobia, Transphobia, and Biphobia Project:</b> Host a workshop or awareness campaign on June 17th to educate the community about the challenges faced by transgender individuals and promote inclusivity and acceptance.</ul><ul><b>60. World Elder Abuse Awareness Day Project:</b> Organize a senior citizens' day event on June 15th to raise awareness about elder abuse and provide resources and support for older adults in the community.</ul>"
+    }
+  },
   {
     "pageNumber": "179",
     "component": "ChapterTitle",
