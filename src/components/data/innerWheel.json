@@ -449,8 +449,9 @@
       "profileData": [
         {
           "imageSource": "/images/innerwheel/Jyoti.jpg",
-          "profileTitle": "<div style='font-size: 8px;'>PDC Mrs. Radhika Gokhale</div>",
-          "profileSubTitle": "<p  class='text-light' style='margin: 1px;'>IWC Hubbali Midtown</p><p class='text-light' style='margin: 1px;'>9448053337</p>",
+          "profileTitle": "PDC Mrs. Radhika Gokhale",
+          "profileSubTitle": "<h10>IWC Hubbali Midtown</h10><br><h10>9448053337</h10>",
+          "contactNo": "9448053337",
           "cardWidth": "6rem",
           "cardHeight": "180px",
           "imageWidth": "80px",
@@ -458,8 +459,8 @@
         },
         {
           "imageSource": "/images/innerwheel/Meenakshi.jpg",
-          "profileTitle": "<div style='font-size: 8px;'>PDC Dr. Sayali Prabhu</div>",
-          "profileSubTitle": "<p  class='text-light' style='margin: 1px;'>IWC Kudal</p><p  class='text-light' style='margin: 1px;'>9422434365</p>",
+          "profileTitle": "PDC Dr. Sayali Prabhu",
+          "profileSubTitle": "<h10>IWC Kudal</h10><br><h10>9422434365</<h10>>",
           "cardWidth": "6rem",
           "cardHeight": "180px",
           "imageWidth": "80px",
@@ -467,8 +468,8 @@
         },
         {
           "imageSource": "/images/innerwheel/Laxmi.jpg",
-          "profileTitle": "<div style='font-size: 8px;'>IWC Dr. Vanita Talaulikar</div>",
-          "profileSubTitle": "<p  class='text-light' style='margin: 1px;'>IWC Ponda Hillitown</p><p  class='text-light' style='margin: 1px;'>9422593623</p>",
+          "profileTitle": "IWC Dr. Vanita Talaulikar",
+          "profileSubTitle": "<h10>IWC Ponda Hillitown</h10><br><h10>9422593623</h10>",
           "cardWidth": "6rem",
           "cardHeight": "180px",
           "imageWidth": "80px",
@@ -476,8 +477,8 @@
         },
         {
           "imageSource": "/images/innerwheel/Indrani.jpg",
-          "profileTitle": "<div style='font-size: 8px;'>PDC Lata Kittur</div>",
-          "profileSubTitle": "<p  class='text-light' style='margin: 1px;'>IWC Belgaum</p><p  class='text-light' style='margin: 1px;'>9449505836</p>",
+          "profileTitle": "PDC Lata Kittur",
+          "profileSubTitle": "<h10>IWC Belgaum</h10><br><h10>9449505836</h10>",
           "cardWidth": "6rem",
           "cardHeight": "180px",
           "imageWidth": "80px",
@@ -1834,7 +1835,7 @@
     "pageNumber": "119",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<h5><b>PROTOCOL IN INNERWHEEL</b></h5>Protocol, carried effectively maintains the decorum of any meeting and adds dignity. Protocol is the formal etiquette and procedure for formal ceremonies. It is a code of behavior and set of courtesies, which add grace, beauty, and dignity to any function. It also enhances the stature of all those who observe these customs and creates an ambience of goodwill and happiness all around.</p>Inner Wheel being an international organization and having different layers of administration has plenty of scope for both – the need to follow certain decorum and the desirability of observing proprieties.</p><h5><b>PROTOCOL CLASSIFICATION</b></h5> Protocol has many facets and must be applied and followed in different ways.<ul style='margin: 2px;'>1. Correspondence</ul><ul style='margin: 2px;'> 2. Seating arrangements at various meetings.</ul><ul style='margin: 2px;'>  3. Addressing the Inner Wheel Dignitaries.</ul><ul style='margin: 2px;'>  4. Visits of Inner Wheel Dignitaries.</ul>  <p><h5><b>CORRESPONDENCE</b></h5><p>Line of Communication Correspondence should be from </p><ul>Club----------->District</ul><ul> District-----------> Association</ul> <ul>Association----------->IIW </ul>Only greeting cards, invitations, newsletters can be sent directly to IIW.</>"
+      "pageText": "<h5><b>PROTOCOL IN INNERWHEEL</b></h5><p>Protocol, carried effectively maintains the decorum of any meeting and adds dignity. Protocol is the formal etiquette and procedure for formal ceremonies. It is a code of behavior and set of courtesies, which add grace, beauty, and dignity to any function. It also enhances the stature of all those who observe these customs and creates an ambience of goodwill and happiness all around.</p><p>Inner Wheel being an international organization and having different layers of administration has plenty of scope for both – the need to follow certain decorum and the desirability of observing proprieties.</p><h5><b>PROTOCOL CLASSIFICATION</b></h5> <p style='margin-bottom: 5px;'>Protocol has many facets and must be applied and followed in different ways.</p><ul style='margin: 2px;'>1. Correspondence</ul><ul style='margin: 2px;'> 2. Seating arrangements at various meetings.</ul><ul style='margin: 2px;'>  3. Addressing the Inner Wheel Dignitaries.</ul><ul style='margin: 2px;'>  4. Visits of Inner Wheel Dignitaries.</ul>  <p><h5><b>CORRESPONDENCE</b></h5> <p style='margin-bottom: 2px;'>Line of Communication Correspondence should be from </p><ul style='margin-bottom: 2px;'>Club----------->District</ul><ul style='margin-bottom: 2px;'> District-----------> Association</ul> <ul>Association----------->IIW </ul><p style='margin-top: -8px;'>Only greeting cards, invitations, newsletters can be sent directly to IIW.</p>"
     }
   },
   {

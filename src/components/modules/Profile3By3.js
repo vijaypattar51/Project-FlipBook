@@ -16,11 +16,11 @@ const Profile3By3 = ({ profileHeading, imageInfos }) => {
             <Col key={index} md={4} style={{ marginBottom: "14px" }} xs={4}>
               <ProfileCardAddress
                 imageSource={info.imageSource}
-                district={info.district}
+                district={`<div style="font-size: 6px;">${info.district}</div>`}
                 profileTitle={`<div style="font-size: 8px; margin-top: -10px"><b>${info.profileTitle}</b></div>`}
                 address={`<div style="font-size: 6px; margin-top: -2px">${info.address}</div>`}
-                contactNo={info.contactNo}
-                emailId={info.emailId}
+                contactNo={`<div style="font-size: 6px;">${info.contactNo}</div>`}
+                emailId={`<div style="font-size: 6px;">${info.emailId}</div>`}
                 cardWidth={info.cardWidth}
                 cardHeight={info.cardHeight}
                 imageWidth={info.imageWidth}

@@ -1,5 +1,7 @@
 import React, { useState, useEffect, useRef } from "react";
 import HTMLFlipBook from "react-pageflip";
+import html2canvas from "html2canvas";
+import jsPDF from "jspdf";
 import "../style/Mybook.css";
 import flipbookData from "../data/innerWheel.json";
 
@@ -92,6 +94,45 @@ function MyBook(props) {
       window.removeEventListener("keydown", handleKeyDown);
     };
   }, []);
+  const downloadPdf = () => {
+    const pagesToRender = [];
+
+    // Get all the page elements and render them to images
+    for (let i = 0; i < pages.length; i++) {
+      const pageElement = document.getElementById(`page-${i}`);
+      if (pageElement) {
+        // Check if the page element is visible
+        if (pageElement.offsetWidth > 0 && pageElement.offsetHeight > 0) {
+          // If the element is visible and has non-zero dimensions, render it
+          pagesToRender.push(html2canvas(pageElement));
+        } else {
+          console.error(
+            `Page ${i} element is not visible or has zero dimensions.`
+          );
+        }
+      } else {
+        console.error(`Page ${i} element not found.`);
+      }
+    }
+
+    Promise.all(pagesToRender).then((canvasPages) => {
+      const pdf = new jsPDF();
+      canvasPages.forEach((canvas, index) => {
+        if (index !== 0) {
+          pdf.addPage();
+        }
+        pdf.addImage(
+          canvas,
+          "JPEG",
+          0,
+          0,
+          pdf.internal.pageSize.width,
+          pdf.internal.pageSize.height
+        );
+      });
+      pdf.save("flipbook.pdf");
+    });
+  };
 
   return (
     <div className="bg-container">
@@ -110,8 +151,9 @@ function MyBook(props) {
           maxOpacity={10}
           ref={pageFlipRef}
         >
-          <PageCover imageSource="/images/innerwheel/coverpage.png"></PageCover>
-
+          <PageCover imageSource="/images/innerwheel/coverpage.png">
+            Cover Page
+          </PageCover>
           {pages.map((page, index) => {
             const Component = React.lazy(() => import(`./${page.component}`));
             return (
@@ -122,7 +164,7 @@ function MyBook(props) {
                 key={index}
               >
                 {/* Render the component for this page */}
-                <div>
+                <div id={`page-${index}`}>
                   <React.Suspense fallback={<div>Loading...</div>}>
                     <Component {...page.data} />
                   </React.Suspense>
@@ -130,8 +172,12 @@ function MyBook(props) {
               </Page>
             );
           })}
-          <PageCover>Thank You</PageCover>
+          <PageCover imageSource="/images/innerwheel/lastcover.png">
+            Last Page
+          </PageCover>
         </HTMLFlipBook>
+        <br />
+        <button onClick={downloadPdf}>Download as PDF</button>
         <br />
         <br />
       </div>
