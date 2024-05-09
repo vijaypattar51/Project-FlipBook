@@ -32,6 +32,18 @@ body {
   background-color: blue;
 }
 
+p {
+  font-size: 11px;
+}
+
+ul {
+  font-size: 11px;
+}
+
+li {
+  font-size: 11px;
+}
+
 h1 {
   font-size: 2.5rem;
 }

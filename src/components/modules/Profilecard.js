@@ -9,7 +9,7 @@ const Profilecard = ({
   cardWidth,
   cardHeight,
   imageWidth,
-  imageHeight, 
+  imageHeight,
 }) => {
   const cardStyle = {
     width: cardWidth || "12rem", // Set the desired width or default to 12rem
@@ -26,7 +26,7 @@ const Profilecard = ({
       <Card.Img
         variant="top"
         src={process.env.PUBLIC_URL + imageSource}
-        style={imageStyle} 
+        style={imageStyle}
         className="profile-pic bg-primary"
       />
       <Card.Body className="profile-text-layout bg-primary text-light">
