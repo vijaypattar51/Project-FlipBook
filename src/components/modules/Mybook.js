@@ -159,9 +159,7 @@ function MyBook(props) {
           maxOpacity={10}
           ref={pageFlipRef}
         >
-          <PageCover imageSource="/images/innerwheel/coverpage.png">
-            Cover Page
-          </PageCover>
+          <PageCover imageSource="/images/innerwheel/coverpage.png"></PageCover>
           {pages.map((page, index) => {
             const Component = React.lazy(() => import(`./${page.component}`));
             return (
@@ -180,12 +178,10 @@ function MyBook(props) {
               </Page>
             );
           })}
-          <PageCover imageSource="/images/innerwheel/lastcover.png">
-            Last Page
-          </PageCover>
+          <PageCover imageSource="/images/innerwheel/lastcover.png"></PageCover>
         </HTMLFlipBook>
         <br />
-        {/* <button onClick={downloadPdf}>Download as PDF</button> */}
+        <button onClick={downloadPdf}>Download as PDF</button>
         <br />
         <br />
       </div>
