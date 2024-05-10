@@ -2,8 +2,6 @@ import React, { useState, useEffect, useRef } from "react";
 import HTMLFlipBook from "react-pageflip";
 import "../style/Mybook.css";
 import flipbookData from "../data/innerWheel.json";
-import flipbookData01 from "../data/innerWheel01.json";
-import flipbookData02 from "../data/innerWheel02.json";
 import Zoom from "./Zoom";
 
 const PageCover = React.forwardRef(({ imageSource, children }, ref) => {
@@ -34,7 +32,7 @@ const Page = React.forwardRef((props, ref) => {
           <div className="logo rounded-circle border bg-primary">
             <img
               className="logo rounded-circle border bg-primary"
-              src="/images/innerwheel/logonew.jpg"
+              src="/images/innerwheel/logo.jpg"
               alt="Logo"
             />
           </div>
@@ -67,6 +65,12 @@ function MyBook(props) {
   useEffect(() => {
     // Fetch data from JSON file
     // Assuming flipbookData.json is an array of page objects
+    const fullflipbookData = flipbookData.concat(
+      flipbookData01,
+      flipbookData02
+    );
+
+    setPages(fullflipbookData);
     setPages(flipbookData);
 
     // Attach event listener for arrow key navigation
@@ -132,6 +136,7 @@ function MyBook(props) {
                 key={index}
               >
                 {/* Render the component for this page */}
+                <div id={`page-${index}`}></div>
                 <div>
                   <React.Suspense fallback={<div>Loading...</div>}>
                     <Component {...page.data} />
@@ -140,7 +145,9 @@ function MyBook(props) {
               </Page>
             );
           })}
-          <PageCover>Thank You</PageCover>
+          <PageCover imageSource="/images/innerwheel/lastcover.png">
+            Thank You
+          </PageCover>
         </HTMLFlipBook>
         <br />
         <br />
