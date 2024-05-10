@@ -3,6 +3,8 @@ import HTMLFlipBook from "react-pageflip";
 import "../style/Mybook.css";
 import flipbookData from "../data/innerWheel.json";
 import Zoom from "./Zoom";
+import flipbookData01 from '../data/innerWheel01.json'
+import flipbookData02 from '../data/innerWheel02.json'
 
 const PageCover = React.forwardRef(({ imageSource, children }, ref) => {
   return (
@@ -71,7 +73,6 @@ function MyBook(props) {
     );
 
     setPages(fullflipbookData);
-    setPages(flipbookData);
 
     // Attach event listener for arrow key navigation
     const handleKeyDown = (event) => {
