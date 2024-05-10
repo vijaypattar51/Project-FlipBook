@@ -1,9 +1,8 @@
 import React, { useState, useEffect, useRef } from "react";
 import HTMLFlipBook from "react-pageflip";
-import html2canvas from "html2canvas";
-import jsPDF from "jspdf";
 import "../style/Mybook.css";
 import flipbookData from "../data/innerWheel.json";
+import Zoom from "./Zoom";
 import flipbookData01 from "../data/innerWheel01.json";
 import flipbookData02 from "../data/innerWheel02.json";
 
@@ -68,7 +67,6 @@ function MyBook(props) {
   useEffect(() => {
     // Fetch data from JSON file
     // Assuming flipbookData.json is an array of page objects
-    // three array club flipbookData,flipbookData01 & flipbookData02
     const fullflipbookData = flipbookData.concat(
       flipbookData01,
       flipbookData02
@@ -102,49 +100,13 @@ function MyBook(props) {
       window.removeEventListener("keydown", handleKeyDown);
     };
   }, []);
-  const downloadPdf = () => {
-    const pagesToRender = [];
 
-    // Get all the page elements and render them to images
-    for (let i = 0; i < pages.length; i++) {
-      const pageElement = document.getElementById(`page-${i}`);
-      if (pageElement) {
-        // Check if the page element is visible
-        if (pageElement.offsetWidth > 0 && pageElement.offsetHeight > 0) {
-          // If the element is visible and has non-zero dimensions, render it
-          pagesToRender.push(html2canvas(pageElement));
-        } else {
-          console.error(
-            `Page ${i} element is not visible or has zero dimensions.`
-          );
-        }
-      } else {
-        console.error(`Page ${i} element not found.`);
-      }
-    }
-
-    Promise.all(pagesToRender).then((canvasPages) => {
-      const pdf = new jsPDF();
-      canvasPages.forEach((canvas, index) => {
-        if (index !== 0) {
-          pdf.addPage();
-        }
-        pdf.addImage(
-          canvas,
-          "JPEG",
-          0,
-          0,
-          pdf.internal.pageSize.width,
-          pdf.internal.pageSize.height
-        );
-      });
-      pdf.save("flipbook.pdf");
-    });
-  };
+  const [zoomLevel, setZoomLevel] = useState(1);
 
   return (
     <div className="bg-container">
       <div className="album-web">
+        <Zoom zoomLevel={zoomLevel} setZoomLevel={setZoomLevel} />
         <HTMLFlipBook
           width={450}
           height={585}
@@ -154,12 +116,18 @@ function MyBook(props) {
           maxHeight={1350}
           showCover={true}
           flippingTime={1000}
-          style={{ margin: "0 auto", overflow: "hidden" }}
+          style={{
+            margin: "0 auto",
+            transform: `scale(${zoomLevel})`,
+            transition: "transform 0.5s ease-in-out",
+          }}
           maxShadowOpacity={0.5}
           maxOpacity={10}
           ref={pageFlipRef}
         >
-          <PageCover imageSource="/images/innerwheel/coverpage.png"></PageCover>
+          <PageCover imageSource="/images/innerwheel/coverpage.png">
+            Cover Page
+          </PageCover>
           {pages.map((page, index) => {
             const Component = React.lazy(() => import(`./${page.component}`));
             return (
@@ -181,7 +149,7 @@ function MyBook(props) {
           <PageCover imageSource="/images/innerwheel/lastcover.png"></PageCover>
         </HTMLFlipBook>
         <br />
-        <button onClick={downloadPdf}>Download as PDF</button>
+        {/* <button onClick={downloadPdf}>Download as PDF</button> */}
         <br />
         <br />
       </div>
