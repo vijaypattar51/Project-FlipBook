@@ -2,6 +2,7 @@ import React, { useState, useEffect, useRef } from "react";
 import HTMLFlipBook from "react-pageflip";
 import "../style/Mybook.css";
 import flipbookData from "../data/innerWheel.json";
+import Zoom from "./Zoom";
 
 const PageCover = React.forwardRef(({ imageSource, children }, ref) => {
   return (
@@ -93,9 +94,12 @@ function MyBook(props) {
     };
   }, []);
 
+  const [zoomLevel, setZoomLevel] = useState(1);
+
   return (
     <div className="bg-container">
       <div className="album-web">
+        <Zoom zoomLevel={zoomLevel} setZoomLevel={setZoomLevel} />
         <HTMLFlipBook
           width={450}
           height={585}
@@ -105,7 +109,11 @@ function MyBook(props) {
           maxHeight={1350}
           showCover={true}
           flippingTime={1000}
-          style={{ margin: "0 auto", overflow: "hidden" }}
+          style={{
+            margin: "0 auto",
+            transform: `scale(${zoomLevel})`,
+            transition: "transform 0.5s ease-in-out",
+          }}
           maxShadowOpacity={0.5}
           maxOpacity={10}
           ref={pageFlipRef}

@@ -111,6 +111,29 @@
   margin-top: 5px; /* adjust this value to control the gap between paragraphs */
 }
 
+.zoom-buttons {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 1000;
+}
+
+.zoom-buttons button {
+  background-color: blue;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin-right: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Change button color on hover */
+.zoom-buttons button:hover {
+  background-color: lightblue;
+}
+
+
 @media (max-width: 790px) {
   .album-web {
     width: 425px; /* Adjust the width for mobile view */
