@@ -19,7 +19,7 @@
     "pageNumber": "67",
     "component": "Profile3By3",
     "data": {
-      "profileHeading": "ASSOCIATION COUNCIL MEMEBERS 2024-2025",
+      "profileHeading": "ASSOCIATION COUNCIL MEMBERS 2024-2025",
       "imageInfos": [
         {
           "imageSource": "/images/innerwheel/RR.png",
@@ -29,9 +29,9 @@
           "contactNo": "94869 86900",
           "emailId": "psrideviindrakumar@gmail.com",
           "cardWidth": "8rem",
-          "cardHeight": "175px",
-          "imageWidth": "80px",
-          "imageHeight": "80px"
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
         },
         {
           "imageSource": "/images/innerwheel/urvashi.png",
@@ -41,9 +41,9 @@
           "contactNo": "9873574129",
           "emailId": "iwurvashi@gmail.com",
           "cardWidth": "8rem",
-          "cardHeight": "175px",
-          "imageWidth": "80px",
-          "imageHeight": "80px"
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
         },
         {
           "imageSource": "/images/innerwheel/sreedevi.png",
@@ -53,33 +53,33 @@
           "contactNo": "9441655056",
           "emailId": "gandhamsd@gmail.com",
           "cardWidth": "8rem",
-          "cardHeight": "175px",
-          "imageWidth": "80px",
-          "imageHeight": "80px"
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
         },
         {
           "imageSource": "/images/innerwheel/sheel.png",
-          "profileTitle": "<b> Mrs. Sheeladeshmukh</b>",
-          "address": "Sheela deshmukh 80, hanumnagar, near bank of maharashtra, next to govt medical college nagpur 440009 ",
+          "profileTitle": "<b> Mrs. Sheela Deshmukh</b>",
+          "address": " 80, hanumnagar, nagpur 440009 ",
           "district": "<b>IWC Hubbali MT</b>",
           "contactNo": "9028218151",
           "emailId": "sheeladeshmukhdist303@gmail.com",
           "cardWidth": "8rem",
-          "cardHeight": "175px",
-          "imageWidth": "80px",
-          "imageHeight": "80px"
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
         },
         {
           "imageSource": "/images/innerwheel/been.png",
-          "profileTitle": "<b> Mrs. Beenashah</b>",
+          "profileTitle": "<b> Mrs. Beena Shah</b>",
           "address": "nearsaify market, 63, bombaybazar, khandwa 450001",
           "district": "<b>IWC Hubbali MT</b>",
           "contactNo": "9425928780",
           "emailId": "shahbeena@gmail.com",
           "cardWidth": "8rem",
-          "cardHeight": "175px",
-          "imageWidth": "80px",
-          "imageHeight": "80px"
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
         },
         {
           "imageSource": "/images/innerwheel/nish.png",
@@ -89,45 +89,45 @@
           "contactNo": "9829077721",
           "emailId": "nisha.khandpur@gmail.com",
           "cardWidth": "8rem",
-          "cardHeight": "175px",
-          "imageWidth": "80px",
-          "imageHeight": "80px"
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
         },
         {
           "imageSource": "/images/innerwheel/tej.png",
-          "profileTitle": "<b> Mrs. DrTejalDesai</b>",
-          "address": "Dr Tejal Desai 606/NityanandApartment, oppSharbatialake,Luncikui,Navsari396445 ",
+          "profileTitle": "<b> Mrs. Dr Tejal Desai</b>",
+          "address": "Dr Tejal Desai 606/NityanandApartment,Luncikui,Navsari 396445 ",
           "district": "<b>IWC Hubbali MT</b>",
           "contactNo": "9879208822",
           "emailId": "iwtsanjay4@gmail.com",
           "cardWidth": "8rem",
-          "cardHeight": "175px",
-          "imageWidth": "80px",
-          "imageHeight": "80px"
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
         },
         {
           "imageSource": "/images/innerwheel/rita.png",
-          "profileTitle": "<b> Mrs. Ritasharma</b>",
+          "profileTitle": "<b> Mrs. Rita Sharma</b>",
           "address": "20DRaniKaBagh Amritsar 143001 Punjab",
           "district": "<b>IWC Hubbali MT</b>",
           "contactNo": "9815266314",
           "emailId": "ritasharmaD307@gmail.com",
           "cardWidth": "8rem",
-          "cardHeight": "175px",
-          "imageWidth": "80px",
-          "imageHeight": "80px"
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
         },
         {
           "imageSource": "/images/innerwheel/seema.png",
-          "profileTitle": "<b> Mrs. Semmakapoor</b>",
-          "address": "37,LouisPhilippe OppositeReportingRoom TheMall,Shimla-171001HimachalPradesh ",
+          "profileTitle": "<b> Mrs. Semma Kapoor</b>",
+          "address": "37,Louis Philipp TheMall,Shimla-171001 HimachalPradesh ",
           "district": "<b>IWC Hubbali MT</b>",
           "contactNo": "9318779000",
           "emailId": "iwd308seemakapoor@gmail.com",
           "cardWidth": "8rem",
-          "cardHeight": "175px",
-          "imageWidth": "80px",
-          "imageHeight": "80px"
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
         }
       ]
     }
@@ -136,115 +136,115 @@
     "pageNumber": "68",
     "component": "Profile3By3",
     "data": {
-      "profileHeading": "ASSOCIATION COUNCIL MEMEBERS 2024-2025",
+      "profileHeading": "ASSOCIATION COUNCIL MEMBERS 2024-2025",
       "imageInfos": [
         {
           "imageSource": "/images/innerwheel/suri.png",
           "profileTitle": "<b> Mrs.SURINDERKAURMONGA </b>",
-          "address": "#2825, Street no 1, VISHALNAGAR BATHINDA151001,PUNJAB",
+          "address": "#2825, Street no 1, VISHALNAGAR BATHINDA 151001,PUNJAB",
           "district": "<b>IWC Hubbali MT</b>",
           "contactNo": "9417230727",
           "emailId": "iwd309bti@gmail.com",
           "cardWidth": "8rem",
-          "cardHeight": "175px",
-          "imageWidth": "80px",
-          "imageHeight": "80px"
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
         },
         {
           "imageSource": "/images/innerwheel/ani.png",
-          "profileTitle": "<b> Mrs. ANITASINGH</b>",
-          "address": "Mr Mukesh Pal Singh D - 136 Shivaji Park , NearRangoliMandap Shastri Nagar Meerut UP Pincode 250004",
+          "profileTitle": "<b> Mrs. ANITA SINGH</b>",
+          "address": "Mr Mukesh Pal Singh D - 136 Shivaji Park , Meerut UP Pincode 250004",
           "district": "<b>IWC Hubbali MT</b>",
           "contactNo": "9927128222",
           "emailId": "anitasingh20D310@gmail.com",
           "cardWidth": "8rem",
-          "cardHeight": "175px",
-          "imageWidth": "80px",
-          "imageHeight": "80px"
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
         },
         {
           "imageSource": "/images/innerwheel/sand.png",
-          "profileTitle": "<b> Mrs.: SANDHYAGUPT  </b>",
+          "profileTitle": "<b> Mrs.: SANDHYA GUPT  </b>",
           "address": " Gomtikun 7/196A,SwaroopNagar Opp offline cafe 2.0 Kanpur - 208002",
           "district": "<b>IWC Hubbali MT</b>",
           "contactNo": "9935084514",
           "emailId": "sandhyaiwd311@gmail.com",
           "cardWidth": "8rem",
-          "cardHeight": "175px",
-          "imageWidth": "80px",
-          "imageHeight": "80px"
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
         },
         {
           "imageSource": "/images/innerwheel/sush.png",
-          "profileTitle": "<b> Mrs.SUSHMAAGRAWAL  </b>",
-          "address": "12/26AlkapuriColony,Hasting sroadnear,CircuitHouse Allahabad 211001. ",
+          "profileTitle": "<b> Mrs.SUSHMA AGRAWAL  </b>",
+          "address": "12/26AlkapuriColony,CircuitHouse Allahabad 211001. ",
           "district": "<b>IWC Hubbali MT</b>",
           "contactNo": "9415130980",
           "emailId": "sushma.agrawal1@gmail.com",
           "cardWidth": "8rem",
-          "cardHeight": "175px",
-          "imageWidth": "80px",
-          "imageHeight": "80px"
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
         },
         {
           "imageSource": "/images/innerwheel/rachanam.png",
           "profileTitle": "<b> Mrs.RACHANAM MALPANI </b>",
-          "address": "MalpaniHouse, IG Road, Sangamner 422605 DistrictAhmeadnagar Maharashtra",          
+          "address": "MalpaniHouse, Sangamner 422605 District Ahmeadnagar Maharashtra",          
           "district": "<b>IWC Hubbali MT</b>",
           "contactNo": "9822322164",
           "emailId": "rachnamalpanidist313@gmail.com",
           "cardWidth": "8rem",
-          "cardHeight": "175px",
-          "imageWidth": "80px",
-          "imageHeight": "80px"
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
         },
         {
           "imageSource": "/images/innerwheel/pallavi.png",
-          "profileTitle": "<b> Mrs. PallaviVikramChoksi   </b>",
-          "address": "Shubh Manga 20PresidencySociety, 7th NS Road Juhu Scheme, Mumbai400049.",
+          "profileTitle": "<b> Mrs. Pallavi Vikram Choksi   </b>",
+          "address": "Shubh Manga 20 Presidency Society, Mumbai400049.",
           "district": "<b>IWC Hubbali MT</b>",
           "contactNo": "9820865481",
           "emailId": "choksipallavi.dist314@gmail.com",
           "cardWidth": "8rem",
-          "cardHeight": "175px",
-          "imageWidth": "80px",
-          "imageHeight": "80px"
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
         },
         {
           "imageSource": "/images/innerwheel/vijayak.png",
           "profileTitle": "<b> Mrs.K.VIJAYALAKSHMI </b>",
-          "address":" K Vijayalakshmi 9-466,CRNagar1stline, Chilakaluripet-522616 Palnadu District,Andhrapradesh.",          
+          "address":" 9-466,CRNagar 1stline, Chilakaluripet-522616 Palnadu District,Andhrapradesh.",          
           "district": "<b>IWC Hubbali MT</b>",
           "contactNo": "9849569040",
           "emailId": "kvltpr@gmail.com",
           "cardWidth": "8rem",
-          "cardHeight": "175px",
-          "imageWidth": "80px",
-          "imageHeight": "80px"
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
         },
         {
           "imageSource": "/images/innerwheel/sug.png",
-          "profileTitle": "<b> Mrs. G.SUMITRARAJESH</b>",
-          "address": "G.SUMITRARAJESH NO7-7-2-4,NEHRUNAGAR, DHONE,NANDYAL(DT)A.P,PIN-518222",
+          "profileTitle": "<b> Mrs. G.SUMITRA RAJESH</b>",
+          "address": "G.SUMITRARAJESH NO7-7-2-4, DHONE,NANDYAL(DT)A.P,PIN-518222",
           "district": "<b>IWC Hubbali MT</b>",
           "contactNo": "8897171827",
           "emailId": "sumitra.iwd316@gmail.com",
           "cardWidth": "8rem",
-          "cardHeight": "175px",
-          "imageWidth": "80px",
-          "imageHeight": "80px"
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
         },
         {
           "imageSource": "/images/innerwheel/mrsv.png",
-          "profileTitle": "<b> Mrs. MrsVaishaliLokhande</b>",
-          "address": "8/1620/1, Shiv-Satya Niketan,OppParijathousingsociety,SangliRoad, Ichalkaranji - 416115 Dist:Kolhapur",
+          "profileTitle": "<b> Mrs. Vaishali Lokhande</b>",
+          "address": "8/1620/1, Shiv-Satya Niketan, Ichalkaranji - 416115 Dist:Kolhapur",
           "district": "<b>IWC Hubbali MT</b>",
           "contactNo": "9822272525",
           "emailId": "Vaishali.lokhandeiwd317@gmail.com",
           "cardWidth": "8rem",
-          "cardHeight": "175px",
-          "imageWidth": "80px",
-          "imageHeight": "80px"
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
         }
       ]
     }
@@ -253,115 +253,115 @@
     "pageNumber": "69",
     "component": "Profile3By3",
     "data": {
-      "profileHeading": "ASSOCIATION COUNCIL MEMEBERS 2024-2025",
+      "profileHeading": "ASSOCIATION COUNCIL MEMBERS 2024-2025",
       "imageInfos": [
         {
           "imageSource": "/images/innerwheel/poo.png",
-          "profileTitle": "<b> Mrs.POORNIMARAVI </b>",
-          "address": "Ishaana,Ranipet, Madikeri- 571 201 Kodagu District Karnataka",
+          "profileTitle": "<b> Mrs.POORNIMA RAVI </b>",
+          "address": "Ishaana, Madikeri- 571 201 Kodagu District Karnataka",
           "district": "<b>IWC Hubbali MT</b>",
           "contactNo": "9886562870",
           "emailId": "poornimaiwd318@gmail.com",
           "cardWidth": "8rem",
-          "cardHeight": "175px",
-          "imageWidth": "80px",
-          "imageHeight": "80px"
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
         },
         {
           "imageSource": "/images/innerwheel/rek.png",
-          "profileTitle": "<b> Mrs. REKHASRIDHAR</b>",
+          "profileTitle": "<b> Mrs. REKHA SRIDHAR</b>",
           "address": "#12, 29th Main BTM 2nd Stage Bangalore-560076",
           "district": "<b>IWC Hubbali MT</b>",
           "contactNo": "9900518702",
           "emailId": "rekhasridhariwd319@gmail.com",
           "cardWidth": "8rem",
-          "cardHeight": "175px",
-          "imageWidth": "80px",
-          "imageHeight": "80px"
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
         },
         {
           "imageSource": "/images/innerwheel/annn.png",
-          "profileTitle": "<b> Mrs.: ANITHANANJAIAH </b>",
-          "address": " 10F-2C, L.S.Puram BoraiahGowderStreet, Mettupalayam- 641301 Coimbatore District",
+          "profileTitle": "<b> Mrs. ANITHA NANJAIAH </b>",
+          "address": " 10F-2C, L.S.Puram, Mettupalayam- 641301 Coimbatore District",
           "district": "<b>IWC Hubbali MT</b>",
           "contactNo": "9443423217",
           "emailId": "anithnanjdist320@gmail.com",
           "cardWidth": "8rem",
-          "cardHeight": "175px",
-          "imageWidth": "80px",
-          "imageHeight": "80px"
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
         },
         {
           "imageSource": "/images/innerwheel/nata.png",
-          "profileTitle": "<b> Mrs. ANITHAS.NATARAJAN</b>",
-          "address": "515/A,PioneerSubramonianIllam M. S. Road, Vetturnimadam,Nagercoil-629003,Tamilnadu  ",
+          "profileTitle": "<b> Mrs. ANITHAS NATARAJAN</b>",
+          "address": "515/A, Nagercoil-629003,Tamilnadu  ",
           "district": "<b>IWC Hubbali MT</b>",
           "contactNo": "9894037095",
           "emailId": "anithanatarajan.iwd321@gmail.com",
           "cardWidth": "8rem",
-          "cardHeight": "175px",
-          "imageWidth": "80px",
-          "imageHeight": "80px"
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
         },
         {
           "imageSource": "/images/innerwheel/arat.png",
-          "profileTitle": "<b> Mrs.ARATHINARAYANAN </b>",
-          "address": "Arathi Narayanan 85/14 Sri Rangam Avenue, Pantheon Road, 3rd Lane, Egmore, Chennai 600008 ",          
+          "profileTitle": "<b> Mrs.ARATHI NARAYANAN </b>",
+          "address": "85/14 Sri Rangam Avenue, Egmore, Chennai 600008 ",          
           "district": "<b>IWC Hubbali MT</b>",
           "contactNo": "8056024443",
           "emailId": "arathi.iwd323@gmail.com",
           "cardWidth": "8rem",
-          "cardHeight": "175px",
-          "imageWidth": "80px",
-          "imageHeight": "80px"
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
         },
         {
           "imageSource": "/images/innerwheel/geettt.png",
-          "profileTitle": "<b> Mrs. GEETASARIN</b>",
-          "address": "Houseno036,Greenhouse NexttoNECIsland,Nongrimhill,SHILLONG793003 ",
+          "profileTitle": "<b> Mrs. GEETA SARIN</b>",
+          "address": "House no 036,Greenhouse ,Nongrimhill,SHILLONG793003 ",
           "district": "<b>IWC Hubbali MT</b>",
           "contactNo": "9436700861",
           "emailId": "geetasarin09@gmail.com",
           "cardWidth": "8rem",
-          "cardHeight": "175px",
-          "imageWidth": "80px",
-          "imageHeight": "80px"
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
         },
         {
           "imageSource": "/images/innerwheel/ragini.png",
           "profileTitle": "<b> Mrs. RAGINI RANI </b>",
-          "address":" ShriVilla,NearCircuitHouse Power house Road, Maripur Muzaffarpur 842003",          
+          "address":" ShriVilla, Maripur Muzaffarpur 842003",          
           "district": "<b>IWC Hubbali MT</b>",
           "contactNo": "9204056493",
           "emailId": "ragini23.iwc@gmail.com",
           "cardWidth": "8rem",
-          "cardHeight": "175px",
-          "imageWidth": "80px",
-          "imageHeight": "80px"
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
         },
         {
           "imageSource": "/images/innerwheel/rasi.png",
-          "profileTitle": "<b> Mrs. RASIKABAHADUR</b>",
-          "address": "MrsRasikaBahadu 4/18priyadarshiniparisaar(west) Bhilai District Durg Chattisgarh 490020",
+          "profileTitle": "<b> Mrs. RASIKA BAHADUR</b>",
+          "address": " 4/18 Bhilai District Durg Chattisgarh 490020",
           "district": "<b>IWC Hubbali MT</b>",
           "contactNo": "9425292801",
           "emailId": "rasikadc100326@gmail.com",
           "cardWidth": "8rem",
-          "cardHeight": "175px",
-          "imageWidth": "80px",
-          "imageHeight": "80px"
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
         },
         {
           "imageSource": "/images/innerwheel/dipan.png",
-          "profileTitle": "<b> Mrs. DIPANNITAGOOPTU</b>",
+          "profileTitle": "<b> Mrs. DIPANNI TAGOOPTU</b>",
           "address": "6/1C,MiddletonStreet Kolkata 700071",
           "district": "<b>IWC Hubbali MT</b>",
           "contactNo": "9831309708",
           "emailId": "iwd329dipannita@gmail.com",
           "cardWidth": "8rem",
-          "cardHeight": "175px",
-          "imageWidth": "80px",
-          "imageHeight": "80px"
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
         }
       ]
     }
