@@ -43,20 +43,19 @@ const OnebyFourProfile = ({
       </Row>
       {/* Second row */}
       <Row className="four-profilecards">
-        {profileData &&
-          profileData.map((profile, index) => (
-            <Col key={index} md={3} style={{ marginTop: "5px" }} xs={3}>
-              <Profilecard
-                imageSource={profile.imageSource}
-                profileTitle={`<div className="text-light" style="font-size: 8px;">${profile.profileTitle}</div>`}
-                profileSubTitle={`<div className="text-light" style="font-size: 7px;style='margin: 1px;">${profile.profileSubTitle}</div>`}
-                cardWidth={profile.cardWidth}
-                cardHeight={profile.cardHeight}
-                imageWidth={profile.imageWidth}
-                imageHeight={profile.imageHeight}
-              />
-            </Col>
-          ))}
+        {profileData?.map((profile, index) => (
+          <Col key={index} md={3} style={{ marginTop: "5px" }} xs={3}>
+            <Profilecard
+              imageSource={profile.imageSource}
+              profileTitle={profile.profileTitle}
+              profileSubTitle={`<div style="font-size: 6px;">${profile.profileSubTitle}</div>`}
+              cardWidth={profile.cardWidth}
+              cardHeight={profile.cardHeight}
+              imageWidth={profile.imageWidth}
+              imageHeight={profile.imageHeight}
+            />
+          </Col>
+        ))}
       </Row>
     </Container>
   );
