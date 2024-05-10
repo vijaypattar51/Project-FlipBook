@@ -185,7 +185,7 @@ function MyBook(props) {
           </PageCover>
         </HTMLFlipBook>
         <br />
-        <button onClick={downloadPdf}>Download as PDF</button>
+        {/* <button onClick={downloadPdf}>Download as PDF</button> */}
         <br />
         <br />
       </div>

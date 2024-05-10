@@ -2708,7 +2708,7 @@
     "pageNumber": "171",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<ul><b>51. World Environment Day:</b> Organize a clean-up event in your community or start a recycling program to raise awareness about the importance of preserving our environment.</ul><ul><b>52. World Health Day:</b> Host a health fair with free screenings and information on various health topics, or organize a fundraiser to support a local health clinic or organization.</ul><ul><b>53. International Day of Families:</b> Create a mentoring program for orphaned children or host a family fun day for senior citizens and their families to promote intergenerational bonding.</ul><ul><b>54. International Day Against Homophobia, Transphobia and Biphobia:</b> Organize a panel discussion or workshop on LGBTQ+ rights and issues, or host a fundraiser for an organization that supports transgender individuals.</ul><ul><b>55. International Day of Older Persons:</b> Plan a day of activities and entertainment for senior citizens in your community, or volunteer at a nursing home to provide companionship and support for elderly residents.</ul><ul><b>56. World Environment Day Project:</b> Organize a community clean-up event on World Environment Day (June 5th) to raise awareness about the importance of protecting our planet and reducing waste.</ul><ul><b>57. Global Wellness Day Project:</b> Partner with local health organizations and fitness instructors to host a wellness fair on Global Wellness Day (June 12th) to promote healthy lifestyle choices and mental well-being.</ul>"
+      "pageText": "<ul><b>51. World Environment Day:</b> Organize a clean-up event in your community or start a recycling program to raise awareness about the importance of preserving our environment.</ul><ul><b>52. World Health Day:</b> Host a health fair with free screenings and information on various health topics, or organize a fundraiser to support a local health clinic or organization.</ul><ul><b>53. International Day of Families:</b> Create a mentoring program for orphaned children or host a family fun day for senior citizens and their families to promote intergenerational bonding.</ul><ul><b>54. International Day Against Homophobia, Transphobia and Biphobia:</b> Organize a panel discussion or workshop on LGBTQ+ rights and issues, or host a fundraiser for an organization that supports transgender individuals.</ul><ul><b>55. International Day of Older Persons:</b> Plan a day of activities and entertainment for senior citizens in your community, or volunteer at a nursing home to provide companionship and support for elderly residents.</ul><ul><b>56. World Environment Day Project:</b> Organize a community clean-up event on World Environment Day (June 5th) to raise awareness about the importance of protecting our planet and reducing waste.</ul>"
     }
   },
 
@@ -2716,7 +2716,7 @@
     "pageNumber": "171",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<ul><b>58. International Day of Innocent Children Victims of Aggression Project:</b> Create a donation drive or fundraiser on June 4th to support orphaned children and victims of aggression around the world.</ul><ul><b>59. International Day Against Homophobia, Transphobia, and Biphobia Project:</b> Host a workshop or awareness campaign on June 17th to educate the community about the challenges faced by transgender individuals and promote inclusivity and acceptance.</ul><ul><b>60. World Elder Abuse Awareness Day Project:</b> Organize a senior citizens' day event on June 15th to raise awareness about elder abuse and provide resources and support for older adults in the community.</ul>"
+      "pageText": "<ul><b>57. Global Wellness Day Project:</b> Partner with local health organizations and fitness instructors to host a wellness fair on Global Wellness Day (June 12th) to promote healthy lifestyle choices and mental well-being.</ul><ul><b>58. International Day of Innocent Children Victims of Aggression Project:</b> Create a donation drive or fundraiser on June 4th to support orphaned children and victims of aggression around the world.</ul><ul><b>59. International Day Against Homophobia, Transphobia, and Biphobia Project:</b> Host a workshop or awareness campaign on June 17th to educate the community about the challenges faced by transgender individuals and promote inclusivity and acceptance.</ul><ul><b>60. World Elder Abuse Awareness Day Project:</b> Organize a senior citizens' day event on June 15th to raise awareness about elder abuse and provide resources and support for older adults in the community.</ul>"
     }
   },
   {
@@ -2724,111 +2724,6 @@
     "component": "ChapterTitle",
     "data": {
       "profileTitle": "Club Officials of 2024-25"
-    }
-  },
-  {
-    "pageNumber": "180",
-    "component": "Clubofficial",
-    "data": {
-      "name": "IWC 317 NARGUND",
-      "tableData": [
-        { "label": "Charter Number", "value": "45321" },
-        { "label": "Date of formation", "value": "19/2/23" },
-        { "label": "Date of registration", "value": "30/3/23" },
-        { "label": "District chairman", "value": "Mrs. Nanda" },
-        { "label": "Charter president", "value": "Mrs. Anagha" },
-        { "label": "Members as on 30-4-23", "value": "16" }
-      ],
-      "presidents": [
-        {
-          "role": "President",
-          "name": "Sangeeta P Anegundi",
-          "address": "C/o S R Gudisagar TMC Road  At: Nargund  Dist: Gadag",
-          "email": "sangeetapanegundi@gmail.com",
-          "phone": "8277114005"
-        },
-        {
-          "role": "Secretary",
-          "name": "Sujata P Hasbi",
-          "address": "Bharat petrol pump opp KEB Office Vinayak Nagar. at: Nargund Dist:Gadagnear Vi",
-          "email": "sujataphasbi210@gmail.com",
-          "phone": "9591403699"
-        },
-        {
-          "role": "Treasurer",
-          "name": "Renuka C Asuti",
-          "address": "c/o C S Asuti Asuti Hospital Kasaba oni At:  Nargund Dist:Gadag",
-          "email": "renukak123pr@gmail.com",
-          "phone": "9480323698"
-        },
-        {
-          "role": "ISO",
-          "name": "Pratima M Anegundi",
-          "address": "Sri Renuka nilaya c/o Manjunath V Anegundi Kasaba oni At Nargund Dist Gadag",
-          "email": "Prathimaanegundi@gmail.com",
-          "phone": "9742537109"
-        },
-        {
-          "role": "Editor",
-          "name": "Soubhagya S Kustagi",
-          "address": "c/ o Sunil Kustagi Near patrivana math At: Nargund Dist:Gadag ",
-          "email": "soubhagya123321@gmail.com",
-          "phone": "8722028609"
-        }
-      ]
-    }
-  },
-
-  {
-    "pageNumber": "181",
-    "component": "Clubofficial",
-    "data": {
-      "name": "IWC ICHALKARANJI",
-      "tableData": [
-        { "label": "Charter Number", "value": "45321" },
-        { "label": "Date of formation", "value": "19/2/23" },
-        { "label": "Date of registration", "value": "30/3/23" },
-        { "label": "District chairman", "value": "Mrs. Nanda" },
-        { "label": "Charter president", "value": "Mrs. Anagha" },
-        { "label": "Members as on 30-4-23", "value": "16" }
-      ],
-      "presidents": [
-        {
-          "role": "President",
-          "name": "Chanda Rajendra Kothari",
-          "address": "16/120, Kothari building, First Floor, Sangram Chowk,Dist-Kolhapur, Ichalkaranji -416115",
-          "email": "crkothari14@gmail.com",
-          "phone": "9423340725"
-        },
-        {
-          "role": "Secretary",
-          "name": "Premlata Purushottam Sarda",
-          "address": "5/14,Kapad Market Housing Complex,Near Big Bazaar,Dist-Kolhapur, Ichalkaranji -416115",
-          "email": "Premlatasarada83035@gmail.com",
-          "phone": "9763358449"
-        },
-        {
-          "role": "Treasurer",
-          "name": "Archana Mandhane",
-          "address": "Yogesh building,Thorat Chowk,Apsara Textile Mills,Dist-Kolhapur, Ichalkaranji -416115",
-          "email": "archanamandhane25@gmail.com",
-          "phone": "9823219669"
-        },
-        {
-          "role": "ISO",
-          "name": "Rakhi Anil Bangad",
-          "address": "16/1578,Ramkunj,Mahesh nagar, Behind BhagyRekha Talkies,Dist-Kolhapur, Ichalkaranji -416115",
-          "email": "bangadrakhi.rb@gmail.com",
-          "phone": "9422364019"
-        },
-        {
-          "role": "Editor",
-          "name": "Vibha Sunil Patni",
-          "address": "13/324-3,Mahadevnagar, near Minakshi Residency, Dist-Kolhapur,Ichalkaranji -416115",
-          "email": "vibhapatni3@gmail.com",
-          "phone": "9371806125"
-        }
-      ]
     }
   }
 ]
