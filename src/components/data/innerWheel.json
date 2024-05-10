@@ -452,7 +452,7 @@
     "data": {
       "pageHeader": "District Constitutional & Credential Committee",
       "pageSubHeader": "Constitutional & Credential Committee Chairman",
-      "imageSource": "/images/innerwheel/image1.jpg",
+      "imageSource": "/images/innerwheel/Jyotimadiman.jpg",
       "profileTitle": "PDC Mrs. Jyoti Madiman",
       "address": "Madiman Complex, Next to Canara Bank, Deshpande Nagar Neeligin Road, Hubballi, Karnataka - 580029",
       "district": "<b>IWC Hubbali MT</b>",
@@ -462,37 +462,36 @@
       "cardHeight": "255px",
       "profileData": [
         {
-          "imageSource": "/images/innerwheel/Jyoti.jpg",
-          "profileTitle": "PDC Mrs. Radhika Gokhale",
-          "profileSubTitle": "<h10>IWC Hubbali Midtown</h10><br><h10>9448053337</h10>",
-          "contactNo": "9448053337",
+          "imageSource": "/images/innerwheel/radhikag.jpeg",
+          "profileTitle": "<div style='font-size: 9px;'>PDC Mrs. Radhika Gokhale</div>",
+          "profileSubTitle": "<p  class='text-light' style='font-size: 7px; margin:2px;'>IWC Hubbali Midtown</p><p class='text-light' style='font-size: 7px; margin:2px;'>9448053337</p>",
+          "cardWidth": "6rem",
+          "cardHeight": "180px",
+          "imageWidth": "80px",
+          "imageHeight": "77px"
+        },
+        {
+          "imageSource": "/images/innerwheel/sayalip1.jpeg",
+          "profileTitle": "<div style='font-size: 10px;'>PDC Dr. Sayali Prabhu</div>",
+          "profileSubTitle": "<p  class='text-light' style='font-size: 8px; margin:1px;'>IWC Kudal</p><p  class='text-light' style='font-size: 8px; margin:1px;'>9422434365</p>",
           "cardWidth": "6rem",
           "cardHeight": "180px",
           "imageWidth": "80px",
           "imageHeight": "80px"
         },
         {
-          "imageSource": "/images/innerwheel/Meenakshi.jpg",
-          "profileTitle": "PDC Dr. Sayali Prabhu",
-          "profileSubTitle": "<h10>IWC Kudal</h10><br><h10>9422434365</<h10>>",
+          "imageSource": "/images/innerwheel/vanitat.jpeg",
+          "profileTitle": "<div style='font-size: 9px;'>IWC Dr. Vanita Talaulikar</div>",
+          "profileSubTitle": "<p  class='text-light' style='font-size: 8px; margin:1px;'>IWC Ponda Hillitown</p><p  class='text-light' style='font-size: 7px; margin:1px;'>9422593623</p>",
           "cardWidth": "6rem",
           "cardHeight": "180px",
           "imageWidth": "80px",
           "imageHeight": "80px"
         },
         {
-          "imageSource": "/images/innerwheel/Laxmi.jpg",
-          "profileTitle": "IWC Dr. Vanita Talaulikar",
-          "profileSubTitle": "<h10>IWC Ponda Hillitown</h10><br><h10>9422593623</h10>",
-          "cardWidth": "6rem",
-          "cardHeight": "180px",
-          "imageWidth": "80px",
-          "imageHeight": "80px"
-        },
-        {
-          "imageSource": "/images/innerwheel/Indrani.jpg",
-          "profileTitle": "PDC Lata Kittur",
-          "profileSubTitle": "<h10>IWC Belgaum</h10><br><h10>9449505836</h10>",
+          "imageSource": "/images/innerwheel/latak.jpeg",
+          "profileTitle": "<div style='font-size: 10px;'>PDC Lata Kittur</div>",
+          "profileSubTitle": "<p  class='text-light' style='font-size: 8px; margin:1px;'>IWC Belgahhuum</p><p  class='text-light' style='font-size: 8px; margin:1px;'>9449505836</p>",
           "cardWidth": "6rem",
           "cardHeight": "180px",
           "imageWidth": "80px",
@@ -2061,6 +2060,161 @@
           "column2": "Mrs. Saroj Lalwani",
           "column3": "304",
           "column4": "79-80"
+        }
+      ]
+    }
+  },
+  {
+    "pageNumber": "84",
+    "component": "FiveColumnTable",
+    "data": {
+      "profileTitle": "PAST DISTRICT CHAIRMAN OF DISTRICT 317",
+      "tableHeader": ["S.No", "Name", "Club", "Year", "B'day"],
+      "tableRows": [
+        {
+          "column1": 32,
+          "column2": "Late PDC Pallavi Yeri",
+          "column3": "Dharwad",
+          "column4": "05-06",
+          "column5": ""
+        },
+        {
+          "column1": 33,
+          "column2": "Late PDC Sheelavati Venktesh",
+          "column3": "Hubli",
+          "column4": "06-07",
+          "column5": ""
+        },
+        {
+          "column1": 34,
+          "column2": "PDC Meena G,Matru Krupa,1st cross,Vageesh nagar,Ranebennur-581115,          Cell:9731288611",
+          "column3": "Ranebennur",
+          "column4": "07-08",
+          "column5": "12th June"
+        },
+        {
+          "column1": 35,
+          "column2": "PDC Radhika Gokhale 1, Balaji Niwas, Vijay Nagar Ext,Adhyapak Nagar, Hubli 580032        Cell:9448053337",
+          "column3": "Hubli M.T.",
+          "column4": "08-09",
+          "column5": "17th Mar "
+        },
+        {
+          "column1": 36,
+          "column2": "PDC Dipti Doshi Swarupam, Plot No.3 Shivaji park,Kolhapur-416001,                                                                                                                             Cell:9823015642,     MailID:dips4raj@yahoo.com",
+          "column3": "Kolhapur",
+          "column4": "09-10",
+          "column5": "4th Mar"
+        },
+        {
+          "column2": "PDC Raziya Naikwadi Basera, Yashwant Hou,Soc. Sangli Rd, Miraj-416410,Cell: 7276229274,Mail ID:                                                              naikwadiraziya@gmail.com",
+          "column3": "Miroj",
+          "column4": "10-11",
+          "column5": "11th Sept. "
+        },
+        {
+          "column1": 38,
+          "column2": "PDC Ruksana Kittur Armaan,       PlotNo:266           ,Arvind nagar Hubli-580024 ,Cell: 9880958999,Mail ID: ruksanakittur@gmail.com",
+          "column3": "Hubli City",
+          "column4": "11-12",
+          "column5": "1st Feb"
+        },
+        {
+          "column1": 39,
+          "column2": "Late PDC Shobha Karajagi",
+          "column3": " Ranebennur",
+          "column4": " 12-13",
+          "column5": ""
+        }
+      ]
+    }
+  },
+  {
+    "pageNumber": "85",
+    "component": "FiveColumnTable",
+    "data": {
+      "profileTitle": "PAST DISTRICT CHAIRMAN OF DISTRICT 317",
+      "tableHeader": ["S.No", "Name", "Club", "Year", "B'day"],
+      "tableRows": [
+        {
+          "column1": 40,
+          "column2": "PDC Dr. Revati Hullgol #32, Shrinidhi, 6th cross Vidyagiri Bagalkot-587102    Cell:9448215996       Mail ID:revatiphuilgol@gmail.com",
+          "column3": "Bagalkot",
+          "column4": "13-14",
+          "column5": "19th Jan"
+        },
+        {
+          "column1": 41,
+          "column2": " PDC Prema Gulgoudar Basavchetana, 239/0/11, Vivekanand Nagar 4th cross, Gadag-582101 Cell: 9886029923     Mail ID: pkgullgoudar@gmail.com",
+          "column3": "Gadag  Betgeri",
+          "column4": "14-15",
+          "column5": "17th Oct"
+        },
+        {
+          "column1": 42,
+          "column2": "PDC Mrs. Divya Deshpande Opp district Court, P.B. Rood Dharwad-587102  Cell: 9902675765,Mail Id: divyadeshpande19@yahoo.com",
+          "column3": "Dharwad",
+          "column4": "15-16",
+          "column5": "10th Aug"
+        },
+        {
+          "column1": 43,
+          "column2": "Late PDC Dr. Jayshri Pailwan,",
+          "column3": "Sangli",
+          "column4": "16-17",
+          "column5": ""
+        },
+        {
+          "column1": 44,
+          "column2": "PDC Usha Goudar Sundarban, Near Amrut theatr, Vidyanagar, Hubli-58002    Cell:9591299053,   Mail ID:ushagoudar2@gmail.com",
+          "column3": "Hubli M.T",
+          "column4": "17-18",
+          "column5": " 31st march"
+        },
+        {
+          "column1": 45,
+          "column2": "PDC Dr. Vanita Talaulikar Apt. No. C-101, Ook Bldg, CD Scenic Acres, Fatrodo, Madagaon-403602 Cell:8422593623 |,7507546622,    Mail ID:vtaloukar48@gmail.com",
+          "column3": "Pondo      Hiltown",
+          "column4": "18-19",
+          "column5": "18th July"
+        }
+      ]
+    }
+  },
+  {
+    "pageNumber": "86",
+    "component": "FiveColumnTable",
+    "data": {
+      "profileTitle": "PAST DISTRICT CHAIRMAN OF DISTRICT 317",
+      "tableHeader": ["S.No", "Name", "Club", "Year", "B'day"],
+      "tableRows": [
+        {
+          "column1": 46,
+          "column2": " PDC Nanda Zadbuke Vishwanath Nvas, Near Dadge Nivas.North Shivaji Nagar,Sangli-418416     Cell: 9325148545,8763840615. Mail Id:nandazadouke@gmail.com",
+          "column3": "Sangi MTSR",
+          "column4": "2019-20",
+          "column5": "1st Sep"
+        },
+        {
+          "column1": 47,
+          "column2": " PDC Dr. Jyoti Patil Dental Clinic, Patil Nursing Home, Dandeli-581325. Cell: 9448934098    Mail ID: dr.jyotim.patil@gmail.com",
+          "column3": "Dandeli",
+          "column4": "2020-21",
+          "column5": "21st Oct"
+        },
+        {
+          "column1": 48,
+          "column2": "PDC Ratna Behere Tuthor, 83/5, Shriram Colony, 4th Cross, Adarsha Nagar, Vadgaon Road, Belgaum-590005, Karnataka   Mail ID: ratnabehere@yahoo.in",
+          "column3": "Belgaum",
+          "column4": "2020-21",
+          "column5": "7th Aug"
+        },
+        {
+          "column1": 49,
+          "column2": "PDC:Mrs Mahananda Chandargi",
+          "column3": "Bijapur",
+          "column4": "22-23",
+          "column5": ""
         }
       ]
     }
