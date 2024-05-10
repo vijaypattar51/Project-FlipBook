@@ -10,7 +10,7 @@ const SingleImageProfile = ({
   pageHeader,
 }) => {
   const cardWidth1 = "13rem";
-  const cardHeight1 = "95%";
+  const cardHeight1 = "98%";
   return (
     <Container fluid className="p-0">
       <Row>

@@ -1,6 +1,6 @@
 .clubofficial-card {
   width: 400px;
-  height: 480px;
+  height: 470px;
   margin-top: 10px;
   position: relative;
 }
@@ -132,5 +132,17 @@
   .fifth-card {
     margin-left: auto;
     margin-right: auto;
+  }
+
+  .clubofficial-card {
+    width: 400px;
+    height: 300px;
+    margin-top: 15px;
+    position: relative;
+    margin-left: 15px;
+  }
+
+  .president-table {
+    font-size: 8px;
   }
 }

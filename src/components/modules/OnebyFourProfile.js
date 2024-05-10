@@ -15,7 +15,7 @@ const OnebyFourProfile = ({
   pageHeader,
   pageSubHeader,
   profileSubTitle,
-  profileData, // Array of profile data
+  profileData = [], // Ensure profileData is defined and initialized as an array
 }) => {
   const cardWidth1 = "10rem";
   const cardHeight1 = "45%";
