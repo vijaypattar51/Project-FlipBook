@@ -137,8 +137,7 @@ function MyBook(props) {
                 key={index}
               >
                 {/* Render the component for this page */}
-                <div id={`page-${index}`} />
-                <div>
+                <div id={`page-${index}`} >
                   <React.Suspense fallback={<div>Loading...</div>}>
                     <Component {...page.data} />
                   </React.Suspense>
