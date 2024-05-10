@@ -3,8 +3,8 @@ import HTMLFlipBook from "react-pageflip";
 import "../style/Mybook.css";
 import flipbookData from "../data/innerWheel.json";
 import Zoom from "./Zoom";
-import flipbookData01 from '../data/innerWheel01.json'
-import flipbookData02 from '../data/innerWheel02.json'
+import flipbookData01 from "../data/innerWheel01.json";
+import flipbookData02 from "../data/innerWheel02.json";
 
 const PageCover = React.forwardRef(({ imageSource, children }, ref) => {
   return (
@@ -34,7 +34,7 @@ const Page = React.forwardRef((props, ref) => {
           <div className="logo rounded-circle border bg-primary">
             <img
               className="logo rounded-circle border bg-primary"
-              src="/images/innerwheel/logo.jpg"
+              src="/images/innerwheel/logo.png"
               alt="Logo"
             />
           </div>
@@ -125,7 +125,7 @@ function MyBook(props) {
           maxOpacity={10}
           ref={pageFlipRef}
         >
-          <PageCover imageSource="/images/innerwheel/coverpage.png"></PageCover>
+          <PageCover imageSource="/images/innerwheel/coverpage.png">Cover Page</PageCover>
 
           {pages.map((page, index) => {
             const Component = React.lazy(() => import(`./${page.component}`));
@@ -137,7 +137,7 @@ function MyBook(props) {
                 key={index}
               >
                 {/* Render the component for this page */}
-                <div id={`page-${index}`}></div>
+                <div id={`page-${index}`} />
                 <div>
                   <React.Suspense fallback={<div>Loading...</div>}>
                     <Component {...page.data} />
@@ -147,7 +147,7 @@ function MyBook(props) {
             );
           })}
           <PageCover imageSource="/images/innerwheel/lastcover.png">
-            Thank You
+            Last Page
           </PageCover>
         </HTMLFlipBook>
         <br />
