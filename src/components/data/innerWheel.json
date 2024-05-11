@@ -400,6 +400,26 @@
     }
   },
   {
+    "pageNumber": "6",
+    "component": "SingleImageProfile",
+    "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
+    "data": {
+      "pageHeader": "<q class=highlight ><b>The Candle that lit the flame of Inner Wheel</b></q>",
+      "imageSource": "/images/innerwheel/golding.jpg",
+      "profileTitle": "<h8 class=text-light><b>Mrs. Margarette Oliver Golding</b></h8>",
+      "profileSubTitle": "<p class='text-light' style='margin: 1px;'>(Founder Of Inner Wheel, Manchester U.K)</p>",
+      "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p>Mrs. Margarette Oliver Golding took the first step to form Inner Wheel in 1932, which today is considered as one of the largest organisations of women in the world to promote true friendship, to encourage the ideals of personal service, to foster International Understanding.</p> <p>Mrs. Margarette Oliver Golding - The candle that lit the flame of Inner Wheel, was born in the town of Hay-on-Wye and was of Welsh origin. She was a trained nurse and served as such during the first World War.</p> <p>Paul Harris formed the first Rotary Club in Chicago in the year 1905.</p> <p>Mrs. Margarette Oliver Golding called for a meeting for the purpose of setting up a Club on the Rotary lines on 15th November 1923 at Harriots Turkish Baths in Deansgate, Manchester. Jay French writes - \"It was a curious first meeting place, held in the cooling room of the baths. \"On being asked much later why such an etra-ordinary \"choice of venue\" had been made. Mrs. golding admitted bravely that it had been the only room that she could get for nothing. This thriftiness has always been guiding factor of Inner Wheel.</p>"
+    }
+  },
+  {
+    "pageNumber": "7",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "",
+      "pageText": "<h6>BIRTH OF INNER WHEEL IN INDIA</h6> <p>The first Club in India was formed at Ahmedabad in 1955. Mrs. Minnie Gamma was the Charter President of Inner Wheel Club of Ahmedabad. Slowly the Inner Wheel movement spread its wings to other cities in India.</p> <h6>BIRTH OF THE ASSOCIATION</h6> <p>On the 1st of July 1976, the Association of Inner Wheel Clubs in India and Sri Lanka was born with Raksha Mehta as the first Association President. She was installed on 11th of July 1976 in Bombay. The Association had a Governing body with 10 Council Members from Districts 305, 306, 311,314, 315, 317, 318, 320 and 321. In 1985, both Sri Lanka and Bangladesh became separate entities.</p> <h6>THE MARGARETTE GOLDING AWARD</h6> <p>This award is presented to an Inner Wheel member or others whom the Club or the District wishes to honour commendable personal service to inner wheel or to the community. The first Margarette Golding award was presented to Mrs. Margaret Palmer, administrative secretary of International Inner Wheel by then IIW presented Mrs. Carole Bunchanan in chester, England.</p>"
+    }
+  },
+  {
     "pageNumber": "7",
     "component": "EmptyHTMLPage",
     "data": {

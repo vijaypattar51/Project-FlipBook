@@ -13,7 +13,7 @@ const Profile3By3 = ({ profileHeading, imageInfos }) => {
         )}
         <Row style={{ fontSize: "6px" }}>
           {imageInfos.map((info, index) => (
-            <Col key={index} md={4} style={{ marginBottom: "20px" }} xs={4}>
+            <Col key={index} md={4} style={{ marginBottom: "15px" }} xs={4}>
               <ProfileCardAddress
                 imageSource={info.imageSource}
                 district={`<div style="font-size: 6px;">${info.district}</div>`}
