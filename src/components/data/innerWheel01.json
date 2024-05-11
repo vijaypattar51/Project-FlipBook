@@ -365,5 +365,67 @@
         }
       ]
     }
+  },
+  {
+    "pageNumber": "09",
+    "component": "FourBy1Data",
+    "data": {
+      "pageTitle": "Association Executive Committee 2024-25",
+      "fourby1data": [
+        {
+          "imagesrc": "/images/innerwheel/pi7.png",
+          "line1": "ASSOCIATION PRESIDENT & NATIONAL REPRESENTATIVE",
+          "line2": "MRS. SUNITA JAIN (DISTRICT 305) ",
+          "line3":"T-1, T-3, Parikalp Home, A- 37/38, Harishankar Puram,  Gwalior - 474002 (MP), India,+91 9425115409, 9244984451, iwindiasunitajainap@gmail.com, jainsunita.iwc@gmail.com"
+        },
+        {
+          "imagesrc": "/images/innerwheel/pi6.png",
+          "line1": "ASSOCIATION VICE PRESIDENT & DEPUTY NATIONAL REPRESENTATIVE",
+          "line2": " MRS. JYOTI MAHIPAL (DISTRICT 329)",
+          "line3": "PS Astoria, 12 A, Rawdon Street, 8th Floor,  Kolkata - 700017, India , +91 9748414168,jvmahipal329@gmail.com"
+        },
+        {
+          "imagesrc": "/images/innerwheel/pi5.png",
+          "line1": "IMMEDIATE PAST ASSOCIATION PRESIDENT",
+          "line2": "MRS. PREETI GUGNANI (DISTRICT 301) ",
+          "line3": "399/19, Green Road, Rohtak - 124001, (Haryana), India, +91 9991260000, 7506200000 ,iwindiapreetigugnani@gmail.com, preetigugnani@gmail.com"
+        },
+        {
+          "imagesrc": "/images/innerwheel/pi4.png",
+          "line1": "HONORARY ASSOCIATION SECRETARY",
+          "line2": "DR. URVASHI MITTAL (DISTRICT 301)",
+          "line3": "Farm 8 - D, Hari Villa, North Drive, DLF Chhatarpur Farms, New Delhi - 110074, India, +91 9873574129, iwurvashi@gmail.com, iwindurvashi@gmail.com "
+        }
+      ]
+    }
+  },
+  {
+    "pageNumber": "10",
+    "component": "FourBy1Data",
+    "data": {
+      "pageTitle": "Association Executive Committee 2024-25",
+      "fourby1data": [
+        {
+          "imagesrc": "/images/innerwheel/pi3.png",
+          "line1": "HONORARY ASSOCIATION TREASURER",
+          "line2": "MRS. RACHANA M MALPANI (DISTRICT 313) ",
+          "line3" :"Malpani House, IG Road, Sangamner - 422605, District Ahmeadnagar, Maharashtra,+91 9822322164,rachnamalpanidist313@gmail.com"
+        },
+        {
+          "imagesrc": "/images/innerwheel/pi2(1).png",
+          "line1": "ASSOCIATION CCCC",
+          "line2": "MRS. AZHAGU ANNAMALAI (DISTRICT 323) ",
+          "line3" :"180, Kapaleshwarar Nagar Beach Main Road, Kapaleshwarar Nagar, Neelangarai, Chennai - 600115, India, +91 9381030963 / 9566054020, azhagu.annamalai@gmail.com"
+        },
+        {
+          "imagesrc": "/images/innerwheel/pi1.png",
+          "line1": "NATIONAL EDITOR",
+          "line2": "MRS. ANITA JAIN (DISTRICT 301) ",
+          "line3": "1104, D-3, D Block, The Pranayam, Sector 82 - 85, Faridabad-121002, (Haryana), India, +91 99110086060,anitajain0308@gmail.com"
+        }
+      ]
+    }
   }
+
+  
 ]
