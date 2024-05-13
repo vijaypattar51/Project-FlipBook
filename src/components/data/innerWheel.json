@@ -435,6 +435,14 @@
   },
   {
     "pageNumber": "9",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "INTERNATIONAL GOVERNING BODY",
+      "pageText": "<style>table { border-collapse: collapse; width: 100%; } th, td { border: 1px solid black; padding: 0px; padding-left:5px } th { background-color: #f2f2f2; }</style><table > <tr> <td>president</td> <td>Mamta Gupta</td> </tr> <tr> <td>Vice-president</td> <td>Kay Morland</td> </tr> <tr> <td>IIW Past President</td> <td>Trish Douglas</td> </tr> <tr> <td>Treasurer</td> <td>Rashmi Sharma</td> </tr> <tr> <td>Constitution Chairman</td> <td>Patricia Mary Hilton</td> </tr> <style>table { border-collapse: collapse; width: 100%; } th, td { border: 1px solid black; padding: 0px; padding-left:5px } th { background-color: #f2f2f2; }</style><table > <tr> <td>Alyssandra Skerrett</td> <td>New Zealarland</td> </tr> <tr> <td>Ann Acaster</td> <td>GB&I</td> </tr> <tr> <td>Donatella Polizzi Nicolich </td> <td>Italy</td> </tr> <tr> <td>Elena Zaharieva</td> <td>Bulgaria</td> </tr> <tr> <td>Emily Duterte</td> <td>Philippines</td> </tr> <tr> <td>Iclal Kardicali</td> <td>Turkey</td> </tr> <tr> <td>Iman El Bashar</td> <td>Egypt and jordon</td> </tr> <tr> <td>Juanita Lee</td> <td>Malaysia</td> </tr> <tr> <td>Lynne Davine</td> <td>Australia</td> </tr> <tr> <td>Nnenna Opebiy</td> <td>Nigeria</td> </tr> <tr> <td>Paulette Dewinter-De Soete</td> <td>Belgium & Luxembourg</td> </tr> <tr> <td>Surjit Kaur</td> <td>India</td> </tr> <tr> <td>Susanne Metelerkamp Cappenberg Beetz</td> <td>Netherland</td> </tr> <tr> <td>Tracy Van Eeden</td> <td>South Africa</td> </tr> <tr> <td>Ursula Eigenmann</td> <td>Switzerland</td> </tr> <tr> <td>Valentina Serrano</td> <td>Mexico</td> </tr>  <h3>International Governing Body</h3>  <style>table { border-collapse: collapse; width: 100%; } th, td { border: 1px solid black; padding: 0px; padding-left:5px } th { background-color: #f2f2f2;} </style><table> <tr> <td>Editor/Media Manager</td> <td>Rajni Katia</td> </tr> <h3>Editor/Media Manager</h3> </table>"
+    }
+  },
+  {
+    "pageNumber": "9",
     "component": "FourBy1Data",
     "data": {
       "pageTitle": "Association Executive Committee 2023-24",
@@ -571,7 +579,7 @@
     "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
     "data": {
       "pageHeader": "<h7 class=highlight><b> ASSOCIATION PRESIDENT’S MESSAGE FOR SOUVENIR</b></h7>",
-      "imageSource": "/images/innerwheel/sunita jain.png",
+      "imageSource": "/images/innerwheel/sunitajain.png",
       "profileTitle": "<h8 class=text-light ><b>MRS Sunita Jain</b></h8>",
       "profileSubTitle": "<p class='text-light' style='margin: 1px;'>Association President & National Representative 2024-25</p>",
       "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p>Dear District Chairman/ Fellow IW members,<p> <p>At the outset let me congratulate you and all leaders in the District and Clubs for taking over the leadership mantle at this most exciting time in the Inner Wheel calendar. Inner Wheel year 2024-25 is a historic year as it is the first year of the new century where you will be writing the first chapter as District Chairman. </p> <p>Let the leadership be built on the value of integrity and ethics to ensure that you make a difference and set an example for the year ahead. Be a team player as together we can always achieve more. </p> <p>Our success lies in touching more lives and making a difference. Let’s be the harbingers of change. A change from the past to a change to the future and the better. <p> <p>Let us do all that we need to improve our public image. Let the world be told of the good that we do to give a ray of hope for a better tomorrow to so many whose lives we touch. </p>"
@@ -590,7 +598,7 @@
     "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
     "data": {
       "pageHeader": "<h7 class=highlight><b>MESSAGE FOR THE DIRECTORY</b></h7>",
-      "imageSource": "/images/innerwheel/sunita jain.png",
+      "imageSource": "/images/innerwheel/sunitajain.png",
       "profileTitle": "<h8 class=text-light ><b>MRS Sunita Jain</b></h8>",
       "profileSubTitle": "<p class='text-light' style='margin: 1px;'>Association President & National Representative 2024-25</p>",
       "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p>Dear District Chairman/ Editor, </p> <p>Accept my greetings on being elected to the post of District Chairman/Editor of _______ for the year 2024-25. </p> <p>I’m happy to share thoughts with you all through your District Directory. This is the first step to show your creativity and devotion towards your post and your organization. District Directory is the most important document in Inner Wheel and very useful tool for communication. I compliment you for your initiative to publish this important tool. </p> <p>I take this opportunity with great pleasure to send good wishes to all the new team leaders and members through this very first publication. I request all Inner Wheel members to invest their time and means in big meaningful projects. May everyone’s efforts help the District to walk towards a successful journey.</p> <p>I hope and pray that the success story of your District touches every heart all over the country and spread the message of affection, friendship and compassion. May god help you to achieve great heights in all your ventures. <p> "
@@ -754,7 +762,7 @@
     "data": {
       "imageInfos": [
         {
-          "imageSource": "/images/innerwheel/Ratna.jpg",
+          "imageSource": "/images/innerwheel/ratna.JPG",
           "profileTitle": "PAS Mrs Ratna Behere",
           "profileSubTitle": "Chief Guest",
           "cardWidth": "10rem",
@@ -1978,7 +1986,7 @@
       "tableHeader": ["SLNO", "NAME", "District", "Place", "Year"],
       "tableRows": [
         {
-          "column1":  1,
+          "column1": 1,
           "column2": "Raksha mehata",
           "column3": "314",
           "column4": "Mumbai",
@@ -2047,98 +2055,98 @@
           "column4": "Chennai",
           "column5": "85-86"
         },
-      {
-        "column1": 11,
-        "column2": "Suman karpur",
-        "column3": "321/323",
-        "column4": "Chennai",
-        "column5": "86-87"
-      },
-      {
-        "column1": 12,
-        "column2": "Renu Mehra",
-        "column3": "309/301",
-        "column4": "New Delhi",
-        "column5": "87-88"
-      },
-      {
-        "column1": 13,
-        "column2": "Mythri Gandhi",
-        "column3": "315",
-        "column4": "New Delhi",
-        "column5": "88-89"
-      },
-      {
-        "column1": 14,
-        "column2": "Anita Agarwal",
-        "column3": "301",
-        "column4": "Delhi",
-        "column5": "89-90"
-      },
-      {
-        "column1": 15,
-        "column2": "Charulata Chinchankar",
-        "column3": "313",
-        "column4": "Pune",
-        "column5": "90-91"
-      },
-      {
-        "column1": 16,
-        "column2": "Asha Bajaj",
-        "column3": "314",
-        "column4": "Mumbai",
-        "column5": "91-92"
-      },
-      {
-        "column1": 17,
-        "column2": "Lalita seth",
-        "column3": "329",
-        "column4": "Kolkatta",
-        "column5": "92-93"
-      },
-    {
-      "column1": 18,
-      "column2": "Leela Ratnam",
-      "column3": "323",
-      "column4": "Chennai",
-      "column5": "93-94"
-    },
-    {
-      "column1": 19, 
-      "column2": "Vimla Abraham",
-      "column3": "321",
-      "column4": "Kattayam",
-      "column5": "94-95"
-    },
-    {
-      "column1": 20 ,
-      "column2": "Abha Gupta",
-      "column3": "301",
-      "column4": "New Delhi",
-      "column5": "95-96"
-    },
-    {
-      "column1": 21,
-      "column2": "Anuradha Kalra",
-      "column3": "308",
-      "column4": "Panipat",
-      "column5": "96-97"
-    },
-    {
-      "column1": 22,
-      "column2": "Shanta Mookken",
-      "column3": "320",
-      "column4": "Calicut",
-      "column5": "97-98"
-    },
-    {
-      "column1": 23,
-      "column2": "Shashi Gupta",
-      "column3": "301",
-      "column4": "New Delhi",
-      "column5": "98-99"
-    }
-    ]
+        {
+          "column1": 11,
+          "column2": "Suman karpur",
+          "column3": "321/323",
+          "column4": "Chennai",
+          "column5": "86-87"
+        },
+        {
+          "column1": 12,
+          "column2": "Renu Mehra",
+          "column3": "309/301",
+          "column4": "New Delhi",
+          "column5": "87-88"
+        },
+        {
+          "column1": 13,
+          "column2": "Mythri Gandhi",
+          "column3": "315",
+          "column4": "New Delhi",
+          "column5": "88-89"
+        },
+        {
+          "column1": 14,
+          "column2": "Anita Agarwal",
+          "column3": "301",
+          "column4": "Delhi",
+          "column5": "89-90"
+        },
+        {
+          "column1": 15,
+          "column2": "Charulata Chinchankar",
+          "column3": "313",
+          "column4": "Pune",
+          "column5": "90-91"
+        },
+        {
+          "column1": 16,
+          "column2": "Asha Bajaj",
+          "column3": "314",
+          "column4": "Mumbai",
+          "column5": "91-92"
+        },
+        {
+          "column1": 17,
+          "column2": "Lalita seth",
+          "column3": "329",
+          "column4": "Kolkatta",
+          "column5": "92-93"
+        },
+        {
+          "column1": 18,
+          "column2": "Leela Ratnam",
+          "column3": "323",
+          "column4": "Chennai",
+          "column5": "93-94"
+        },
+        {
+          "column1": 19,
+          "column2": "Vimla Abraham",
+          "column3": "321",
+          "column4": "Kattayam",
+          "column5": "94-95"
+        },
+        {
+          "column1": 20,
+          "column2": "Abha Gupta",
+          "column3": "301",
+          "column4": "New Delhi",
+          "column5": "95-96"
+        },
+        {
+          "column1": 21,
+          "column2": "Anuradha Kalra",
+          "column3": "308",
+          "column4": "Panipat",
+          "column5": "96-97"
+        },
+        {
+          "column1": 22,
+          "column2": "Shanta Mookken",
+          "column3": "320",
+          "column4": "Calicut",
+          "column5": "97-98"
+        },
+        {
+          "column1": 23,
+          "column2": "Shashi Gupta",
+          "column3": "301",
+          "column4": "New Delhi",
+          "column5": "98-99"
+        }
+      ]
     }
   },
   {
@@ -2148,7 +2156,7 @@
       "profileTitle": "PAST ASSOCIATION PRESIDENT'S OF INDIA",
       "tableHeader": ["SLNO", "NAME", "District", "Place", "Year"],
       "tableRows": [
-       {
+        {
           "column1": 24,
           "column2": "Renu Baljee",
           "column3": "308",
@@ -2223,112 +2231,111 @@
           "column2": "Nandini Bhargava",
           "column3": "312",
           "column4": "varanasi",
-          "column5":"09=10"
+          "column5": "09=10"
         },
         {
           "column1": 35,
           "column2": "Kapila Gupta",
           "column3": "301",
           "column4": "Rohtak",
-          "column5":"10-11"
+          "column5": "10-11"
         },
         {
           "column1": 36,
           "column2": "Bina Vyas",
           "column3": "306",
           "column4": "Anand",
-          "column5":"11-12"
+          "column5": "11-12"
         },
         {
           "column1": 37,
           "column2": " Sarita Lunani",
           "column3": "302",
           "column4": "Eluru",
-          "column5":"12-13"
+          "column5": "12-13"
         },
-      
-          {
-            "column1": 38,
-            "column2": "Pushpa Suryamurthy",
-            "column3": "314",
-            "column4": "Mumbai",
-            "column5": "13-14"
-          },
-          {
-            "column1": 39,
-            "column2": "Rashmi sharma",
-            "column3": "313",
-            "column4": "Bhusawal",
-            "column5": "14-15"
-          },
-          {
-            "column1": 40,
-            "column2": "Mamta Agarwal",
-            "column3": "329",
-            "column4": "Culcutta",
-            "column5": "15-16"
-          },
-          {
-            "column1": 41,
-            "column2": "Prabha Raghunandan",
-            "column3": "325",
-            "column4":"Giridh",
-            "column5": "16-17"
-          },
-          {
-            "column1": 42,
-            "column2": "Patricia Hilton",
-            "column3": "308",
-            "column4": "Dehradun",
-            "column5": "17-18"
-          },
-          {
-            "column1": 43,
-            "column2": "Smita Pingale",
-            "column3": "313",
-            "column4": "New ",
-            "column5": "18-19"
-          },
-          {
-            "column1": 44,
-            "column2": "Mamta Gupta",
-            "column3": "329",
-            "column4": "Kolkatta",
-            "column5": "19-20"
-          },
-          {
-            "column1": 45,
-            "column2": "Vasudha Chandrachud",
-            "column3": "314",
-            "column4": "Mumbai",
-            "column5": "20-21"
-          },
-          {
-            "column1": 46,
-            "column2": "Saroj Katiyar",
-            "column3": "311",
-            "column4": "Konnapur",
-            "column5": "21-22"
-          },
-          {
-            "column1": 47,
-            "column2": "Surjeet Kaur",
-            "column3": "307",
-            "column4": "Kapurthala",
-            "column5": "22-23"
-          },
-          {
-            "column1": 48,
-            "column2": "Preeti Gugnani",
-            "column3": "301",
-            "column4": "Delhi",
-            "column5": "23-24"
-  
-          }
-        ]
-      }
-    },
-  
+
+        {
+          "column1": 38,
+          "column2": "Pushpa Suryamurthy",
+          "column3": "314",
+          "column4": "Mumbai",
+          "column5": "13-14"
+        },
+        {
+          "column1": 39,
+          "column2": "Rashmi sharma",
+          "column3": "313",
+          "column4": "Bhusawal",
+          "column5": "14-15"
+        },
+        {
+          "column1": 40,
+          "column2": "Mamta Agarwal",
+          "column3": "329",
+          "column4": "Culcutta",
+          "column5": "15-16"
+        },
+        {
+          "column1": 41,
+          "column2": "Prabha Raghunandan",
+          "column3": "325",
+          "column4": "Giridh",
+          "column5": "16-17"
+        },
+        {
+          "column1": 42,
+          "column2": "Patricia Hilton",
+          "column3": "308",
+          "column4": "Dehradun",
+          "column5": "17-18"
+        },
+        {
+          "column1": 43,
+          "column2": "Smita Pingale",
+          "column3": "313",
+          "column4": "New ",
+          "column5": "18-19"
+        },
+        {
+          "column1": 44,
+          "column2": "Mamta Gupta",
+          "column3": "329",
+          "column4": "Kolkatta",
+          "column5": "19-20"
+        },
+        {
+          "column1": 45,
+          "column2": "Vasudha Chandrachud",
+          "column3": "314",
+          "column4": "Mumbai",
+          "column5": "20-21"
+        },
+        {
+          "column1": 46,
+          "column2": "Saroj Katiyar",
+          "column3": "311",
+          "column4": "Konnapur",
+          "column5": "21-22"
+        },
+        {
+          "column1": 47,
+          "column2": "Surjeet Kaur",
+          "column3": "307",
+          "column4": "Kapurthala",
+          "column5": "22-23"
+        },
+        {
+          "column1": 48,
+          "column2": "Preeti Gugnani",
+          "column3": "301",
+          "column4": "Delhi",
+          "column5": "23-24"
+        }
+      ]
+    }
+  },
+
   {
     "pageNumber": "82",
     "component": "FiveColumnTable",
@@ -2361,7 +2368,7 @@
           "column1": 4,
           "column2": " Late PDC P.V.Bharati",
           "column3": "Raichur",
-          "column4":"77-78",
+          "column4": "77-78",
           "column5": ""
         },
         {
@@ -2399,10 +2406,8 @@
           "column4": "82-83",
           "column5": "5th April"
         }
-    
-        ]
-      }
-    
+      ]
+    }
   },
   {
     "pageNumber": "84",
@@ -3221,5 +3226,3 @@
     }
   }
 ]
-
-
