@@ -415,6 +415,14 @@
   },
   {
     "pageNumber": "9",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "INTERNATIONAL GOVERNING BODY",
+      "pageText": "<style>table { border-collapse: collapse; width: 100%; } th, td { border: 1px solid black; padding: 0px; padding-left:5px } th { background-color: #f2f2f2; }</style><table > <tr> <td>president</td> <td>Mamta Gupta</td> </tr> <tr> <td>Vice-president</td> <td>Kay Morland</td> </tr> <tr> <td>IIW Past President</td> <td>Trish Douglas</td> </tr> <tr> <td>Treasurer</td> <td>Rashmi Sharma</td> </tr> <tr> <td>Constitution Chairman</td> <td>Patricia Mary Hilton</td> </tr> <style>table { border-collapse: collapse; width: 100%; } th, td { border: 1px solid black; padding: 0px; padding-left:5px } th { background-color: #f2f2f2; }</style><table > <tr> <td>Alyssandra Skerrett</td> <td>New Zealarland</td> </tr> <tr> <td>Ann Acaster</td> <td>GB&I</td> </tr> <tr> <td>Donatella Polizzi Nicolich </td> <td>Italy</td> </tr> <tr> <td>Elena Zaharieva</td> <td>Bulgaria</td> </tr> <tr> <td>Emily Duterte</td> <td>Philippines</td> </tr> <tr> <td>Iclal Kardicali</td> <td>Turkey</td> </tr> <tr> <td>Iman El Bashar</td> <td>Egypt and jordon</td> </tr> <tr> <td>Juanita Lee</td> <td>Malaysia</td> </tr> <tr> <td>Lynne Davine</td> <td>Australia</td> </tr> <tr> <td>Nnenna Opebiy</td> <td>Nigeria</td> </tr> <tr> <td>Paulette Dewinter-De Soete</td> <td>Belgium & Luxembourg</td> </tr> <tr> <td>Surjit Kaur</td> <td>India</td> </tr> <tr> <td>Susanne Metelerkamp Cappenberg Beetz</td> <td>Netherland</td> </tr> <tr> <td>Tracy Van Eeden</td> <td>South Africa</td> </tr> <tr> <td>Ursula Eigenmann</td> <td>Switzerland</td> </tr> <tr> <td>Valentina Serrano</td> <td>Mexico</td> </tr>  <h3>International Governing Body</h3>  <style>table { border-collapse: collapse; width: 100%; } th, td { border: 1px solid black; padding: 0px; padding-left:5px } th { background-color: #f2f2f2;} </style><table> <tr> <td>Editor/Media Manager</td> <td>Rajni Katia</td> </tr> <h3>Editor/Media Manager</h3> </table>"
+    }
+  },
+  {
+    "pageNumber": "9",
     "component": "FourBy1Data",
     "data": {
       "pageTitle": "Association Executive Committee 2023-24",
@@ -551,7 +559,7 @@
     "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
     "data": {
       "pageHeader": "<h7 class=highlight><b> ASSOCIATION PRESIDENT’S MESSAGE FOR SOUVENIR</b></h7>",
-      "imageSource": "/images/innerwheel/sunita jain.png",
+      "imageSource": "/images/innerwheel/sunitajain.png",
       "profileTitle": "<h8 class=text-light ><b>MRS Sunita Jain</b></h8>",
       "profileSubTitle": "<p class='text-light' style='margin: 1px;'>Association President & National Representative 2024-25</p>",
       "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p>Dear District Chairman/ Fellow IW members,<p> <p>At the outset let me congratulate you and all leaders in the District and Clubs for taking over the leadership mantle at this most exciting time in the Inner Wheel calendar. Inner Wheel year 2024-25 is a historic year as it is the first year of the new century where you will be writing the first chapter as District Chairman. </p> <p>Let the leadership be built on the value of integrity and ethics to ensure that you make a difference and set an example for the year ahead. Be a team player as together we can always achieve more. </p> <p>Our success lies in touching more lives and making a difference. Let’s be the harbingers of change. A change from the past to a change to the future and the better. <p> <p>Let us do all that we need to improve our public image. Let the world be told of the good that we do to give a ray of hope for a better tomorrow to so many whose lives we touch. </p>"
