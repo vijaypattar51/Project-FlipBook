@@ -5,6 +5,8 @@ import flipbookData from "../data/innerWheel.json";
 import Zoom from "./Zoom";
 import flipbookData01 from "../data/innerWheel01.json";
 import flipbookData02 from "../data/innerWheel02.json";
+import html2canvas from "html2canvas";
+import jsPDF from "jspdf";
 
 const PageCover = React.forwardRef(({ imageSource, children }, ref) => {
   return (
@@ -63,18 +65,18 @@ const Page = React.forwardRef((props, ref) => {
 function MyBook(props) {
   const [pages, setPages] = useState([]);
   const pageFlipRef = useRef(null);
+  const [zoomLevel, setZoomLevel] = useState(1);
 
   useEffect(() => {
     // Fetch data from JSON file
     // Assuming flipbookData.json is an array of page objects
+    // three array club flipbookData,flipbookData01 & flipbookData02
     const fullflipbookData = flipbookData.concat(
       flipbookData01,
       flipbookData02
     );
-
     setPages(fullflipbookData);
 
-    // Attach event listener for arrow key navigation
     const handleKeyDown = (event) => {
       switch (event.keyCode) {
         case 37: // Left arrow key
@@ -92,16 +94,49 @@ function MyBook(props) {
       }
     };
 
-    // Add event listener for keyboard navigation
     window.addEventListener("keydown", handleKeyDown);
 
-    // Clean up function to remove event listener
     return () => {
       window.removeEventListener("keydown", handleKeyDown);
     };
   }, []);
 
-  const [zoomLevel, setZoomLevel] = useState(1);
+  const downloadPdf = () => {
+    const pagesToRender = [];
+
+    for (let i = 0; i < pages.length; i++) {
+      const pageElement = document.getElementById(`page-${i}`);
+      if (pageElement) {
+        if (pageElement.offsetWidth > 0 && pageElement.offsetHeight > 0) {
+          pagesToRender.push(html2canvas(pageElement));
+        } else {
+          console.error(
+            `Page ${i} element is not visible or has zero dimensions.`
+          );
+        }
+      } else {
+        console.error(`Page ${i} element not found.`);
+      }
+    }
+
+    Promise.all(pagesToRender).then((canvasPages) => {
+      const pdf = new jsPDF();
+      canvasPages.forEach((canvas, index) => {
+        if (index !== 0) {
+          pdf.addPage();
+        }
+        pdf.addImage(
+          canvas,
+          "JPEG",
+          0,
+          0,
+          pdf.internal.pageSize.width,
+          pdf.internal.pageSize.height
+        );
+      });
+      pdf.save("flipbook.pdf");
+    });
+  };
 
   return (
     <div className="bg-container">
@@ -125,9 +160,7 @@ function MyBook(props) {
           maxOpacity={10}
           ref={pageFlipRef}
         >
-          <PageCover imageSource="/images/innerwheel/coverpage.png">
-            Cover Page
-          </PageCover>
+          <PageCover imageSource="/images/innerwheel/coverpage.png"></PageCover>
           {pages.map((page, index) => {
             const Component = React.lazy(() => import(`./${page.component}`));
             return (
@@ -137,7 +170,6 @@ function MyBook(props) {
                 backgroundImage={page.backgroundImage}
                 key={index}
               >
-                {/* Render the component for this page */}
                 <div id={`page-${index}`}>
                   <React.Suspense fallback={<div>Loading...</div>}>
                     <Component {...page.data} />
@@ -149,7 +181,7 @@ function MyBook(props) {
           <PageCover imageSource="/images/innerwheel/lastcover.png"></PageCover>
         </HTMLFlipBook>
         <br />
-        {/* <button onClick={downloadPdf}>Download as PDF</button> */}
+        <button onClick={downloadPdf}>Download as PDF</button>
         <br />
         <br />
       </div>
