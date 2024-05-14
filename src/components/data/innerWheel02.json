@@ -157,261 +157,262 @@
     }
   },
   {
-    "pageNumber": "",
+    "pageNumber": "11",
     "component": "Clubofficial",
     "data": {
-      "name": "",
+      "name": " GADAG MIDTOWN ",
       "tableData": [
-        { "label": "Charter Number", "value": "" },
-        { "label": "Date of formation", "value": "" },
-        { "label": "Date of registration", "value": "" },
-        { "label": "District chairman", "value": "" },
-        { "label": "Charter president", "value": "" },
-        { "label": "Members as on 30-4-23", "value": "" }
+        { "label": "Charter Number", "value": "4230" },
+        { "label": "Date of formation", "value": "12/9/92" },
+        { "label": "Date of registration", "value": "9/2/93" },
+        { "label": "District chairman", "value": "Mrs.Manik Jadhav" },
+        { "label": "Charter president", "value": "Mrs.Sneha Godakhindi" },
+        { "label": "Members as on 30-4-23", "value": "78" }
       ],
       "presidents": [
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "President",
+          "name": " Mrs.Preeti. V. Shivappanmath ",
+          "address": " Shree nilaya near 8 no. school, Vakalageri Oni Gadag. 582103.",
+          "email": "preetivishwa7855@gmail.com ",
+          "phone": "9.18E+11 "
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "Secretary",
+          "name": "Mrs. Er. Rani Chandavari ",
+          "address": "  Banashri Nivas 1st floor, Aadarsh Nagar Near Chidanand Math Gadag. 582103. ",
+          "email": "Chandavarirani@gmail.com ",
+          "phone": "9900172601"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "Treasurer",
+          "name": "Mangala.R. Nalatwadamath.",
+          "address": " W/O Rachayya. R. Nalatwadamath. Vibuti Oni, Shiv - nivas Gadag 572103.   ",
+          "email": "mangalrn36@gmail.com ",
+          "phone":"739222263"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "ISO",
+          "name": "Geeta  S. Bhikshavtimath.",
+          "address": "Shivanand Nagar, Hudco Colony  Near Shivanand park, survey number 188, Flats number 17.  Gadag 582103 ",
+          "email": "ggeetasb59@gmail.com ",
+          "phone": "7760201419"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "Editor",
+          "name": "Arati. Jeerankali",
+          "address": "Druva Banker's colony Mulgund Road. Behind Jaycee School Gadag. 582103.",
+          "email": "abjeerankali@yahoo.com",
+          "phone": "9845733654"
         }
       ]
     }
   },
   {
-    "pageNumber": "",
+    "pageNumber": "12",
     "component": "Clubofficial",
     "data": {
-      "name": "",
+      "name": "Inner Wheel Club of Panjim",
       "tableData": [
-        { "label": "Charter Number", "value": "" },
-        { "label": "Date of formation", "value": "" },
-        { "label": "Date of registration", "value": "" },
-        { "label": "District chairman", "value": "" },
-        { "label": "Charter president", "value": "" },
-        { "label": "Members as on 30-4-23", "value": "" }
+        { "label": "Charter Number", "1770": "" },
+        { "label": "Date of formation", "13/07/73": "" },
+        { "label": "Date of registration", "22/10/73": "" },
+        { "label": "District chairman", "": "" },
+        { "label": "Members as on 30-4-23", "Mrs.Celilia Menezens": ""},
+        { "label": "Members as on 30-4-23", "44": "" }
       ],
       "presidents": [
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "President",
+          "name": "Dr. Mrs.Ashadevi P Netravalkar",
+          "address": "Netravalkar Villa,Opp.Gautam Hotel, Off CHOGM Road, Porvorim,Goa. 403114",
+          "email": "drashanetravalkar@gmail.com",
+          "phone": "9822125524"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "Secretary",
+          "name": "Mrs.Ameeta D.Sardesai",
+          "address": "Kausthub 13B, Lakeview Colony, Miramar, Panaji Goa.403001",
+          "email": "ameetasard@gmail.com",
+          "phone": "9130088254"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "Treasurer",
+          "name": "Mrs.Sunita R. Salkar",
+          "address": "H.no.1158, B.B.Borkar Road., Opp.Alto Porvorim Sports & Cultural Club, Alto Porvorim.403521.",
+          "email": "salkarsunita@gmail.com",
+          "phone": "9822216761"
+        }, 
+
+        {
+          "role": "ISO",
+          "name": "Mrs. Pooja R. Kunde ",
+          "address": "F- 4/1 , Chamunda Residency, Caranzalem, Taleigao Road,  Panjim Goa.",
+          "email": "poojarkunde@gmail.com",
+          "phone": "7387373435 "
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "Editor",
+          "name": "Mrs. Pradnya A Nachinolkar",
+          "address": "Parvati Bungalow, Nr.Scoda Showroom, Vodlem Bhat, Taleigao, Panaji Goa ." ,
+          "email": "pradnach@gmail.com ",
+          "phone": "9822131188 "
         }
       ]
     }
   },
   {
-    "pageNumber": "",
+    "pageNumber": "13",
     "component": "Clubofficial",
     "data": {
-      "name": "",
+      "name": "INNER WHEEL CLUB OF MARGAO  ",
       "tableData": [
-        { "label": "Charter Number", "value": "" },
-        { "label": "Date of formation", "value": "" },
-        { "label": "Date of registration", "value": "" },
-        { "label": "District chairman", "value": "" },
-        { "label": "Charter president", "value": "" },
-        { "label": "Members as on 30-4-23", "value": "" }
+        { "label": "Charter Number", "2274": "" },
+        { "label": "Date of formation", "10/1/79": "" },
+        { "label": "Date of registration", "23/2/79": "" },
+        { "label": "District chairman", "Mrs.Uma Ulkal": "" },
+        { "label": "Charter president", "Vanita Naik": "" },
+        { "label": "Members as on 30-4-23", "71": "" }
       ],
       "presidents": [
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "President",
+          "name": "MRS RAKHI KARAPURKAR",
+          "address": "NIVAANT, NEAR IBM COLONY, AGALI , FATORDA, MARGAO-GOA.403602",
+          "email": "karapurkarrakhi26@gmail.com",
+          "phone": "9822159469"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "Secretary",
+          "name": "MRS SONAL KAKODKAR ",
+          "address": "6th floor, Lotus terraces, opp Parodkar's e-lounge, Vidyanagar, Margao-Goa 403601",
+          "email": "sonalk16@gmail.com",
+          "phone": "9420685276"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "Treasurer",
+          "name": "MRS AMRITA LOTLIKAR",
+          "address": "H.no.123/4, Anuj Bungalow,Anuswaddo, Khirbhat, Nuvem,Goa 403601 ",
+          "email": "amritalotlikar474@gmail.com",
+          "phone": "9850840174 "
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "ISO",
+          "name": "MRS MITALEE VERLEKAR",
+          "address": "Akari Habitat, opp Costa factory, F S1, Aquem Margao",
+          "email": "mituverlekar1@gmail.com",
+          "phone": "9822681658"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "Editor",
+          "name": "MRS RADHIKA NAIK ",
+          "address": "Krishnasheel, Behind Aster Hospital, Monte Hill, Margao Goa 403",
+          "email": "naikradhika2604@gmail.com",
+          "phone": "9922922111 "
         }
       ]
     }
   },
   {
-    "pageNumber": "",
+    "pageNumber": "14",
     "component": "Clubofficial",
     "data": {
-      "name": "",
+      "name": "Hubli North",
       "tableData": [
-        { "label": "Charter Number", "value": "" },
-        { "label": "Date of formation", "value": "" },
-        { "label": "Date of registration", "value": "" },
-        { "label": "District chairman", "value": "" },
-        { "label": "Charter president", "value": "" },
-        { "label": "Members as on 30-4-23", "value": "" }
+        { "label": "Charter Number", "7058": "" },
+        { "label": "Date of formation", "14//5/21": "" },
+        { "label": "Date of registration", "19/5/21": "" },
+        { "label": "District chairman", "Dr.Jyoti Patil": "" },
+        { "label": "Charter president", "Dr.Uma Dhotrad": "" },
+        { "label": "Members as on 30-4-23", "20": "" }
       ],
       "presidents": [
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "President",
+          "name": "Dr. Shivaleela Dhotrad",
+          "address": "MIG-1: 102, Akshay Park, Gokul Road, Hubli-580030 ",
+          "email": "dr.dhotrad@gmail.com ",
+          "phone": "9343109693 "
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "Secretary",
+          "name": "Jayashree Hiremath",
+          "address": "H.No.56, Laxmi Layout, Basaveshwar Nagar, Gokul Road, Hubli-580030",
+          "email": "hiremath.jayashree@gmail.com",
+          "phone": "9449717645 "
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "Treasurer",
+          "name": "Sarvamangala Surkod",
+          "address": "#137, Savinaya, Murarji Nagar, Hubli-580030",
+          "email": "savinaya@gmail.com",
+          "phone": "9482058174"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "ISO",
+          "name": "Jyoti Desai",
+          "address": "391, Shiv Jyoti Nilaya, Mitra Vishal Park, Vidyanagar Hubli",
+          "email": "jyotidesai21@gmail.com ",
+          "phone": "9448103458 "
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "Editor",
+          "name": "Anita Hiremath",
+          "address": "H. NO.2, Opposite to Amareshwar General Stores, Rajeev Nagar Last Bus stop, Vidyanagar Hubli-580031",
+          "email": "anitahiremath61@gmail.com",
+          "phone": "9686842953"
         }
       ]
     }
   },
   {
-    "pageNumber": "",
+    "pageNumber": "15",
     "component": "Clubofficial",
     "data": {
-      "name": "",
+      "name": "Inner wheel club of Mapuca  ",
       "tableData": [
-        { "label": "Charter Number", "value": "" },
-        { "label": "Date of formation", "value": "" },
-        { "label": "Date of registration", "value": "" },
-        { "label": "District chairman", "value": "" },
-        { "label": "Charter president", "value": "" },
-        { "label": "Members as on 30-4-23", "value": "" }
+        { "label": "Charter Number", "4641": "" },
+        { "label": "Date of formation", "5/09/96": "" },
+        { "label": "Date of registration", "26/11/96": "" },
+        { "label": "District chairman", "Jyoti Madiman": "" },
+        { "label": "Charter president", "Mrs.Anjali Wagale": "" },
+        { "label": "Members as on 30-4-23", "33": "" }
       ],
       "presidents": [
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "President",
+          "name": "Smita Gawandalkar ",
+          "address": "HNO.2164/X,'SAI ' Near Gauns child Care Hospital, A,Duler, Mapusa-Goa. Pin 403507 ",
+          "email": "Smitagawandalkar@gmail.com",
+          "phone": "9921207436  "
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "Secretary",
+          "name": "Vijayashree Morajkar ",
+          "address": "HNO 658,next to Poonam village Resort, near Starco junction, DMello Waddo ,Anjuna ,Bardez, Goa.",
+          "email": "Vishree@gmail.com ",
+          "phone": "9823597271"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "Treasurer",
+          "name": "Sunayna Thaly  ",
+          "address": "HNO 824 ,NH -17,Porvorim Goa",
+          "email": "Sthaly@yahoo.com ",
+          "phone": "9823198121"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "ISO",
+          "name": "Supriya M. Tar",
+          "address": "Om Niwas, Mini Satelite Township, Housing Board, Colvale, Bardez Goa ",
+          "email": "Supriya M. Tar",
+          "phone": "  9822639989,What's App 9359466214"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "Editor",
+          "name": "Dr.Kajal paresh Rivankar",
+          "address": "Shubhankroti,HNO 74/12,Behind flour mill,prabhu gardens, khorli ,Mapusa-Goa pin 403507",
+          "email": "Kajalk1786@gmail.com  ",
+          "phone": "942068697"
         }
       ]
     }
