@@ -420,21 +420,21 @@
     }
   },
   {
-    "pageNumber": "7",
+    "pageNumber": "8",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<img src='images/innerwheel/page 07.jpg'alt='t' style='height:450px;width:400px;'/>"
     }
   },
   {
-    "pageNumber": " 8",
+    "pageNumber": "9",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<img src='images/innerwheel/page08.jpg'alt='t' style='height:450px;width:400px;'/>"
     }
   },
   {
-    "pageNumber": "9",
+    "pageNumber": "10",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "INTERNATIONAL GOVERNING BODY",
@@ -442,34 +442,61 @@
     }
   },
   {
-    "pageNumber": "9",
+    "pageNumber": "11",
     "component": "FourBy1Data",
     "data": {
-      "pageTitle": "Association Executive Committee 2023-24",
+      "pageTitle": "Association Executive Committee 2024-25",
       "fourby1data": [
         {
-          "imagesrc": "/images/innerwheel/Alka.jpg",
-          "line1": "Association Executive Committee 2023-24 Association President & National Representative",
-          "line2": " Mrs. PREETI GUGNANI (District 301)",
-          "line3": "399/19, Green Road, Rohtak-124001, Haryana 9991250000/7506200000 iwindiaPreetigugnani@gmail.com"
+          "imagesrc": "/images/innerwheel/pi7.png",
+          "line1": "ASSOCIATION PRESIDENT & NATIONAL REPRESENTATIVE",
+          "line2": "MRS. SUNITA JAIN (DISTRICT 305) ",
+          "line3": "T-1, T-3, Parikalp Home, A- 37/38, Harishankar Puram,  Gwalior - 474002 (MP), India,+91 9425115409, 9244984451, iwindiasunitajainap@gmail.com"
         },
         {
-          "imagesrc": "/images/innerwheel/Dipti.jpg",
-          "line1": "Association vice president & deputy national representative",
-          "line2": "Mrs. SUNITA JAIN (District 305)",
-          "line3": " T-1 T-3, Parikalp Home A- 37/38, Harishankar Puram Gwalior-474002 (M.P.) 9425115-409 jainsunita.lwc@gmail.com"
+          "imagesrc": "/images/innerwheel/pi6.png",
+          "line1": "ASSOCIATION VICE PRESIDENT & DEPUTY NATIONAL REPRESENTATIVE",
+          "line2": " MRS. JYOTI MAHIPAL (DISTRICT 329)",
+          "line3": "PS Astoria, 12 A, Rawdon Street, 8th Floor,  Kolkata - 700017, India , +91 9748414168,jvmahipal329@gmail.com"
         },
         {
-          "imagesrc": "/images/innerwheel/image1.jpg",
-          "line1": "Immediate Past Association President",
-          "line2": " President DR. SURJIT KAUR (District 307)",
-          "line3": "Kapurthala Hospital & Nursing Home, Jalandhar Road, Kapurthala-144601, Punjab 9814063457 iwsurjitdr@gmail.com"
+          "imagesrc": "/images/innerwheel/pi5.png",
+          "line1": "IMMEDIATE PAST ASSOCIATION PRESIDENT",
+          "line2": "MRS. PREETI GUGNANI (DISTRICT 301) ",
+          "line3": "399/19, Green Road, Rohtak - 124001, (Haryana), India, +91 9991260000, 7506200000 ,iwindiapreetigugnani@gmail.com, preetigugnani@gmail.com"
         },
         {
-          "imagesrc": "/images/innerwheel/image1.jpg",
-          "line1": "Honorary Association Secretary",
-          "line2": "Mrs. VINUTHA HARISH (District 319)",
-          "line3": " Sriram, 364 19th F Main Road, 1st N Block Rajajinagar Bangalore 560010, Karnataka 9448088052 vinuthaharishas2324@gmail.com"
+          "imagesrc": "/images/innerwheel/pi4.png",
+          "line1": "HONORARY ASSOCIATION SECRETARY",
+          "line2": "DR. URVASHI MITTAL (DISTRICT 301)",
+          "line3": "Farm 8 - D, Hari Villa, North Drive, DLF Chhatarpur Farms, New Delhi - 110074, India, +91 9873574129, iwurvashi@gmail.com, iwindurvashi@gmail.com "
+        }
+      ]
+    }
+  },
+  {
+    "pageNumber": "12",
+    "component": "FourBy1Data",
+    "data": {
+      "pageTitle": "Association Executive Committee 2024-25",
+      "fourby1data": [
+        {
+          "imagesrc": "/images/innerwheel/pi3.png",
+          "line1": "HONORARY ASSOCIATION TREASURER",
+          "line2": "MRS. RACHANA M MALPANI (DISTRICT 313) ",
+          "line3": "Malpani House, IG Road, Sangamner - 422605, District Ahmeadnagar, Maharashtra,+91 9822322164,rachnamalpanidist313@gmail.com"
+        },
+        {
+          "imagesrc": "/images/innerwheel/pi2.png",
+          "line1": "ASSOCIATION CCCC",
+          "line2": "MRS. AZHAGU ANNAMALAI (DISTRICT 323) ",
+          "line3": "180, Kapaleshwarar Nagar Beach Main Road, Kapaleshwarar Nagar, Neelangarai, Chennai - 600115, India, +91 9381030963 / 9566054020, azhagu.annamalai@gmail.com"
+        },
+        {
+          "imagesrc": "/images/innerwheel/pi1.png",
+          "line1": "NATIONAL EDITOR",
+          "line2": "MRS. ANITA JAIN (DISTRICT 301) ",
+          "line3": "1104, D-3, D Block, The Pranayam, Sector 82 - 85, Faridabad-121002, (Haryana), India, +91 99110086060,anitajain0308@gmail.com"
         }
       ]
     }
@@ -3020,13 +3047,7 @@
       "pageText": "<p>5. Click on the Online Voting Menu and view the Candidates standing for each election. To cast your vote, click on the Red coloured Vote Button next to your Candidate's name.</p> <p>6. Please Note: you have to been logged in to, be able to cast your.</p> <p>7. Once you have Voted, you will receive a voting receipt on your email id.</p> <p>8. If you have any query or problem you will get guidance from your District Chairman.</p>"
     }
   },
-  {
-    "pageNumber": "148",
-    "component": "ChapterTitle",
-    "data": {
-      "profileTitle": "GUIDELINES ROLES & RESPONSIBILITIES OF CLUB OFFICIALS"
-    }
-  },
+
   {
     "pageNumber": "149",
     "component": "EmptyHTMLPage",
@@ -3216,13 +3237,6 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<ul><b>57. Global Wellness Day Project:</b> Partner with local health organizations and fitness instructors to host a wellness fair on Global Wellness Day (June 12th) to promote healthy lifestyle choices and mental well-being.</ul><ul><b>58. International Day of Innocent Children Victims of Aggression Project:</b> Create a donation drive or fundraiser on June 4th to support orphaned children and victims of aggression around the world.</ul><ul><b>59. International Day Against Homophobia, Transphobia, and Biphobia Project:</b> Host a workshop or awareness campaign on June 17th to educate the community about the challenges faced by transgender individuals and promote inclusivity and acceptance.</ul><ul><b>60. World Elder Abuse Awareness Day Project:</b> Organize a senior citizens' day event on June 15th to raise awareness about elder abuse and provide resources and support for older adults in the community.</ul>"
-    }
-  },
-  {
-    "pageNumber": "179",
-    "component": "ChapterTitle",
-    "data": {
-      "profileTitle": "Club Officials of 2024-25"
     }
   }
 ]
