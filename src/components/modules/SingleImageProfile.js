@@ -9,8 +9,8 @@ const SingleImageProfile = ({
   profileText,
   pageHeader,
 }) => {
-  const cardWidth1 = "13rem";
-  const cardHeight1 = "95%";
+  const cardWidth1 = "14rem";
+  const cardHeight1 = "98%";
   return (
     <Container fluid className="p-0">
       <Row>
@@ -18,7 +18,7 @@ const SingleImageProfile = ({
       </Row>
       <Row>
         {/* First row */}
-        <Col md={12} style={{ marginTop: "-35px" }}>
+        <Col md={12} style={{ marginTop: "-35px",}}>
           <Profilecard
             imageSource={imageSource}
             profileTitle={profileTitle}

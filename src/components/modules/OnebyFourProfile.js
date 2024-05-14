@@ -15,7 +15,7 @@ const OnebyFourProfile = ({
   pageHeader,
   pageSubHeader,
   profileSubTitle,
-  profileData, // Array of profile data
+  profileData = [], // Ensure profileData is defined and initialized as an array
 }) => {
   const cardWidth1 = "10rem";
   const cardHeight1 = "45%";
@@ -43,20 +43,19 @@ const OnebyFourProfile = ({
       </Row>
       {/* Second row */}
       <Row className="four-profilecards">
-        {profileData &&
-          profileData.map((profile, index) => (
-            <Col key={index} md={3} style={{ marginTop: "5px" }} xs={3}>
-              <Profilecard
-                imageSource={profile.imageSource}
-                profileTitle={profile.profileTitle}
-                profileSubTitle={`<div style="font-size: 6px;">${profile.profileSubTitle}</div>`}
-                cardWidth={profile.cardWidth}
-                cardHeight={profile.cardHeight}
-                imageWidth={profile.imageWidth}
-                imageHeight={profile.imageHeight}
-              />
-            </Col>
-          ))}
+        {profileData?.map((profile, index) => (
+          <Col key={index} md={3} style={{ marginTop: "5px" }} xs={3}>
+            <Profilecard
+              imageSource={profile.imageSource}
+              profileTitle={profile.profileTitle}
+              profileSubTitle={`<div style="font-size: 6px;">${profile.profileSubTitle}</div>`}
+              cardWidth={profile.cardWidth}
+              cardHeight={profile.cardHeight}
+              imageWidth={profile.imageWidth}
+              imageHeight={profile.imageHeight}
+            />
+          </Col>
+        ))}
       </Row>
     </Container>
   );

@@ -1,9 +1,11 @@
 .album-web {
+  display: flex;
+  justify-content: center;
+  align-items: center;
   text-align: center;
   background-size: cover;
   background-repeat: no-repeat;
-  height: 100%;
-  width: 100%;
+  height: 100vh;
 }
 
 .page {
@@ -60,7 +62,7 @@
   bottom: 0;
   left: 10px;
   right: 10px;
-  width: calc(100% -20px);
+  width: calc(100% - 20px);
   height: 20px;
   display: flex;
   align-items: center;
@@ -70,7 +72,8 @@
   font-size: 28px;
   color: #fff;
   --r: 0.9em;
-  padding-inline: calc(var(--r) + 0.3em);
+  padding-left: calc(var(--r) + 0.3em);
+  padding-right: calc(var(--r) + 0.3em);
   clip-path: polygon(
     0 0,
     100% 0,
@@ -110,6 +113,29 @@
 .profile-text p + p {
   margin-top: 5px; /* adjust this value to control the gap between paragraphs */
 }
+
+.zoom-buttons {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 1000;
+}
+
+.zoom-buttons button {
+  background-color: blue;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin-right: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Change button color on hover */
+.zoom-buttons button:hover {
+  background-color: lightblue;
+}
+
 
 @media (max-width: 790px) {
   .album-web {

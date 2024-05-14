@@ -2,6 +2,9 @@ import React, { useState, useEffect, useRef } from "react";
 import HTMLFlipBook from "react-pageflip";
 import "../style/Mybook.css";
 import flipbookData from "../data/innerWheel.json";
+import Zoom from "./Zoom";
+import flipbookData01 from "../data/innerWheel01.json";
+import flipbookData02 from "../data/innerWheel02.json";
 
 const PageCover = React.forwardRef(({ imageSource, children }, ref) => {
   return (
@@ -31,7 +34,7 @@ const Page = React.forwardRef((props, ref) => {
           <div className="logo rounded-circle border bg-primary">
             <img
               className="logo rounded-circle border bg-primary"
-              src="/images/innerwheel/logonew.jpg"
+              src="/images/innerwheel/logo.png"
               alt="Logo"
             />
           </div>
@@ -64,7 +67,12 @@ function MyBook(props) {
   useEffect(() => {
     // Fetch data from JSON file
     // Assuming flipbookData.json is an array of page objects
-    setPages(flipbookData);
+    const fullflipbookData = flipbookData.concat(
+      flipbookData01,
+      flipbookData02
+    );
+
+    setPages(fullflipbookData);
 
     // Attach event listener for arrow key navigation
     const handleKeyDown = (event) => {
@@ -93,9 +101,12 @@ function MyBook(props) {
     };
   }, []);
 
+  const [zoomLevel, setZoomLevel] = useState(1);
+
   return (
     <div className="bg-container">
       <div className="album-web">
+        <Zoom zoomLevel={zoomLevel} setZoomLevel={setZoomLevel} />
         <HTMLFlipBook
           width={450}
           height={585}
@@ -105,13 +116,18 @@ function MyBook(props) {
           maxHeight={1350}
           showCover={true}
           flippingTime={1000}
-          style={{ margin: "0 auto", overflow: "hidden" }}
+          style={{
+            margin: "0 auto",
+            transform: `scale(${zoomLevel})`,
+            transition: "transform 0.5s ease-in-out",
+          }}
           maxShadowOpacity={0.5}
           maxOpacity={10}
           ref={pageFlipRef}
         >
-          <PageCover imageSource="/images/innerwheel/coverpage.png"></PageCover>
-
+          <PageCover imageSource="/images/innerwheel/coverpage.png">
+            Cover Page
+          </PageCover>
           {pages.map((page, index) => {
             const Component = React.lazy(() => import(`./${page.component}`));
             return (
@@ -122,7 +138,7 @@ function MyBook(props) {
                 key={index}
               >
                 {/* Render the component for this page */}
-                <div>
+                <div id={`page-${index}`}>
                   <React.Suspense fallback={<div>Loading...</div>}>
                     <Component {...page.data} />
                   </React.Suspense>
@@ -130,8 +146,10 @@ function MyBook(props) {
               </Page>
             );
           })}
-          <PageCover>Thank You</PageCover>
+          <PageCover imageSource="/images/innerwheel/lastcover.png"></PageCover>
         </HTMLFlipBook>
+        <br />
+        {/* <button onClick={downloadPdf}>Download as PDF</button> */}
         <br />
         <br />
       </div>
