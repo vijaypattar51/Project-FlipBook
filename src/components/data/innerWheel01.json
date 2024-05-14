@@ -365,5 +365,389 @@
         }
       ]
     }
+  },
+  {
+    "pageNumber": "8",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "IIW EXECUTIVE",
+      "pageText": "<style>table { border-collapse: collapse; width: 100%; } th, td { border: 1px solid black; padding: 0px; padding-left:5px } th { background-color: #f2f2f2; }</style><table > <tr> <td>president</td> <td>Mamta Gupta</td> </tr> <tr> <td>Vice-president</td> <td>Kay Morland</td> </tr> <tr> <td>IIW Past President</td> <td>Trish Douglas</td> </tr> <tr> <td>Treasurer</td> <td>Rashmi Sharma</td> </tr> <tr> <td>Constitution Chairman</td> <td>Patricia Mary Hilton</td> </tr> <style>table { border-collapse: collapse; width: 100%; } th, td { border: 1px solid black; padding: 0px; padding-left:5px } th { background-color: #f2f2f2; }</style><table > <tr> <td>Alyssandra Skerrett</td> <td>New Zealarland</td> </tr> <tr> <td>Ann Acaster</td> <td>GB&I</td> </tr> <tr> <td>Donatella Polizzi Nicolich </td> <td>Italy</td> </tr> <tr> <td>Elena Zaharieva</td> <td>Bulgaria</td> </tr> <tr> <td>Emily Duterte</td> <td>Philippines</td> </tr> <tr> <td>Iclal Kardicali</td> <td>Turkey</td> </tr> <tr> <td>Iman El Bashar</td> <td>Egypt and jordon</td> </tr> <tr> <td>Juanita Lee</td> <td>Malaysia</td> </tr> <tr> <td>Lynne Davine</td> <td>Australia</td> </tr> <tr> <td>Nnenna Opebiy</td> <td>Nigeria</td> </tr> <tr> <td>Paulette Dewinter-De Soete</td> <td>Belgium & Luxembourg</td> </tr> <tr> <td>Surjit Kaur</td> <td>India</td> </tr> <tr> <td>Susanne Metelerkamp Cappenberg Beetz</td> <td>Netherland</td> </tr> <tr> <td>Tracy Van Eeden</td> <td>South Africa</td> </tr> <tr> <td>Ursula Eigenmann</td> <td>Switzerland</td> </tr> <tr> <td>Valentina Serrano</td> <td>Mexico</td> </tr>  <h3>International Governing Body</h3>  <style>table { border-collapse: collapse; width: 100%; } th, td { border: 1px solid black; padding: 0px; padding-left:5px } th { background-color: #f2f2f2;} </style><table> <tr> <td>Editor/Media Manager</td> <td>Rajni Katia</td> </tr> <h3>Editor/Media Manager</h3> </table>"
+    }
+  },
+  {
+    "pageNumber": "09",
+    "component": "FourBy1Data",
+    "data": {
+      "pageTitle": "Association Executive Committee 2024-25",
+      "fourby1data": [
+        {
+          "imagesrc": "/images/innerwheel/pi7.png",
+          "line1": "ASSOCIATION PRESIDENT & NATIONAL REPRESENTATIVE",
+          "line2": "MRS. SUNITA JAIN (DISTRICT 305) ",
+          "line3": "T-1, T-3, Parikalp Home, A- 37/38, Harishankar Puram,  Gwalior - 474002 (MP), India,+91 9425115409, 9244984451, iwindiasunitajainap@gmail.com, jainsunita.iwc@gmail.com"
+        },
+        {
+          "imagesrc": "/images/innerwheel/pi6.png",
+          "line1": "ASSOCIATION VICE PRESIDENT & DEPUTY NATIONAL REPRESENTATIVE",
+          "line2": " MRS. JYOTI MAHIPAL (DISTRICT 329)",
+          "line3": "PS Astoria, 12 A, Rawdon Street, 8th Floor,  Kolkata - 700017, India , +91 9748414168,jvmahipal329@gmail.com"
+        },
+        {
+          "imagesrc": "/images/innerwheel/pi5.png",
+          "line1": "IMMEDIATE PAST ASSOCIATION PRESIDENT",
+          "line2": "MRS. PREETI GUGNANI (DISTRICT 301) ",
+          "line3": "399/19, Green Road, Rohtak - 124001, (Haryana), India, +91 9991260000, 7506200000 ,iwindiapreetigugnani@gmail.com, preetigugnani@gmail.com"
+        },
+        {
+          "imagesrc": "/images/innerwheel/pi4.png",
+          "line1": "HONORARY ASSOCIATION SECRETARY",
+          "line2": "DR. URVASHI MITTAL (DISTRICT 301)",
+          "line3": "Farm 8 - D, Hari Villa, North Drive, DLF Chhatarpur Farms, New Delhi - 110074, India, +91 9873574129, iwurvashi@gmail.com, iwindurvashi@gmail.com "
+        }
+      ]
+    }
+  },
+  {
+    "pageNumber": "10",
+    "component": "FourBy1Data",
+    "data": {
+      "pageTitle": "Association Executive Committee 2024-25",
+      "fourby1data": [
+        {
+          "imagesrc": "/images/innerwheel/pi3.png",
+          "line1": "HONORARY ASSOCIATION TREASURER",
+          "line2": "MRS. RACHANA M MALPANI (DISTRICT 313) ",
+          "line3": "Malpani House, IG Road, Sangamner - 422605, District Ahmeadnagar, Maharashtra,+91 9822322164,rachnamalpanidist313@gmail.com"
+        },
+        {
+          "imagesrc": "/images/innerwheel/pi2(1).png",
+          "line1": "ASSOCIATION CCCC",
+          "line2": "MRS. AZHAGU ANNAMALAI (DISTRICT 323) ",
+          "line3": "180, Kapaleshwarar Nagar Beach Main Road, Kapaleshwarar Nagar, Neelangarai, Chennai - 600115, India, +91 9381030963 / 9566054020, azhagu.annamalai@gmail.com"
+        },
+        {
+          "imagesrc": "/images/innerwheel/pi1.png",
+          "line1": "NATIONAL EDITOR",
+          "line2": "MRS. ANITA JAIN (DISTRICT 301) ",
+          "line3": "1104, D-3, D Block, The Pranayam, Sector 82 - 85, Faridabad-121002, (Haryana), India, +91 99110086060,anitajain0308@gmail.com"
+        }
+      ]
+    }
+  },
+  {
+    "pageNumber": "87",
+    "component": "FourColumnTable",
+    "data": {
+      "profileTitle": "INTERNATIONAL INNER WHEEL CONVENTIONS",
+      "tableHeader": ["YEAR", "CONVENTION", "VENUE", "I.I.W.PRESIDENT"],
+      "tableRows": [
+        {
+          "column1": "1970",
+          "column2": "I",
+          "column3": "Hague",
+          "column4": "Helena Foster,GB&I"
+        },
+        {
+          "column1": "1973",
+          "column2": "II",
+          "column3": "Copenhagen",
+          "column4": "Brite Fangel,Denmark"
+        },
+        {
+          "column1": "1976",
+          "column2": "III",
+          "column3": "Sydney",
+          "column4": "Gwen Davles, Austrillia"
+        },
+        {
+          "column1": "1979",
+          "column2": "IV",
+          "column3": "Brighton",
+          "column4": "Elizbeth Bier Reitsma,Netherlands"
+        },
+        {
+          "column1": "1982",
+          "column2": "V",
+          "column3": "Paris",
+          "column4": "Jenette Petit,GB&I"
+        },
+        {
+          "column1": "1985",
+          "column2": "VI",
+          "column3": "Oriando",
+          "column4": "Ragnhild Oglaend,Norway"
+        },
+        {
+          "column1": "1988",
+          "column2": "VII",
+          "column3": "Stavanger",
+          "column4": "Dora Bailey,GB&I"
+        },
+        {
+          "column1": "1991",
+          "column2": "VIII",
+          "column3": "Hague",
+          "column4": "Margaret Spenning,Norway"
+        },
+        {
+          "column1": "1994",
+          "column2": "IX",
+          "column3": "Sydney",
+          "column4": "Anita Agrawal,India"
+        },
+        {
+          "column1": "1997",
+          "column2": "X",
+          "column3": "Berlin",
+          "column4": "Beth Mcneill,New Zealand"
+        },
+        {
+          "column1": "2000",
+          "column2": "XI",
+          "column3": "Stockholm",
+          "column4": "Lillan Pettigrew,Canada"
+        },
+        {
+          "column1": "2003",
+          "column2": "XII",
+          "column3": "Florence",
+          "column4": "Solveing Svensson,Sweden"
+        },
+        {
+          "column1": "2006",
+          "column2": "XIII",
+          "column3": "New Zealand",
+          "column4": "Ema Fandal,Norway"
+        },
+        {
+          "column1": "2009",
+          "column2": "XIV",
+          "column3": "Malaysia",
+          "column4": "Suzanne Veilsen,Denmark"
+        },
+        {
+          "column1": "2012",
+          "column2": "XV",
+          "column3": "Istanabul",
+          "column4": "Catharine Refabet"
+        },
+        {
+          "column1": "2015",
+          "column2": "XVI",
+          "column3": "Denmark",
+          "column4": "Abha Gupta,India"
+        },
+        {
+          "column1": "2018",
+          "column2": "XV",
+          "column3": "Australia",
+          "column4": "Dr.Kapila Gupta"
+        },
+        {
+          "column1": "2021",
+          "column2": "XVI",
+          "column3": "India",
+          "column4": "Dr.Bina Vyas"
+        },
+        {
+          "column1": "2024",
+          "column2": "XVII",
+          "column3": "Manchester",
+          "column4": "Trish Douglas"
+        }
+      ]
+    }
+  },
+  {
+    "pageNumber": "88",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "Association of IW Districts in India",
+      "pageText": "<p>Associations were formed in the year 1976 & affiliated to International Inner Wheel comprising of all the Inner Wheel Clubs spread in 27 Inner Wheel Districts all over India.</p> <style>table { border-collapse: collapse; width: 100%; } th, td { border: 1px solid black; padding: 0px; padding-left:5px } th { background-color: #f2f2f2; }</style><table > <tr> <td>District 298</td> <td>Tamil Nadu,Pondicherry</td> </tr> <tr> <td>District 301</td> <td>Delhi,Haryana,Uttar Pradesh</td> </tr> <tr> <td>District 302</td> <td>Andhra Pradesh</td> </tr> <tr> <td>District 303</td> <td>Maharashtra</td> </tr> <tr> <td>District 304</td> <td>Madhya Pradesh,Gujarat</td> </tr> <tr> <td>District 305</td> <td>Madhya Pradesh,Rajasthan, Gujarat</td> </tr> <tr> <td>District 306</td> <td>Gujarat,Maharashtra,Daman&Diu</td> </tr> <tr> <td>District 307</td> <td>Punjab,Himachal Pradesh,J&K</td> </tr> <tr> <td>District 308</td> <td>Chandigarh,Haryana,Himachal Pradesh,Punjab,Uttar Pradesh,Uttarakhand</td> </tr> <tr> <td>district 309</td> <td>Haryana,Punjab,Rajasthan</td> </tr> <tr> <td>District 310</td> <td>Uttar Pradesh</td> </tr> <tr> <td>District 311</td> <td>Uttar Pradesh,Uttarakhand</td> </tr> <tr> <td>District 312</td> <td>Uttar Pradesh,Madhya Pradesh</td> </tr> <tr> <td>District 313</td> <td>Maharashtra</td> </tr> <tr> <td>Dristrict 314</td> <td>Maharashtra</td> </tr> <tr> <td>District 315</td> <td>Andhra Pradesh</td> </tr> <tr> <td>District 316</td> <td>Karnataka,Andhra Pradesh</td> </tr> <tr> <td>District 317</td> <td>Karnataka,Maharashtra,Goa</td> </tr> <tr> <td>District 318</td> <td>Karnataka</td> </tr> <tr> <td>District 319</td> <td>Karnataka,Andhra Pradesh</td> </tr> <tr> <td>District 320</td> <td>Tamil Nadu,Kerala</td> </tr> <tr> <td>District 321</td> <td>Kerala,Tamil Nadu</td> </tr> <tr> <td>District 323</td> <td>Tamil Nadu</td> </tr> <tr> <td>District 324</td> <td>Assam,Meghalaya,West Bengal,Sikkim,& Nagaland</td> </tr> <tr> <td>District 325</td> <td>Bihar,Jharkhand</td></tr> <tr> <td>District 326</td> <td>Odisha,Chhattisgarh,Madhya Pradesh</td> </tr> <tr> <td>District 329</td> <td>West Bengal,Andaman Nicobar</td> </tr> </table>"
+    }
+  },
+  {
+    "pageNumber": "89",
+    "component": "FiveColumnTable",
+    "data": {
+      "profileTitle": "TRIENNIAL CONFERENCE HELD",
+      "tableHeader": [
+        "YEAR",
+        "TRIENNIAL CONFERENCE",
+        "VENUE",
+        "ASSO.PRESIDENT",
+        "DISTRICT"
+      ],
+      "tableRows": [
+        {
+          "column1": "76-77",
+          "column2": "I",
+          "column3": "Bombay",
+          "column4": "Raksha Mehta",
+          "column5": "314"
+        },
+        {
+          "column1": "79-80",
+          "column2": "II",
+          "column3": "Bhopal",
+          "column4": "Saroj Lalwani",
+          "column5": "304"
+        },
+        {
+          "column1": "82-83",
+          "column2": "III",
+          "column3": "Trivandrum",
+          "column4": "Muriel Sikumaran",
+          "column5": "321"
+        },
+        {
+          "column1": "85-56",
+          "column2": "IV",
+          "column3": "Delhi",
+          "column4": "Shubh Manchanda",
+          "column5": "301"
+        },
+        {
+          "column1": "88-89",
+          "column2": "V",
+          "column3": "Vijaywada",
+          "column4": "Maitri Gandhi",
+          "column5": "302"
+        },
+        {
+          "column1": "91-92",
+          "column2": "VI",
+          "column3": "Bombay",
+          "column4": "Asha Bajaj",
+          "column5": "314"
+        },
+        {
+          "column1": "94-95",
+          "column2": "VII",
+          "column3": "Cochin",
+          "column4": "Vimal Abraham",
+          "column5": "321"
+        },
+        {
+          "column1": "97-98",
+          "column2": "VIII",
+          "column3": "Coimbatore",
+          "column4": "Shanta Mooken",
+          "column5": "320"
+        },
+        {
+          "column1": "00-01",
+          "column2": "IX",
+          "column3": "Chennai",
+          "column4": "Kamala Radhakrishnan",
+          "column5": "323"
+        },
+        {
+          "column1": "03-04",
+          "column2": "X",
+          "column3": "Pune",
+          "column4": "Roshan Chindy",
+          "column5": "313"
+        },
+        {
+          "column1": "06-07",
+          "column2": "XI",
+          "column3": "Mumbai",
+          "column4": "Dr.Pallavi Shah",
+          "column5": "314"
+        },
+        {
+          "column1": "09-10",
+          "column2": "XII",
+          "column3": "Varanasi",
+          "column4": "Nandini Bhargava",
+          "column5": "312"
+        },
+        {
+          "column1": "12-13",
+          "column2": "XIII",
+          "column3": "Hyderabad",
+          "column4": "SaritanLunani",
+          "column5": "302"
+        },
+        {
+          "column1": "15-16",
+          "column2": "XIV",
+          "column3": "Kolkata",
+          "column4": "Mamta Agarwal",
+          "column5": "329"
+        },
+        {
+          "column1": "18-19",
+          "column2": "XV",
+          "column3": "Pune",
+          "column4": "Smita Pingale",
+          "column5": "313"
+        },
+        {
+          "column1": "21-22",
+          "column2": "XVI",
+          "column3": "Varanasi",
+          "column4": "Saroj Katiyar",
+          "column5": "311"
+        },
+        {
+          "column1": "24-25",
+          "column2": "XVII",
+          "column3": "Delhi",
+          "column4": "Sunita Jain",
+          "column5": "305"
+        }
+      ]
+    }
+  },
+  {
+    "pageNumber": "160",
+    "component": "ChapterTitle",
+    "data": {
+      "profileTitle": "MONTH-WISE PROJECT DIARY"
+    }
+  },
+  {
+    "pageNumber": "161",
+
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "MONTH WISE PROJECT DIARY ",
+      "pageText": "<h6 style='text-align:center; color:blue;'>PROJECTS FOR THE YEAR 2023-24  </h6> <h6 style='background-color:blue; text-align:center;'> IIW THEME-SHINE A LIGHT ASSOCIATION GOAL-TRAIL BLAZER</h6> <p><b>Dear Presidents,</b> </p> <p> You can select the project from the Month wise project diary Carry out the project according to the need in addition to your continuity projects.</p> <p> <b> Note: </b>Plan for joint projects with nearby clubs in large scale. For branding of inner Wheel, always put Inner Wheel logo and banner in projects. <p style='color:blue;'> APRIL TO JUNE:</p> <p><ol><li>Get old material from outgoing President to get some idea regarding work as President. <li>Plan budget for the year with the help of outgoing President and outgoing and incoming Treasurer.</li> <li>Attend the E-COTI program, and District Assembly.</p>  "
+    }
+  },
+  {
+    "pageNumber": "162",
+
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": " ",
+      "pageText": " <p style='color:blue;'> JULY-EARTH CARE MONTH </p> Installation ceremony of new team and induct new members. Strive towards increasing membership. Send installation report in brief along with one photo in the given format only by mail to District Secretary (Do not send hard copies of report or photos)</p>  <p><b>Keep our Forests Green, Keep our Oceans Blue, Make our Planet a better place to Live In'. </b></p> <p><ul> <li>Slogan of this month is 'plant a Tree and Plant a Hope for Future' </li> <li> Project Brighten lives'- A centenary project to celebrate 100 years of inner Wheel. An environmental project to fit with the resources of clubs or districts - 'Shine a light' on improving public areas for community enjoyment.</li><li> Planting trees will help our environment as climate is changing rapidly- from   unseasonal heatwaves and rain to extreme floods,storms,wildfires and prolonged droughts.</li>  <li> cultivate the students to form mini forests in the premises of schools and colleges with help of forest department.</li><li>Workshops on kitchen gardens, water harvesting system and gorbage to garden-orgcnic own sapling. from seeds to grow their own sapling. </li></ul></p> "
+    }
+  },
+  {
+    "pageNumber": "163",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "",
+      "pageText": "<p><ul><li>Seed bombing can be done with the guidance of agricultural officers.</li></ul></p><p><ul><li>Plant trees in school and college gardens, roadsides, take the help of forest department for providing plants.</li></ul></p><p><ul><li>Plan for tree parks and provide benches and walking paths at gardens with the help of city development authority.</li></ul></p><p style='color:blue;'><b>Reduce, Reuse, Repair and Recycle</b></p><p><ul><li>Public Awareness campaigns on ban on plastic.</li></ul></p><p><ul><li>Plastic free educational institutes and offices - Awareness program in offices, schools and colleges on plastic polluters (plastic covers, used Bisleri bottles, plastic food containers, plastic glasses, plates etc.)</li></ul></p><p><ul><li>Awareness program on waste management, segregation and proper disposal of waste etc.</li></ul></p><p style='color:blue;'><b>Conservation of Water:</b></p><p style='color:black;'><b>Water conservation projects can be done anywhere and in any kind of structure.</b></p><p><ul><li>Rainwater harvesting, grey water recycling (recycle the used water for reusing)</li></ul></p><p><ul><li>Increased ground water banking and conjunctive use.</li></ul></p>"
+    }
+  },
+  {
+    "pageNumber": "164",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "",
+      "pageText": "<p style='color:blue;'><b>Reduce, Reuse, Repair and Recycle</b></p><p><ul><li>Create awareness of solar energy. Promote usage and installation of solar panels, street lights, heaters, solar energy based equipments.</li></ul></p><p style='color:blue;'><b>Garbage to garden</b></p><p><ul><li>Composting is an effective step towards the green future.</li></ul></p><p><ul><li>Projects on recycling and composting of waste of garden and kitchen.</li></ul></p><p style='color:blue;'><b>Clean Drinking Water</b></p><p><ul><li>Saving water campaign.</li></ul></p><p><ul><li>Talks on water pollution, R.O.V's, other methods of awareness.</li></ul></p><p style='color:blue;'><b>AUGUST</b></p><p style='color:black;'><b>Expansion of Inner Wheel</b></p><p style='color:black;'><b>Action Goal</b></p><p>Each one - Reach One -Induct One</p><p>Collection of membership fees and remitting to district by Club Treasurer.</p><p>Arrange lectures on Inner Wheel information for new members with the help of Club CCC. Publish the Inner Wheel projects at newspaper and social media.</p>"
+    }
+  },
+  {
+    "pageNumber": "165",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "",
+      "pageText": "<p style='color:blue;'><b>Membership Growth</b></p><p><ul><li>Inspire the members to bring new eligible members. Let us focus on youngsters and professionals. Attracting new members - increasing members in a club.</li></ul></p><p><ul><li>Club should be honor the members wo have bring the new members. It will be inspiring for all.</li></ul></p><p><ul><li>Increase in the club membership by 20%</li></ul></p><p><ul><li>Retention of old members in club by 95%</li></ul></p><p><ul><li>Sponsor a new Inner Wheel club and New Gen clubs in your neighborhood.</li></ul></p><p><ul><li>Every existing club should add a minimum of 10 new members. Recruit new members, retain current members and invite former members to rejoin.</li></ul></p><p style='color:blue;'><b>Observe World Breast feeding awareness promotion week</b></p><p><ul><li>Hang the posters of Breast feeding guidance, benefits, educate the mothers etc. in hospitals, lactation rooms at bus stands, railway stations etc.</li></ul></p><p><ul><li>Providing nutrition kit to lactating members.</li></ul></p><p><ul><li>Promote awareness of human milk bank - Donating breast milk by lactating mothers.</li></ul></p>"
+    }
   }
 ]
