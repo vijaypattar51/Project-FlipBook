@@ -167,7 +167,7 @@
         { "label": "Date of registration", "value": "9/2/93" },
         { "label": "District chairman", "value": "Mrs.Manik Jadhav" },
         { "label": "Charter president", "value": "Mrs.Sneha Godakhindi" },
-        { "label": "Members as on 30-4-23", "value": "78" }
+        { "label": "Members as on 30-4-24", "value": "78" }
       ],
       "presidents": [
         {
@@ -214,12 +214,12 @@
     "data": {
       "name": "Inner Wheel Club of Panjim",
       "tableData": [
-        { "label": "Charter Number", "1770": "" },
-        { "label": "Date of formation", "13/07/73": "" },
-        { "label": "Date of registration", "22/10/73": "" },
-        { "label": "District chairman", "": "" },
-        { "label": "Members as on 30-4-23", "Mrs.Celilia Menezens": ""},
-        { "label": "Members as on 30-4-23", "44": "" }
+        { "label": "Charter Number", "value": "1770" },
+        { "label": "Date of formation", "value": "13/07/73" },
+        { "label": "Date of registration", "value": "22/10/73" },
+        { "label": "District chairman", "value": "" },
+        { "label": "Charter president", "value": "Mrs.Celilia Menezens"},
+        { "label": "Members as on 30-4-24", "value": "44" }
       ],
       "presidents": [
         {
@@ -267,12 +267,12 @@
     "data": {
       "name": "INNER WHEEL CLUB OF MARGAO  ",
       "tableData": [
-        { "label": "Charter Number", "2274": "" },
-        { "label": "Date of formation", "10/1/79": "" },
-        { "label": "Date of registration", "23/2/79": "" },
-        { "label": "District chairman", "Mrs.Uma Ulkal": "" },
-        { "label": "Charter president", "Vanita Naik": "" },
-        { "label": "Members as on 30-4-23", "71": "" }
+        { "label": "Charter Number", "value": "2274" },
+        { "label": "Date of formation", "value": "10/1/79" },
+        { "label": "Date of registration", "value": "23/2/79" },
+        { "label": "District chairman", "value": "Mrs.Uma Ulkal" },
+        { "label": "Charter president", "value": "Vanita Naik" },
+        { "label": "Members as on 30-4-24", "value": "71" }
       ],
       "presidents": [
         {
@@ -319,12 +319,12 @@
     "data": {
       "name": "Hubli North",
       "tableData": [
-        { "label": "Charter Number", "7058": "" },
-        { "label": "Date of formation", "14//5/21": "" },
-        { "label": "Date of registration", "19/5/21": "" },
-        { "label": "District chairman", "Dr.Jyoti Patil": "" },
-        { "label": "Charter president", "Dr.Uma Dhotrad": "" },
-        { "label": "Members as on 30-4-23", "20": "" }
+        { "label": "Charter Number", "value": "7058" },
+        { "label": "Date of formation", "value": "14//5/21" },
+        { "label": "Date of registration", "value": "19/5/21" },
+        { "label": "District chairman", "value": "Dr.Jyoti Patil" },
+        { "label": "Charter president", "value": "Dr.Uma Dhotrad" },
+        { "label": "Members as on 30-4-24", "value": "20" }
       ],
       "presidents": [
         {
@@ -371,12 +371,12 @@
     "data": {
       "name": "Inner wheel club of Mapuca  ",
       "tableData": [
-        { "label": "Charter Number", "4641": "" },
-        { "label": "Date of formation", "5/09/96": "" },
-        { "label": "Date of registration", "26/11/96": "" },
-        { "label": "District chairman", "Jyoti Madiman": "" },
-        { "label": "Charter president", "Mrs.Anjali Wagale": "" },
-        { "label": "Members as on 30-4-23", "33": "" }
+        { "label": "Charter Number", "value": "4641" },
+        { "label": "Date of formation", "value": "5/09/96" },
+        { "label": "Date of registration", "value": "26/11/96" },
+        { "label": "District chairman", "value": "Jyoti Madiman" },
+        { "label": "Charter president", "value": "Mrs.Anjali Wagale" },
+        { "label": "Members as on 30-4-24", "value": "33" }
       ],
       "presidents": [
         {
@@ -418,7 +418,7 @@
     }
   },
   {
-    "pageNumber": "",
+    "pageNumber": "143",
     "component": "Clubofficial",
     "data": {
       "name": "",
