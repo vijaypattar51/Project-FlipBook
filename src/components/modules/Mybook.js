@@ -27,6 +27,8 @@ const Page = React.forwardRef((props, ref) => {
   const { backgroundImage } = props;
   const pageStyle = {
     backgroundImage: backgroundImage ? `url(${backgroundImage})` : "none",
+    width: "100%", // Set width to 100%
+    height: "100%", // Set height to 100%
   };
 
   return (
@@ -68,9 +70,6 @@ function MyBook(props) {
   const [zoomLevel, setZoomLevel] = useState(1);
 
   useEffect(() => {
-    // Fetch data from JSON file
-    // Assuming flipbookData.json is an array of page objects
-    // three array club flipbookData,flipbookData01 & flipbookData02
     const fullflipbookData = flipbookData.concat(
       flipbookData01,
       flipbookData02
@@ -100,6 +99,10 @@ function MyBook(props) {
       window.removeEventListener("keydown", handleKeyDown);
     };
   }, []);
+
+  const handleBookClick = (event) => {
+    event.preventDefault(); // Prevent default behavior
+  };
 
   const downloadPdf = () => {
     const pagesToRender = [];
@@ -150,6 +153,7 @@ function MyBook(props) {
           minHeight={420}
           maxHeight={1350}
           showCover={true}
+          startZIndex={1}
           flippingTime={1000}
           style={{
             margin: "0 auto",
@@ -159,6 +163,7 @@ function MyBook(props) {
           maxShadowOpacity={0.5}
           maxOpacity={10}
           ref={pageFlipRef}
+          onMouseDown={handleBookClick} // Prevent default mouse down behavior
         >
           <PageCover imageSource="/images/innerwheel/coverpage.png"></PageCover>
           {pages.map((page, index) => {
@@ -181,7 +186,7 @@ function MyBook(props) {
           <PageCover imageSource="/images/innerwheel/lastcover.png"></PageCover>
         </HTMLFlipBook>
         <br />
-        <button onClick={downloadPdf}>Download as PDF</button>
+        {/* <button onClick={downloadPdf}>Download as PDF</button> */}
         <br />
         <br />
       </div>
