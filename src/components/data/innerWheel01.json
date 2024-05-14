@@ -1,21 +1,5 @@
 [
   {
-    "pageNumber": "1000",
-    "component": "TwoBy1Data",
-    "data": {
-      "twoby1data": [
-        {
-          "profileTitle": "Talent Show",
-          "imagesrc": "/images/innerwheel/talentshow.jpg"
-        },
-        {
-          "profileTitle": "Association President Mrs Sunita Jain",
-          "imagesrc": "/images/innerwheel/withpresident.jpg"
-        }
-      ]
-    }
-  },
-  {
     "pageNumber": "67",
     "component": "Profile3By3",
     "data": {
@@ -384,7 +368,7 @@
           "imagesrc": "/images/innerwheel/pi7.png",
           "line1": "ASSOCIATION PRESIDENT & NATIONAL REPRESENTATIVE",
           "line2": "MRS. SUNITA JAIN (DISTRICT 305) ",
-          "line3": "T-1, T-3, Parikalp Home, A- 37/38, Harishankar Puram,  Gwalior - 474002 (MP), India,+91 9425115409, 9244984451, iwindiasunitajainap@gmail.com, jainsunita.iwc@gmail.com"
+          "line3": "T-1, T-3, Parikalp Home, A- 37/38, Harishankar Puram,  Gwalior - 474002 (MP), India,+91 9425115409, 9244984451, iwindiasunitajainap@gmail.com"
         },
         {
           "imagesrc": "/images/innerwheel/pi6.png",
@@ -420,7 +404,7 @@
           "line3": "Malpani House, IG Road, Sangamner - 422605, District Ahmeadnagar, Maharashtra,+91 9822322164,rachnamalpanidist313@gmail.com"
         },
         {
-          "imagesrc": "/images/innerwheel/pi2(1).png",
+          "imagesrc": "/images/innerwheel/pi2.png",
           "line1": "ASSOCIATION CCCC",
           "line2": "MRS. AZHAGU ANNAMALAI (DISTRICT 323) ",
           "line3": "180, Kapaleshwarar Nagar Beach Main Road, Kapaleshwarar Nagar, Neelangarai, Chennai - 600115, India, +91 9381030963 / 9566054020, azhagu.annamalai@gmail.com"
@@ -731,7 +715,7 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
-      "pageText": "<p><ul><li>Seed bombing can be done with the guidance of agricultural officers.</li></ul></p><p><ul><li>Plant trees in school and college gardens, roadsides, take the help of forest department for providing plants.</li></ul></p><p><ul><li>Plan for tree parks and provide benches and walking paths at gardens with the help of city development authority.</li></ul></p><p style='color:blue;'><b>Reduce, Reuse, Repair and Recycle</b></p><p><ul><li>Public Awareness campaigns on ban on plastic.</li></ul></p><p><ul><li>Plastic free educational institutes and offices - Awareness program in offices, schools and colleges on plastic polluters (plastic covers, used Bisleri bottles, plastic food containers, plastic glasses, plates etc.)</li></ul></p><p><ul><li>Awareness program on waste management, segregation and proper disposal of waste etc.</li></ul></p><p style='color:blue;'><b>Conservation of Water:</b></p><p style='color:black;'><b>Water conservation projects can be done anywhere and in any kind of structure.</b></p><p><ul><li>Rainwater harvesting, grey water recycling (recycle the used water for reusing)</li></ul></p><p><ul><li>Increased ground water banking and conjunctive use.</li></ul></p>"
+      "pageText": "<p><ul><li>Seed bombing can be done with the guidance of agricultural officers.</li><li>Plant trees in school and college gardens, roadsides, take the help of forest department for providing plants.</li><li>Plan for tree parks and provide benches and walking paths at gardens with the help of city development authority.</li></ul></p><p style='color:blue;'><b>Reduce, Reuse, Repair and Recycle</b></p><p><ul><li>Public Awareness campaigns on ban on plastic.</li><li>Plastic free educational institutes and offices - Awareness program in offices, schools and colleges on plastic polluters (plastic covers, used Bisleri bottles, plastic food containers, plastic glasses, plates etc.)</li><li>Awareness program on waste management, segregation and proper disposal of waste etc.</li></ul></p><p style='color:blue;'><b>Conservation of Water:</b></p><p style='color:black;'><b>Water conservation projects can be done anywhere and in any kind of structure.</b></p><p><ul><li>Rainwater harvesting, grey water recycling (recycle the used water for reusing)</li><li>Increased ground water banking and conjunctive use.</li></ul></p>"
     }
   },
   {
@@ -739,7 +723,7 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
-      "pageText": "<p style='color:blue;'><b>Reduce, Reuse, Repair and Recycle</b></p><p><ul><li>Create awareness of solar energy. Promote usage and installation of solar panels, street lights, heaters, solar energy based equipments.</li></ul></p><p style='color:blue;'><b>Garbage to garden</b></p><p><ul><li>Composting is an effective step towards the green future.</li></ul></p><p><ul><li>Projects on recycling and composting of waste of garden and kitchen.</li></ul></p><p style='color:blue;'><b>Clean Drinking Water</b></p><p><ul><li>Saving water campaign.</li></ul></p><p><ul><li>Talks on water pollution, R.O.V's, other methods of awareness.</li></ul></p><p style='color:blue;'><b>AUGUST</b></p><p style='color:black;'><b>Expansion of Inner Wheel</b></p><p style='color:black;'><b>Action Goal</b></p><p>Each one - Reach One -Induct One</p><p>Collection of membership fees and remitting to district by Club Treasurer.</p><p>Arrange lectures on Inner Wheel information for new members with the help of Club CCC. Publish the Inner Wheel projects at newspaper and social media.</p>"
+      "pageText": "<p style='color:blue;'><b>Reduce, Reuse, Repair and Recycle</b></p><p><ul><li>Create awareness of solar energy. Promote usage and installation of solar panels, street lights, heaters, solar energy based equipments.</li></ul></p><p style='color:blue;'><b>Garbage to garden</b></p><p><ul><li>Composting is an effective step towards the green future.</li><li>Projects on recycling and composting of waste of garden and kitchen.</li></ul></p><p style='color:blue;'><b>Clean Drinking Water</b></p><p><ul><li>Saving water campaign.</li><li>Talks on water pollution, R.O.V's, other methods of awareness.</li></ul></p><p style='color:blue;'><b>AUGUST</b></p><p style='color:black;'><b>Expansion of Inner Wheel</b></p><p style='color:black;'><b>Action Goal</b></p><p>Each one - Reach One -Induct One</p><p>Collection of membership fees and remitting to district by Club Treasurer.</p><p>Arrange lectures on Inner Wheel information for new members with the help of Club CCC. Publish the Inner Wheel projects at newspaper and social media.</p>"
     }
   },
   {
@@ -747,7 +731,98 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
-      "pageText": "<p style='color:blue;'><b>Membership Growth</b></p><p><ul><li>Inspire the members to bring new eligible members. Let us focus on youngsters and professionals. Attracting new members - increasing members in a club.</li></ul></p><p><ul><li>Club should be honor the members wo have bring the new members. It will be inspiring for all.</li></ul></p><p><ul><li>Increase in the club membership by 20%</li></ul></p><p><ul><li>Retention of old members in club by 95%</li></ul></p><p><ul><li>Sponsor a new Inner Wheel club and New Gen clubs in your neighborhood.</li></ul></p><p><ul><li>Every existing club should add a minimum of 10 new members. Recruit new members, retain current members and invite former members to rejoin.</li></ul></p><p style='color:blue;'><b>Observe World Breast feeding awareness promotion week</b></p><p><ul><li>Hang the posters of Breast feeding guidance, benefits, educate the mothers etc. in hospitals, lactation rooms at bus stands, railway stations etc.</li></ul></p><p><ul><li>Providing nutrition kit to lactating members.</li></ul></p><p><ul><li>Promote awareness of human milk bank - Donating breast milk by lactating mothers.</li></ul></p>"
+      "pageText": "<p style='color:blue;'><b>Membership Growth</b></p><p><ul><li>Inspire the members to bring new eligible members. Let us focus on youngsters and professionals. Attracting new members - increasing members in a club.</li><li>Club should be honor the members to have bring the new members. It will be inspiring for all.</li><li>Increase in the club membership by 20%</li><li>Retention of old members in club by 95%</li><li>Sponsor a new Inner Wheel club and New Gen clubs in your neighborhood.</li><li>Every existing club should add a minimum of 10 new members. Recruit new members, retain current members and invite former members to rejoin.</li></ul></p><p style='color:blue;'><b>Observe World Breast feeding awareness promotion week</b></p><p><ul><li>Hang the posters of Breast feeding guidance, benefits, educate the mothers etc. in hospitals, lactation rooms at bus stands, railway stations etc.</li><li>Providing nutrition kit to lactating members.</li><li>Promote awareness of human milk bank - Donating breast milk by lactating mothers.</li></ul></p>"
+    }
+  },
+  {
+    "pageNumber": "166",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<ul><b>Wome Health</b><li>Breast cancer awareness program - Self-examination of breasts training and mammography camps for women.</li></ul><ul><b>Friendship Day Celebration</b><li>Celebrate friendship day at your club with other NGO's and ladies clubs</li><li>Celebrate Independence day. You can donate T-shirts to orphanage children for their march pass.</li><li> We have to focus on child education including academic support, career guidance and skill building, nutrition and hygiene requirements, and health care.</li><li>Provide school fees, uniforms and educational material. Distribute masks to orphanage children</li><li>Organize anti plastic campaign at busy junctions.</li></ul><ul><b>Fund Raining Program - </b>Plan for fund raising events for the financial help for the projects.</ul>"
+    }
+  },
+  {
+    "pageNumber": "167",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<ul><b style='display: block'>SEPTEMBER</b><b style='display: block'>Action Goal</b><b style='display: block'>HEALTH CARE MONTH</b><b>Health -Hygiene- Happiness</b><li>Health Projects and literacy, empowerment and sustainable development. Positive health days 29th September - World Heart Day - 'The first wealth is Health'</li><li><b>Cervical cancer and breast cancer awareness programs - Increase screening camps for breast and cervical cancers and promote early detection.</b></li><li>Organize breast cancer awareness and screening camp.</li><li>Organize cervical cancer awareness and screening camp.</li><li>Organize cervical cancer prevention campaign through seminars - cervical cancer is the only cancer that is preventable and curable with early vaccination.</li><li>Screening - Organize screening camps in rural areas with the help of Gynecologists, health centers etc.</li><li>Distribution of pamphlets/ posters of Dengue prevention.</li><li>Health awareness programs for youngsters/adults in college based on addiction of alcohol, tobacco and other drugs, stress, nutrition and physical activity.</li></ul>"
+    }
+  },
+  {
+    "pageNumber": "168",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": " <ul><li>Take the project of adaption of health care centers. Donation of medical equipment is to government hospitals, primary health care centers at rural based/small towns.</li><li>Provide safety trainings and things to health workers.</li><li>Menstrual Hygiene - Increase awareness and accessibility by audio video or print among adolescent girls about the need and usage of sanitary napkins. Arrange for lectures on menstrual hygiene for adolescent girls in schools and colleges. Ensure safe disposal of sanitary napkins in an environmentally friendly manner is of utmost importance.</li><li>Self-hygiene - Usage of masks, sanitizers, and cleanliness at home and nearby places is necessary. Hand was hand sanitation camps in all possible sections of life.</li><li>Organize health checkup camps like Osteoporosis, Eye Checkup, Cancer detection, Diabetes detection, Anemia checkup and treatment, Dental checkup etc.</li></ul>"
+    }
+  },
+  {
+    "pageNumber": "169",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<ul><b><h3>OCTOBER</h3></b><ul><h4>Action goal</h4<b></ul>Support mental health and well- being .10th October mental Health day.Replace I with WE turn ILLNESS into WELLNESS .Raise awareness about mental health,provide support and resources for those struggling with mental health issues and promote a culture of self -care ,empathy and compassion.</ul><ul><b><li></b>  Hemaglobin check up at schools,colleges,slums & labor colonies at least 2 camps per club.<b></b><li>  Distribution of iron folic acid supplements.</li><b><li></b> Deworming of school children children &adults.</li><b><li></b>  Talk about healthy balanced diet rich in iron, vitamins & minerals in schools, colleges and slum area.</li> Action Goal-\" Learn Today Lead Tomorrow\" Educate a Girl & Brighten the future of Country.<b><li></b>  Open E -learning centers for school children as well as adults.</li><b><li></b> Vacational Courses of e -learning should be introduced at all government aided schools.</li><b><li></b> Organize workshops for adults for tech support & guidance</li>"
+    }
+  },
+  {
+    "pageNumber": "170",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<ul><b><li></b> Collect funds for helping e-learning in orphanages.</ul><ul><b></li></b><li> Volunteer your time to teach basic e-education to unpriveliged students.</li><b><li></b>  Spread awareness through print,audio and visual methods about hazards of tobacco consumption in school children & college students.</li><b><li></b> Focus on good social environment ,moral education , character building, counselling on eradicate drug consumption.</li><b>NOVEMBER</b></b><ul><ul></ul>Action Goal</ul>Conduct club members to attend the upcoming event of multi District ISO & editor meet & rally Swarna Sharadi to be held on 26th November 2023 at Gadag.<li> Emphasis on branding & promotion of inner wheel through advertisements of prominent places in your city.</li><li>  Let's make inner wheel a household name dedicated to spreading Friendship & service.publish all your projects throughout the year in the local news papers and news media.Arrange press conference to highlight IW activities. </li>"
+    }
+  },
+  {
+    "pageNumber": "171",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<ul><li> Posters to be placed at prominent places in the city with emergency phone no.list of police,fire brigade,ambulance,hospitals etc.along with inner wheel club name & logo.pasting laser stickers with IW logos behind the trucks,autos or any vehicles.</li><li>  Branding of inner wheel by adopting roads,traffic islands of signals,gardens,bus stops,and prominent places in the city.Install display bill boards on highway and important road junctions.</li><li>  Distribute cloth bags with inner wheel logos at vegetable market.Donate big canopies/umbrellas with inner wheel logos for vegetable vendors.</li>"
+    }
+  },
+  {
+    "pageNumber": "172",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<h3>World Diabetes Day</h3><ul><li>Awareness camps on diabetes and blood pressure.</li><li>At least a club should conduct one health camp for detection and prevention of diabetes and blood pressure.</li><li>Organize health camps in old age homes, senior citizen clubs, teachers, bank employes etc.</li><li>Organize health camps in villages.</li><br><h4>Action Goal</h4><li>ORPHANGE AND OLD AGE HOME CARE MONTH</li><li>Conquering Loneliness- Spreading Smiles</li><li>Select the incoming club office bearers of your club and send the details to District Secretary and District Vice Chairman.</li><li>Adopt Orphanages/Old Age Homes and fulfill most of their basic needs on urgent basis</li><li>Sponsor food, clean drinking water, clothes, blankets and boarding facilities.</li><li>Provide school fees, educational supplies, and sport equipment's to orphanages.</li><li>Become a personal advocate of a child through mentoring & fostering.</li></ul>"
+    }
+  },
+  {
+    "pageNumber": "173",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<ul><li>Health awareness by checkup and classes by doctors for old age to keep active and boost their morale.</li><li>Visit old age homes, speak to the residents, play games with them and if possible, celebrate a happy occasion with them. Weekly two days of activities to charge up old age people by college students to bridge the generation gap</li><li>Visit Orphanages, focus on prevention of malnourishment in orphans & distribute nutritional food to malnourished orphans.</li><li>Visit remand homes, try to understand the problems of children and treat them with love and affection.</li><li>Organize medical and dental checkup camps for children at orphanages and for elderly at old age homes.</li><li>Hold life skill camps for orphans that include trade skills such as cooking, sewing, painting, singing, fashion designing etc.</li><li>Organize picnics, film shows for the inmates of orphanage and old age homes.</li></ul>"
+    }
+  },
+  {
+    "pageNumber": "174",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<h3>JANUARY</h3><h4>Action Goal</h4><p>Health awareness by checkup and classes by doctors for old age to keep active and boost their morale.</p><h4>Awareness of Government Welfare Schemes Celebrate International Inner Wheel Day on 10th January.</h4><p>Send half yearly reports of club projects to District Chairman, District Secretary & District Vice Chairman with photos by email only.</p><ul><li>Year 2022-23 is a remarkable year for all of us as we are celebrating Golden Jubilee of our District along with 50th District Conference at Kolhapur on 20th and 21st January 2024.</li><li>Motivate members and send maximum registration. IWC Kolhapur Sunrise will be hosting both the events.</li><li> Send the club information form (received from IIW) duly filled with the name and address of incoming club secretary to District Secretary.</li><li>Organize skill training at schools.</li><li>Awareness of free legal services for women & Children,</li></ul>"
+    }
+  },
+  {
+    "pageNumber": "175",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<ul><li>Awareness programs on government schemes for women at villages, labours, mahila mandals, stree shakti groups & slum.</li><li>Celebrate the republic day with school children by arranging lectures, organize public shows of heroes of India.</li><li>Provide wheelchair, walkers, and artificial limbs to physically challenged peoples.</li><li>Visit schools of specially challenged children and distribute things they might need like learning and sport materials etc. Arrange cultural activities, sports etc. for the special schools in and around your place.</li><li>Conduct health checkup camps for the inmates of special schools.</li></ul><h2 style='color:blue;'> FEBRUARY/MARCH</h2><h4>Action Goal</h4><h6 style='color:black;'>STREE SHAKTI MONTH</h6><h6 style='color:black;'>\"We are tough - We are ambitious - We are different\"</h6><ul><li>To encourage more women to startup businesses and thrive, Inner Wheel is designing and entrepreneurial ecosystem to uplift and encourage the women entrepreneurs in the nation.</li></ul>"
+    }
+  },
+  {
+    "pageNumber": "176",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<ul><li>Develop financial literacy and save money coordinate with government officials, banks, MSME to inculcate the knowledge of various funds available and help the poor and needy women to start a small business.</li><li>Invest in income generating activity schemes, skilling projects to all level of women.</li><li>Women entrepreneurs to been courage to increase their online visibility, share experience, information and support each other to achieve success.</li><li>Celebrate International Women's Day with other women organizations and felicitate women achievers in different field. Focus on your club member's health. Arrange yoga or Zumba classes, go for swimming, walking, jogging. Be fit and make your society fit. Organize vocational training programs for women in rural areas and arrange lectures on financial management, empower women with the latest technology used in day-to-day life.</li></ul>"
+    }
+  },
+  {
+    "pageNumber": "177",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<h2 style='color:blue;'>APRIL & MAY</h2><h4>Action Goal</h4><h4>REJUVENATE MONTH</h4><h4>\"Enjoy - Be yourself\"</h4><p>Send half yearly report along with May and June project plans.Attend the District Assembly. Send the names of voting delegates to District Secretary.</p><ul><li>Organize seminars and holiday camps for school children family get together of club members, picnic for a group of economically backward girls.</li><li>Organize career guidance workshops for 10th & 12th girls.</li><li>Arrange fun time meeting in your club, various competitions for your club members along with family.</li><li>Arrange yoga and meditation workshops.</li><li>Arrange friendship exchange programs with other district clubs.</li></ul> "
+    }
+  },
+  {
+    "pageNumber": "178",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<h2 style='color:blue;'>JUNE</h2><h4>Action Goal</h4><h4>The conclusion</h4><h4>\"Start to an end\"</h4><p>Encourage the incoming office bearers to attend the Clubs officers training institute.</p><p>Attend the district assembly in large numbers.</p><p>Donation of notebooks, school fees, and uniforms for the needy children.</p>"
     }
   }
 ]
