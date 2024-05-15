@@ -501,8 +501,88 @@
       ]
     }
   },
+
   {
     "pageNumber": "13",
+    "component": "FourBy1Data",
+    "data": {
+      "pageTitle": "District Executive Committee 2024-25",
+      "fourby1data": [
+        {
+          "imagesrc": "/images/innerwheel/img1.png",
+          "line1": "Dristrict Chairman",
+          "line2": " Mrs. JyothiKiran Das (District 317) ",
+          "line3": "Hotel Aradhana Delux Near Bus Stand And Railway Station, Bagalkot-587101, Karnataka 9945519932 jkmdas@gmail.com"
+        },
+        {
+          "imagesrc": "/images/innerwheel/img2.png",
+          "line1": "Dristrict Vice Chairman",
+          "line2": "Mrs. Utkarsha Patil (District 317)",
+          "line3": "Krutarth Bunglow, Plot No. 140, A2, Nursingh Sarswati Nagar, Nearby Shivaji University, Green Park Society, Kolhapur-416004 Maharastra 9822323396 innerwheelutkarsha29@yahoo"
+        },
+        {
+          "imagesrc": "/images/innerwheel/img3.png",
+          "line1": "AC Member",
+          "line2": "Mrs. Vaishali Lokhande (District 317)",
+          "line3": "8/1620/1, Shiv Satya Niketan, Oppo. Parijat Housing Society, Sangali Road, Ichalkarnji-416115 09822272525 vaishali.lokhande10@gmail.com"
+        },
+        {
+          "imagesrc": "/images/innerwheel/img4.png",
+          "line1": "District Secretary",
+          "line2": "Mrs. Viraj Kotak (District 317)",
+          "line3": "Ashwini Nagar, 3rd Cross Near Geleyar Balaga School, Haveri-5861110, Karanatak 9108295925 virajkotak23@gmail.com"
+        }
+      ]
+    }
+  },
+  {
+    "pageNumber": "14",
+    "component": "FourBy1Data",
+    "data": {
+      "pageTitle": "District Executive Committee 2024-25",
+      "fourby1data": [
+        {
+          "imagesrc": "/images/innerwheel/img5.png",
+          "line1": "District Treasurer",
+          "line2": "Mrs. Harshada Marathe (District 317)",
+          "line3": "C/o Sutanju Sizera Pvt. Ltd. 79, Station Road, Ichalkaranji-416115, Maharastra 9822770250 harshadamarathe6665@gmail.com"
+        },
+        {
+          "imagesrc": "/images/innerwheel/img6.png",
+          "line1": "District  ESO",
+          "line2": "Mrs. Vasundhara Kole (District 317)",
+          "line3": "C.S. No. 237, Nandini Road, Near Ganesh Temple, Shahu Nagar, Jaysingpur-416101 Dist. Kolhapur Maharastra 8888914403 vasundharaiwd317@gmail.com"
+        },
+        {
+          "imagesrc": "/images/innerwheel/img7.png",
+          "line1": "District ISO",
+          "line2": "Mrs. Sahana Paikoti (District 317)",
+          "line3": "#34, Shri Kamakshi, Mukund Nagar, R.N.Shetty RoadGokul road Hubbali 580032 9591568432 svpaikoti@gmail.com"
+        },
+        {
+          "imagesrc": "/images/innerwheel/image8.png",
+          "line1": "District CCCC",
+          "line2": "Mrs. Shalini Chaugule (District 317)"
+        }
+      ]
+    }
+  },
+  {
+    "pageNumber": "15",
+    "component": "FourBy1Data",
+    "data": {
+      "pageTitle": "District Executive Committee 2024-25",
+      "fourby1data": [
+        {
+          "imagesrc": "/images/innerwheel/JotiM.png",
+          "line1": "District CCCC",
+          "line2": "Mrs. PDC Jyothi Madiman (District 317)"
+        }
+      ]
+    }
+  },
+  {
+    "pageNumber": "16",
     "component": "OnebyFourProfile",
     "data": {
       "pageHeader": "District Constitutional & Credential Committee",
@@ -556,7 +636,7 @@
     }
   },
   {
-    "pageNumber": "14",
+    "pageNumber": "17",
     "component": "ChapterTitle",
     "data": {
       "profileTitle": "Profiles & Messages"
