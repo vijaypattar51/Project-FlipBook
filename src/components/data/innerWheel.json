@@ -540,7 +540,7 @@
     "component": "SingleImageProfile",
     "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
     "data": {
-      "pageHeader": "<h7 class=highlight><b>Profile</b></h7>",
+      "pageHeader": "Profile",
       "imageSource": "/images/innerwheel/Trish.jpg",
       "profileTitle": "<h8 class=text-light><b>Trish Douglas</b></h8>",
       "profileSubTitle": "<p class='text-light' style='margin: 1px;'>GB &I</p><p class='text-light' style='margin: 1px;'>IIW presidents- 2023-24</p>",
@@ -558,7 +558,7 @@
     "pageNumber": "17",
     "component": "SingleImageProfile",
     "data": {
-      "pageHeader": "<h7><b>Message</b></h7>",
+      "pageHeader": "<b>Message</b>",
       "imageSource": "/images/innerwheel/Trish.jpg",
       "profileTitle": "<h8 class='text-light'><b>Trish Douglas</b></h8>",
       "profileSubTitle": "<p class='text-light' style='margin: 1px;'>GB &I</p><p class='text-light' style='margin: 1px;'>IIW presidents- 2023-24</p>",
@@ -579,7 +579,7 @@
     "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
     "data": {
       "pageHeader": "<h7 class=highlight><b> ASSOCIATION PRESIDENT’S MESSAGE FOR SOUVENIR</b></h7>",
-      "imageSource": "/images/innerwheel/sunita jain.png",
+      "imageSource": "/images/innerwheel/sunitajain.png",
       "profileTitle": "<h8 class=text-light ><b>Mrs Sunita Jain</b></h8>",
       "profileSubTitle": "<p class='text-light' style='margin: 1px;'>Association President & National Representative 2024-25</p>",
       "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p>Dear District Chairman/ Fellow IW members,<p> <p>At the outset let me congratulate you and all leaders in the District and Clubs for taking over the leadership mantle at this most exciting time in the Inner Wheel calendar. Inner Wheel year 2024-25 is a historic year as it is the first year of the new century where you will be writing the first chapter as District Chairman. </p> <p>Let the leadership be built on the value of integrity and ethics to ensure that you make a difference and set an example for the year ahead. Be a team player as together we can always achieve more. </p> <p>Our success lies in touching more lives and making a difference. Let’s be the harbingers of change. A change from the past to a change to the future and the better. <p> <p>Let us do all that we need to improve our public image. Let the world be told of the good that we do to give a ray of hope for a better tomorrow to so many whose lives we touch. </p>"
@@ -597,8 +597,8 @@
     "component": "SingleImageProfile",
     "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
     "data": {
-      "pageHeader": "<h7 class=highlight><b>MESSAGE FOR THE DIRECTORY</b></h7>",
-      "imageSource": "/images/innerwheel/sunita jain.png",
+      "pageHeader": "<b>MESSAGE FOR THE DIRECTORY</b>",
+      "imageSource": "/images/innerwheel/sunitajain.png",
       "profileTitle": "<h8 class=text-light ><b>Mrs Sunita Jain</b></h8>",
       "profileSubTitle": "<p class='text-light' style='margin: 1px;'>Association President & National Representative 2024-25</p>",
       "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p>Dear District Chairman/ Editor, </p> <p>Accept my greetings on being elected to the post of District Chairman/Editor of _______ for the year 2024-25. </p> <p>I’m happy to share thoughts with you all through your District Directory. This is the first step to show your creativity and devotion towards your post and your organization. District Directory is the most important document in Inner Wheel and very useful tool for communication. I compliment you for your initiative to publish this important tool. </p> <p>I take this opportunity with great pleasure to send good wishes to all the new team leaders and members through this very first publication. I request all Inner Wheel members to invest their time and means in big meaningful projects. May everyone’s efforts help the District to walk towards a successful journey.</p> <p>I hope and pray that the success story of your District touches every heart all over the country and spread the message of affection, friendship and compassion. May god help you to achieve great heights in all your ventures. <p> "
@@ -617,7 +617,7 @@
     "component": "SingleImageProfile",
     "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
     "data": {
-      "pageHeader": "<h7 class=highlight><b>Profile</b></h7>",
+      "pageHeader": "<b>Profile</b>",
       "imageSource": "/images/innerwheel/jyothikiran.jpg",
       "profileTitle": "<h8 class=text-light ><b>Mrs Jyothikiran Mohan Das</b></h8>",
       "profileSubTitle": "<p class='text-light' style='margin: 1px;'>District Chairman 2024-25</p>",
@@ -637,7 +637,7 @@
     "component": "SingleImageProfile",
     "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
     "data": {
-      "pageHeader": "<h7 class=highlight><b>Message</b></h7>",
+      "pageHeader": "<b>Message</b>",
       "imageSource": "/images/innerwheel/jyothikiran.jpg",
       "profileTitle": "<h8 class=text-light ><b>Mrs Jyothikiran Mohan Das</b></h8>",
       "profileSubTitle": "<p class='text-light' style='margin: 1px;'>District Chairman 2024-25</p>",
@@ -665,7 +665,7 @@
     "component": "SingleImageProfile",
     "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
     "data": {
-      "pageHeader": "<h7 class=highlight><b>Profile</b></h7>",
+      "pageHeader": "<b>Profile</b>",
       "imageSource": "/images/innerwheel/DGPhoto.jpg",
       "profileTitle": "<h8 class=text-light ><b>Rtn. Sharad Pai</b></h8>",
       "profileSubTitle": "<p class='text-light' style='margin: 1px;'>District Governor Elect 2024-25</p>",

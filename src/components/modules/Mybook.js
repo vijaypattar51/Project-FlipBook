@@ -93,16 +93,19 @@ function MyBook(props) {
       }
     };
 
+    const handleMouseClick = (event) => {
+      // Prevent flipping page when clicking on the book
+      event.stopPropagation();
+    };
+
     window.addEventListener("keydown", handleKeyDown);
+    window.addEventListener("click", handleMouseClick);
 
     return () => {
       window.removeEventListener("keydown", handleKeyDown);
+      window.removeEventListener("click", handleMouseClick);
     };
   }, []);
-
-  const handleBookClick = (event) => {
-    event.preventDefault(); // Prevent default behavior
-  };
 
   const downloadPdf = () => {
     const pagesToRender = [];
@@ -163,7 +166,6 @@ function MyBook(props) {
           maxShadowOpacity={0.5}
           maxOpacity={10}
           ref={pageFlipRef}
-          onMouseDown={handleBookClick} // Prevent default mouse down behavior
         >
           <PageCover imageSource="/images/innerwheel/coverpage.png"></PageCover>
           {pages.map((page, index) => {
