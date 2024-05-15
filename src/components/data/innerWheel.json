@@ -578,7 +578,7 @@
     "component": "SingleImageProfile",
     "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
     "data": {
-      "pageHeader": "<h7 class=highlight><b> ASSOCIATION PRESIDENT’S MESSAGE FOR SOUVENIR</b></h7>",
+      "pageHeader": "<h5><b> ASSOCIATION PRESIDENT’S MESSAGE FOR SOUVENIR</b></h5>",
       "imageSource": "/images/innerwheel/sunitajain.png",
       "profileTitle": "<h8 class=text-light ><b>Mrs Sunita Jain</b></h8>",
       "profileSubTitle": "<p class='text-light' style='margin: 1px;'>Association President & National Representative 2024-25</p>",
