@@ -540,7 +540,7 @@
     "component": "SingleImageProfile",
     "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
     "data": {
-      "pageHeader": "<h7 class=highlight><b>Profile</b></h7>",
+      "pageHeader": "Profile",
       "imageSource": "/images/innerwheel/Trish.jpg",
       "profileTitle": "<h8 class=text-light><b>Trish Douglas</b></h8>",
       "profileSubTitle": "<p class='text-light' style='margin: 1px;'>GB &I</p><p class='text-light' style='margin: 1px;'>IIW presidents- 2023-24</p>",
@@ -558,7 +558,7 @@
     "pageNumber": "17",
     "component": "SingleImageProfile",
     "data": {
-      "pageHeader": "<h7><b>Message</b></h7>",
+      "pageHeader": "<b>Message</b>",
       "imageSource": "/images/innerwheel/Trish.jpg",
       "profileTitle": "<h8 class='text-light'><b>Trish Douglas</b></h8>",
       "profileSubTitle": "<p class='text-light' style='margin: 1px;'>GB &I</p><p class='text-light' style='margin: 1px;'>IIW presidents- 2023-24</p>",
@@ -578,9 +578,9 @@
     "component": "SingleImageProfile",
     "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
     "data": {
-      "pageHeader": "<h7 class=highlight><b> ASSOCIATION PRESIDENT’S MESSAGE FOR SOUVENIR</b></h7>",
+      "pageHeader": "<h5><b> ASSOCIATION PRESIDENT’S MESSAGE FOR SOUVENIR</b></h5>",
       "imageSource": "/images/innerwheel/sunitajain.png",
-      "profileTitle": "<h8 class=text-light ><b>MRS Sunita Jain</b></h8>",
+      "profileTitle": "<h8 class=text-light ><b>Mrs Sunita Jain</b></h8>",
       "profileSubTitle": "<p class='text-light' style='margin: 1px;'>Association President & National Representative 2024-25</p>",
       "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p>Dear District Chairman/ Fellow IW members,<p> <p>At the outset let me congratulate you and all leaders in the District and Clubs for taking over the leadership mantle at this most exciting time in the Inner Wheel calendar. Inner Wheel year 2024-25 is a historic year as it is the first year of the new century where you will be writing the first chapter as District Chairman. </p> <p>Let the leadership be built on the value of integrity and ethics to ensure that you make a difference and set an example for the year ahead. Be a team player as together we can always achieve more. </p> <p>Our success lies in touching more lives and making a difference. Let’s be the harbingers of change. A change from the past to a change to the future and the better. <p> <p>Let us do all that we need to improve our public image. Let the world be told of the good that we do to give a ray of hope for a better tomorrow to so many whose lives we touch. </p>"
     }
@@ -597,9 +597,9 @@
     "component": "SingleImageProfile",
     "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
     "data": {
-      "pageHeader": "<h7 class=highlight><b>MESSAGE FOR THE DIRECTORY</b></h7>",
+      "pageHeader": "<b>MESSAGE FOR THE DIRECTORY</b>",
       "imageSource": "/images/innerwheel/sunitajain.png",
-      "profileTitle": "<h8 class=text-light ><b>MRS Sunita Jain</b></h8>",
+      "profileTitle": "<h8 class=text-light ><b>Mrs Sunita Jain</b></h8>",
       "profileSubTitle": "<p class='text-light' style='margin: 1px;'>Association President & National Representative 2024-25</p>",
       "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p>Dear District Chairman/ Editor, </p> <p>Accept my greetings on being elected to the post of District Chairman/Editor of _______ for the year 2024-25. </p> <p>I’m happy to share thoughts with you all through your District Directory. This is the first step to show your creativity and devotion towards your post and your organization. District Directory is the most important document in Inner Wheel and very useful tool for communication. I compliment you for your initiative to publish this important tool. </p> <p>I take this opportunity with great pleasure to send good wishes to all the new team leaders and members through this very first publication. I request all Inner Wheel members to invest their time and means in big meaningful projects. May everyone’s efforts help the District to walk towards a successful journey.</p> <p>I hope and pray that the success story of your District touches every heart all over the country and spread the message of affection, friendship and compassion. May god help you to achieve great heights in all your ventures. <p> "
     }
@@ -617,10 +617,10 @@
     "component": "SingleImageProfile",
     "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
     "data": {
-      "pageHeader": "<h7 class=highlight><b>Profile</b></h7>",
-      "imageSource": "/images/innerwheel/Jyoti.jpg",
-      "profileTitle": "<h8 class=text-light ><b>MRS JYOTHIKIRAN MOHAN DAS</b></h8>",
-      "profileSubTitle": "<p class='text-light' style='margin: 1px;'>DISTRICT CHAIRMAN 2024-25</p>",
+      "pageHeader": "<b>Profile</b>",
+      "imageSource": "/images/innerwheel/jyothikiran.jpg",
+      "profileTitle": "<h8 class=text-light ><b>Mrs Jyothikiran Mohan Das</b></h8>",
+      "profileSubTitle": "<p class='text-light' style='margin: 1px;'>District Chairman 2024-25</p>",
       "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p>Jyothikiran Das was born in Mysore and brought up in Bangalore. She is a dynamic and brilliant personality by herself, sweet and Smiling face and Commitment and Dedication at service. She has excelled in academics, cultural activities & sports in School and college. She has completed her MBA in Marketing Management. Her paper Presentation on Depletion of Ozone layer and Water Analysis has bagged state level Awards. She has worked as guest lecturer, Resource person for personality Development Programs, delivered many lectures on cyber crime and women safety & organized state level women conference on women empowerment. She was conferred Adarsha Mahila award and District award for her social service and entrepreneurship. Presently She is the Chairman of renowned ACT Amrita International School.</p> <p>Joining Inner Wheel in 2012-13 and as Club President in 2015-16 she completed 108 projects and her club received Moti Bhai Doshi Award, hosted 42nd District Conference of Samyukta, established open defecation Free Village, First E Shala by donating E Learning software, orchestrated Retina Implantation to an orphan blind girl, organised mass marriage, Women Rally on Save Girl Child and many more ."
     }
   },
@@ -637,10 +637,10 @@
     "component": "SingleImageProfile",
     "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
     "data": {
-      "pageHeader": "<h7 class=highlight><b>Message</b></h7>",
-      "imageSource": "/images/innerwheel/Jyoti.jpg",
-      "profileTitle": "<h8 class=text-light ><b>MRS JYOTHIKIRAN MOHAN DAS</b></h8>",
-      "profileSubTitle": "<p class='text-light' style='margin: 1px;'>DISTRICT CHAIRMAN 2024-25</p>",
+      "pageHeader": "<b>Message</b>",
+      "imageSource": "/images/innerwheel/jyothikiran.jpg",
+      "profileTitle": "<h8 class=text-light ><b>Mrs Jyothikiran Mohan Das</b></h8>",
+      "profileSubTitle": "<p class='text-light' style='margin: 1px;'>District Chairman 2024-25</p>",
       "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p>My Dear Esteemed Inner Wheel Friends,</p> <p>It is with great pleasure and pride that I address you as the chairman of our esteemed service organization. I am committed to serving our organization with dedication, passion, and integrity. I am also excited about the opportunities and challenges that lie ahead in my new role and expect to have your continued support as I embark on this new journey.</p> <p>In Inner Wheel , this year marks the beginning of New Century!!! A new Era of Hope and Positivity!!! Horizon of New dreams and Aspirations!!! Welcome The new Opportunities and Challenges!!! Friends,Birds of the same feather flock together! Give wings to your Dreams!!!!!!!!!! Sky is the limit!!!!With wings of Success and as a team with common goal let us soar high and serve the underprivileged!! Unchi Udaan hi Lakshya he!!!!!</p> <p>As we embark on a mission to make a positive impact on our community, it is imperative that we reflect upon the wise words of Mother Teresa, who emphasized the importance of love in our acts of giving.</p>"
     }
   },
@@ -665,7 +665,7 @@
     "component": "SingleImageProfile",
     "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
     "data": {
-      "pageHeader": "<h7 class=highlight><b>Profile</b></h7>",
+      "pageHeader": "<b>Profile</b>",
       "imageSource": "/images/innerwheel/DGPhoto.jpg",
       "profileTitle": "<h8 class=text-light ><b>Rtn. Sharad Pai</b></h8>",
       "profileSubTitle": "<p class='text-light' style='margin: 1px;'>District Governor Elect 2024-25</p>",
@@ -1221,7 +1221,7 @@
           "imageHeight": "70px"
         },
         {
-          "imageSource": "/images/innerwheel/JyotiKiranDas317.jpg",
+          "imageSource": "/images/innerwheel/jyothikiran.jpg",
           "profileTitle": "<b>Jyothikiran Das</b>",
           "address": "Hotel Anugraha Deluxe, Near Bus stand and Railway Station, BAGALKOT 587101, KARNATAKA",
           "district": "<b>District 317</b>",
@@ -3208,6 +3208,27 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<ul><b>51. World Environment Day:</b> Organize a clean-up event in your community or start a recycling program to raise awareness about the importance of preserving our environment.</ul><ul><b>52. World Health Day:</b> Host a health fair with free screenings and information on various health topics, or organize a fundraiser to support a local health clinic or organization.</ul><ul><b>53. International Day of Families:</b> Create a mentoring program for orphaned children or host a family fun day for senior citizens and their families to promote intergenerational bonding.</ul><ul><b>54. International Day Against Homophobia, Transphobia and Biphobia:</b> Organize a panel discussion or workshop on LGBTQ+ rights and issues, or host a fundraiser for an organization that supports transgender individuals.</ul><ul><b>55. International Day of Older Persons:</b> Plan a day of activities and entertainment for senior citizens in your community, or volunteer at a nursing home to provide companionship and support for elderly residents.</ul><ul><b>56. World Environment Day Project:</b> Organize a community clean-up event on World Environment Day (June 5th) to raise awareness about the importance of protecting our planet and reducing waste.</ul>"
+    }
+  },
+  {
+    "pageNumber": "172",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<h3>World Diabetes Day</h3><ul><li>Awareness camps on diabetes and blood pressure.</li><li>At least a club should conduct one health camp for detection and prevention of diabetes and blood pressure.</li><li>Organize health camps in old age homes, senior citizen clubs, teachers, bank employes etc.</li><li>Organize health camps in villages.</li><br><h4>Action Goal</h4><li>ORPHANGE AND OLD AGE HOME CARE MONTH</li><li>Conquering Loneliness- Spreading Smiles</li><li>Select the incoming club office bearers of your club and send the details to District Secretary and District Vice Chairman.</li><li>Adopt Orphanages/Old Age Homes and fulfill most of their basic needs on urgent basis</li><li>Sponsor food, clean drinking water, clothes, blankets and boarding facilities.</li><li>Provide school fees, educational supplies, and sport equipment's to orphanages.</li><li>Become a personal advocate of a child through mentoring & fostering.</li></ul>"
+    }
+  },
+  {
+    "pageNumber": "173",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<ul><li>Health awareness by checkup and classes by doctors for old age to keep active and boost their morale.</li><li>Visit old age homes, speak to the residents, play games with them and if possible, celebrate a happy occasion with them. Weekly two days of activities to charge up old age people by college students to bridge the generation gap</li><li>Visit Orphanages, focus on prevention of malnourishment in orphans & distribute nutritional food to malnourished orphans.</li><li>Visit remand homes, try to understand the problems of children and treat them with love and affection.</li><li>Organize medical and dental checkup camps for children at orphanages and for elderly at old age homes.</li><li>Hold life skill camps for orphans that include trade skills such as cooking, sewing, painting, singing, fashion designing etc.</li><li>Organize picnics, film shows for the inmates of orphanage and old age homes.</li></ul>"
+    }
+  },
+  {
+    "pageNumber": "174",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<h3>JANUARY</h3><h4>Action Goal</h4><p>Health awareness by checkup and classes by doctors for old age to keep active and boost their morale.</p><h4>Awareness of Government Welfare Schemes Celebrate International Inner Wheel Day on 10th January.</h4><p>Send half yearly reports of club projects to District Chairman, District Secretary & District Vice Chairman with photos by email only.</p><ul><li>Year 2022-23 is a remarkable year for all of us as we are celebrating Golden Jubilee of our District along with 50th District Conference at Kolhapur on 20th and 21st January 2024.</li><li>Motivate members and send maximum registration. IWC Kolhapur Sunrise will be hosting both the events.</li><li> Send the club information form (received from IIW) duly filled with the name and address of incoming club secretary to District Secretary.</li><li>Organize skill training at schools.</li><li>Awareness of free legal services for women & Children,</li></ul>"
     }
   },
 
