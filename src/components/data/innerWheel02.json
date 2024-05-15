@@ -1,5 +1,12 @@
 [
   {
+    "pageNumber": "179",
+    "component": "ChapterTitle",
+    "data": {
+      "profileTitle": "GUIDELINES ROLES & RESPONSIBILITIES OF CLUB OFFICIALS"
+    }
+  },
+  {
     "pageNumber": "180",
     "component": "Clubofficial",
     "data": {

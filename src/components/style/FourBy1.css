@@ -1,13 +1,13 @@
 .flipbookimages {
   object-fit: fill;
-  height: 80px;
-  width: 100px;
+  height: 100px;
+  width: 125px;
   clip-path: circle(35%);
 }
 .flipbookimage {
   position: relative;
-  top: 10%;
-  left: 2.5%;
+  top: 2%;
+  left: -2.5%;
 }
 .card-container {
   height: 110px;
