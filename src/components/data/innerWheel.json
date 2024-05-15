@@ -3127,7 +3127,13 @@
       "pageText": "<p>5. Click on the Online Voting Menu and view the Candidates standing for each election. To cast your vote, click on the Red coloured Vote Button next to your Candidate's name.</p> <p>6. Please Note: you have to been logged in to, be able to cast your.</p> <p>7. Once you have Voted, you will receive a voting receipt on your email id.</p> <p>8. If you have any query or problem you will get guidance from your District Chairman.</p>"
     }
   },
-
+  {
+    "pageNumber": "148",
+    "component": "ChapterTitle",
+    "data": {
+      "profileTitle": "GUIDELINES ROLES & RESPONSIBILITIES OF CLUB OFFICIALS"
+    }
+  },
   {
     "pageNumber": "149",
     "component": "EmptyHTMLPage",
@@ -3313,28 +3319,6 @@
   },
   {
     "pageNumber": "172",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageText": "<h3>World Diabetes Day</h3><ul><li>Awareness camps on diabetes and blood pressure.</li><li>At least a club should conduct one health camp for detection and prevention of diabetes and blood pressure.</li><li>Organize health camps in old age homes, senior citizen clubs, teachers, bank employes etc.</li><li>Organize health camps in villages.</li><br><h4>Action Goal</h4><li>ORPHANGE AND OLD AGE HOME CARE MONTH</li><li>Conquering Loneliness- Spreading Smiles</li><li>Select the incoming club office bearers of your club and send the details to District Secretary and District Vice Chairman.</li><li>Adopt Orphanages/Old Age Homes and fulfill most of their basic needs on urgent basis</li><li>Sponsor food, clean drinking water, clothes, blankets and boarding facilities.</li><li>Provide school fees, educational supplies, and sport equipment's to orphanages.</li><li>Become a personal advocate of a child through mentoring & fostering.</li></ul>"
-    }
-  },
-  {
-    "pageNumber": "173",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageText": "<ul><li>Health awareness by checkup and classes by doctors for old age to keep active and boost their morale.</li><li>Visit old age homes, speak to the residents, play games with them and if possible, celebrate a happy occasion with them. Weekly two days of activities to charge up old age people by college students to bridge the generation gap</li><li>Visit Orphanages, focus on prevention of malnourishment in orphans & distribute nutritional food to malnourished orphans.</li><li>Visit remand homes, try to understand the problems of children and treat them with love and affection.</li><li>Organize medical and dental checkup camps for children at orphanages and for elderly at old age homes.</li><li>Hold life skill camps for orphans that include trade skills such as cooking, sewing, painting, singing, fashion designing etc.</li><li>Organize picnics, film shows for the inmates of orphanage and old age homes.</li></ul>"
-    }
-  },
-  {
-    "pageNumber": "174",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageText": "<h3>JANUARY</h3><h4>Action Goal</h4><p>Health awareness by checkup and classes by doctors for old age to keep active and boost their morale.</p><h4>Awareness of Government Welfare Schemes Celebrate International Inner Wheel Day on 10th January.</h4><p>Send half yearly reports of club projects to District Chairman, District Secretary & District Vice Chairman with photos by email only.</p><ul><li>Year 2022-23 is a remarkable year for all of us as we are celebrating Golden Jubilee of our District along with 50th District Conference at Kolhapur on 20th and 21st January 2024.</li><li>Motivate members and send maximum registration. IWC Kolhapur Sunrise will be hosting both the events.</li><li> Send the club information form (received from IIW) duly filled with the name and address of incoming club secretary to District Secretary.</li><li>Organize skill training at schools.</li><li>Awareness of free legal services for women & Children,</li></ul>"
-    }
-  },
-
-  {
-    "pageNumber": "171",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<ul><b>57. Global Wellness Day Project:</b> Partner with local health organizations and fitness instructors to host a wellness fair on Global Wellness Day (June 12th) to promote healthy lifestyle choices and mental well-being.</ul><ul><b>58. International Day of Innocent Children Victims of Aggression Project:</b> Create a donation drive or fundraiser on June 4th to support orphaned children and victims of aggression around the world.</ul><ul><b>59. International Day Against Homophobia, Transphobia, and Biphobia Project:</b> Host a workshop or awareness campaign on June 17th to educate the community about the challenges faced by transgender individuals and promote inclusivity and acceptance.</ul><ul><b>60. World Elder Abuse Awareness Day Project:</b> Organize a senior citizens' day event on June 15th to raise awareness about elder abuse and provide resources and support for older adults in the community.</ul>"
