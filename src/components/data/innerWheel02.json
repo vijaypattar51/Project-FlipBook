@@ -3,7 +3,7 @@
     "pageNumber": "179",
     "component": "ChapterTitle",
     "data": {
-      "profileTitle": "GUIDELINES ROLES & RESPONSIBILITIES OF CLUB OFFICIALS"
+      "profileTitle": "CLUB OFFICIALS OF 2024-2025"
     }
   },
   {
@@ -583,7 +583,7 @@
     "pageNumber": "11",
     "component": "Clubofficial",
     "data": {
-      "name": " GADAG MIDTOWN ",
+      "name": " Gadag Midtown ",
       "tableData": [
         { "label": "Charter Number", "value": "4230" },
         { "label": "Date of formation", "value": "12th September 1992" },
@@ -596,9 +596,9 @@
         {
           "role": "President",
           "name": " Mrs.Preeti. V. Shivappanmath ",
-          "address": " Shree nilaya near 8 no. school, Vakalageri Oni Gadag. 582103.",
+          "address": " Shree nilaya near 8 no. school,Vakalageri Oni Gadag. 582103.",
           "email": "preetivishwa7855@gmail.com ",
-          "phone": "9.18E+11 "
+          "phone": " "
         },
         {
           "role": "Secretary",
@@ -616,14 +616,14 @@
         },
         {
           "role": "ISO",
-          "name": "Geeta  S. Bhikshavtimath.",
-          "address": "Shivanand Nagar, Hudco Colony Near Shivanand park, Flats number 17.Gadag 582103 ",
+          "name": "Geeta.S.Bhikshavtimath.",
+          "address": "Shivanand Nagar, Hudco Colony Near Shivanand park,Flats number 17.Gadag 582103 ",
           "email": "ggeetasb59@gmail.com ",
           "phone": "7760201419"
         },
         {
           "role": "Editor",
-          "name": "Arati. Jeerankali",
+          "name": "Arati.Jeerankali",
           "address": "Druva Banker's colony Mulgund Road. Behind Jaycee School Gadag. 582103.",
           "email": "abjeerankali@yahoo.com",
           "phone": "9845733654"
@@ -635,7 +635,7 @@
     "pageNumber": "12",
     "component": "Clubofficial",
     "data": {
-      "name": "IWCof Panjim",
+      "name": "IWC Panjim",
       "tableData": [
         { "label": "Charter Number", "value": "1770" },
         { "label": "Date of formation", "value": "13th July 1973" },
@@ -662,7 +662,7 @@
         {
           "role": "Treasurer",
           "name": "Mrs.Sunita R. Salkar",
-          "address": "H.no.1158, B.B.Borkar Road., Opp.Alto Porvorim Sports & Cultural Club, Alto Porvorim.403521.",
+          "address": "H.no.1158, B.B.Borkar Road., Opp.Alto Porvorim Sports,Alto Porvorim.403521.",
           "email": "salkarsunita@gmail.com",
           "phone": "9822216761"
         },
@@ -688,7 +688,7 @@
     "pageNumber": "13",
     "component": "Clubofficial",
     "data": {
-      "name": "INNER WHEEL CLUB OF MARGAO  ",
+      "name": "IWC Margao  ",
       "tableData": [
         { "label": "Charter Number", "value": "2274" },
         { "label": "Date of formation", "value": "10th January 1979" },
@@ -700,35 +700,35 @@
       "presidents": [
         {
           "role": "President",
-          "name": "MRS RAKHI KARAPURKAR",
-          "address": "NIVAANT, NEAR IBM COLONY, AGALI , FATORDA, MARGAO-GOA.403602",
+          "name": "Mrs Rakhi  Karapurkar",
+          "address": "Nivaant, Near ibm Colony, Agali, Fatroda, Margao-Goa.403602",
           "email": "karapurkarrakhi26@gmail.com",
           "phone": "9822159469"
         },
         {
           "role": "Secretary",
-          "name": "MRS SONAL KAKODKAR ",
-          "address": "6th floor, Lotus terraces, opp Parodkar's e-lounge, Vidyanagar, Margao-Goa 403601",
+          "name": "Mrs Sonal Kakodakar",
+          "address": "6th floor, Lotus terraces, Vidyanagar, Margao-Goa 403601",
           "email": "sonalk16@gmail.com",
           "phone": "9420685276"
         },
         {
           "role": "Treasurer",
-          "name": "MRS AMRITA LOTLIKAR",
+          "name": "Mrs Amrita Lotlikar",
           "address": "H.no.123/4, Anuj Bungalow,Anuswaddo, Khirbhat, Nuvem,Goa 403601 ",
           "email": "amritalotlikar474@gmail.com",
           "phone": "9850840174 "
         },
         {
           "role": "ISO",
-          "name": "MRS MITALEE VERLEKAR",
+          "name": "Mrs Mitalee Verlekar",
           "address": "Akari Habitat, opp Costa factory, F S1, Aquem Margao",
           "email": "mituverlekar1@gmail.com",
           "phone": "9822681658"
         },
         {
           "role": "Editor",
-          "name": "MRS RADHIKA NAIK ",
+          "name": "Mrs Radhika Naik ",
           "address": "Krishnasheel, Behind Aster Hospital, Monte Hill, Margao Goa 403",
           "email": "naikradhika2604@gmail.com",
           "phone": "9922922111 "
@@ -781,7 +781,7 @@
         {
           "role": "Editor",
           "name": "Anita Hiremath",
-          "address": "H.NO.2,Opposite to Amareshwar General Stores,Rajeev Nagar Last Bus stop,Vidyanagar Hubli-580031",
+          "address": "H.NO.2,Opposite to Amareshwar General Stores,Vidyanagar Hubli-580031",
           "email": "anitahiremath61@gmail.com",
           "phone": "9686842953"
         }
@@ -792,7 +792,7 @@
     "pageNumber": "15",
     "component": "Clubofficial",
     "data": {
-      "name": "Inner wheel club of Mapuca  ",
+      "name": "IWC Mapuca  ",
       "tableData": [
         { "label": "Charter Number", "value": "4641" },
         { "label": "Date of formation", "value": "5th September 1996" },
@@ -805,14 +805,14 @@
         {
           "role": "President",
           "name": "Smita Gawandalkar ",
-          "address": "HNO.2164/X,'SAI ' Near Gauns child Care Hospital, A,Duler, Mapusa-Goa. Pin 403507 ",
+          "address": "HNO.2164/X,'SAI' Near Gauns child Care Hospital,Duler, Mapusa-Goa. Pin 403507 ",
           "email": "Smitagawandalkar@gmail.com",
           "phone": "9921207436  "
         },
         {
           "role": "Secretary",
           "name": "Vijayashree Morajkar ",
-          "address": "HNO 658,next to Poonam village Resort, near Starco junction, DMello Waddo ,Anjuna ,Bardez, Goa.",
+          "address": "HNO 658,next to Poonam village Resort, near Starco junction,Bardez, Goa.",
           "email": "Vishree@gmail.com ",
           "phone": "9823597271"
         },
@@ -833,7 +833,7 @@
         {
           "role": "Editor",
           "name": "Dr.Kajal paresh Rivankar",
-          "address": "Shubhankroti,HNO 74/12,Behind flour mill,prabhu gardens,khorli,Mapusa-Goa pin 403507",
+          "address": "Shubhankroti,HNO 74/12,prabhu gardens,khorli,Mapusa-Goa pin 403507",
           "email": "Kajalk1786@gmail.com  ",
           "phone": "942068697"
         }
@@ -2147,7 +2147,7 @@
     "pageNumber": "52",
     "component": "Clubofficial",
     "data": {
-      "name": "Innerwheel club of Kolhapur Millennials ",
+      "name": "IWC of Kolhapur Millennials ",
       "tableData": [
         { "label": "Charter Number", "value": "8317" },
         { "label": "Date of formation", "value": "15/03/2023" },
