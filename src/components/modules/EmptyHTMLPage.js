@@ -17,9 +17,7 @@ const EmptyHTMLPage = ({ pageText, pageTitle, pageSubtitle }) => {
   return (
     <>
       <Container className={`li-spacing ${hasListItems ? "pb-1" : ""}`}>
-        <h5 className="pagetitlespacing" style={{ marginTop: "20px" }}>
-          {pageTitle}
-        </h5>
+        <h5 className="pagetitlespacing">{pageTitle}</h5>
         {pageSubtitle && (
           <h6 className="pagesubtitlespacing">{pageSubtitle}</h6>
         )}

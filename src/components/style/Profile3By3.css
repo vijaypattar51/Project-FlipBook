@@ -1,0 +1,10 @@
+.distchair {
+  margin-bottom: 20px;
+}
+
+@media (max-width: 790px) {
+  .distchair {
+    margin-bottom: 15px;
+    margin-top: 25px;
+  }
+}

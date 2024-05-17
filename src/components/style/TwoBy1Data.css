@@ -22,9 +22,14 @@
   position: relative;
   background-color: rgb(233, 147, 193);
 }
+
 /* Adjustments for mobile view */
 @media (max-width: 767px) {
   .twoby1data-row {
-    margin-bottom: -12px;
+    margin-bottom: 50px;
+  }
+
+  .singleprofile-pageheader {
+    margin-top: 25px;
   }
 }
