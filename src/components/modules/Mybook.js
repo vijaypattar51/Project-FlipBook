@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useRef } from "react";
 import HTMLFlipBook from "react-pageflip";
+import ReactGA from "react-ga4";
 import "../style/Mybook.css";
 import flipbookData from "../data/innerWheel.json";
 import Zoom from "./Zoom";
