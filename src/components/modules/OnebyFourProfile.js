@@ -22,7 +22,7 @@ const OnebyFourProfile = ({
 
   return (
     <Container fluid className="p-0">
-      <Row>
+      <Row className="onebyfour-pageheader">
         <h5 dangerouslySetInnerHTML={{ __html: pageHeader }} />
         <h6 dangerouslySetInnerHTML={{ __html: pageSubHeader }} />
       </Row>

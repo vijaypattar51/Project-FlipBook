@@ -13,7 +13,10 @@ const TwoBy1Data = ({ twoby1data, profileTitle, item }) => {
         <h5 style={{ marginTop: "-10px" }}>{profileTitle}</h5>
         {twoby1data.map((item, index) => {
           return (
-            <Row className="twoby1data-row" style={{ height: "250px" }}>
+            <Row
+              className="twoby1data-row"
+              style={{ height: "250px", marginBottom: "-10px" }}
+            >
               {" "}
               <div className="dotpoint"></div>
               <div className="parentdiv" style={{ height: "250px" }}>

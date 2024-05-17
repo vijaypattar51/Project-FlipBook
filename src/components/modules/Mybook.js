@@ -7,6 +7,7 @@ import flipbookData01 from "../data/innerWheel01.json";
 import flipbookData02 from "../data/innerWheel02.json";
 import html2canvas from "html2canvas";
 import jsPDF from "jspdf";
+import "@fortawesome/fontawesome-free/css/all.css";
 
 const PageCover = React.forwardRef(({ imageSource, children }, ref) => {
   return (
@@ -35,13 +36,7 @@ const Page = React.forwardRef((props, ref) => {
     <div className="page" ref={ref} style={pageStyle}>
       <div className="page-content">
         <div className="logo-container">
-          <div className="logo rounded-circle border bg-primary">
-            <img
-              className="logo rounded-circle border bg-primary"
-              src="/images/innerwheel/logo.png"
-              alt="Logo"
-            />
-          </div>
+          <img className="logo" src="/images/innerwheel/logo.png" alt="Logo" />
         </div>
         <div
           className={`${
@@ -68,6 +63,7 @@ function MyBook(props) {
   const [pages, setPages] = useState([]);
   const pageFlipRef = useRef(null);
   const [zoomLevel, setZoomLevel] = useState(1);
+  const [showShareOptions, setShowShareOptions] = useState(false);
 
   useEffect(() => {
     const fullflipbookData = flipbookData.concat(
@@ -101,11 +97,58 @@ function MyBook(props) {
     window.addEventListener("keydown", handleKeyDown);
     window.addEventListener("click", handleMouseClick);
 
+    // Parse URL hash and scroll to the corresponding page
+    scrollToPageFromHash();
+
     return () => {
       window.removeEventListener("keydown", handleKeyDown);
       window.removeEventListener("click", handleMouseClick);
     };
   }, []);
+
+  // Function to parse URL hash and scroll to the corresponding page
+  const scrollToPageFromHash = () => {
+    const hash = window.location.hash;
+    if (hash && hash.includes("page-")) {
+      const pageNumber = parseInt(hash.substring(hash.indexOf("-") + 1));
+      if (!isNaN(pageNumber)) {
+        // Scroll to the page
+        const pageElement = document.getElementById(`page-${pageNumber}`);
+        if (pageElement) {
+          pageElement.scrollIntoView({ behavior: "smooth" });
+        }
+      }
+    }
+  };
+
+  // Function to handle page link click event
+  const handlePageLinkClick = (pageNumber) => (event) => {
+    event.preventDefault();
+
+    // Get the target page number
+    const targetPageIndex = pageNumber;
+    pageFlipRef.current.pageFlip().turnToPage(targetPageIndex);
+
+    // Update URL hash
+    window.location.hash = `page-${pageNumber}`;
+  };
+
+  // Function to update URL hash on flip
+  const handleFlip = (event) => {
+    const currentPageIndex = event.data;
+    window.location.hash = `page-${currentPageIndex}`;
+  };
+
+  const pageLinks = pages.map((page, index) => (
+    <a
+      key={index}
+      href={`#page-${index}`}
+      onClick={handlePageLinkClick(index)}
+      className="page-link"
+    >
+      {index + 1}
+    </a>
+  ));
 
   const downloadPdf = () => {
     const pagesToRender = [];
@@ -144,6 +187,42 @@ function MyBook(props) {
     });
   };
 
+  const shareViaEmail = () => {
+    const url = window.location.href;
+    window.location.href = `mailto:?subject=Check%20out%20this%20flipbook&body=${encodeURIComponent(
+      url
+    )}`;
+  };
+
+  const shareOnWhatsApp = () => {
+    const url = window.location.href;
+    window.open(`whatsapp://send?text=${encodeURIComponent(url)}`);
+  };
+
+  const copyLinkToClipboard = () => {
+    const url = window.location.href;
+    navigator.clipboard
+      .writeText(url)
+      .then(() => {
+        alert("Link copied to clipboard!");
+      })
+      .catch((error) => {
+        console.error("Failed to copy:", error);
+      });
+  };
+
+  const shareOnFacebook = () => {
+    const url = window.location.href;
+    window.open(
+      `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url)}`,
+      "_blank"
+    );
+  };
+
+  const toggleShareOptions = () => {
+    setShowShareOptions(!showShareOptions);
+  };
+
   return (
     <div className="bg-container">
       <div className="album-web">
@@ -166,6 +245,7 @@ function MyBook(props) {
           maxShadowOpacity={0.5}
           maxOpacity={10}
           ref={pageFlipRef}
+          onFlip={handleFlip}
         >
           <PageCover imageSource="/images/innerwheel/coverpage.png"></PageCover>
           {pages.map((page, index) => {
@@ -187,8 +267,6 @@ function MyBook(props) {
           })}
           <PageCover imageSource="/images/innerwheel/lastcover.png"></PageCover>
         </HTMLFlipBook>
-        <br />
-        {/* <button onClick={downloadPdf}>Download as PDF</button> */}
         <br />
         <br />
       </div>
