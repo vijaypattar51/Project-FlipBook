@@ -350,74 +350,7 @@
       ]
     }
   },
-  {
-    "pageNumber": "8",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageTitle": "IIW EXECUTIVE",
-      "pageText": "<style>table { border-collapse: collapse; width: 100%; } th, td { border: 1px solid black; padding: 0px; padding-left:5px } th { background-color: #f2f2f2; }</style><table > <tr> <td>president</td> <td>Mamta Gupta</td> </tr> <tr> <td>Vice-president</td> <td>Kay Morland</td> </tr> <tr> <td>IIW Past President</td> <td>Trish Douglas</td> </tr> <tr> <td>Treasurer</td> <td>Rashmi Sharma</td> </tr> <tr> <td>Constitution Chairman</td> <td>Patricia Mary Hilton</td> </tr> <style>table { border-collapse: collapse; width: 100%; } th, td { border: 1px solid black; padding: 0px; padding-left:5px } th { background-color: #f2f2f2; }</style><table > <tr> <td>Alyssandra Skerrett</td> <td>New Zealarland</td> </tr> <tr> <td>Ann Acaster</td> <td>GB&I</td> </tr> <tr> <td>Donatella Polizzi Nicolich </td> <td>Italy</td> </tr> <tr> <td>Elena Zaharieva</td> <td>Bulgaria</td> </tr> <tr> <td>Emily Duterte</td> <td>Philippines</td> </tr> <tr> <td>Iclal Kardicali</td> <td>Turkey</td> </tr> <tr> <td>Iman El Bashar</td> <td>Egypt and jordon</td> </tr> <tr> <td>Juanita Lee</td> <td>Malaysia</td> </tr> <tr> <td>Lynne Davine</td> <td>Australia</td> </tr> <tr> <td>Nnenna Opebiy</td> <td>Nigeria</td> </tr> <tr> <td>Paulette Dewinter-De Soete</td> <td>Belgium & Luxembourg</td> </tr> <tr> <td>Surjit Kaur</td> <td>India</td> </tr> <tr> <td>Susanne Metelerkamp Cappenberg Beetz</td> <td>Netherland</td> </tr> <tr> <td>Tracy Van Eeden</td> <td>South Africa</td> </tr> <tr> <td>Ursula Eigenmann</td> <td>Switzerland</td> </tr> <tr> <td>Valentina Serrano</td> <td>Mexico</td> </tr>  <h3>International Governing Body</h3>  <style>table { border-collapse: collapse; width: 100%; } th, td { border: 1px solid black; padding: 0px; padding-left:5px } th { background-color: #f2f2f2;} </style><table> <tr> <td>Editor/Media Manager</td> <td>Rajni Katia</td> </tr> <h3>Editor/Media Manager</h3> </table>"
-    }
-  },
-  {
-    "pageNumber": "09",
-    "component": "FourBy1Data",
-    "data": {
-      "pageTitle": "Association Executive Committee 2024-25",
-      "fourby1data": [
-        {
-          "imagesrc": "/images/innerwheel/pi7.png",
-          "line1": "ASSOCIATION PRESIDENT & NATIONAL REPRESENTATIVE",
-          "line2": "MRS. SUNITA JAIN (DISTRICT 305) ",
-          "line3": "T-1, T-3, Parikalp Home, A- 37/38, Harishankar Puram,  Gwalior - 474002 (MP), India,+91 9425115409, 9244984451, iwindiasunitajainap@gmail.com"
-        },
-        {
-          "imagesrc": "/images/innerwheel/pi6.png",
-          "line1": "ASSOCIATION VICE PRESIDENT & DEPUTY NATIONAL REPRESENTATIVE",
-          "line2": " MRS. JYOTI MAHIPAL (DISTRICT 329)",
-          "line3": "PS Astoria, 12 A, Rawdon Street, 8th Floor,  Kolkata - 700017, India , +91 9748414168,jvmahipal329@gmail.com"
-        },
-        {
-          "imagesrc": "/images/innerwheel/pi5.png",
-          "line1": "IMMEDIATE PAST ASSOCIATION PRESIDENT",
-          "line2": "MRS. PREETI GUGNANI (DISTRICT 301) ",
-          "line3": "399/19, Green Road, Rohtak - 124001, (Haryana), India, +91 9991260000, 7506200000 ,iwindiapreetigugnani@gmail.com, preetigugnani@gmail.com"
-        },
-        {
-          "imagesrc": "/images/innerwheel/pi4.png",
-          "line1": "HONORARY ASSOCIATION SECRETARY",
-          "line2": "DR. URVASHI MITTAL (DISTRICT 301)",
-          "line3": "Farm 8 - D, Hari Villa, North Drive, DLF Chhatarpur Farms, New Delhi - 110074, India, +91 9873574129, iwurvashi@gmail.com, iwindurvashi@gmail.com "
-        }
-      ]
-    }
-  },
-  {
-    "pageNumber": "10",
-    "component": "FourBy1Data",
-    "data": {
-      "pageTitle": "Association Executive Committee 2024-25",
-      "fourby1data": [
-        {
-          "imagesrc": "/images/innerwheel/pi3.png",
-          "line1": "HONORARY ASSOCIATION TREASURER",
-          "line2": "MRS. RACHANA M MALPANI (DISTRICT 313) ",
-          "line3": "Malpani House, IG Road, Sangamner - 422605, District Ahmeadnagar, Maharashtra,+91 9822322164,rachnamalpanidist313@gmail.com"
-        },
-        {
-          "imagesrc": "/images/innerwheel/pi2.png",
-          "line1": "ASSOCIATION CCCC",
-          "line2": "MRS. AZHAGU ANNAMALAI (DISTRICT 323) ",
-          "line3": "180, Kapaleshwarar Nagar Beach Main Road, Kapaleshwarar Nagar, Neelangarai, Chennai - 600115, India, +91 9381030963 / 9566054020, azhagu.annamalai@gmail.com"
-        },
-        {
-          "imagesrc": "/images/innerwheel/pi1.png",
-          "line1": "NATIONAL EDITOR",
-          "line2": "MRS. ANITA JAIN (DISTRICT 301) ",
-          "line3": "1104, D-3, D Block, The Pranayam, Sector 82 - 85, Faridabad-121002, (Haryana), India, +91 99110086060,anitajain0308@gmail.com"
-        }
-      ]
-    }
-  },
+
   {
     "pageNumber": "87",
     "component": "FourColumnTable",
@@ -547,11 +480,18 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "Association of IW Districts in India",
-      "pageText": "<p style= 'margin-top: -10px; margin-bottom: -3px;'>Associations were formed in the year 1976 & affiliated to International Inner Wheel comprising of all the Inner Wheel Clubs spread in 27 Inner Wheel Districts all over India.</p> <style>table { border-collapse: collapse; width: 100%; } th, td { border: 1px solid black; padding: 0px; padding-left:5px } th { background-color: #f2f2f2; }</style><table > <tr> <td>District 298</td> <td>Tamil Nadu,Pondicherry</td> </tr> <tr> <td>District 301</td> <td>Delhi,Haryana,Uttar Pradesh</td> </tr> <tr> <td>District 302</td> <td>Andhra Pradesh</td> </tr> <tr> <td>District 303</td> <td>Maharashtra</td> </tr> <tr> <td>District 304</td> <td>Madhya Pradesh,Gujarat</td> </tr> <tr> <td>District 305</td> <td>Madhya Pradesh,Rajasthan, Gujarat</td> </tr> <tr> <td>District 306</td> <td>Gujarat,Maharashtra,Daman&Diu</td> </tr> <tr> <td>District 307</td> <td>Punjab,Himachal Pradesh,J&K</td> </tr> <tr> <td>District 308</td> <td>Chandigarh,Haryana,Himachal Pradesh,Punjab,Uttar Pradesh,Uttarakhand</td> </tr> <tr> <td>district 309</td> <td>Haryana,Punjab,Rajasthan</td> </tr> <tr> <td>District 310</td> <td>Uttar Pradesh</td> </tr> <tr> <td>District 311</td> <td>Uttar Pradesh,Uttarakhand</td> </tr> <tr> <td>District 312</td> <td>Uttar Pradesh,Madhya Pradesh</td> </tr> <tr> <td>District 313</td> <td>Maharashtra</td> </tr> <tr> <td>Dristrict 314</td> <td>Maharashtra</td> </tr> <tr> <td>District 315</td> <td>Andhra Pradesh</td> </tr> <tr> <td>District 316</td> <td>Karnataka,Andhra Pradesh</td> </tr> <tr> <td>District 317</td> <td>Karnataka,Maharashtra,Goa</td> </tr> <tr> <td>District 318</td> <td>Karnataka</td> </tr> <tr> <td>District 319</td> <td>Karnataka,Andhra Pradesh</td> </tr> <tr> <td>District 320</td> <td>Tamil Nadu,Kerala</td> </tr> <tr> <td>District 321</td> <td>Kerala,Tamil Nadu</td> </tr> <tr> <td>District 323</td> <td>Tamil Nadu</td> </tr> <tr> <td>District 324</td> <td>Assam,Meghalaya,West Bengal,Sikkim,& Nagaland</td> </tr> <tr> <td>District 325</td> <td>Bihar,Jharkhand</td></tr> <tr> <td>District 326</td> <td>Odisha,Chhattisgarh,Madhya Pradesh</td> </tr> <tr> <td>District 329</td> <td>West Bengal,Andaman Nicobar</td> </tr> </table>"
+      "pageText": "<p>Associations were formed in the year 1976 & affiliated to International Inner Wheel comprising of all the Inner Wheel Clubs spread in 27 Inner Wheel Districts all over India.</p> <style>table { border-collapse: collapse; width: 100%; } th, td { border: 1px solid black; padding: 0px; padding-left:5px } th { background-color: #f2f2f2; }</style><table > <tr> <td>District 298</td> <td>Tamil Nadu,Pondicherry</td> </tr> <tr> <td>District 301</td> <td>Delhi,Haryana,Uttar Pradesh</td> </tr> <tr> <td>District 302</td> <td>Andhra Pradesh</td> </tr> <tr> <td>District 303</td> <td>Maharashtra</td> </tr> <tr> <td>District 304</td> <td>Madhya Pradesh,Gujarat</td> </tr> <tr> <td>District 305</td> <td>Madhya Pradesh,Rajasthan, Gujarat</td> </tr> <tr> <td>District 306</td> <td>Gujarat,Maharashtra,Daman&Diu</td> </tr> <tr> <td>District 307</td> <td>Punjab,Himachal Pradesh,J&K</td> </tr> <tr> <td>District 308</td> <td>Chandigarh,Haryana,Himachal Pradesh,Punjab,Uttar Pradesh,Uttarakhand</td> </tr> <tr> <td>district 309</td> <td>Haryana,Punjab,Rajasthan</td> </tr> <tr> <td>District 310</td> <td>Uttar Pradesh</td> </tr> <tr> <td>District 311</td> <td>Uttar Pradesh,Uttarakhand</td> </tr> <tr> <td>District 312</td> <td>Uttar Pradesh,Madhya Pradesh</td> </tr> <tr> <td>District 313</td> <td>Maharashtra</td> </tr> <tr> <td>Dristrict 314</td> <td>Maharashtra</td> </tr> <tr> <td>District 315</td> <td>Andhra Pradesh</td> </tr> <tr> <td>District 316</td> <td>Karnataka,Andhra Pradesh</td> </tr> <tr> <td>District 317</td> <td>Karnataka,Maharashtra,Goa</td> </tr> <tr> <td>District 318</td> <td>Karnataka</td> </tr> <tr> <td>District 319</td> <td>Karnataka,Andhra Pradesh</td> </tr> <tr> <td>District 320</td> <td>Tamil Nadu,Kerala</td> </tr> <tr> <td>District 321</td> <td>Kerala,Tamil Nadu</td> </tr> <tr> <td>District 323</td> <td>Tamil Nadu</td> </tr> <tr> <td>District 324</td> <td>Assam,Meghalaya,West Bengal,Sikkim,& Nagaland</td> </tr> </table>"
     }
   },
   {
     "pageNumber": "89",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<style>table { border-collapse: collapse; width: 100%; } th, td { border: 1px solid black; padding: 0px; padding-left:5px } th { background-color: #f2f2f2; }</style><table > <tr> <td>District 325</td> <td>Bihar,Jharkhand</td></tr> <tr> <td>District 326</td> <td>Odisha,Chhattisgarh,Madhya Pradesh</td> </tr> <tr> <td>District 329</td> <td>West Bengal,Andaman Nicobar</td> </tr> </table>"
+    }
+  },
+  {
+    "pageNumber": "90",
     "component": "FiveColumnTable",
     "data": {
       "profileTitle": "TRIENNIAL CONFERENCE HELD",
