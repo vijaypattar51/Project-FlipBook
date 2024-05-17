@@ -7,6 +7,9 @@ import Zoom from "./Zoom";
 import flipbookData01 from "../data/innerWheel01.json";
 import flipbookData02 from "../data/innerWheel02.json";
 
+// Initialize Google Analytics
+ReactGA.initialize("G-CZ86KXQJQ9");
+
 const PageCover = React.forwardRef(({ imageSource, children }, ref) => {
   return (
     <div className="cover" ref={ref} data-density="hard">
