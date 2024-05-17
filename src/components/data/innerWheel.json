@@ -388,7 +388,7 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "Inner Wheel Prayer",
-      "pageText": " <div class='prayerpage-container fw-bold'><div style='margin-left:10px;'> In still in us 'O' Lord, The true meaning of friendship </div> <div class='pb-0'> Never let us forget that, We are all Thy children </div> <div class='pb-0'> Notwithstanding the differences in our Cultures and creeds </div> <div class='pb-0'> Endow us with a desire to Serve our fellowmen </div> <div class='pb-0'>Remembering that we too often need help </div> <div class='pb-0'> Whenever or Wherever the Needs for service arises Help us to be ready to serve </div> <div class='pb-0'> Endeavouring to make our Badge of Inner Wheel worthwhile </div> <div class='pb-0'> Ensuring that we have not </div> <div class='pb-0'>Lived in vaintt.</div> <div class='pb-0' style='margin-left:270px;'>-SILLA ARDESHIR</div> <h5 style=' textAlign: center; margin-top: 20px; margin-bottom: 20px;'> A LITTLE BACKGROUND ON HOW OUR INNER WHEEL PRAYER ORGANIZED </h5> <p class='pb-0'> Way back in 1970, Silla Ardeshir, a young member from India attended one of the meetings of a local club in Australia. At the beginning of the meeting, she heard the members recite a collect. She was impressed with that & felt why not one for her home club, Inner Wheel Club of Bombay. She brought back the collect with her and India being a diverse country, she made the changes in it to suit the country and presented it to her club. Soon the other clubs too adopted this & thus the Inner Wheel Prayer was brought to suit our Association. </p></div>"
+      "pageText": " <div class='prayerpage-container fw-bold'><div> In still in us 'O' Lord, The true meaning of friendship </div> <div class='pb-0'> Never let us forget that, We are all Thy children </div> <div class='pb-0'> Notwithstanding the differences in our Cultures and creeds </div> <div class='pb-0'> Endow us with a desire to Serve our fellowmen </div> <div class='pb-0'>Remembering that we too often need help </div> <div class='pb-0'> Whenever or Wherever the Needs for service arises</div><div>Help us to be ready to serve </div> <div class='pb-0'> Endeavouring to make our Badge of Inner Wheel worthwhile </div> <div class='pb-0'> Ensuring that we have not </div> <div class='pb-0'>Lived in vaintt.</div> <div class='pb-0' style='margin-left:270px;'>-SILLA ARDESHIR</div> <h5 style=' textAlign: center; margin-top: 20px; margin-bottom: 20px;'> A LITTLE BACKGROUND ON HOW OUR INNER WHEEL PRAYER ORGANIZED </h5> <p class='pb-0'> Way back in 1970, Silla Ardeshir, a young member from India attended one of the meetings of a local club in Australia. At the beginning of the meeting, she heard the members recite a collect. She was impressed with that & felt why not one for her home club, Inner Wheel Club of Bombay. She brought back the collect with her and India being a diverse country, she made the changes in it to suit the country and presented it to her club. Soon the other clubs too adopted this & thus the Inner Wheel Prayer was brought to suit our Association. </p></div>"
     }
   },
   {
@@ -408,7 +408,7 @@
       "imageSource": "/images/innerwheel/golding.jpg",
       "profileTitle": "<h8 class=text-light><b>Mrs. Margarette Oliver Golding</b></h8>",
       "profileSubTitle": "<p class='text-light' style='margin: 1px;'>(Founder Of Inner Wheel, Manchester U.K)</p>",
-      "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p>Mrs. Margarette Oliver Golding took the first step to form Inner Wheel in 1932, which today is considered as one of the largest organisations of women in the world to promote true friendship, to encourage the ideals of personal service, to foster International Understanding.</p> <p>Mrs. Margarette Oliver Golding - The candle that lit the flame of Inner Wheel, was born in the town of Hay-on-Wye and was of Welsh origin. She was a trained nurse and served as such during the first World War.</p> <p>Paul Harris formed the first Rotary Club in Chicago in the year 1905.</p> <p>Mrs. Margarette Oliver Golding called for a meeting for the purpose of setting up a Club on the Rotary lines on 15th November 1923 at Harriots Turkish Baths in Deansgate, Manchester. Jay French writes - \"It was a curious first meeting place, held in the cooling room of the baths. \"On being asked much later why such an etra-ordinary \"choice of venue\" had been made. Mrs. Golding admitted bravely that it had been the only room that she could get for nothing. This thriftiness has always been guiding factor of Inner Wheel.</p>"
+      "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p>Mrs. Margarette Oliver Golding took the first step to form Inner Wheel in 1932, which today is considered as one of the largest organisations of women in the world to promote true friendship, to encourage the ideals of personal service, to foster International Understanding.</p> <p>Mrs. Margarette Oliver Golding - The candle that lit the flame of Inner Wheel, was born in the town of Hay-on-Wye and was of Welsh origin. She was a trained nurse and served as such during the first World War.</p> <p>Paul Harris formed the first Rotary Club in Chicago in the year 1905.</p> <p>Mrs. Margarette Oliver Golding called for a meeting for the purpose of setting up a Club on the Rotary lines on 15th November 1923 at Harriots Turkish Baths in Deansgate, Manchester. Jay French writes - \"It was a curious first meeting place, held in the cooling room of the baths. \"On being asked much later why such an extra-ordinary \"choice of venue\" had been made. Mrs. Golding admitted bravely that it had been the only room that she could get for nothing. This thriftiness has always been guiding factor of Inner Wheel.</p>"
     }
   },
   {
@@ -576,7 +576,8 @@
         {
           "imagesrc": "/images/innerwheel/JotiM.png",
           "line1": "District CCCC",
-          "line2": "Mrs. PDC Jyothi Madiman (District 317)"
+          "line2": "Mrs. PDC Jyothi Madiman (District 317)",
+          "line3": "Near Canara Bank, Deshpande Nagar Neeligin Road, Hubballi, Karnataka-580029 9986160566 madimanjyoti@gmail.com"
         }
       ]
     }
@@ -650,7 +651,7 @@
       "pageHeader": "Profile",
       "imageSource": "/images/innerwheel/Trish.jpg",
       "profileTitle": "<h8 class=text-light><b>Trish Douglas</b></h8>",
-      "profileSubTitle": "<p class='text-light' style='margin: 1px;'>GB &I</p><p class='text-light' style='margin: 1px;'>IIW presidents- 2023-24</p>",
+      "profileSubTitle": "<p class='text-light' style='margin: 1px;'>GB &I</p><p class='text-light' style='margin: 1px;'>IIW presidents- 2024-25</p>",
       "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p>Trish Douglas, Club: Montrose, District: 1, Country: GB&I, Approx. members 11900. As a successful hotelier for over 30 years, I would describe myself as a people person with a caring attitude. My 34 years membership of Inner Wheel have taught me how important these qualities are. I lead from the front yet firmly believe in teamwork in Inner Wheel as in business. Inner Wheel has given me many positive experiences, especially through my involvement in International Service - my absolute passion. I was delighted to be invited to join the Committee organizing the new IIW Covid 19 Charity, had the honor of serving as your Vice President, I would use all this experience for the advancement of Inner Wheel.</p><p>The unprecedented worldwide pandemic with its many restrictions has only served to underline how important our ideals of personal service are. Working together in friendship and with International Understanding we have, through the dedication, kindness and generosity of members proved that Together We Can. Indeed, our first virtual International Inner Wheel Convention demonstrated our commitment to Lead the Change, encouraging us to embrace the three-year social project for the empowerment of women and girls everywhere.</p>"
     }
   },
@@ -668,7 +669,7 @@
       "pageHeader": "<b>Message</b>",
       "imageSource": "/images/innerwheel/Trish.jpg",
       "profileTitle": "<h8 class='text-light'><b>Trish Douglas</b></h8>",
-      "profileSubTitle": "<p class='text-light' style='margin: 1px;'>GB &I</p><p class='text-light' style='margin: 1px;'>IIW presidents- 2023-24</p>",
+      "profileSubTitle": "<p class='text-light' style='margin: 1px;'>GB &I</p><p class='text-light' style='margin: 1px;'>IIW presidents- 2024-25</p>",
       "profileText": "<style>.profile-text p { margin: 0 0 5px; }</style><p>My Dear Friends,</p> <p>It is with a great sense of honour that I take over the role of International Inner Wheel President for our Centennial Year, a year in which, with your help, we can 'Shine a Light' on all the amazing work that we do in the name of Inner Wheel around the world.</p><p> I chose 'Shine a Light' because sometimes the light does not 'Shine' on all the marvelous projects we are involved in. This past year we have been asked to 'Work Wonders,' and now we have to 'Shine a Light' on all the work wonders we have done and will be doing in this very special year ahead.</p><p> An action goal for 'Shine a Light' - Support mental health and well-being. The action goal is to raise awareness about mental health, provide support and resources for those struggling with mental health issues and promote a culture of self-care, empathy, and compassion.</p><p> 'Project Brighten Lives' A centenary project to celebrate 100 years of Inner Wheel.</p>"
     }
   },
@@ -680,8 +681,29 @@
       "pageText": "<p> An environmental project to fit with the resources of clubs or districts - 'Shine a Light' on improving public areas for community enjoyment; raising money to refresh or rebuild community facilities (money can be raised by clubs and districts to fund larger projects such as these)</p><p>Simple projects to 'Shine a Light on providing and maintaining gardens for public use or for enjoyment of residents in retirement homes, I'm sure all of us have a retirement home in our town, or a YMCA garden that needs refreshed, let us all 'Brighten Lives'.</p><p>In some countries Inner Wheel could 'Shine a Light' on school projects, ie planting trees, this helps our environment as our climate is changing rapidly- from unseasonal heatwaves and torrential rain to extreme floods,storms, wildfires and prolonged droughts.</p><p> My dear fellow members I wish you all well in this our Centennial Year, I know that you will all 'Shine a Light' throughout the world in the name of our wonderful organisation - Inner Wheel!</p><p> My love to you all </p><p> Trish x</p>"
     }
   },
+
   {
     "pageNumber": "18",
+    "component": "SingleImageProfile",
+    "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
+    "data": {
+      "pageHeader": "<b>MESSAGE FOR THE DIRECTORY</b>",
+      "imageSource": "/images/innerwheel/sunitajain.png",
+      "profileTitle": "<h8 class=text-light ><b>Mrs Sunita Jain</b></h8>",
+      "profileSubTitle": "<p class='text-light' style='margin: 1px;'>Association President & National Representative 2024-25</p>",
+      "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p>Dear District Chairman/ Editor, </p> <p>Accept my greetings on being elected to the post of District Chairman/Editor of Mrs Jyothikiran Mohan Das for the year 2024-25. </p> <p>I’m happy to share thoughts with you all through your District Directory. This is the first step to show your creativity and devotion towards your post and your organization. District Directory is the most important document in Inner Wheel and very useful tool for communication. I compliment you for your initiative to publish this important tool. </p> <p>I take this opportunity with great pleasure to send good wishes to all the new team leaders and members through this very first publication. I request all Inner Wheel members to invest their time and means in big meaningful projects. May everyone’s efforts help the District to walk towards a successful journey.</p>  "
+    }
+  },
+  {
+    "pageNumber": "19",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "",
+      "pageText": "<p>I hope and pray that the success story of your District touches every heart all over the country and spread the message of affection, friendship and compassion. May god help you to achieve great heights in all your ventures. <p><p>With Warm Greetings and much Affection!!</p> <p>Sunita Jain</p> <p>Association President &</p> <p>National Representative 2024-25</p>"
+    }
+  },
+  {
+    "pageNumber": "20",
     "component": "SingleImageProfile",
     "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
     "data": {
@@ -693,30 +715,10 @@
     }
   },
   {
-    "pageNumber": "19",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageText": "<p>Lets eschew the “I” and truly serve together as a team to build better future for our Clubs, Districts and our organizations. </p> <p>Get set to embark on a journey of a lifetime, an opportunity not to be missed and display your leadership with humility and simplicity. </p><p>Combined with Inner Wheel’s core values of friendship, Personal service and International understanding I believe integrity, diversity and leadership to be the Inner Wheel masterplan for the future. </p> <p>I look forward to us working together Celebrating Life, Celebrating Inner Wheel to ensure the continued success for our great organization. </p> <p>I am sure you will enjoy and take pride in being at the helm of your prestigious District. God bless you. </p> <p>Wish you a happening Inner Wheel year ahead !!!!!</p> <p>With Warm greetings</p> <p>Sunita Jain</p>"
-    }
-  },
-  {
-    "pageNumber": "20",
-    "component": "SingleImageProfile",
-    "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
-    "data": {
-      "pageHeader": "<b>MESSAGE FOR THE DIRECTORY</b>",
-      "imageSource": "/images/innerwheel/sunitajain.png",
-      "profileTitle": "<h8 class=text-light ><b>Mrs Sunita Jain</b></h8>",
-      "profileSubTitle": "<p class='text-light' style='margin: 1px;'>Association President & National Representative 2024-25</p>",
-      "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p>Dear District Chairman/ Editor, </p> <p>Accept my greetings on being elected to the post of District Chairman/Editor of _______ for the year 2024-25. </p> <p>I’m happy to share thoughts with you all through your District Directory. This is the first step to show your creativity and devotion towards your post and your organization. District Directory is the most important document in Inner Wheel and very useful tool for communication. I compliment you for your initiative to publish this important tool. </p> <p>I take this opportunity with great pleasure to send good wishes to all the new team leaders and members through this very first publication. I request all Inner Wheel members to invest their time and means in big meaningful projects. May everyone’s efforts help the District to walk towards a successful journey.</p> <p>I hope and pray that the success story of your District touches every heart all over the country and spread the message of affection, friendship and compassion. May god help you to achieve great heights in all your ventures. <p> "
-    }
-  },
-  {
     "pageNumber": "21",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageTitle": "",
-      "pageText": "<p>With Warm Greetings and much Affection!!</p> <p>Sunita Jain</p> <p>Association President &</p> <p>National Representative 2024-25</p>"
+      "pageText": "<p>Lets eschew the “I” and truly serve together as a team to build better future for our Clubs, Districts and our organizations. </p> <p>Get set to embark on a journey of a lifetime, an opportunity not to be missed and display your leadership with humility and simplicity. </p><p>Combined with Inner Wheel’s core values of friendship, Personal service and International understanding I believe integrity, diversity and leadership to be the Inner Wheel masterplan for the future. </p> <p>I look forward to us working together Celebrating Life, Celebrating Inner Wheel to ensure the continued success for our great organization. </p> <p>I am sure you will enjoy and take pride in being at the helm of your prestigious District. God bless you. </p> <p>Wish you a happening Inner Wheel year ahead !!!!!</p> <p>With Warm greetings</p> <p>Sunita Jain</p>"
     }
   },
   {
@@ -896,7 +898,7 @@
           "imageHeight": "90px"
         }
       ],
-      "profileTitle": " District Events of 2024-2025",
+      "profileTitle": " District Events of 2024-25",
       "profileSubTitle1": "ECOTI",
       "profileSubTitle2": "UDBHAV",
       "profileSubTitle3": "Wings of Evolution",
@@ -938,7 +940,7 @@
           "imageHeight": "90px"
         }
       ],
-      "profileTitle": "District Events Of 2024-2025",
+      "profileTitle": "District Events Of 2024-25",
       "profileSubTitle1": "ECOTI",
       "profileSubTitle2": "UDBHAV",
       "profileSubTitle3": "Wings of Evolution",
@@ -988,7 +990,7 @@
           "imageHeight": "90px"
         }
       ],
-      "profileTitle": "District Events Of 2024-2025",
+      "profileTitle": "District Events Of 2024-25",
       "profileSubTitle1": "PDC MEET",
       "profileSubTitle2": "UPADESH",
       "profileSubTitle3": "Wings of Knowledge",
@@ -1030,7 +1032,7 @@
           "imageHeight": "90px"
         }
       ],
-      "profileTitle": "RALLY CON",
+      "profileTitle": "District Rally Con Of 2024-25",
       "profileSubTitle1": "DISTRICT RALLY",
       "profileSubTitle2": "UTSAV",
       "profileSubTitle3": "Wings of Evolution",
@@ -1071,7 +1073,7 @@
           "imageHeight": "90px"
         }
       ],
-      "profileTitle": "RALLY CON",
+      "profileTitle": "District Rally Con Of 2024-25",
       "profileSubTitle1": "DISTRICT RALLY",
       "profileSubTitle2": "UNNATI",
       "profileSubTitle3": "Wings of Glory",
@@ -1083,7 +1085,7 @@
     "pageNumber": "55",
     "component": "ChapterTitle",
     "data": {
-      "profileTitle": "NATIONAL EVENTS 2024-2025"
+      "profileTitle": "NATIONAL EVENTS 2024-25"
     }
   },
   {
@@ -1111,7 +1113,7 @@
     "pageNumber": "64",
     "component": "Profile3By3",
     "data": {
-      "profileHeading": "DISTRICT CHAIRMAN 2024-2025",
+      "profileHeading": "DISTRICT CHAIRMAN 2024-25",
       "imageInfos": [
         {
           "imageSource": "/images/innerwheel/Selviilango.jpg",
@@ -1229,7 +1231,7 @@
     "pageNumber": "65",
     "component": "Profile3By3",
     "data": {
-      "profileHeading": "DISTRICT CHAIRMAN 2024-2025",
+      "profileHeading": "DISTRICT CHAIRMAN 2024-25",
       "imageInfos": [
         {
           "imageSource": "/images/innerwheel/SumanGupta309.jpg",
@@ -1346,7 +1348,7 @@
     "pageNumber": "66",
     "component": "Profile3By3",
     "data": {
-      "profileHeading": "DISTRICT CHAIRMAN 2024-2025",
+      "profileHeading": "DISTRICT CHAIRMAN 2024-25",
       "imageInfos": [
         {
           "imageSource": "/images/innerwheel/VaishaliKudwa318.jpg",
@@ -2708,19 +2710,10 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
-      "pageText": "<h6>10. The Opportunity to Serve:</h6><p> Inner Wheel is a Service Organization. It provides ample opportunities and varieties in the field of service to the community.</p>"
+      "pageText": "<h6>10. The Opportunity to Serve:</h6><p> Inner Wheel is a Service Organization. It provides ample opportunities and varieties in the field of service to the community.</p><h5 style='text-align:center; margin-top:50px;'>SIGNIFICANCE OF 10th JANUARY</h5><p>We celebrate 10th January as International Inner Wheel Day. The idea of celebrating this day wasput forth by the second IIW President Mrs. Helena Foster. She chose this special day because it was on 10th January 1924 that the first Club was formed and the name ‘INNER WHEEL' was adopted. Mrs. Helena had said \"I would like to have one day in the year whenall Inner Wheel members do something special andthink of their fellow Members around the world, to do some kind of personal service.\"</p><p>This Day has now become a wonderful opportunity for all of us, to take out the time for any worthy cause.</p>"
     }
   },
 
-  {
-    "pageNumber": "98",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageTitle": "SIGNIFICANCE OF 10th JANUARY",
-      "imageSource": "",
-      "pageText": "<p>We celebrate 10th January as International Inner Wheel Day. The idea of celebrating this day wasput forth by the second IIW President Mrs. Helena Foster. She chose this special day because it was on 10th January 1924 that the first Club was formed and the name ‘INNER WHEEL' was adopted. Mrs. Helena had said \"I would like to have one day in the year whenall Inner Wheel members do something special andthink of their fellow Members around the world, to do some kind of personal service.\"</p><p>This Day has now become a wonderful opportunity for all of us, to take out the time for any worthy cause.</p>"
-    }
-  },
   {
     "pageNumber": "99",
     "component": "EmptyHTMLPage",
@@ -3053,7 +3046,7 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "CHARTER PRESENTATION FUNCTION AGENDA",
-      "pageText": "<p>(Formation of New Club)<br>Inner Wheel Club of......................................................................................<br> Inner Wheel District.........................................................................................<br> Theme:........................................................................................2024-2025 <br> Date:.............................. Time:.........................Venue:........................</p><h6 style='text-align:center;'>Master of Ceremony</h6><p>1. Meeting Called to Order: District Chairman ISponsoringRotaryIInnerWheelPresident <br> 2. InnerWheel Prayer:District ESOISponsoring InnerWheelClubSecretary<br> 3. LightingoftheLamp:Chief GuestandOtherDignitaries ontheDais.<br> 4. FloralWelcome:SponsoringRotaryI InnerWheelClubPresidentINewClub President.<br> 5. Introduction of Charter President: District ESO or President of Sponsoring Inner Wheel Club.<br> 6. Charter Presentation(alsobadgeandcollar):District Chairman and District ESO.<br> 7. Speech by Charter President:Mrs...................<br> 8. Installation of Charter Team:District Chairman and District ESO.<br> 9. Induction of New Members,if any:District Chairman and District ESO. <br>10. Felicitations, if any: Chief Guest & District Chairman <br>11. Message of Association President :Charter Secretary <br>12. Introduction of Guest of Honor: New Club Member <br>13. Address by Guest of Honor: District ESO</p>"
+      "pageText": "<p>(Formation of New Club)<br>Inner Wheel Club of......................................................................................<br> Inner Wheel District.........................................................................................<br> Theme:........................................................................................2024-25 <br> Date:.............................. Time:.........................Venue:........................</p><h6 style='text-align:center;'>Master of Ceremony</h6><p>1. Meeting Called to Order: District Chairman ISponsoringRotaryIInnerWheelPresident <br> 2. InnerWheel Prayer:District ESOISponsoring InnerWheelClubSecretary<br> 3. LightingoftheLamp:Chief GuestandOtherDignitaries ontheDais.<br> 4. FloralWelcome:SponsoringRotaryI InnerWheelClubPresidentINewClub President.<br> 5. Introduction of Charter President: District ESO or President of Sponsoring Inner Wheel Club.<br> 6. Charter Presentation(alsobadgeandcollar):District Chairman and District ESO.<br> 7. Speech by Charter President:Mrs...................<br> 8. Installation of Charter Team:District Chairman and District ESO.<br> 9. Induction of New Members,if any:District Chairman and District ESO. <br>10. Felicitations, if any: Chief Guest & District Chairman <br>11. Message of Association President :Charter Secretary <br>12. Introduction of Guest of Honor: New Club Member <br>13. Address by Guest of Honor: District ESO</p>"
     }
   },
   {
@@ -3241,7 +3234,7 @@
     "pageNumber": "161",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageTitle": "Projects for the year 2024-2025",
+      "pageTitle": "Important Days And Projects",
       "pageSubtitle": "",
       "pageText": "<ul><b> 1. World Population Day (July 11th) -</b>  Organize a campaign to raise awareness about overpopulation and its impact on the environment. Encourage family planning and education on sustainable living practices to help preserve the planet for future generations.</ul><ul><b> 2. International Plastic Bag Free Day (July 3rd) - </b> Host a clean-up event in your community to remove plastic bags from the environment and educate the public on the importance of reducing plastic waste. Promote the use of reusable bags and provide information on recycling options for plastic bags.</ul><ul><b> 3. World Hepatitis Day (July 28th) - </b> Partner with local health organizations to offer free hepatitis screenings and vaccinations for those at risk. Raise awareness about the causes and prevention of hepatitis, and provide resources for those living with the disease.</ul><ul><b> 4. National Orphan Week (July 17th-23rd) - </b> Coordinate activities and fundraisers to support orphanages and children in foster care. Organize volunteer opportunities to spend time with orphaned children and provide them with love and support.</ul><ul><b> 5. International Day of Friendship (July 30th) - </b> Plan a social event to connect senior citizens with members of the transgender community. Foster understanding and unity among different generations and identities through shared activities and dialogue.</ul>"
     }
