@@ -7,7 +7,7 @@ import flipbookData01 from "../data/innerWheel01.json";
 import flipbookData02 from "../data/innerWheel02.json";
 import html2canvas from "html2canvas";
 import jsPDF from "jspdf";
-import "@fortawesome/fontawesome-free/css/all.css";
+// import "@fortawesome/fontawesome-free/css/all.css";
 
 const PageCover = React.forwardRef(({ imageSource, children }, ref) => {
   return (
