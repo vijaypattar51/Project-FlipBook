@@ -43,12 +43,14 @@
   display: flex;
   justify-content: end;
   align-items: end;
+  margin-top: 6px;
 }
 
 .logo {
-  width: 100px;
-  height: 60px;
-  margin-right: 15px;
+  width: 53px;
+  height: 53px;
+  margin-top: 4px;
+  margin-right: 2px;
 }
 
 .page-main-content {
@@ -136,7 +138,6 @@
   background-color: lightblue;
 }
 
-
 @media (max-width: 790px) {
   .album-web {
     width: 425px; /* Adjust the width for mobile view */
@@ -144,18 +145,30 @@
     margin: 100px auto;
     background-image: url("/public/images/innerwheel/websitebg.png"); /* Adjust mobile background image */
   }
-}
-@media (max-width: 790px) {
+
   .page-content {
     background-size: 780px auto; /* Adjust height for mobile view */
     padding: 10px; /* Increase padding for mobile view */
   }
-}
-@media (max-width: 767px) {
+
   .page-main-content {
     flex-grow: 1;
     padding: 5px 0px;
     overflow: hidden;
     height: 500px;
+  }
+
+  .logo-container {
+    display: flex;
+    justify-content: end;
+    align-items: end;
+    margin-top: -1px;
+  }
+
+  .logo {
+    width: 52px;
+    height: 52px;
+    margin-top: 2px;
+    margin-right: -4px;
   }
 }

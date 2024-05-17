@@ -10,17 +10,20 @@ const FourBy1Data = ({ fourby1data, pageTitle, item }) => {
     <>
       <Container>
         {/* Loop through data -> fourby1data */}
-        <h5 style={{ marginTop: "10px" }}>{pageTitle}</h5>
+        <h5 className="fourbyone-profile">{pageTitle}</h5>
         {fourby1data.map((item, index) => {
           return (
             <Row
-              style={{ height: "90px", marginBottom: "22px" }}
-              className="px-2"
+              style={{ height: "90px", marginBottom: "20px" }}
+              className="px-2 "
             >
               <div className="flipbookimage col-2">
                 <img className="flipbookimages" src={item.imagesrc} />
               </div>
-              <div className="card-container col-10 bg-primary ">
+              <div
+                className="card-container col-10 bg-primary"
+                style={{ height: "104px" }}
+              >
                 <div className="flipbooktext">
                   <p
                     className="fw-bold pt-1 px-0 pb-0 m-0 text-white"
