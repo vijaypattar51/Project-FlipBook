@@ -10,7 +10,7 @@
     "pageNumber": "1",
     "component": "Clubofficial",
     "data": {
-      "name": "IWC 317 Nargund",
+      "name": "IWC 317 NARGUND",
       "tableData": [
         { "label": "Charter Number", "value": "45321" },
         { "label": "Date of formation", "value": "19/2/23" },
@@ -22,17 +22,17 @@
       "presidents": [
         {
           "role": "President",
-          "name": "Sangeeta P Anegundi",
-          "address": "C/o S R Gudisagar TMC Road  At: Nargund  Dist: Gadag",
-          "email": "sangeetapanegundi@gmail.com",
-          "phone": "8277114005"
+          "name": "Sujata P Hasbi",
+          "address": "Bharat petrol pump Opp KEB office Vinayak Nagar NARGUND - 582207 District - Gadag",
+          "email": "sujataphasbi210@gmail.com",
+          "phone": "9591403699"
         },
         {
           "role": "Secretary",
-          "name": "Sujata P Hasbi",
-          "address": "Bharat petrol pump opp KEB Office Vinayak Nagar. at: Nargund Dist:Gadagnear Vi",
-          "email": "sujataphasbi210@gmail.com",
-          "phone": "9591403699"
+          "name": "V I Patil",
+          "address": "Gs Hiremath Building Navoday School Road Adayapak Nagar Nargund-582 207 Gadag",
+          "email": "vipatil1234@gmail.com",
+          "phone": "9986167650"
         },
         {
           "role": "Treasurer",
@@ -45,7 +45,7 @@
           "role": "ISO",
           "name": "Pratima M Anegundi",
           "address": "Sri Renuka nilaya c/o Manjunath V Anegundi Kasaba oni At Nargund Dist Gadag",
-          "email": "Prathimaanegundi@gmail.com",
+          "email": "prathimaanegundi@gmail.com",
           "phone": "9742537109"
         },
         {
@@ -63,7 +63,7 @@
     "pageNumber": "3",
     "component": "Clubofficial",
     "data": {
-      "name": "IWC Ichalkaranji",
+      "name": "IWC ICHALKARANJI ",
       "tableData": [
         { "label": "Charter Number", "value": "2443" },
         { "label": "Date of formation", "value": "3rd july 1980" },
@@ -84,7 +84,7 @@
           "role": "Secretary",
           "name": "Premlata Pursushottam Sarda",
           "address": "5/14,Kapad Market Housing Complex,Near Big Bazaar,Dist-Kolhapur, Ichalkaranji -416115",
-          "email": "Premlatasarada83035@gmail.com",
+          "email": "premlatasarda83036@gmail.com",
           "phone": "9763358449 "
         },
         {
@@ -97,9 +97,9 @@
         {
           "role": "ISO",
           "name": "Rakhi Anil Bangad",
-          "address": "Ramkunj, Behind Bhagy Rekha Talkies,Dist-Kolhapur, Ichalkaranji -416115",
-          "email": "bangadrakhi.rb@gmail.com",
-          "phone": "9422364019"
+          "address": "Mahesh nagar, Behind BhagyRekha Talkies,Dist-Kolhapur, Ichalkaranji -416115          ",
+          "email": "bangadrakhi.rb@gmail.com          ",
+          "phone": "9422364019          "
         },
         {
           "role": "Editor",
@@ -107,58 +107,6 @@
           "address": "Mahadevnagar,near Minakshi Residency,Ichalkaranji -416115",
           "email": "vibhapatni3@gmail.com ",
           "phone": "9371806125"
-        }
-      ]
-    }
-  },
-  {
-    "pageNumber": "4",
-    "component": "Clubofficial",
-    "data": {
-      "name": "IWC SANGLI ",
-      "tableData": [
-        { "label": "Charter Number", "value": "1278" },
-        { "label": "Date of formation", "value": "30th may 1967" },
-        { "label": "Date of registration", "value": "1st july 1967" },
-        { "label": "District chairman", "value": "-" },
-        { "label": "Charter president", "value": "Mrs.Manorama Chopade" },
-        { "label": "Members as on 30-4-24", "value": "73" }
-      ],
-      "presidents": [
-        {
-          "role": " President",
-          "name": "Surekha Shridher Patil",
-          "address": "Pushkraj resi,B wing,f no 103,near wasvade hospitl,sangli",
-          "email": "Patilsurekha@871gmail.com",
-          "phone": "8554899716"
-        },
-        {
-          "role": "Secretary",
-          "name": "Angha Salil Limye",
-          "address": "Tridal vinayknger,lane no 4,haripur,sangli",
-          "email": "anghaiwcsangli@gmail.com",
-          "phone": "9923319009"
-        },
-        {
-          "role": "Treasurer",
-          "name": "Shahin Murad Patel ",
-          "address": "Trupti resi,f no D2,80 ft rd,vishrambhag,sangli ",
-          "email": "Patelshaheen618@gmail.com ",
-          "phone": "8668557751"
-        },
-        {
-          "role": "ISO",
-          "name": "Megha Ganesh Jamkhnde",
-          "address": "Akashdarshen app,flat G2,shantiban colony,dhamni rod,vishrambhag,sangli ",
-          "email": "jamkhandemegha1055@gmail.com ",
-          "phone": "9422741052 "
-        },
-        {
-          "role": "Editor",
-          "name": "Savita Girish Tangdi",
-          "address": "Flat no4/5,creative heights,overseer colony,south shivaji ngaer,sangli 416416",
-          "email": "savitagtanadi@gmail.com ",
-          "phone": "9823368290 "
         }
       ]
     }
@@ -202,7 +150,7 @@
           "role": "ISO",
           "name": "Tejaswini Hajare",
           "address": "Anikesh,Plot no49 Sanskruti Palms MandoliRoad,Belgaum590006",
-          "email": "tejaswini.hajare@gmail.com",
+          "email": "hajaretejaswini1@gmail.com",
           "phone": "9449046888"
         },
         {
@@ -233,35 +181,35 @@
           "role": "President",
           "name": "Ratna Tadhal ",
           "address": "Shiv Ganga layout Keshawapur",
-          "email": "Ratnatadahal@gmail.com",
+          "email": "ratnatadahal@gmail.com",
           "phone": "9480793622 "
         },
         {
           "role": "Secretary",
           "name": "Seema Kunnath ",
           "address": "Arvind Nagar HUBLI",
-          "email": "Seemakunnath4@gmail.com ",
+          "email": "seemakunnath4@gmail.com ",
           "phone": "9845241497"
         },
         {
           "role": "Treasurer",
           "name": "Suhasini Desai  ",
           "address": "Rajiv Nagar HUBLI",
-          "email": "Suhasini1617@gmail.com",
+          "email": "suhasini1617@gmail.com",
           "phone": "9980590045 "
         },
         {
           "role": "ISO",
           "name": "Jyotsana Patil  ",
           "address": "Vivekanand Nagar Hubli ",
-          "email": "Mihikajoy1970@gmail.com ",
+          "email": "mihikajoy1970@gmail.com ",
           "phone": "8055903063 "
         },
         {
           "role": "Editor",
           "name": "Jayshree Pujar  ",
           "address": "Vidyanagar HUBLI ",
-          "email": "Jjrpujar@gmail.com ",
+          "email": "jjrpujar@gmail.com ",
           "phone": "9663554996 "
         }
       ]
@@ -285,7 +233,7 @@
           "role": "President",
           "name": "Shilpa Shetty ",
           "address": " SIRI  H.No 162,4th Main ,Saraswatipur Gokul Road Hubli-580030 ",
-          "email": "  ",
+          "email": "shilpashettyiwhublimidtown@gmail.com",
           "phone": "9886652884"
         },
         {
@@ -351,7 +299,7 @@
           "role": "Treasurer",
           "name": "Jyoti Shet ",
           "address": " #42, Farokhi green park Siddeshwar park vidyanagar Hubli",
-          "email": "jyotishet25 @gmail.com ",
+          "email": "jyotishet25@gmail.com ",
           "phone": "9035526654 "
         },
         {
@@ -396,7 +344,7 @@
           "role": "Secretary",
           "name": "Sushama Hiremath ",
           "address": "#155, Laxmi layout, Basweshwar Nagar, Gokul Road, Hubli-580031",
-          "email": "Sushamahiremath02@gmail.com ",
+          "email": "sushamahiremath02@gmail.com ",
           "phone": "9845540471          "
         },
         {
@@ -410,7 +358,7 @@
           "role": "ISO",
           "name": "Premlatha Patil ",
           "address": "165, Kalpavruksha, Laxmi layout, Gokul Road, Hubli-30 ",
-          "email": "Premalathapatil2@gmail.com  ",
+          "email": "premalathapatil2@gmail.com  ",
           "phone": "9844744577 "
         },
         {
@@ -462,7 +410,7 @@
           "role": "ISO",
           "name": "Sahana Joshi ",
           "address": "M/s Sahyadri Papers Compound Industrial Estae Banavasi Roa Sirsi Uttara kannada Pin: 581401",
-          "email": "hetnasingh1211@outlook.com",
+          "email": "sahanavj29@gmail.com",
           "phone": "9482163259"
         },
         {
@@ -479,7 +427,7 @@
     "pageNumber": "11",
     "component": "Clubofficial",
     "data": {
-      "name": "Gadag Midtown",
+      "name": "IWC GADAG MIDTOWN",
       "tableData": [
         { "label": "Charter Number", "value": "4230" },
         { "label": "Date of formation", "value": "12th September 1992" },
@@ -500,20 +448,20 @@
           "role": "Secretary",
           "name": "Mrs. Er. Rani Chandavari ",
           "address": "  Banashri Nivas 1st floor, Aadarsh Nagar Near Chidanand Math Gadag. 582103. ",
-          "email": "Chandavarirani@gmail.com ",
+          "email": "chandavarirani@gmail.com ",
           "phone": "9900172601"
         },
         {
           "role": "Treasurer",
-          "name": "Mangala R. Nalatwadamath.",
+          "name": "Mangala.R. Nalatwadamath.",
           "address": " W/O Rachayya. R. Nalatwadamath. Vibuti Oni, Shiv - nivas Gadag 572103.   ",
-          "email": "mangalrn36@gmail.com ",
+          "email": "mangalarn36@gmail.com",
           "phone": "739222263"
         },
         {
           "role": "ISO",
-          "name": "Geeta S.Bhikshavtimath.",
-          "address": "Shivanand Nagar, Hudco Colony Near Shivanand park, Flats number 17.Gadag 582103 ",
+          "name": "Geeta.S.Bhikshavtimath.",
+          "address": "Shivanand Nagar, Hudco Colony Near Shivanand park,Flats number 17.Gadag 582103 ",
           "email": "ggeetasb59@gmail.com ",
           "phone": "7760201419"
         },
@@ -531,11 +479,11 @@
     "pageNumber": "12",
     "component": "Clubofficial",
     "data": {
-      "name": "IWC Panjim",
+      "name": "IWC PANJIM",
       "tableData": [
         { "label": "Charter Number", "value": "1770" },
         { "label": "Date of formation", "value": "13th July 1973" },
-        { "label": "Date of registration", "value": "22/10/73" },
+        { "label": "Date of registration", "value": "22nd October 1973" },
         { "label": "District chairman", "value": "" },
         { "label": "Charter president", "value": "Mrs.Celilia Menezens" },
         { "label": "Members as on 30-4-24", "value": "44" }
@@ -584,7 +532,7 @@
     "pageNumber": "13",
     "component": "Clubofficial",
     "data": {
-      "name": "IWC Margao ",
+      "name": "IWC MARGAO",
       "tableData": [
         { "label": "Charter Number", "value": "2274" },
         { "label": "Date of formation", "value": "10th January 1979" },
@@ -605,7 +553,7 @@
           "role": "Secretary",
           "name": "Mrs Sonal Kakodakar",
           "address": "6th floor, Lotus terraces, Vidyanagar, Margao-Goa 403601",
-          "email": "sonalk16@gmail.com",
+          "email": "creativegoa@gmail.com",
           "phone": "9420685276"
         },
         {
@@ -636,11 +584,11 @@
     "pageNumber": "14",
     "component": "Clubofficial",
     "data": {
-      "name": "Hubli North",
+      "name": "IWC HUBLI NORTH",
       "tableData": [
         { "label": "Charter Number", "value": "7058" },
         { "label": "Date of formation", "value": "14th May 2021" },
-        { "label": "Date of registration", "value": "19/5/21" },
+        { "label": "Date of registration", "value": "19th May 2021" },
         { "label": "District chairman", "value": "Dr.Jyoti Patil" },
         { "label": "Charter president", "value": "Dr.Uma Dhotrad" },
         { "label": "Members as on 30-4-24", "value": "20" }
@@ -688,7 +636,7 @@
     "pageNumber": "15",
     "component": "Clubofficial",
     "data": {
-      "name": "IWC Mapuca  ",
+      "name": "IWC MAPUCA",
       "tableData": [
         { "label": "Charter Number", "value": "4641" },
         { "label": "Date of formation", "value": "5th September 1996" },
@@ -702,35 +650,35 @@
           "role": "President",
           "name": "Smita Gawandalkar ",
           "address": "HNO.2164/X,'SAI' Near Gauns child Care Hospital,Duler, Mapusa-Goa. Pin 403507 ",
-          "email": "Smitagawandalkar@gmail.com",
+          "email": "smitagawandalkar@gmail.com",
           "phone": "9921207436  "
         },
         {
           "role": "Secretary",
           "name": "Vijayashree Morajkar ",
           "address": "HNO 658,next to Poonam village Resort, near Starco junction,Bardez, Goa.",
-          "email": "Vishree@gmail.com ",
+          "email": "vishree@gmail.com ",
           "phone": "9823597271"
         },
         {
           "role": "Treasurer",
           "name": "Sunayna Thaly  ",
           "address": "HNO 824 ,NH -17,Porvorim Goa",
-          "email": "Sthaly@yahoo.com ",
+          "email": "sthaly@yahoo.com ",
           "phone": "9823198121"
         },
         {
           "role": "ISO",
           "name": "Supriya M. Tar",
           "address": "Om Niwas, Mini Satelite Township, Housing Board, Colvale, Bardez Goa ",
-          "email": "Supriya M. Tar",
+          "email": "supriyatar@gmail.com",
           "phone": "  9822639989,What's App 9359466214"
         },
         {
           "role": "Editor",
           "name": "Dr.Kajal paresh Rivankar",
           "address": "Shubhankroti,HNO 74/12,prabhu gardens,khorli,Mapusa-Goa pin 403507",
-          "email": "Kajalk1786@gmail.com  ",
+          "email": "kajalk1786@gmail.com  ",
           "phone": "942068697"
         }
       ]
@@ -754,7 +702,7 @@
           "role": "President",
           "name": "Mrs. Manisha Jagadish Chavan",
           "address": "KRISHNA DARSHAN, RUIKAR COLONY , KOLHAPUR -416005",
-          "email": "manisha4@gmail.com",
+          "email": "chavan.manisha4@gmail.com",
           "phone": "9822216610"
         },
         {
@@ -782,7 +730,7 @@
           "role": "Editor",
           "name": "Mrs. Jyoti Reddy",
           "address": "C-705,ANANTPURAM TOWNSHIP,BAPAT CAMP,JADHAVWADI, KOLHAPUR-416005",
-          "email": "Jyoti.Kuberi.Cbe@gmail.com",
+          "email": "jyoti.kuberi.cbe@gmail.com",
           "phone": "8600644588"
         }
       ]
@@ -872,7 +820,7 @@
           "role": "Treasurer",
           "name": "Mrs. Pooja Bhuma",
           "address": "W/O Kiran Bhuma,Siddling Nagar,Hudco Colony, Gadag",
-          "email": "Poojabhuma@gmail.com",
+          "email": "poojabhuma@gmail.com",
           "phone": "9972237987"
         },
         {
@@ -910,35 +858,35 @@
           "role": "President",
           "name": "Mrs. Bharati Pujari",
           "address": "Warad building lokapur road mudhol",
-          "email": "Bharatipujari066@gmail.com",
+          "email": "bharatipujari066@gmail.com",
           "phone": "9980018899"
         },
         {
           "role": "Secretary",
           "name": "Mrs. Sujata Vastrad ",
           "address": "Appaji nilaya basavanagat mudhol",
-          "email": "Sujatavastrad619@gmail.Com",
+          "email": "sujatavastrad619@gmail.Com",
           "phone": "9886590707"
         },
         {
           "role": "Treasurer",
           "name": "Dr. Manish Nagwekar",
           "address": "Ananya dental clinic shivaji circal mudhol",
-          "email": "Manish.Nagwekar@gmail.com",
+          "email": "manisha.nagwekar@gmail.com",
           "phone": "8746838098"
         },
         {
           "role": "ISO",
           "name": "Mrs. Poormina Kulkarni",
           "address": "Aishwarya colony near Samuel school mudhol",
-          "email": "Poorminakulkarni065@gmail.Com",
+          "email": "kulkarnipk2050@gmail.com",
           "phone": "8746838098"
         },
         {
           "role": "Editor",
           "name": "Mrs. Supriya A Salimath",
           "address": "Salimath arcade bus stand road mudhol",
-          "email": "Salimath@gmail.com",
+          "email": "salimath@gmail.com",
           "phone": "9448953924"
         }
       ]
@@ -948,7 +896,7 @@
     "pageNumber": "20",
     "component": "Clubofficial",
     "data": {
-      "name": "IWC Dandeli",
+      "name": "IWC DANDELI",
       "tableData": [
         { "label": "Charter Number", "value": "4305" },
         { "label": "Date of formation", "value": "24th July 1993" },
@@ -962,7 +910,7 @@
           "role": "President",
           "name": "Mrs. Snehal Sunil Khambadkone ",
           "address": "Opp. St.Michael's Primary Convent. Township Dandeli.",
-          "email": " Snehalkhambadkone@gmail.com ",
+          "email": " snehalkhambadkone@gmail.com ",
           "phone": "9741493959"
         },
         {
@@ -976,7 +924,7 @@
           "role": "Treasurer",
           "name": "Mrs. Bharati Ajit Naik ",
           "address": " Bharati Naik,C/O. A.M.Naik, J.N.Road  Dandeli.",
-          "email": " Bharatiajot50@gmail.com ",
+          "email": " bharatiajot50@gmail.com ",
           "phone": "8123607040"
         },
         {
@@ -1080,7 +1028,7 @@
           "role": "Treasurer",
           "name": "Mrs. Sandhya A Miskin",
           "address": "Near Lions school,Extension Bagalkot 587101",
-          "email": "Miskinsandhya@gmail.com",
+          "email": "miskinsandhya@gmail.com",
           "phone": "9945013613"
         },
         {
@@ -1094,7 +1042,7 @@
           "role": "Editor",
           "name": "Mrs. Pornima .V.Akkimaradi",
           "address": "",
-          "email": "Poornimaakkimaradi@gmail.com",
+          "email": "poornimaakkimaradi@gmail.com",
           "phone": "8310385545"
         }
       ]
@@ -1125,7 +1073,7 @@
           "role": "Secretary",
           "name": "Mrs. Priya P Parab",
           "address": "Near Ghateshwar Temple Mahadev Nagar Khorlim ,Mapusa Goa",
-          "email": "Priya.parab1964@gmail.com",
+          "email": "priya.parab1964@gmail.com",
           "phone": "9823653872"
         },
         {
@@ -1139,7 +1087,7 @@
           "role": "ISO",
           "name": "Mrs. Mangala B Bandekar",
           "address": "Jairam complex B1,FS/3,Neugi Nagar Panaji Goa",
-          "email": "Mbandekar04@gmail.com",
+          "email": "mbandekar04@gmail.com",
           "phone": "8855008249"
         },
         {
@@ -1260,7 +1208,7 @@
     "pageNumber": "27",
     "component": "Clubofficial",
     "data": {
-      "name": "IWC of Salcette-Goa",
+      "name": "IWC SALCETTE-GOA",
       "tableData": [
         { "label": "Charter Number", "value": "6719" },
         { "label": "Date of formation", "value": "1st January 2019" },
@@ -1298,7 +1246,7 @@
           "role": "ISO",
           "name": "Yasmin Anna Paula Renzo Faria ",
           "address": "BS1, Marshall Retreat, Coconut Grove Hotel road, Ranwado, Betalbatim, Goa PIN 403713",
-          "email": "Yasmin_renzo@hotmail.com",
+          "email": "yasmin_renzo@hotmail.com",
           "phone": "9811071529"
         },
         {
@@ -1315,7 +1263,7 @@
     "pageNumber": "28",
     "component": "Clubofficial",
     "data": {
-      "name": "IWC Ramdurg",
+      "name": "IWC RAMDURG",
       "tableData": [
         { "label": "Charter Number", "value": "5057" },
         { "label": "Date of formation", "value": "27th September 2001 " },
@@ -1367,7 +1315,7 @@
     "pageNumber": "29",
     "component": "Clubofficial",
     "data": {
-      "name": "IWC of Haveri ",
+      "name": "IWC HAVERI",
       "tableData": [
         { "label": "Charter Number", "value": "1908" },
         { "label": "Date of formation", "value": "8th April 1975" },
@@ -1381,7 +1329,7 @@
           "role": "President",
           "name": "Pratibha Havanur",
           "address": "Vaibhavi Creations Manjunath nagar 581110 ",
-          "email": "Pratibhaah11@gmail.com",
+          "email": "pratibhaah11@gmail.com",
           "phone": "7019451212"
         },
         {
@@ -1395,74 +1343,22 @@
           "role": "Treasurer",
           "name": "Shilpa P  Churchihal",
           "address": "Dr.P.G Churchihal A-10,Sanjivini Quarters Dist.Hospital Quarters",
-          "email": "Shilpachurchihal1985@gmail.com ",
+          "email": "shilpachurchihal1985@gmail.com ",
           "phone": "9535199014"
         },
         {
           "role": "ISO",
           "name": "Shobha.N. Tandur ",
           "address": "Jaydev Nagar near Danammadevi Temple",
-          "email": "Sntandur@gmail.com",
+          "email": "sntandur@gmail.com",
           "phone": "9741807629"
         },
         {
           "role": "Editor",
           "name": "Sudha Anurshetru",
           "address": "Basavanilaya Melinapete",
-          "email": "Sudhaanurshetru@gmail.com",
+          "email": "sudhaanurshetru@gmail.com",
           "phone": "9141629460"
-        }
-      ]
-    }
-  },
-  {
-    "pageNumber": "30",
-    "component": "Clubofficial",
-    "data": {
-      "name": "IWC of Sangli 317",
-      "tableData": [
-        { "label": "Charter Number", "value": "1278" },
-        { "label": "Date of formation", "value": "30th May 1967" },
-        { "label": "Date of registration", "value": "1st July 1967" },
-        { "label": "District chairman", "value": "-" },
-        { "label": "Charter president", "value": "Mrs. Manorama" },
-        { "label": "Members as on 30-4-24", "value": "73" }
-      ],
-      "presidents": [
-        {
-          "role": "President",
-          "name": "Mrs. Asha Arvind Tapase",
-          "address": "Pushkraj residency flat No105 Sangli Gulmohar colony Sangli 416416",
-          "email": "ashatapase7@gmail.com",
-          "phone": "9021175577 / 9594671906"
-        },
-        {
-          "role": "Secretary",
-          "name": "Shahin Patel",
-          "address": "Flat no D 2 ,Trupti Residency, 80 feet Road, Vishrambag, Sangli 416416",
-          "email": "patelshaheen618@gmail.com",
-          "phone": "8668557751"
-        },
-        {
-          "role": "Treasurer",
-          "name": "Megha Ganesh Jamkhande ",
-          "address": "Akash Darshan apartment G - 2 Padmavati colony dhamni road Vishrambagh Sangli.",
-          "email": "jamkhandemegha1055@gmail.com",
-          "phone": "9422741052"
-        },
-        {
-          "role": "ISO",
-          "name": "Mrs. Swati Vikram Patil",
-          "address": "Plot no. 53, Lane no. 7 ,Vinayaknagar, Haripur Road, Sangli 416416",
-          "email": "swatipatiliwc@gmail.com",
-          "phone": "9158777711"
-        },
-        {
-          "role": "Editor",
-          "name": "Trupti Ranadheer Patwardhan",
-          "address": "Flat no 5 Shreyas apt near Anuradha eye hospital Neminath nagar vishrambag Sangli 416416",
-          "email": " rspatwardhan@gmail.com",
-          "phone": "9822432413"
         }
       ]
     }
@@ -1471,7 +1367,7 @@
     "pageNumber": "31",
     "component": "Clubofficial",
     "data": {
-      "name": "IWC of Khanpur",
+      "name": "IWC KHANPUR",
       "tableData": [
         { "label": "Charter Number", "value": "2047" },
         { "label": "Date of formation", "value": "7th July 1976" },
@@ -1523,7 +1419,7 @@
     "pageNumber": "32",
     "component": "Clubofficial",
     "data": {
-      "name": "IWC of Mundgod",
+      "name": "IWC MUNDGOD",
       "tableData": [
         { "label": "Charter Number", "value": "6867" },
         { "label": "Date of formation", "value": "17th January 2021" },
@@ -1575,7 +1471,7 @@
     "pageNumber": "33",
     "component": "Clubofficial",
     "data": {
-      "name": "IWC of Ponda",
+      "name": "IWC PONDA",
       "tableData": [
         { "label": "Charter Number", "value": "2538" },
         { "label": "Date of formation", "value": "6th July 1981" },
@@ -1627,7 +1523,7 @@
     "pageNumber": "34",
     "component": "Clubofficial",
     "data": {
-      "name": "IWC of Tasgaon",
+      "name": "IWC TASGAON",
       "tableData": [
         { "label": "Charter Number", "value": "5297" },
         { "label": "Date of formation", "value": "11th October 2004" },
@@ -1679,7 +1575,7 @@
     "pageNumber": "36",
     "component": "Clubofficial",
     "data": {
-      "name": "IWC Miraj",
+      "name": "IWC MIRAJ",
       "tableData": [
         { "label": "Charter Number", "value": "1926" },
         { "label": "Date of formation", "value": "1st July 1975" },
@@ -1731,7 +1627,7 @@
     "pageNumber": "37",
     "component": "Clubofficial",
     "data": {
-      "name": "IWC Nipani",
+      "name": "IWC NIPANI",
       "tableData": [
         { "label": "Charter Number", "value": "1901" },
         { "label": "Date of formation", "value": "15th December 1974" },
@@ -1745,14 +1641,14 @@
           "role": "President",
           "name": "Archana Vaijanath Burji ",
           "address": "Sai Shankar Nagar Behind Ganesh Society Nipani 591237",
-          "email": "arrchanaburji1@gmail.com ",
+          "email": "arrchanaburji1@gmail.com",
           "phone": "9742322646"
         },
         {
           "role": "Secretary",
           "name": "Snehal Suhas Paramane ",
-          "address": "Snehal Paramane Ashok Nagar, Nipani 591237",
-          "email": " snehalparamane@gmail.com",
+          "address": "Ashok Nagar, Nipani 591237",
+          "email": "snehalparamane@gmail.com",
           "phone": "9880605353"
         },
         {
@@ -1763,18 +1659,18 @@
           "phone": "8618590696"
         },
         {
-          "role": "Iso",
-          "name": "Ashwini Vijay Metrani ",
-          "address": "",
-          "email": "ashwinimetrani20@gmail.com ",
-          "phone": "8792271517"
+          "role": "ISO",
+          "name": "Smruti Somanath Paramane",
+          "address": "Near Somanath Mandir Akkol Road Nipani",
+          "email": "smrutiparamane18@gmail.com",
+          "phone": "9739352825"
         },
         {
           "role": "Editor",
-          "name": "Nirmala Mahantesh Chandrakude  ",
-          "address": "",
-          "email": " Chandrakudenirmala@gmail.com  ",
-          "phone": "9620420489"
+          "name": "Smita Nilesh Kurbetti",
+          "address": "Shintre colony,behind Ram Mandir plot no 208/A",
+          "email": "smitakurbetti5@gmail.com",
+          "phone": "8904502081"
         }
       ]
     }
@@ -1783,7 +1679,7 @@
     "pageNumber": "38",
     "component": "Clubofficial",
     "data": {
-      "name": "IWC Kolhapur Heritage",
+      "name": "IWC KOLHAPUR HERITAGE",
       "tableData": [
         { "label": "Charter Number", "value": "5716" },
         { "label": "Date of formation", "value": "25th May 2010" },
@@ -1795,35 +1691,35 @@
       "presidents": [
         {
           "role": "President",
-          "name": "Geeta Swaroop Kadam",
+          "name": "GEETA SWAROOP KADAM",
           "address": "Next to government housing society,KOLHAPUR ",
           "email": "geetakadam54@gmail.com",
           "phone": "9922551113"
         },
         {
           "role": "Secretary",
-          "name": "Archana Ganesh Chougale",
+          "name": "ARCHANA GANESH CHOUGALE",
           "address": "nale colony Sambhaji nagar KOLHAPUR,",
           "email": "archanachougale3011@gmail.com",
           "phone": "8552904477"
         },
         {
           "role": "Treasurer",
-          "name": "Suvarna Sanjay Gandhi",
+          "name": "SUVARNA SANJAY GANDHI",
           "address": "PRATIBHA NAGAR,OPP HAWA MHAL.KOLHAPUR",
           "email": "suvarnagandhi670.sg@gmail.com",
           "phone": "9890019670"
         },
         {
-          "role": "ISO",
-          "name": "Sowmya Vijay Kadam",
+          "role": "Iso",
+          "name": "SOWMYA VIJAY KADAM",
           "address": "Punya PravahSociety,Nagala Park. KOLHAPUR",
           "email": "sowmyavijay5.sv@gmail.com",
           "phone": "9595428333"
         },
         {
           "role": "Editor",
-          "name": "Netra Deepak Kurbetti",
+          "name": "NETRA DEEPAK KURBETTI",
           "address": "Near head post office,Ramanmal,KOLHAPUR",
           "email": "netrakurbetti@rediffmail.com",
           "phone": "9763604466"
@@ -1835,7 +1731,7 @@
     "pageNumber": "39",
     "component": "Clubofficial",
     "data": {
-      "name": "IWC Jaysingpur",
+      "name": "IWC JAYSINGPUR",
       "tableData": [
         { "label": "Charter Number", "value": "5229" },
         { "label": "Date of formation", "value": "17TH July 2003 " },
@@ -1854,10 +1750,10 @@
         },
         {
           "role": "Secretary",
-          "name": "Madhavi Piyush Kothawade",
-          "address": "Balaji park,Dhanrangutti Road, Jaysingpur ",
-          "email": "madhaviraddewadgi@gmail.com",
-          "phone": "7709799270"
+          "name": "Neelam Ajit Kumar",
+          "address": "Birnale Sanskriti homes, 11 th lane ,Laxmi road, Jaysingpur",
+          "email": "neelambirnale@gmail.com",
+          "phone": "9422518266"
         },
         {
           "role": "Treasurer",
@@ -1867,7 +1763,7 @@
           "phone": "9422874904"
         },
         {
-          "role": "Iso",
+          "role": "ISO",
           "name": "Trupti Santosh Khamkar",
           "address": "Vasant Plaza Appartment,Near HDFC Bank, Jaysingpur",
           "email": "khamkartrupti80@gmail.com",
@@ -1875,10 +1771,10 @@
         },
         {
           "role": "Editor",
-          "name": "Dr Seema Pravin Jain",
-          "address": "Azad Road,Near Kapila Steel, Jaysingpur ",
-          "email": "seemapdrj@gmail.com",
-          "phone": "9422507969"
+          "name": "Priyanka Shital Magdum",
+          "address": "1st line near datta mandir Padmini vihar Jaysingpur 416 101",
+          "email": "priyankaMagdum1008@gmail.com",
+          "phone": "9370821008"
         }
       ]
     }
@@ -1887,19 +1783,19 @@
     "pageNumber": "40",
     "component": "Clubofficial",
     "data": {
-      "name": "IWC Vasco Da Gama",
+      "name": "IWC VASCO DA GAMA GOA",
       "tableData": [
-        { "label": "Charter Number", "value": "" },
-        { "label": "Date of formation", "value": "" },
-        { "label": "Date of registration", "value": "" },
-        { "label": "District chairman", "value": "" },
-        { "label": "Charter president", "value": "" },
-        { "label": "Members as on 30-4-24", "value": "" }
+        { "label": "Charter Number", "value": "1956" },
+        { "label": "Date of formation", "value": "18th August 1975" },
+        { "label": "Date of registration", "value": "4th November 1975" },
+        { "label": "District chairman", "value": "Mrs. Anandvalli Somekhar" },
+        { "label": "Charter president", "value": "Mrs. Rose Maria Peris" },
+        { "label": "Members as on 30-4-24", "value": "28" }
       ],
       "presidents": [
         {
           "role": "President",
-          "name": "Shubangi Gawali",
+          "name": "Shubhangi Gawali",
           "address": "BITS PILANI GOA CAMPUS, Goa",
           "email": "iwcvascopresident@gmail.com",
           "phone": "9689576980"
@@ -1919,7 +1815,7 @@
           "phone": "9822123631"
         },
         {
-          "role": "Iso",
+          "role": "ISO",
           "name": "Chetna Tomar",
           "address": "Abel Oak leaf Homes, near Dabolim airport, Goa",
           "email": "chetnasingh1211@outlook.com",
@@ -1939,7 +1835,7 @@
     "pageNumber": "41",
     "component": "Clubofficial",
     "data": {
-      "name": "IWC Haveri New Gen Advitiya",
+      "name": "IWC HAVERI NEW GEN ADVITIYA",
       "tableData": [
         { "label": "Charter Number", "value": "8105" },
         { "label": "Date of formation", "value": "11TH September 2021" },
@@ -2003,38 +1899,38 @@
       "presidents": [
         {
           "role": "President",
-          "name": "Alka Shirish Chaudhari",
-          "address": "At post Dhamanvane.Tal-Chiplun, pin-415605, dist-ratanagiri",
-          "email": "chaudharialka29@gmail.com",
-          "phone": "9175171548"
+          "name": "Dr Urmila Milind Bhide ",
+          "address": "Prakash housing society near jaysingpur college jaysingpur",
+          "email": "iwcjaysingpurheritage@gmail.com",
+          "phone": "9850550213"
         },
         {
           "role": "Secretary",
-          "name": "Pranali Shashank Redij",
-          "address": "At post Lotemal,tal-khed,dist-Ratanigiri",
-          "email": "pranaliredij2511@gmail.com",
-          "phone": "8237187918"
+          "name": "Swati Vidyasagar bastawade ",
+          "address": "Plot 157, Varad residency, Magdum society jaysingpur ",
+          "email": "iwcjaysingpurheritage@gmail.com",
+          "phone": "9822754407"
         },
         {
           "role": "Treasurer",
-          "name": "Amruta Dilip Bedekar",
-          "address": "ghanekunt lote,tal-khed,dist-ratanagiri pin 415722",
-          "email": "bedekaramaruta12@gmail.com",
-          "phone": "8600473278"
+          "name": "Ashwini Swapnil Patil ",
+          "address": "Shrimati Nivas, 2008/7B, near hain Temple Khadge Mala Jaysingpur ",
+          "email": "iwcjaysingpurheritage@gmail.com",
+          "phone": "7798631179"
         },
         {
-          "role": "Iso",
-          "name": "Sonali subhash Rahate",
-          "address": "near prant office shivaji nagar,chiplun",
-          "email": "sonalirahate279@gmail.com",
-          "phone": "9860012004"
+          "role": "ISO",
+          "name": "Dr Sarika Pranam Patil",
+          "address": "3920//B/20 Matoshree deep nagar Jaysingpur ",
+          "email": "iwcjaysingpurheritage@gmail.com",
+          "phone": "9518512342"
         },
         {
           "role": "Editor",
-          "name": "Poonam Anand Kolwankar",
-          "address": "Peerlote M.I.D.C,peerlote,pin-415722,tal-khed,dist-ratanagiri",
-          "email": "poonamkolwankar@gmail.com",
-          "phone": "9146520245"
+          "name": "Vinayashri Akash Patil ",
+          "address": "10th lane, behind Jaysingpur bus stand ",
+          "email": "iwcjaysingpurheritage@gmail.com",
+          "phone": "9822299962"
         }
       ]
     }
@@ -2043,7 +1939,7 @@
     "pageNumber": "43",
     "component": "Clubofficial",
     "data": {
-      "name": "IWC Lote",
+      "name": "IWC LOTE",
       "tableData": [
         { "label": "Charter Number", "value": "6838" },
         { "label": "Date of formation", "value": "10th October 2019" },
@@ -2071,11 +1967,11 @@
           "role": "Treasurer",
           "name": "Amruta Dilip Bedekar",
           "address": "bedekar compound, ghanekunt lote,tal-khed,dist-ratanagiri ",
-          "email": "",
+          "email": "bedekaramaruta12@gmail.com",
           "phone": "8600473278"
         },
         {
-          "role": "Iso",
+          "role": "ISO",
           "name": "Sonali subhash Rahate",
           "address": "near prant office shivaji nagar,chiplun,pin-415605",
           "email": "sonalirahate279@gmail.com",
@@ -2095,7 +1991,7 @@
     "pageNumber": "44",
     "component": "Clubofficial",
     "data": {
-      "name": "IWC Bilagi",
+      "name": "IWC BILAGI",
       "tableData": [
         { "label": "Charter Number", "value": "8320" },
         { "label": "Date of formation", "value": "1st July 2022" },
@@ -2114,20 +2010,20 @@
         },
         {
           "role": "Secretary",
-          "name": "Parvati chatter ",
+          "name": "Parvati Chatter ",
           "address": "Bilagi Main bazar vegetables market Bilagi 587116",
-          "email": "Drparvatichatter@gmail.com",
+          "email": "drparvatichatter@gmail.com",
           "phone": "9611635528"
         },
         {
           "role": "Treasurer",
-          "name": "Shivaganga patil",
+          "name": "Shivaganga Patil",
           "address": "Bilagi Killa galli Bilagi 587116",
-          "email": "Patilshivaganga2@gmail.com",
+          "email": "patilshivaganga2@gmail.com",
           "phone": "9632421546"
         },
         {
-          "role": "Iso",
+          "role": "ISO",
           "name": "Gouramma Biradar ",
           "address": "Gandhi Nagar Bilagi 587116",
           "email": "biradarb4@gmail.com",
@@ -2135,10 +2031,10 @@
         },
         {
           "role": "Editor",
-          "name": "Anita kittar",
+          "name": "Anita Kittar",
           "address": "Main road Gulabal 587117",
           "email": "anitanaiknaik5580@gmail.com",
-          "phone": "9448022930"
+          "phone": "7022203065"
         }
       ]
     }
@@ -2147,7 +2043,7 @@
     "pageNumber": "45",
     "component": "Clubofficial",
     "data": {
-      "name": "IWC Banda",
+      "name": "",
       "tableData": [
         { "label": "Charter Number", "value": "" },
         { "label": "Date of formation", "value": "" },
@@ -2199,7 +2095,7 @@
     "pageNumber": "46",
     "component": "Clubofficial",
     "data": {
-      "name": "IWC of islampur",
+      "name": "IWC OF ISLAMPUR",
       "tableData": [
         { "label": "Charter Number", "value": "" },
         { "label": "Date of formation", "value": "" },
@@ -2212,7 +2108,7 @@
         {
           "role": "President",
           "name": "Vaishali Ajit Bhosale",
-          "address": "Shivam Pride1, Flat No. 2,Islampur 415409, Tal. Walwa, Dist. Sangli, maharashtra",
+          "address": "Shivam Pride1, Flat No. 2, Shivam Colony, Islampur 415409, Tal. Walwa, Dist. Sangli, maharashtra",
           "email": "vaishalibhosale49@gmail.com",
           "phone": "9561963936"
         },
@@ -2233,7 +2129,7 @@
         {
           "role": "ISO",
           "name": "Hemangi Santosh Jangam",
-          "address": "Saie, Mahadev nagar,islampur 415409, tal. walwa, dist. sangli, maharashtra",
+          "address": "Saie, Mahadev nagar, gajanan maharaj colony, islampur 415409, tal. walwa, dist. sangli, maharashtra",
           "email": "hemangijangam8737@gmail.com",
           "phone": "7588628607"
         },
