@@ -12,4 +12,8 @@
   z-index: 10000;
   top: 5%;
   left: 15%;
+  width: 80%;
+}
+table {
+  border: none !important;
 }
