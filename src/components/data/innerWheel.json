@@ -65,6 +65,22 @@
     }
   },
   {
+    "pageNumber": " ",
+    "component": "TwoBy1Data",
+    "data": {
+      "twoby1data": [
+        {
+          "profileTitle": "Batchmates at ICI",
+          "imagesrc": "/images/innerwheel/icibatchmates.jpg"
+        },
+        {
+          "profileTitle": "IIW president Mrs Mamta Gupta",
+          "imagesrc": "/images/innerwheel/withMamtaMadam.jpg"
+        }
+      ]
+    }
+  },
+  {
     "pageNumber": "1",
     "component": "Indexpage",
     "data": {
