@@ -22,7 +22,7 @@ const OnebyFourProfile = ({
 
   return (
     <Container fluid className="p-0">
-      <Row>
+      <Row className="onebyfour-pageheader" style={{ marginTop: "24px" }}>
         <h5 dangerouslySetInnerHTML={{ __html: pageHeader }} />
         <h6 dangerouslySetInnerHTML={{ __html: pageSubHeader }} />
       </Row>
@@ -44,7 +44,7 @@ const OnebyFourProfile = ({
       {/* Second row */}
       <Row className="four-profilecards">
         {profileData?.map((profile, index) => (
-          <Col key={index} md={3} style={{ marginTop: "5px" }} xs={3}>
+          <Col key={index} md={3} style={{ marginTop: "-9px" }} xs={3}>
             <Profilecard
               imageSource={profile.imageSource}
               profileTitle={profile.profileTitle}

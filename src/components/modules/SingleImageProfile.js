@@ -13,12 +13,12 @@ const SingleImageProfile = ({
   const cardHeight1 = "98%";
   return (
     <Container fluid className="p-0">
-      <Row>
+      <Row className="singleprofile-pageheader">
         <h5 dangerouslySetInnerHTML={{ __html: pageHeader }} />
       </Row>
       <Row>
         {/* First row */}
-        <Col md={12} style={{ marginTop: "-35px",}}>
+        <Col md={12} style={{ marginTop: "-35px" }}>
           <Profilecard
             imageSource={imageSource}
             profileTitle={profileTitle}

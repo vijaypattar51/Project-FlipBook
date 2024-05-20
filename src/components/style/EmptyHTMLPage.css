@@ -1,10 +1,13 @@
+.pagetitlespacing {
+  margin-top: 20px;
+}
 @media (max-width: 767px) {
   .li-spacing {
     margin-top: 10px;
   }
 
   .pagetitlespacing {
-    margin-top: 10px;
+    margin-top: 30px;
   }
 }
 .prayerpage-container > div::first-letter {

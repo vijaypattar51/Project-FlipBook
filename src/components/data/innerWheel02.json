@@ -3,11 +3,11 @@
     "pageNumber": "179",
     "component": "ChapterTitle",
     "data": {
-      "profileTitle": "GUIDELINES ROLES & RESPONSIBILITIES OF CLUB OFFICIALS"
+      "profileTitle": "CLUB OFFICIALS OF 2024-2025"
     }
   },
   {
-    "pageNumber": "180",
+    "pageNumber": "1",
     "component": "Clubofficial",
     "data": {
       "name": "IWC 317 Nargund",
@@ -17,7 +17,7 @@
         { "label": "Date of registration", "value": "30/3/23" },
         { "label": "District chairman", "value": "Mrs. Nanda" },
         { "label": "Charter president", "value": "Mrs. Anagha" },
-        { "label": "Members as on 30-4-23", "value": "16" }
+        { "label": "Members as on 30-4-24", "value": "16" }
       ],
       "presidents": [
         {
@@ -60,105 +60,417 @@
   },
 
   {
-    "pageNumber": "181",
+    "pageNumber": "3",
     "component": "Clubofficial",
     "data": {
       "name": "IWC Ichalkaranji",
       "tableData": [
-        { "label": "Charter Number", "value": "45321" },
-        { "label": "Date of formation", "value": "19/2/23" },
-        { "label": "Date of registration", "value": "30/3/23" },
-        { "label": "District chairman", "value": "Mrs. Nanda" },
-        { "label": "Charter president", "value": "Mrs. Anagha" },
-        { "label": "Members as on 30-4-23", "value": "16" }
+        { "label": "Charter Number", "value": "2443" },
+        { "label": "Date of formation", "value": "3rd july 1980" },
+        { "label": "Date of registration", "value": "5th january 1981" },
+        { "label": "District chairman", "value": "Mrs.Alka marathe" },
+        { "label": "Charter president", "value": "Mrs.Sunita goenka" },
+        { "label": "Members as on 30-4-24", "value": "107" }
       ],
       "presidents": [
         {
           "role": "President",
-          "name": "Chanda Rajendra Kothari",
+          "name": " Chanda Rajendra Kothari ",
           "address": "16/120, Kothari building, First Floor, Sangram Chowk,Dist-Kolhapur, Ichalkaranji -416115",
-          "email": "crkothari14@gmail.com",
+          "email": "crkothari14@gmail.com ",
           "phone": "9423340725"
         },
         {
           "role": "Secretary",
-          "name": "Premlata Purushottam Sarda",
+          "name": "Premlata Pursushottam Sarda",
           "address": "5/14,Kapad Market Housing Complex,Near Big Bazaar,Dist-Kolhapur, Ichalkaranji -416115",
           "email": "Premlatasarada83035@gmail.com",
-          "phone": "9763358449"
+          "phone": "9763358449 "
         },
         {
           "role": "Treasurer",
           "name": "Archana Mandhane",
-          "address": "Yogesh building,Thorat Chowk,Apsara Textile Mills,Dist-Kolhapur, Ichalkaranji -416115",
-          "email": "archanamandhane25@gmail.com",
-          "phone": "9823219669"
+          "address": "Yogesh building,Thorat Chowk,Apsara Textile Mills,Dist-Kolhapur, Ichalkaranji -416115          ",
+          "email": "archanamandhane25@gmail.com          ",
+          "phone": "9823219669          "
         },
         {
           "role": "ISO",
           "name": "Rakhi Anil Bangad",
-          "address": "16/1578,Ramkunj, Behind BhagyRekha Talkies,Dist-Kolhapur, Ichalkaranji -416115",
+          "address": "Ramkunj, Behind Bhagy Rekha Talkies,Dist-Kolhapur, Ichalkaranji -416115",
           "email": "bangadrakhi.rb@gmail.com",
           "phone": "9422364019"
         },
         {
           "role": "Editor",
           "name": "Vibha Sunil Patni",
-          "address": "13/324-3,Mahadevnagar, near Minakshi Residency, Dist-Kolhapur,Ichalkaranji -416115",
-          "email": "vibhapatni3@gmail.com",
+          "address": "Mahadevnagar,near Minakshi Residency,Ichalkaranji -416115",
+          "email": "vibhapatni3@gmail.com ",
           "phone": "9371806125"
         }
       ]
     }
   },
   {
-    "pageNumber": "183",
+    "pageNumber": "4",
     "component": "Clubofficial",
     "data": {
-      "name": "IWC Ichalkaranji",
+      "name": "IWC SANGLI ",
       "tableData": [
-        { "label": "Charter Number", "value": "45321" },
-        { "label": "Date of formation", "value": "19/2/23" },
-        { "label": "Date of registration", "value": "30/3/23" },
-        { "label": "District chairman", "value": "Mrs. Nanda" },
-        { "label": "Charter president", "value": "Mrs. Anagha" },
-        { "label": "Members as on 30-4-23", "value": "16" }
+        { "label": "Charter Number", "value": "1278" },
+        { "label": "Date of formation", "value": "30th may 1967" },
+        { "label": "Date of registration", "value": "1st july 1967" },
+        { "label": "District chairman", "value": "-" },
+        { "label": "Charter president", "value": "Mrs.Manorama Chopade" },
+        { "label": "Members as on 30-4-24", "value": "73" }
+      ],
+      "presidents": [
+        {
+          "role": " President",
+          "name": "Surekha Shridher Patil",
+          "address": "Pushkraj resi,B wing,f no 103,near wasvade hospitl,sangli",
+          "email": "Patilsurekha@871gmail.com",
+          "phone": "8554899716"
+        },
+        {
+          "role": "Secretary",
+          "name": "Angha Salil Limye",
+          "address": "Tridal vinayknger,lane no 4,haripur,sangli",
+          "email": "anghaiwcsangli@gmail.com",
+          "phone": "9923319009"
+        },
+        {
+          "role": "Treasurer",
+          "name": "Shahin Murad Patel ",
+          "address": "Trupti resi,f no D2,80 ft rd,vishrambhag,sangli ",
+          "email": "Patelshaheen618@gmail.com ",
+          "phone": "8668557751"
+        },
+        {
+          "role": "ISO",
+          "name": "Megha Ganesh Jamkhnde",
+          "address": "Akashdarshen app,flat G2,shantiban colony,dhamni rod,vishrambhag,sangli ",
+          "email": "jamkhandemegha1055@gmail.com ",
+          "phone": "9422741052 "
+        },
+        {
+          "role": "Editor",
+          "name": "Savita Girish Tangdi",
+          "address": "Flat no4/5,creative heights,overseer colony,south shivaji ngaer,sangli 416416",
+          "email": "savitagtanadi@gmail.com ",
+          "phone": "9823368290 "
+        }
+      ]
+    }
+  },
+  {
+    "pageNumber": "5",
+    "component": "Clubofficial",
+    "data": {
+      "name": "IWC BELGAUM",
+      "tableData": [
+        { "label": "Charter Number", "value": "2205" },
+        { "label": "Date of formation", "value": "18th November 1977" },
+        { "label": "Date of registration", "value": "17th April 1978" },
+        { "label": "District chairman", "value": "Late P.V.Bharti Sharma" },
+        { "label": "Charter president", "value": "Mrs.Maneck Kapadia" },
+        { "label": "Members as on 30-4-24", "value": "136" }
       ],
       "presidents": [
         {
           "role": "President",
-          "name": "Chanda Rajendra Kothari",
-          "address": "16/120, Kothari building, First Floor, Sangram Chowk,Dist-Kolhapur, Ichalkaranji -416115",
-          "email": "crkothari14@gmail.com",
-          "phone": "9423340725"
+          "name": "Medha Shah",
+          "address": "Shasank,next to H PBuildingSC Nagar ,Belgaum 590006",
+          "email": "medhaiwc22@gmail.com",
+          "phone": "9845257007 "
         },
         {
           "role": "Secretary",
-          "name": "Premlata Purushottam Sarda",
-          "address": "5/14,Kapad Market Housing Complex,Near Big Bazaar,Dist-Kolhapur, Ichalkaranji -416115",
-          "email": "Premlatasarada83035@gmail.com",
-          "phone": "9763358449"
+          "name": "Mamta Jain",
+          "address": "Plot no 4832,2ndMain,1st cross,Sadashivnagar",
+          "email": "innerwheelclubbelgaum@gmail.com",
+          "phone": "9742554640 "
         },
         {
           "role": "Treasurer",
-          "name": "Archana Mandhane",
-          "address": "Yogesh building,Thorat Chowk,Apsara Textile Mills,Dist-Kolhapur, Ichalkaranji -416115",
-          "email": "archanamandhane25@gmail.com",
-          "phone": "9823219669"
+          "name": "Sandhya Sherigar",
+          "address": "124Chiranjeevi,7thcross,GurudevMandir Road,Belgaum 590011",
+          "email": "sandhyakarunakar@gmail.com",
+          "phone": "9845562527"
         },
         {
           "role": "ISO",
-          "name": "Rakhi Anil Bangad",
-          "address": "16/1578,Ramkunj, Behind BhagyRekha Talkies,Dist-Kolhapur, Ichalkaranji -416115",
-          "email": "bangadrakhi.rb@gmail.com",
-          "phone": "9422364019"
+          "name": "Tejaswini Hajare",
+          "address": "Anikesh,Plot no49 Sanskruti Palms MandoliRoad,Belgaum590006",
+          "email": "tejaswini.hajare@gmail.com",
+          "phone": "9449046888"
         },
         {
           "role": "Editor",
-          "name": "Vibha Sunil Patni",
-          "address": "13/324-3,Mahadevnagar, near Minakshi Residency, Dist-Kolhapur,Ichalkaranji -416115",
-          "email": "vibhapatni3@gmail.com",
-          "phone": "9371806125"
+          "name": "Shilpa Manoj",
+          "address": "31/1Eden bungalow,Bella Vista,Ashray Colony,Nanawadi,Belgaum590006",
+          "email": "shilpamanoj74@gmail.com",
+          "phone": "9900261565"
+        }
+      ]
+    }
+  },
+  {
+    "pageNumber": "6",
+    "component": "Clubofficial",
+    "data": {
+      "name": "IWC HUBLI CITY",
+      "tableData": [
+        { "label": "Charter Number", "value": "5912" },
+        { "label": "Date of formation", "value": "29th February 2012" },
+        { "label": "Date of registration", "value": "18th April 2012" },
+        { "label": "District chairman", "value": "Mrs.Ruksana Kittur" },
+        { "label": "Charter president", "value": "Mrs.Rita Handa" },
+        { "label": "Members as on 30-4-24", "value": "36" }
+      ],
+      "presidents": [
+        {
+          "role": "President",
+          "name": "Ratna Tadhal ",
+          "address": "Shiv Ganga layout Keshawapur",
+          "email": "Ratnatadahal@gmail.com",
+          "phone": "9480793622 "
+        },
+        {
+          "role": "Secretary",
+          "name": "Seema Kunnath ",
+          "address": "Arvind Nagar HUBLI",
+          "email": "Seemakunnath4@gmail.com ",
+          "phone": "9845241497"
+        },
+        {
+          "role": "Treasurer",
+          "name": "Suhasini Desai  ",
+          "address": "Rajiv Nagar HUBLI",
+          "email": "Suhasini1617@gmail.com",
+          "phone": "9980590045 "
+        },
+        {
+          "role": "ISO",
+          "name": "Jyotsana Patil  ",
+          "address": "Vivekanand Nagar Hubli ",
+          "email": "Mihikajoy1970@gmail.com ",
+          "phone": "8055903063 "
+        },
+        {
+          "role": "Editor",
+          "name": "Jayshree Pujar  ",
+          "address": "Vidyanagar HUBLI ",
+          "email": "Jjrpujar@gmail.com ",
+          "phone": "9663554996 "
+        }
+      ]
+    }
+  },
+  {
+    "pageNumber": "7",
+    "component": "Clubofficial",
+    "data": {
+      "name": "IWC HUBLI MIDTOWN",
+      "tableData": [
+        { "label": "Charter Number", "value": "3804" },
+        { "label": "Date of formation", "value": "12th july 1989" },
+        { "label": "Date of registration", "value": "18th september 1989" },
+        { "label": "District chairman", "value": "Mrs. Sushila Datti" },
+        { "label": "Charter president", "value": "Mrs.Jyoti Madiman" },
+        { "label": "Members as on 30-4-24", "value": "125" }
+      ],
+      "presidents": [
+        {
+          "role": "President",
+          "name": "Shilpa Shetty ",
+          "address": " SIRI  H.No 162,4th Main ,Saraswatipur Gokul Road Hubli-580030 ",
+          "email": "  ",
+          "phone": "9886652884"
+        },
+        {
+          "role": "Secretary",
+          "name": "Shailaja Sriram Bagade",
+          "address": "D/25,Akshay  Enclave, Kusugal  Road,Keshwapur, Hubli ",
+          "email": "bagadeshailaja@gmail.com",
+          "phone": "9880284142 "
+        },
+        {
+          "role": "Treasurer",
+          "name": "Archana Tiwari ",
+          "address": "G/4,Renuka komfort,Shreya nagar,Near Tatwadarsha Hospital, Hubli-580030",
+          "email": "archanatiwari23@gmail.com ",
+          "phone": "9886240500 "
+        },
+        {
+          "role": "ISO",
+          "name": "Ranjana Kharit",
+          "address": "Flat no T-5,Mahalaxmi  Residency, Opp KMC Gate,Jamnagar,Vidyanagar, Hubli  ",
+          "email": "ranjanakharit@gmail.com",
+          "phone": "9449826611 "
+        },
+        {
+          "role": "Editor",
+          "name": "Jyoti N Nadakatti ",
+          "address": "N Pride Building, 3rd floor Desai Cross,Pinto Road,Hubli",
+          "email": "jyothin2016@gmail.com ",
+          "phone": "9449345350"
+        }
+      ]
+    }
+  },
+  {
+    "pageNumber": "8",
+    "component": "Clubofficial",
+    "data": {
+      "name": "IWC HUBLI WEST",
+      "tableData": [
+        { "label": "Charter Number", "value": "7058" },
+        { "label": "Date of formation", "value": "14th May 2021" },
+        { "label": "Date of registration", "value": "19th May 2021" },
+        { "label": "District chairman", "value": "Dr.Jyothi Patil" },
+        { "label": "Charter president", "value": "Dr.Uma Dhatrod" },
+        { "label": "Members as on 30-4-24", "value": "49" }
+      ],
+      "presidents": [
+        {
+          "role": "President",
+          "name": "Shruthi Bhoosanurmath ",
+          "address": "#582, 'Sambhrama' opposite Nageshwar Temple,Vanasirinagar , Sattur.Dharwad. ",
+          "email": "shruthibhoosanurmath@gmail.com",
+          "phone": "9632963279 "
+        },
+        {
+          "role": "Secretary",
+          "name": "Roopa S",
+          "address": "chetana colony,Near Girish English Medium school, Vidyanagar  Hubballi. Pin. 580021 ",
+          "email": "roopars1978@gmail.com ",
+          "phone": "9686578561"
+        },
+        {
+          "role": "Treasurer",
+          "name": "Jyoti Shet ",
+          "address": " #42, Farokhi green park Siddeshwar park vidyanagar Hubli",
+          "email": "jyotishet25 @gmail.com ",
+          "phone": "9035526654 "
+        },
+        {
+          "role": "ISO",
+          "name": "Geeta Kerur ",
+          "address": "6-7 Laxmi park Behind new bus stand Gokul road Hubli 24",
+          "email": "gmkhubli@gmail.com",
+          "phone": "9945747035 "
+        },
+        {
+          "role": "Editor",
+          "name": "Shailashree Mummigatti ",
+          "address": "KRUPA 30/31, Mukund Nagar Hubli-580024",
+          "email": "shailashreem1@gmail.com ",
+          "phone": "9980132705 "
+        }
+      ]
+    }
+  },
+  {
+    "pageNumber": "9",
+    "component": "Clubofficial",
+    "data": {
+      "name": "IWC HUBLI ",
+      "tableData": [
+        { "label": "Charter Number", "value": "1733" },
+        { "label": "Date of formation", "value": "14th - 1972" },
+        { "label": "Date of registration", "value": "1st march" },
+        { "label": "District chairman", "value": "-" },
+        { "label": "Charter president", "value": " Kamala Lyengar" },
+        { "label": "Members as on 30-4-24", "value": "124" }
+      ],
+      "presidents": [
+        {
+          "role": "President",
+          "name": "Priyadarshini Kotturshettar",
+          "address": " Nishant enclave, Rudra, Ganga layout dollars colony Gokul Road Hubli, 580030 ",
+          "email": "mkprini@gmail.com ",
+          "phone": "9916457597"
+        },
+        {
+          "role": "Secretary",
+          "name": "Sushama Hiremath ",
+          "address": "#155, Laxmi layout, Basweshwar Nagar, Gokul Road, Hubli-580031",
+          "email": "Sushamahiremath02@gmail.com ",
+          "phone": "9845540471          "
+        },
+        {
+          "role": "Treasurer",
+          "name": " Deepa S Pimpale ",
+          "address": " H no 66/67 Chandragiri layout near police quarters, Vidyanagar Hubli-31",
+          "email": "smilerose1979@gmail.com",
+          "phone": "9481450693 "
+        },
+        {
+          "role": "ISO",
+          "name": "Premlatha Patil ",
+          "address": "165, Kalpavruksha, Laxmi layout, Gokul Road, Hubli-30 ",
+          "email": "Premalathapatil2@gmail.com  ",
+          "phone": "9844744577 "
+        },
+        {
+          "role": "Editor",
+          "name": "Rekha Odugoudar ",
+          "address": " Vidya Vihar, Laxmi Veena, behind Koti, hostel, Shirur Park, stage 1, Hubli-580021 ",
+          "email": "odugoudarrekha@gmail.com ",
+          "phone": "953817552 "
+        }
+      ]
+    }
+  },
+  {
+    "pageNumber": "10",
+    "component": "Clubofficial",
+    "data": {
+      "name": "IWC SIRSI HERITAGE ",
+      "tableData": [
+        { "label": "Charter Number", "value": "5845" },
+        { "label": "Date of formation", "value": "21st October 2011" },
+        { "label": "Date of registration", "value": "5th may 2012" },
+        { "label": "District chairman", "value": "Mrs.Ruksana Kittur" },
+        { "label": "Charter president", "value": "Mrs.Mamta Hegde" },
+        { "label": "Members as on 30-4-24", "value": "65" }
+      ],
+      "presidents": [
+        {
+          "role": "President",
+          "name": "Rekha Ananth ",
+          "address": "Pranav,Haluhonda extenion,3rdcross,MarikambaNagar Sirsi,581401 ",
+          "email": "rekhaananth13772@gmail.com",
+          "phone": "9481049291 "
+        },
+        {
+          "role": "Secretary",
+          "name": "Poornima Arvind",
+          "address": " Madhukeshwar rice industries, Soraba road Post:Banavasi Pin:581318  ",
+          "email": "poornimarvind@gmail.com  ",
+          "phone": "9449359036 "
+        },
+        {
+          "role": "Treasurer",
+          "name": "Deepti Ravichandra Udasi",
+          "address": " 'Mishka' Tilak Nagar, APMC Ring Road ,  Sirsi ",
+          "email": "deeptiudasi@gmail.com",
+          "phone": "9986843882 "
+        },
+        {
+          "role": "ISO",
+          "name": "Sahana Joshi ",
+          "address": "M/s Sahyadri Papers Compound Industrial Estae Banavasi Roa Sirsi Uttara kannada Pin: 581401",
+          "email": "hetnasingh1211@outlook.com",
+          "phone": "9482163259"
+        },
+        {
+          "role": "Editor",
+          "name": "Poornima Hegde ",
+          "address": " #49, Bellekeri yadalli Sirsi -581340",
+          "email": "h.purnima@yahoo.com ",
+          "phone": "8105656416 "
         }
       ]
     }
@@ -180,7 +492,7 @@
         {
           "role": "President",
           "name": " Mrs.Preeti. V. Shivappanmath ",
-          "address": " Shree nilaya near 8 no. school, Vakalageri Oni Gadag. 582103.",
+          "address": " Shree nilaya near 8 no. school,Vakalageri Oni Gadag. 582103.",
           "email": "preetivishwa7855@gmail.com ",
           "phone": "9180000000"
         },
@@ -207,7 +519,7 @@
         },
         {
           "role": "Editor",
-          "name": "Arati. Jeerankali",
+          "name": "Arati.Jeerankali",
           "address": "Druva Banker's colony Mulgund Road. Behind Jaycee School Gadag. 582103.",
           "email": "abjeerankali@yahoo.com",
           "phone": "9845733654"
@@ -246,7 +558,7 @@
         {
           "role": "Treasurer",
           "name": "Mrs.Sunita R. Salkar",
-          "address": "H.no.1158, B.B.Borkar Road., Opp.Alto Porvorim Sports & Cultural Club, Alto Porvorim.403521.",
+          "address": "H.no.1158, B.B.Borkar Road., Opp.Alto Porvorim Sports,Alto Porvorim.403521.",
           "email": "salkarsunita@gmail.com",
           "phone": "9822216761"
         },
@@ -284,35 +596,35 @@
       "presidents": [
         {
           "role": "President",
-          "name": "Mrs.Rakhi Karapurkar",
-          "address": "NIVAANT, NEAR IBM COLONY, AGALI , FATORDA, MARGAO-GOA.403602",
+          "name": "Mrs Rakhi  Karapurkar",
+          "address": "Nivaant, Near ibm Colony, Agali, Fatroda, Margao-Goa.403602",
           "email": "karapurkarrakhi26@gmail.com",
           "phone": "9822159469"
         },
         {
           "role": "Secretary",
-          "name": "Mrs.Sonal Kakodkar",
-          "address": "6th floor, Lotus terraces, opp Parodkar's e-lounge, Vidyanagar, Margao-Goa 403601",
+          "name": "Mrs Sonal Kakodakar",
+          "address": "6th floor, Lotus terraces, Vidyanagar, Margao-Goa 403601",
           "email": "sonalk16@gmail.com",
           "phone": "9420685276"
         },
         {
           "role": "Treasurer",
-          "name": "Mrs.Amrita Lotlikar",
+          "name": "Mrs Amrita Lotlikar",
           "address": "H.no.123/4, Anuj Bungalow,Anuswaddo, Khirbhat, Nuvem,Goa 403601 ",
           "email": "amritalotlikar474@gmail.com",
           "phone": "9850840174 "
         },
         {
           "role": "ISO",
-          "name": "Mrs.Mitalee Verlekar",
+          "name": "Mrs Mitalee Verlekar",
           "address": "Akari Habitat, opp Costa factory, F S1, Aquem Margao",
           "email": "mituverlekar1@gmail.com",
           "phone": "9822681658"
         },
         {
           "role": "Editor",
-          "name": "Mrs.Radhika Naik ",
+          "name": "Mrs Radhika Naik ",
           "address": "Krishnasheel, Behind Aster Hospital, Monte Hill, Margao Goa 403",
           "email": "naikradhika2604@gmail.com",
           "phone": "9922922111 "
@@ -365,7 +677,7 @@
         {
           "role": "Editor",
           "name": "Anita Hiremath",
-          "address": "H.NO.2,Rajeev Nagar Last Bus stop,Vidyanagar Hubli-580031",
+          "address": "H.NO.2,Opposite to Amareshwar General Stores,Vidyanagar Hubli-580031",
           "email": "anitahiremath61@gmail.com",
           "phone": "9686842953"
         }
@@ -389,14 +701,14 @@
         {
           "role": "President",
           "name": "Smita Gawandalkar ",
-          "address": "HNO.2164/X,'SAI ' Near Gauns child Care Hospital, A,Duler, Mapusa-Goa. Pin 403507 ",
+          "address": "HNO.2164/X,'SAI' Near Gauns child Care Hospital,Duler, Mapusa-Goa. Pin 403507 ",
           "email": "Smitagawandalkar@gmail.com",
           "phone": "9921207436  "
         },
         {
           "role": "Secretary",
           "name": "Vijayashree Morajkar ",
-          "address": "HNO 658,next to Poonam village Resort, DMello Waddo ,Anjuna ,Bardez, Goa.",
+          "address": "HNO 658,next to Poonam village Resort, near Starco junction,Bardez, Goa.",
           "email": "Vishree@gmail.com ",
           "phone": "9823597271"
         },
@@ -420,6 +732,945 @@
           "address": "Shubhankroti,HNO 74/12,prabhu gardens,khorli,Mapusa-Goa pin 403507",
           "email": "Kajalk1786@gmail.com  ",
           "phone": "942068697"
+        }
+      ]
+    }
+  },
+  {
+    "pageNumber": "16",
+    "component": "Clubofficial",
+    "data": {
+      "name": "IWC KOLHAPUR",
+      "tableData": [
+        { "label": "Charter Number", "value": "2047" },
+        { "label": "Date of formation", "value": "7th July 1976" },
+        { "label": "Date of registration", "value": "14th October 1976" },
+        { "label": "District chairman", "value": "Mrs. Cecilla Menezes" },
+        { "label": "Charter president", "value": "Mrs. Manika Jadhav" },
+        { "label": "Members as on 30-4-24", "value": "116" }
+      ],
+      "presidents": [
+        {
+          "role": "President",
+          "name": "Mrs. Manisha Jagadish Chavan",
+          "address": "KRISHNA DARSHAN, RUIKAR COLONY , KOLHAPUR -416005",
+          "email": "manisha4@gmail.com",
+          "phone": "9822216610"
+        },
+        {
+          "role": "Secretary",
+          "name": "Mrs. Bhagyashri Bharat Tendolkar",
+          "address": "PARANJAPE SCHEME, MAHADIK MAAL KOLHAPUR-416005",
+          "email": "tendolkarbhagyashri8808@gmail.com",
+          "phone": "9822044101"
+        },
+        {
+          "role": "Treasurer",
+          "name": "Mrs. Charuta Surendra Shinde",
+          "address": "PLOT NO 57, BAHAR,R.K.NAGAR SOCIETY NO-4, KOLHAPUR-416013",
+          "email": "charutashinde.1@gmail.com",
+          "phone": "9822115540"
+        },
+        {
+          "role": "ISO",
+          "name": "Mrs. Asmita Sangram Pungavkar",
+          "address": "WEST OF BUDDIHALKAR NAGAR,KALAMBA RING ROAD KOLHAPUR-416007",
+          "email": "asmitapungavkar3@gmail.com",
+          "phone": "9518988873"
+        },
+        {
+          "role": "Editor",
+          "name": "Mrs. Jyoti Reddy",
+          "address": "C-705,ANANTPURAM TOWNSHIP,BAPAT CAMP,JADHAVWADI, KOLHAPUR-416005",
+          "email": "Jyoti.Kuberi.Cbe@gmail.com",
+          "phone": "8600644588"
+        }
+      ]
+    }
+  },
+  {
+    "pageNumber": "17",
+    "component": "Clubofficial",
+    "data": {
+      "name": "IWC GOKAK",
+      "tableData": [
+        { "label": "Charter Number", "value": "5438" },
+        { "label": "Date of formation", "value": "26th October 2006" },
+        { "label": "Date of registration", "value": "26th January 2007" },
+        { "label": "District chairman", "value": "Mrs. Sheelavati Venkatesh" },
+        { "label": "Charter president", "value": "Mrs. Sarala Kappalaguddi" },
+        { "label": "Members as on 30-4-24", "value": "43" }
+      ],
+      "presidents": [
+        {
+          "role": "President",
+          "name": "Mrs. Jaya Siddappa Kamat",
+          "address": "#Keerti nilaya, near laxmi padagatti gokak 591307",
+          "email": "jaya.kamat1962@gmail.com",
+          "phone": "7829311871"
+        },
+        {
+          "role": "Secretary",
+          "name": "Mrs. Anupa Dinesh Kowshik",
+          "address": "Kaushalya plot 33/34, RS 207/1 opp.laxmi temple extension area gokak 591307",
+          "email": "anupakowshik@gmail.com",
+          "phone": "9448908306"
+        },
+        {
+          "role": "Treasurer",
+          "name": "Mrs. Girijadevi R Munnolimath",
+          "address": "R.M.Munnolimath Sushil 4557,Guruwarpeth Gokak 591307",
+          "email": "girija.rm66@gmail.com",
+          "phone": "9591204246"
+        },
+        {
+          "role": "ISO",
+          "name": "Mrs. Anush Tarun Shah",
+          "address": "Nibajiya vivrkanand Nagar 12th cross Gokak 591307",
+          "email": "anooshakadkoo@gmail.com ",
+          "phone": "9986909192"
+        },
+        {
+          "role": "Editor",
+          "name": "Mrs. Vidyashri Somanath Magadum",
+          "address": "1835, somawar peth Gokak 591307",
+          "email": "shrisomagadum4949@gmail.com",
+          "phone": "9113962482"
+        }
+      ]
+    }
+  },
+  {
+    "pageNumber": "18",
+    "component": "Clubofficial",
+    "data": {
+      "name": "IWC GADAG BETAGERI",
+      "tableData": [
+        { "label": "Charter Number", "value": "1809" },
+        { "label": "Date of formation", "value": "1st January 1974" },
+        { "label": "Date of registration", "value": "2nd April 1974" },
+        { "label": "District chairman", "value": "Mrs. Kamala lyengar" },
+        { "label": "Charter president", "value": "Mrs. Padmalata Manvi" },
+        { "label": "Members as on 30-4-24", "value": "90" }
+      ],
+      "presidents": [
+        {
+          "role": "President",
+          "name": "Mrs. Nagratna I Maranbasari",
+          "address": "Near Ganesh temple,Vidyanagar,Masari,Gadag",
+          "email": "nagratna.i.m@gmail.com",
+          "phone": "9482709841"
+        },
+        {
+          "role": "Secretary",
+          "name": "Mrs. Veena Tirlapur",
+          "address": "Venkatesh Nilay,Station Road, Gadag",
+          "email": "veenatirlapur123@gmail.com",
+          "phone": "9480167835"
+        },
+        {
+          "role": "Treasurer",
+          "name": "Mrs. Pooja Bhuma",
+          "address": "W/O Kiran Bhuma,Siddling Nagar,Hudco Colony, Gadag",
+          "email": "Poojabhuma@gmail.com",
+          "phone": "9972237987"
+        },
+        {
+          "role": "ISO",
+          "name": "Mrs. Pushpa R Bhandari",
+          "address": "Vivekanand Nagar, Near Sai Baba temple, Gadag",
+          "email": "pushpaRamesh21@gmail.com",
+          "phone": "9535509764"
+        },
+        {
+          "role": "Editor",
+          "name": "Mrs. Vidya Soodishetter",
+          "address": "Shindhaling Nagar,Mulgund Road, Gadag.",
+          "email": "vidya.soodishetter@gmail.com",
+          "phone": "9739436116"
+        }
+      ]
+    }
+  },
+  {
+    "pageNumber": "19",
+    "component": "Clubofficial",
+    "data": {
+      "name": "IWC MUDHOL",
+      "tableData": [
+        { "label": "Charter Number", "value": "3883" },
+        { "label": "Date of formation", "value": "10th January 1990" },
+        { "label": "Date of registration", "value": "2nd April 1990" },
+        { "label": "District chairman", "value": "Dr. Sushila Datti" },
+        { "label": "Charter president", "value": "Mrs. Jyoti Shah" },
+        { "label": "Members as on 30-4-24", "value": "28" }
+      ],
+      "presidents": [
+        {
+          "role": "President",
+          "name": "Mrs. Bharati Pujari",
+          "address": "Warad building lokapur road mudhol",
+          "email": "Bharatipujari066@gmail.com",
+          "phone": "9980018899"
+        },
+        {
+          "role": "Secretary",
+          "name": "Mrs. Sujata Vastrad ",
+          "address": "Appaji nilaya basavanagat mudhol",
+          "email": "Sujatavastrad619@gmail.Com",
+          "phone": "9886590707"
+        },
+        {
+          "role": "Treasurer",
+          "name": "Dr. Manish Nagwekar",
+          "address": "Ananya dental clinic shivaji circal mudhol",
+          "email": "Manish.Nagwekar@gmail.com",
+          "phone": "8746838098"
+        },
+        {
+          "role": "ISO",
+          "name": "Mrs. Poormina Kulkarni",
+          "address": "Aishwarya colony near Samuel school mudhol",
+          "email": "Poorminakulkarni065@gmail.Com",
+          "phone": "8746838098"
+        },
+        {
+          "role": "Editor",
+          "name": "Mrs. Supriya A Salimath",
+          "address": "Salimath arcade bus stand road mudhol",
+          "email": "Salimath@gmail.com",
+          "phone": "9448953924"
+        }
+      ]
+    }
+  },
+  {
+    "pageNumber": "20",
+    "component": "Clubofficial",
+    "data": {
+      "name": "IWC Dandeli",
+      "tableData": [
+        { "label": "Charter Number", "value": "4305" },
+        { "label": "Date of formation", "value": "24th July 1993" },
+        { "label": "Date of registration", "value": "05th November 1993" },
+        { "label": "District chairman", "value": "Mrs. Beena Bagadiya" },
+        { "label": "Charter president", "value": "Mrs. Vijaya Karki" },
+        { "label": "Members as on 30-4-24", "value": "34" }
+      ],
+      "presidents": [
+        {
+          "role": "President",
+          "name": "Mrs. Snehal Sunil Khambadkone ",
+          "address": "Opp. St.Michael's Primary Convent. Township Dandeli.",
+          "email": " Snehalkhambadkone@gmail.com ",
+          "phone": "9741493959"
+        },
+        {
+          "role": "Secretary",
+          "name": "Mrs. Vijaylaxmi Nagesh Naikwad",
+          "address": "Shri Ambai Nirmal Nagar, Dandeli 581325",
+          "email": "vijaylaxminaikwad@gmail.com",
+          "phone": "9380912620"
+        },
+        {
+          "role": "Treasurer",
+          "name": "Mrs. Bharati Ajit Naik ",
+          "address": " Bharati Naik,C/O. A.M.Naik, J.N.Road  Dandeli.",
+          "email": " Bharatiajot50@gmail.com ",
+          "phone": "8123607040"
+        },
+        {
+          "role": "ISO",
+          "name": "Dr Anusha Anup Madadolkar",
+          "address": "opposite to bust stand,jn road , dandeli,uttarkannada,581325",
+          "email": "anusha.shirodkar18@gmail.com",
+          "phone": "8970318041"
+        },
+        {
+          "role": "Editor",
+          "name": "Mrs. Bibi Sogra Dawood Khan",
+          "address": "LIG56,Ambewadi Dandeli-581325.",
+          "email": "sograkhan08@gmail.com",
+          "phone": "9481462721"
+        }
+      ]
+    }
+  },
+  {
+    "pageNumber": "21",
+    "component": "Clubofficial",
+    "data": {
+      "name": "IWC SANGLI 317",
+      "tableData": [
+        { "label": "Charter Number", "value": "1278" },
+        { "label": "Date of formation", "value": "30th May 1967" },
+        { "label": "Date of registration", "value": "1st July 1967" },
+        { "label": "District chairman", "value": "" },
+        { "label": "Charter president", "value": "Mrs. Manorama Chopade" },
+        { "label": "Members as on 30-4-24", "value": "73" }
+      ],
+      "presidents": [
+        {
+          "role": "President",
+          "name": "Mrs. Asha Arvind Tapase ",
+          "address": "Near Vasvade Hospital Gulmohar colony Sangli Maharashtra 416416",
+          "email": "ashatapase7@gmail.com",
+          "phone": "9594671906"
+        },
+        {
+          "role": "Secretary",
+          "name": "Mrs. Shahin Patel",
+          "address": "Trupti Residency, 80 feet Road, Vishrambag, Sangli.",
+          "email": "patelshaheen618@gmail.com",
+          "phone": "8668557751"
+        },
+        {
+          "role": "Treasurer",
+          "name": "Mrs. Megha Ganesh Jamkhande",
+          "address": "Padmavati colony dhamni road Vishrambagh Sangli.",
+          "email": "jamkhandemegha1055@gmail.com",
+          "phone": "9422741052"
+        },
+        {
+          "role": "ISO",
+          "name": "Mrs. Swati Vikram Patil",
+          "address": "Plot no. 53, Lane no. 7 , Vinayaknagar, Haripur Road, Sangli.",
+          "email": "swatipatiliwc@gmail.com",
+          "phone": "9158777711"
+        },
+        {
+          "role": "Editor",
+          "name": "Mrs. Trupti Ranadheer Patwardhan",
+          "address": "Anuradha eye hospital Neminath nagar vishrambag Sangli 416416",
+          "email": "rspatwardhan@gmail.com",
+          "phone": "982243241"
+        }
+      ]
+    }
+  },
+  {
+    "pageNumber": "22",
+    "component": "Clubofficial",
+    "data": {
+      "name": "IWC BAGALK0T",
+      "tableData": [
+        { "label": "Charter Number", "value": "5039" },
+        { "label": "Date of formation", "value": "18th April 2001" },
+        { "label": "Date of registration", "value": "18th May 2001" },
+        { "label": "District chairman", "value": "Dr. Shanta Nimbannavar" },
+        { "label": "Charter president", "value": "Mrs. Revati Huilgol" },
+        { "label": "Members as on 30-4-24", "value": "126" }
+      ],
+      "presidents": [
+        {
+          "role": "President",
+          "name": "Mrs. Shreelata U Heranjal",
+          "address": "sec no 51,plot no61, navanagar Bagakot 587102",
+          "email": "shreelata.heranjal@gmail.com",
+          "phone": "9448138681"
+        },
+        {
+          "role": "Secretary",
+          "name": "Mrs. Sumangala.C.Hadli",
+          "address": "",
+          "email": "sumangalahadli6@gmail.com",
+          "phone": "8550837776"
+        },
+        {
+          "role": "Treasurer",
+          "name": "Mrs. Sandhya A Miskin",
+          "address": "Near Lions school,Extension Bagalkot 587101",
+          "email": "Miskinsandhya@gmail.com",
+          "phone": "9945013613"
+        },
+        {
+          "role": "ISO",
+          "name": "Mrs. Veene .N.Wagh",
+          "address": "8th cross,Vidyagiri Bagalkot -587102",
+          "email": "Veenawagh1234@gmail.com",
+          "phone": "9880858570"
+        },
+        {
+          "role": "Editor",
+          "name": "Mrs. Pornima .V.Akkimaradi",
+          "address": "",
+          "email": "Poornimaakkimaradi@gmail.com",
+          "phone": "8310385545"
+        }
+      ]
+    }
+  },
+  {
+    "pageNumber": "24",
+    "component": "Clubofficial",
+    "data": {
+      "name": "IWC MHAPSA ELITE",
+      "tableData": [
+        { "label": "Charter Number", "value": "4324" },
+        { "label": "Date of formation", "value": "8th March 2019" },
+        { "label": "Date of registration", "value": "14th March 2019" },
+        { "label": "District chairman", "value": "Dr. Vanita Talaulikar" },
+        { "label": "Charter president", "value": "Mrs. Ranee Burye" },
+        { "label": "Members as on 30-4-24", "value": "26" }
+      ],
+      "presidents": [
+        {
+          "role": "President",
+          "name": "Mrs. Vaneeta Sachin Falari",
+          "address": "Kanolakar wada Nanoda Assnora Bicholim Goa  Pin 403503",
+          "email": "vanitafalari16@gmail.com",
+          "phone": "9545550412"
+        },
+        {
+          "role": "Secretary",
+          "name": "Mrs. Priya P Parab",
+          "address": "Near Ghateshwar Temple Mahadev Nagar Khorlim ,Mapusa Goa",
+          "email": "Priya.parab1964@gmail.com",
+          "phone": "9823653872"
+        },
+        {
+          "role": "Treasurer",
+          "name": "Mrs. Deepti Yogesh Falari ",
+          "address": "Kanolkar wada Nanoda Assnoda  Bicholim Goa Pon:403503",
+          "email": "deeptiyfalari@yahoo.com",
+          "phone": "9823898844"
+        },
+        {
+          "role": "ISO",
+          "name": "Mrs. Mangala B Bandekar",
+          "address": "Jairam complex B1,FS/3,Neugi Nagar Panaji Goa",
+          "email": "Mbandekar04@gmail.com",
+          "phone": "8855008249"
+        },
+        {
+          "role": "Editor",
+          "name": "Mrs. Suhasini Joshi ",
+          "address": "424/H, Hari kunj, canca bandh, parra ,Bardez Goa. 403510",
+          "email": "suhas.djoshi1@gmail.com",
+          "phone": "9422576492"
+        }
+      ]
+    }
+  },
+  {
+    "pageNumber": "25",
+    "component": "Clubofficial",
+    "data": {
+      "name": "IWC PONDA HILL TOWN ",
+      "tableData": [
+        { "label": "Charter Number", "value": "5000" },
+        { "label": "Date of formation", "value": "21st August 2000" },
+        { "label": "Date of registration", "value": "31st January 2001" },
+        { "label": "District chairman", "value": "Dr. Usha Khobre" },
+        { "label": "Charter president", "value": "Mrs. Neeta Tendulkar" },
+        { "label": "Members as on 30-4-24", "value": "33" }
+      ],
+      "presidents": [
+        {
+          "role": "President",
+          "name": "Mrs. Nandini Kanabur",
+          "address": "'Shree Renuka'Krishna Vihar lane 1, Zingdimol Curti, Ponda - 403 401, Goa",
+          "email": "nandiniKannebur22@gmail.com",
+          "phone": "9423060475"
+        },
+        {
+          "role": "Secretary",
+          "name": "Mrs. Laxmi Singbal",
+          "address": "40/1 'Nilkanth' Ganganagar,Curti,Ponda, Goa",
+          "email": "laxmisingbal@gmail.com",
+          "phone": "9420973838"
+        },
+        {
+          "role": "Treasurer",
+          "name": "Mrs. Varsha Khawte",
+          "address": "Behind Almeida H. School, Khadpabandh, Ponda Goa",
+          "email": "varshak22@gmail.com",
+          "phone": "9420819178"
+        },
+        {
+          "role": "ISO",
+          "name": "Mrs. Sumati Sandeep Ojha",
+          "address": "UG-2, Sayyadri Enclave - D, Durgabhat, Ponda, Goa.",
+          "email": "sumatiojha123@rediffmail.com",
+          "phone": "8805112599"
+        },
+        {
+          "role": "Editor",
+          "name": "Mrs. Neha Vinay Kamata",
+          "address": "Opp. Elect. Dept., Haveli, Curti, Ponda, Goa",
+          "email": "nehavinaykamat@gmail.com",
+          "phone": "9850137870"
+        }
+      ]
+    }
+  },
+  {
+    "pageNumber": "26",
+    "component": "Clubofficial",
+    "data": {
+      "name": "IWC of  Bling De  Hubli Midtown",
+      "tableData": [
+        { "label": "Charter Number", "": "3804" },
+        { "label": "Date of formation", "value": "12th July 1989" },
+        { "label": "Date of registration", "value": "18th September 1989" },
+        { "label": "District chairman", "value": "Mrs. Sushila Datti" },
+        { "label": "Charter president", "value": "Mrs. Jyoti Madiman" },
+        { "label": "Members as on 30-4-24", "value": "96" }
+      ],
+      "presidents": [
+        {
+          "role": "President",
+          "name": "Pallavi Hebsur",
+          "address": "#20/2,\"Sukrutha\",Priyadarshini colony, Gokul Road, Hubli 580030 Karnataka",
+          "email": "pulsesp@gmail.com",
+          "phone": "9980796860"
+        },
+        {
+          "role": "Secretary",
+          "name": "Naaz khan",
+          "address": "Opposite Toral appartment, Near OM hotel, keshwapur, Hubli-580023 Karnataka",
+          "email": "naazkhanpathan1@gmail.com",
+          "phone": "9880421711 "
+        },
+        {
+          "role": "Treasurer",
+          "name": "Pooja Agarwal",
+          "address": "B1,The Palace Apartment,Priyadarshini colony,Gokul Road,Hubli-580030 karnataka",
+          "email": "poojaamitagarwal@gmail.com",
+          "phone": "9620295363"
+        },
+        {
+          "role": "ISO",
+          "name": "Ritu Amit Saraf",
+          "address": "A Block, 2nd Floor, House Number 3, RamDutt Apartment, Keshwapur , Hubli Karnataka",
+          "email": "rituasaraf@gmail.com",
+          "phone": "8884960403"
+        },
+        {
+          "role": "Editor",
+          "name": "Mrs. Manisha Agarwal",
+          "address": "Madhusudan Agarwal,Suryanayan House No.4,5 Shirur layout,Hubli -580032 Karnataka",
+          "email": "mani.mithu@gmail.com",
+          "phone": "9449803301"
+        }
+      ]
+    }
+  },
+  {
+    "pageNumber": "27",
+    "component": "Clubofficial",
+    "data": {
+      "name": "IWC of Salcette-Goa",
+      "tableData": [
+        { "label": "Charter Number", "value": "6719" },
+        { "label": "Date of formation", "value": "1st January 2019" },
+        { "label": "Date of registration", "value": "13th March 2019" },
+        { "label": "District chairman", "value": "Dr Vanita Talaulikar" },
+        {
+          "label": "Charter president",
+          "value": "Mrs. Godeliva Rodriguese Gomes"
+        },
+        { "label": "Members as on 30-4-24", "value": "11" }
+      ],
+      "presidents": [
+        {
+          "role": "President",
+          "name": "Joann Conception Fernandes",
+          "address": "B/F2,Akshadeep Co-operative Hsg.Society, Kurtarkar Nagar,Fatorda, Goa 403602",
+          "email": "joanncfernandes@gmail.com",
+          "phone": "9922854404"
+        },
+        {
+          "role": "Secretary",
+          "name": "Anisha Rodrigues ",
+          "address": "H.no. 112/1 Nagvaddo near Jesmin hotel Betalbatim Salcete Goa 403713",
+          "email": "anuiwc21.22@gmail.com",
+          "phone": "9730614086"
+        },
+        {
+          "role": "Treasurer",
+          "name": "Glyda Rodrigues",
+          "address": "Duiloi, Acsona Benaulim Goa",
+          "email": "glydar@yahoo.com",
+          "phone": "9890716181"
+        },
+        {
+          "role": "ISO",
+          "name": "Yasmin Anna Paula Renzo Faria ",
+          "address": "BS1, Marshall Retreat, Coconut Grove Hotel road, Ranwado, Betalbatim, Goa PIN 403713",
+          "email": "Yasmin_renzo@hotmail.com",
+          "phone": "9811071529"
+        },
+        {
+          "role": "Editor",
+          "name": "Daksha parab",
+          "address": "E-406 kurtarkar garden, housing board road, opp anuradha app, gogal Margao Goa Pin 403601",
+          "email": "parabtupperware@gmail.com",
+          "phone": "9922656054"
+        }
+      ]
+    }
+  },
+  {
+    "pageNumber": "28",
+    "component": "Clubofficial",
+    "data": {
+      "name": "IWC Ramdurg",
+      "tableData": [
+        { "label": "Charter Number", "value": "5057" },
+        { "label": "Date of formation", "value": "27th September 2001 " },
+        { "label": "Date of registration", "value": "4th December 2001" },
+        { "label": "District chairman", "value": "Mrs. Shanta Nimbannavar" },
+        { "label": "Charter president", "value": "Mrs. Manjula Hireraddi" },
+        { "label": "Members as on 30-4-24", "value": "32" }
+      ],
+      "presidents": [
+        {
+          "role": "President",
+          "name": "Dr Nirmala Hanji",
+          "address": "Government hospital Ramdurg ",
+          "email": "hanjinirmala@yahoo.com",
+          "phone": "9880413749"
+        },
+        {
+          "role": "Secretary",
+          "name": "Tanuja Halyal",
+          "address": "Junipeth Ramdurg ",
+          "email": "tanujahalyal@gmail.com",
+          "phone": "8310251279"
+        },
+        {
+          "role": "Treasurer",
+          "name": "Hemlata Kalyani",
+          "address": "Navipeth Ramdurg ",
+          "email": "hemalata@gmail.com",
+          "phone": "9591295252"
+        },
+        {
+          "role": "ISO",
+          "name": "Pankaja Konnuar",
+          "address": "Navipeth Ramdurg ",
+          "email": "pankajakannur@gmail.com",
+          "phone": "8050350137"
+        },
+        {
+          "role": "Editor",
+          "name": "Uma Jinaga",
+          "address": "RMD show room Ramdurg ",
+          "email": "umasjinaga344@gmail.com",
+          "phone": "7259308242"
+        }
+      ]
+    }
+  },
+  {
+    "pageNumber": "29",
+    "component": "Clubofficial",
+    "data": {
+      "name": "IWC of Haveri ",
+      "tableData": [
+        { "label": "Charter Number", "value": "1908" },
+        { "label": "Date of formation", "value": "8th April 1975" },
+        { "label": "Date of registration", "value": "24th April 1975" },
+        { "label": "District chairman", "value": "Mrs. Kamala Iyengar" },
+        { "label": "Charter president", "value": "Mrs. Heera Pandit" },
+        { "label": "Members as on 30-4-24", "value": "57" }
+      ],
+      "presidents": [
+        {
+          "role": "President",
+          "name": "Pratibha Havanur",
+          "address": "Vaibhavi Creations Manjunath nagar 581110 ",
+          "email": "Pratibhaah11@gmail.com",
+          "phone": "7019451212"
+        },
+        {
+          "role": "Secretary",
+          "name": "Tejashree Suralihalli",
+          "address": "Shivaling Nagar A block near KCC Bank",
+          "email": "tejashreesuralihalli@gmail.com ",
+          "phone": "9449370442"
+        },
+        {
+          "role": "Treasurer",
+          "name": "Shilpa P  Churchihal",
+          "address": "Dr.P.G Churchihal A-10,Sanjivini Quarters Dist.Hospital Quarters",
+          "email": "Shilpachurchihal1985@gmail.com ",
+          "phone": "9535199014"
+        },
+        {
+          "role": "ISO",
+          "name": "Shobha.N. Tandur ",
+          "address": "Jaydev Nagar near Danammadevi Temple",
+          "email": "Sntandur@gmail.com",
+          "phone": "9741807629"
+        },
+        {
+          "role": "Editor",
+          "name": "Sudha Anurshetru",
+          "address": "Basavanilaya Melinapete",
+          "email": "Sudhaanurshetru@gmail.com",
+          "phone": "9141629460"
+        }
+      ]
+    }
+  },
+  {
+    "pageNumber": "30",
+    "component": "Clubofficial",
+    "data": {
+      "name": "IWC of Sangli 317",
+      "tableData": [
+        { "label": "Charter Number", "value": "1278" },
+        { "label": "Date of formation", "value": "30th May 1967" },
+        { "label": "Date of registration", "value": "1st July 1967" },
+        { "label": "District chairman", "value": "-" },
+        { "label": "Charter president", "value": "Mrs. Manorama" },
+        { "label": "Members as on 30-4-24", "value": "73" }
+      ],
+      "presidents": [
+        {
+          "role": "President",
+          "name": "Mrs. Asha Arvind Tapase",
+          "address": "Pushkraj residency flat No105 Sangli Gulmohar colony Sangli 416416",
+          "email": "ashatapase7@gmail.com",
+          "phone": "9021175577 / 9594671906"
+        },
+        {
+          "role": "Secretary",
+          "name": "Shahin Patel",
+          "address": "Flat no D 2 ,Trupti Residency, 80 feet Road, Vishrambag, Sangli 416416",
+          "email": "patelshaheen618@gmail.com",
+          "phone": "8668557751"
+        },
+        {
+          "role": "Treasurer",
+          "name": "Megha Ganesh Jamkhande ",
+          "address": "Akash Darshan apartment G - 2 Padmavati colony dhamni road Vishrambagh Sangli.",
+          "email": "jamkhandemegha1055@gmail.com",
+          "phone": "9422741052"
+        },
+        {
+          "role": "ISO",
+          "name": "Mrs. Swati Vikram Patil",
+          "address": "Plot no. 53, Lane no. 7 ,Vinayaknagar, Haripur Road, Sangli 416416",
+          "email": "swatipatiliwc@gmail.com",
+          "phone": "9158777711"
+        },
+        {
+          "role": "Editor",
+          "name": "Trupti Ranadheer Patwardhan",
+          "address": "Flat no 5 Shreyas apt near Anuradha eye hospital Neminath nagar vishrambag Sangli 416416",
+          "email": " rspatwardhan@gmail.com",
+          "phone": "9822432413"
+        }
+      ]
+    }
+  },
+  {
+    "pageNumber": "31",
+    "component": "Clubofficial",
+    "data": {
+      "name": "IWC of Khanpur",
+      "tableData": [
+        { "label": "Charter Number", "value": "2047" },
+        { "label": "Date of formation", "value": "7th July 1976" },
+        { "label": "Date of registration", "value": "14th October 1976" },
+        { "label": "District chairman", "value": "Mrs. Cecilla Menezes" },
+        { "label": "Charter president", "value": "Mrs. Manik Jadhav" },
+        { "label": "Members as on 30-4-23", "value": "29" }
+      ],
+      "presidents": [
+        {
+          "role": "President",
+          "name": "Sharayu Kadam/Patil",
+          "address": "Matru krupa , shivnagari, Rumewadi cross, khanapur Dist : Belgaum-591302",
+          "email": "isharayu17@gmail.com",
+          "phone": "9483445835"
+        },
+        {
+          "role": "Secretary",
+          "name": "Samrudhi Sulkar",
+          "address": "samrudhi nivas C/o shivanand. R. Sulkar  Durga nagar khanapur  Dist.  Belgaum- 591302",
+          "email": "priyasulkar@ gmail.com",
+          "phone": "9743871540"
+        },
+        {
+          "role": "Treasurer",
+          "name": "Ashwini Pawar",
+          "address": "Ashray colony khanapur,Tal - khanapur,Dist- Belgaum 591302",
+          "email": "ashnarvekar16@gmail.com",
+          "phone": "8747057470"
+        },
+        {
+          "role": "ISO",
+          "name": "Deepti Badadali",
+          "address": "",
+          "email": "writetodub@gmail.com",
+          "phone": "9379383629"
+        },
+        {
+          "role": "Editor",
+          "name": "Meeta Devulkar",
+          "address": "Maruti nagar old buss stand,first kross khanapur dist- Belgaum.-591302",
+          "email": "devulkarmeeta@gmail.com",
+          "phone": "8861137482"
+        }
+      ]
+    }
+  },
+  {
+    "pageNumber": "32",
+    "component": "Clubofficial",
+    "data": {
+      "name": "IWC of Mundgod",
+      "tableData": [
+        { "label": "Charter Number", "value": "6867" },
+        { "label": "Date of formation", "value": "17th January 2021" },
+        { "label": "Date of registration", "value": "3rd February 2021" },
+        { "label": "District chairman", "value": "Dr. Jyoti Patil" },
+        { "label": "Charter president", "value": "Mrs. Shashirekha Baiju" },
+        { "label": "Members as on 30-4-23", "value": "21" }
+      ],
+      "presidents": [
+        {
+          "role": "President",
+          "name": "Mrs. Nagaratna  Kolur",
+          "address": "Sangameshwar Nilay,KHB Colony Mundgod - 581349, Uttara Kannada District, Karnataka.",
+          "email": "nagaratnakolur@gmail.com",
+          "phone": "9886527008"
+        },
+        {
+          "role": "Secretary",
+          "name": "Mrs. Divya R. Rao",
+          "address": "#94,Nehru Nagar,Mundgod",
+          "email": "divyaraoiwcmundgod@gmail.com",
+          "phone": "9945995970"
+        },
+        {
+          "role": "Treasurer",
+          "name": "Mrs. Shobha B. Chinnannavar",
+          "address": "Near Trinity hall ,TDB Road, Mundgod - 581349",
+          "email": "shobhabc1@ gmail.com.",
+          "phone": "9481131658"
+        },
+        {
+          "role": "ISO",
+          "name": "Mrs. Shiby Manojkumar",
+          "address": "V S Patil Chawl, Nandishwar Nagar, Mundgod - 581349",
+          "email": "shibymanoj35@gmail.com",
+          "phone": "9449999868"
+        },
+        {
+          "role": "Editor",
+          "name": "Mrs. Kavita Matroji",
+          "address": "'Shivakrupa', KHB Colony,  Bankapur Road, Mundgod",
+          "email": "matrojikavita@gmail.com",
+          "phone": "7259873680"
+        }
+      ]
+    }
+  },
+  {
+    "pageNumber": "33",
+    "component": "Clubofficial",
+    "data": {
+      "name": "IWC of Ponda",
+      "tableData": [
+        { "label": "Charter Number", "value": "2538" },
+        { "label": "Date of formation", "value": "6th July 1981" },
+        { "label": "Date of registration", "value": "8th October 1981" },
+        { "label": "District chairman", "value": "Yashomati Desai" },
+        { "label": "Charter president", "value": "Late Maria Alice Shirsat" },
+        { "label": "Members as on 30-4-23", "value": "33" }
+      ],
+      "presidents": [
+        {
+          "role": "President",
+          "name": "Mrs. Shobha Abhijit Kelekar",
+          "address": "Plot no. 19 Krishna Vihar lane 1 Near Sai Service Curti Ponda Goa 403401",
+          "email": "shobhakelekar@gmail.com",
+          "phone": "9420687363"
+        },
+        {
+          "role": "Secretary",
+          "name": "Mrs.Shweta Rohish Shenvi Sangaonkar",
+          "address": "B-304 Raj Krishna towers opp kamat Nursing home",
+          "email": "shwetasangaonkar21@gmail.com",
+          "phone": "9168812100"
+        },
+        {
+          "role": "Treasurer",
+          "name": "Dr Smita R Usgaocar",
+          "address": "H. No. 556,Near Matruchaya, wamaneshwar Road Dhavli,Ponda Goa.",
+          "email": "smita.Usgaocar@gmail.com",
+          "phone": "9850481473"
+        },
+        {
+          "role": "ISO",
+          "name": "Bharati Gajanan Sawant",
+          "address": "Friends Colony, Plot no 4, Lane 12 ,Khadpaband, Ponda Goa",
+          "email": "bharatigajanansawant@gmail.com",
+          "phone": "9423886370 / 7020772500"
+        },
+        {
+          "role": "Editor",
+          "name": "Dr Vaishali kerkar",
+          "address": "959/1, near Laxmi temple, Gauthan Priol Ponda",
+          "email": "drvaishalivk@gmail.com",
+          "phone": "9637091464"
+        }
+      ]
+    }
+  },
+  {
+    "pageNumber": "34",
+    "component": "Clubofficial",
+    "data": {
+      "name": "IWC of Tasgaon",
+      "tableData": [
+        { "label": "Charter Number", "value": "5297" },
+        { "label": "Date of formation", "value": "11th October 2004" },
+        { "label": "Date of registration", "value": "3rd December 2004" },
+        { "label": "District chairman", "value": "Dr. Sayali Prabhu" },
+        { "label": "Charter president", "value": "Mrs. Sanchita Sawant" },
+        { "label": "Members as on 30-4-23", "value": "29" }
+      ],
+      "presidents": [
+        {
+          "role": "President",
+          "name": "Sunanda Tanajirav Patil.",
+          "address": "Patil Hights, plot no.24,Ganesh colony,near sane guruji park,Tasgaon.Dis-sangli.416312",
+          "email": "pushthelimits165@gmail.com",
+          "phone": "8055499666"
+        },
+        {
+          "role": "Secretary",
+          "name": "Laxmi Sampat Patil",
+          "address": "Saraswati Furniture,still&Electronics.vita road,Tasgaon.dis.sangli.416312",
+          "email": "saraswatifurniture14@gmail.com",
+          "phone": "8668622451"
+        },
+        {
+          "role": "Treasurer",
+          "name": "Sharmila Ravi Salunkhe",
+          "address": "Amrutvel residence,Ganesh colony plot no301 Tasgaon dis.sangli.416312",
+          "email": "sharmilasalunkhe6068@gmail.com",
+          "phone": "9834006900"
+        },
+        {
+          "role": "ISO",
+          "name": "Sunita Kiran Patil",
+          "address": "Saraswati Apartment,near Mahutkar hall,gotewadi road ,Tasgaon.dis.sangli.416312",
+          "email": "8600621562s@gmail.com",
+          "phone": "8600621562"
+        },
+        {
+          "role": "Editor",
+          "name": "Sneha Rahul Teli",
+          "address": "C/o Reshma Enterprises,joshi galli,Near Datta mandir ,Tasgaon.dis-sangli 416312",
+          "email": "sneharteli@gmail.com",
+          "phone": "9421655510"
         }
       ]
     }
@@ -460,7 +1711,7 @@
           "phone": "8390571111"
         },
         {
-          "role": "ISO",
+          "role": "Iso",
           "name": "Dr Nisha Karanje ",
           "address": "Karanje children's hospital . Miraj ",
           "email": "nishakaranje@gmail.com",
@@ -512,7 +1763,7 @@
           "phone": "8618590696"
         },
         {
-          "role": "ISO",
+          "role": "Iso",
           "name": "Ashwini Vijay Metrani ",
           "address": "",
           "email": "ashwinimetrani20@gmail.com ",
@@ -616,7 +1867,7 @@
           "phone": "9422874904"
         },
         {
-          "role": "ISO",
+          "role": "Iso",
           "name": "Trupti Santosh Khamkar",
           "address": "Vasant Plaza Appartment,Near HDFC Bank, Jaysingpur",
           "email": "khamkartrupti80@gmail.com",
@@ -668,7 +1919,7 @@
           "phone": "9822123631"
         },
         {
-          "role": "ISO",
+          "role": "Iso",
           "name": "Chetna Tomar",
           "address": "Abel Oak leaf Homes, near Dabolim airport, Goa",
           "email": "chetnasingh1211@outlook.com",
@@ -720,7 +1971,7 @@
           "phone": "9380456808"
         },
         {
-          "role": "ISO",
+          "role": "Iso",
           "name": "Soumya Moktali",
           "address": "#639 2nd cross Rajendra Nagar Haveri 581110",
           "email": "soumya.ayi@gmail.com",
@@ -772,7 +2023,7 @@
           "phone": "8600473278"
         },
         {
-          "role": "ISO",
+          "role": "Iso",
           "name": "Sonali subhash Rahate",
           "address": "near prant office shivaji nagar,chiplun",
           "email": "sonalirahate279@gmail.com",
@@ -824,7 +2075,7 @@
           "phone": "8600473278"
         },
         {
-          "role": "ISO",
+          "role": "Iso",
           "name": "Sonali subhash Rahate",
           "address": "near prant office shivaji nagar,chiplun,pin-415605",
           "email": "sonalirahate279@gmail.com",
@@ -876,7 +2127,7 @@
           "phone": "9632421546"
         },
         {
-          "role": "ISO",
+          "role": "Iso",
           "name": "Gouramma Biradar ",
           "address": "Gandhi Nagar Bilagi 587116",
           "email": "biradarb4@gmail.com",
@@ -928,7 +2179,7 @@
           "phone": "8625841066"
         },
         {
-          "role": "ISO",
+          "role": "Iso",
           "name": "Ninata Sarvesh Govekar ",
           "address": "At.Post Banda, Tal.Sawantwadi, Dist.Sindhudurg ",
           "email": "ninatabhisegovekar@gmail.com ",
@@ -955,7 +2206,7 @@
         { "label": "Date of registration", "value": "" },
         { "label": "District chairman", "value": "" },
         { "label": "Charter president", "value": "" },
-        { "label": "Members as on 30-4-23", "value": "" }
+        { "label": "Members as on 30-4-24", "value": "" }
       ],
       "presidents": [
         {
@@ -1007,7 +2258,7 @@
         { "label": "Date of registration", "value": "13th september 2008" },
         { "label": "District chairman", "value": "Mrs.Radhika Gokhale" },
         { "label": "Charter president", "value": "Mrs.Pradnya patil" },
-        { "label": "Members as on 30-4-23", "value": "27" }
+        { "label": "Members as on 30-4-24", "value": "27" }
       ],
       "presidents": [
         {
@@ -1059,7 +2310,7 @@
         { "label": "Date of registration", "value": "22nd October 2015" },
         { "label": "District chairman", "value": "Mrs.Divya Deshpande" },
         { "label": "Charter president", "value": "Mrs.Sharmila Khot" },
-        { "label": "Members as on 30-4-23", "value": "100" }
+        { "label": "Members as on 30-4-24", "value": "100" }
       ],
       "presidents": [
         {
@@ -1111,7 +2362,7 @@
         { "label": "Date of registration", "value": "18th June 2001" },
         { "label": "District chairman", "value": "Dr.Shanta Nimbannavar" },
         { "label": "Charter president", "value": "Mrs.Revati Huligal" },
-        { "label": "Members as on 30-4-23", "value": "122" }
+        { "label": "Members as on 30-4-24", "value": "122" }
       ],
       "presidents": [
         {
@@ -1163,7 +2414,7 @@
         { "label": "Date of registration", "value": "1st January 1981" },
         { "label": "District chairman", "value": "smita Shirgaonkar" },
         { "label": "Charter president", "value": "Sheela Jigjini" },
-        { "label": "Members as on 30-4-23", "value": "68" }
+        { "label": "Members as on 30-4-24", "value": "68" }
       ],
       "presidents": [
         {
@@ -1215,7 +2466,7 @@
         { "label": "Date of registration", "value": "30th January 2020" },
         { "label": "District chairman", "value": "Mrs. Nanda Zadbuke" },
         { "label": "Charter president", "value": "Mrs. Anagha Pathak" },
-        { "label": "Members as on 30-4-23", "value": "16" }
+        { "label": "Members as on 30-4-24", "value": "16" }
       ],
       "presidents": [
         {
@@ -1260,14 +2511,14 @@
     "pageNumber": "52",
     "component": "Clubofficial",
     "data": {
-      "name": "Innerwheel club of Kolhapur Millennials ",
+      "name": "IWC of Kolhapur Millennials ",
       "tableData": [
         { "label": "Charter Number", "value": "8317" },
         { "label": "Date of formation", "value": "15/03/2023" },
         { "label": "Date of registration", "value": "18/05/2023" },
         { "label": "District chairman", "value": "Mahananda" },
         { "label": "Charter president", "value": "Aarti Raigandhi" },
-        { "label": "Members as on 30-4-23", "value": "27" }
+        { "label": "Members as on 30-4-24", "value": "27" }
       ],
       "presidents": [
         {
@@ -1319,7 +2570,7 @@
         { "label": "Date of registration", "value": "25th May 1995" },
         { "label": "District chairman", "value": "Mrs.Kavita Deshpande" },
         { "label": "Charter president", "value": "Mrs.Sarala Kulkarni" },
-        { "label": "Members as on 30-4-23", "value": "37" }
+        { "label": "Members as on 30-4-24", "value": "37" }
       ],
       "presidents": [
         {
@@ -1371,7 +2622,7 @@
         { "label": "Date of registration", "value": "15/06/2022" },
         { "label": "District chairman", "value": "Mahananda Chandargi" },
         { "label": "Charter president", "value": "Vijayashree Kalburgi" },
-        { "label": "Members as on 30-4-23", "value": "27" }
+        { "label": "Members as on 30-4-24", "value": "27" }
       ],
       "presidents": [
         {
@@ -1423,7 +2674,7 @@
         { "label": "Date of registration", "value": "15/09/2022" },
         { "label": "District chairman", "value": "Mahananda Chandargi" },
         { "label": "Charter president", "value": "Manpreet Kaur" },
-        { "label": "Members as on 30-4-23", "value": "20" }
+        { "label": "Members as on 30-4-24", "value": "20" }
       ],
       "presidents": [
         {
@@ -1465,2653 +2716,937 @@
     }
   },
   {
-    "pageNumber": "",
+    "pageNumber": "56",
     "component": "Clubofficial",
     "data": {
-      "name": "",
+      "name": "IWC KOLHPUR SUNRISE ",
       "tableData": [
-        { "label": "Charter Number", "value": "" },
-        { "label": "Date of formation", "value": "" },
-        { "label": "Date of registration", "value": "" },
-        { "label": "District chairman", "value": "" },
-        { "label": "Charter president", "value": "" },
-        { "label": "Members as on 30-4-23", "value": "" }
+        { "label": "Charter Number", "value": "6303" },
+        { "label": "Date of formation", "value": "1st september 2015" },
+        { "label": "Date of registration", "value": "22nd October 2015" },
+        { "label": "District chairman", "value": "Mrs.Divya Deshpande" },
+        { "label": "Charter president", "value": "Mrs.Shamila Khot" },
+        { "label": "Members as on 30-4-24", "value": "93" }
       ],
       "presidents": [
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "President",
+          "name": "Mrs Geetanjali Rahul Thomake ",
+          "address": " Anand bungalow Indraprastha complex Nagala park near kaman kolhapur.  Pin code. 416012",
+          "email": "geetanjali.thomake81@gmail.com",
+          "phone": "7588489814"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "Secretary",
+          "name": "Mrs. Divya Prashant Ghatage ",
+          "address": ".1707/E, ward  Shashikant Plaza App. 8th lane, near city hospital, kolhapur 416008",
+          "email": "divyaghatage21@gmail. Com Contact ",
+          "phone": "9822014242 "
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "Treasure",
+          "name": "Smita Sawant Mandare",
+          "address": "plot no 29 prathibhangar housing society kolhapur 416008",
+          "email": "sawantsharad44@Gmail ",
+          "phone": "9890938383"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "ISO",
+          "name": "Surekha Amar Jadhav",
+          "address": "250/B/AB . Amrai park. Nagala park. Behind zilla parishad. Kolhapur ",
+          "email": "surekhaiwckolhapur@gmail.com",
+          "phone": "9764384600               8830322757 "
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "Editor",
+          "name": "Arya Amit Shinde ",
+          "address": " WA002 Sliver glades Apartment Lakshmi Narayan Nagar kolhapuri 416005",
+          "email": "aryashinde7474@gmail.com",
+          "phone": "99236 57474"
         }
       ]
     }
   },
   {
-    "pageNumber": "",
+    "pageNumber": "57",
     "component": "Clubofficial",
     "data": {
-      "name": "",
+      "name": "IWC SUPER NEW GEN HUBLI MID TOWN",
       "tableData": [
-        { "label": "Charter Number", "value": "" },
-        { "label": "Date of formation", "value": "" },
-        { "label": "Date of registration", "value": "" },
-        { "label": "District chairman", "value": "" },
-        { "label": "Charter president", "value": "" },
-        { "label": "Members as on 30-4-23", "value": "" }
+        { "label": "Charter Number", "value": "6933" },
+        { "label": "Date of formation", "value": "20th October 2020" },
+        { "label": "Date of registration", "value": "1st December 2020" },
+        { "label": "District chairman", "value": "Dr.Jyoti Patil" },
+        { "label": "Charter president", "value": "Mrs.Kruna savadatti" },
+        { "label": "Members as on 30-4-24", "value": "42" }
       ],
       "presidents": [
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "President",
+          "name": "Urvashi Korade",
+          "address": "Niketan heritage Fl.No:G-1 ,Dollars colony ",
+          "email": "urvashirk77@gmail.com",
+          "phone": "9343639909"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "Secretary",
+          "name": "Sneha Kalburgi",
+          "address": "Ashoknagar near S.B.I  H.no-53 ",
+          "email": "snehakalburgi321@gmail.com",
+          "phone": "8296274934 "
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "Treasure",
+          "name": " Varshitha Mehta",
+          "address": "P. N jain residence swastik electrical kolipeth  Hubli",
+          "email": "varshithasjain10@gmail.com",
+          "phone": "9482423612"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "ISO",
+          "name": "Shreya Bhurat",
+          "address": "Azad colony , keshwapur , hubli",
+          "email": "shreyabhurat369@gmail.com",
+          "phone": "7411548296"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "Editor",
+          "name": "Disha Panchal ",
+          "address": "Vishweshwarnagar, house no.48,",
+          "email": "dishapanchal1299@gmail.com",
+          "phone": "9581574444"
         }
       ]
     }
   },
   {
-    "pageNumber": "",
+    "pageNumber": "58",
     "component": "Clubofficial",
     "data": {
-      "name": "",
+      "name": "IWC SANKESHWAR PRIDE",
       "tableData": [
-        { "label": "Charter Number", "value": "" },
-        { "label": "Date of formation", "value": "" },
-        { "label": "Date of registration", "value": "" },
-        { "label": "District chairman", "value": "" },
-        { "label": "Charter president", "value": "" },
-        { "label": "Members as on 30-4-23", "value": "" }
+        { "label": "Charter Number", "value": "8322" },
+        { "label": "Date of formation", "value": "26/04/2023" },
+        { "label": "Date of registration", "value": "18/05/2023" },
+        { "label": "District chairman", "value": "Mahananda Chandargi" },
+        { "label": "Charter president", "value": "Dr.Revati Ambli" },
+        { "label": "Members as on 30-4-24", "value": "13" }
       ],
       "presidents": [
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "President",
+          "name": "Dr.Revati.D.Ambli",
+          "address": "Dr.Revati Ambli, Ankli road,sankeshwar ",
+          "email": "revatiambli@gmail.com ",
+          "phone": "7259574527"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "Secretary",
+          "name": "Mrs.Aarati.M.Jadhav",
+          "address": "Deep cake,kittur chennamma circle,sankeshwar ",
+          "email": "aratimahadevjadhav@gmail.com ",
+          "phone": "9922888161"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "Treasure",
+          "name": "Mrs.Amita Kwalli",
+          "address": "SR nagar,kwalli plot,sankeshwar  ",
+          "email": "Amitakwalli2216@gmail.com",
+          "phone": "8317399221 "
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "ISO",
+          "name": "Dr.Priyanka Baalikai",
+          "address": "kanagali layout, hukkeri road,sankeshwar ",
+          "email": "priyankaainapure04@gmail.com ",
+          "phone": "9986754105"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "Editor",
+          "name": "Dr.Deepti Patil",
+          "address": "Deepti.C.patil,Gouri nilaya, kabburi chaal, sankeshwar ",
+          "email": "deepawale9@gmail.com ",
+          "phone": "9604781129"
         }
       ]
     }
   },
   {
-    "pageNumber": "",
+    "pageNumber": "59",
     "component": "Clubofficial",
     "data": {
-      "name": "",
+      "name": "IWC BIJAPUR WE CARE ",
       "tableData": [
-        { "label": "Charter Number", "value": "" },
-        { "label": "Date of formation", "value": "" },
-        { "label": "Date of registration", "value": "" },
-        { "label": "District chairman", "value": "" },
-        { "label": "Charter president", "value": "" },
-        { "label": "Members as on 30-4-23", "value": "" }
+        { "label": "Charter Number", "value": "8229" },
+        { "label": "Date of formation", "value": "01/07/2022" },
+        { "label": "Date of registration", "value": "15/09/2022" },
+        { "label": "District chairman", "value": "Mahananda Chandargi" },
+        { "label": "Charter president", "value": "Manpreet Kaur" },
+        { "label": "Members as on 30-4-24", "value": "21" }
       ],
       "presidents": [
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "President",
+          "name": "Dr Renuka M Patil  ",
+          "address": "Matruchaya building, remand home cross, station road vijayapur  ",
+          "email": "drrenukapatil@gmail.com",
+          "phone": "9448441708"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "Secretary",
+          "name": "Dr Ashwini Hiremath  ",
+          "address": "Qts no 32,staff qts, BLDE(DU) medical College, vijayapur  ",
+          "email": "ashwinihiremath2013@gmaul.com",
+          "phone": "8850172077"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "Treasure",
+          "name": "Dr Shakuntala Halli  ",
+          "address": "C/o S P. Honakeri, Renuka building, old takke road, vijayapur ",
+          "email": "Shakuntalahalli@gmail.com ",
+          "phone": "9148099042"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "ISO",
+          "name": "Dr Meenakshi Sonnad",
+          "address": "Sanmati Nilaya, Near Sanjeevini hospital, Managulu road, vijayapur  ",
+          "email": "Meenakshi@gmail.com ",
+          "phone": "7975555193 "
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "Editor",
+          "name": "Dr Gamini Charki  ",
+          "address": "House no 59,Shri Veerabhadershwar Krupa, BLDE ashram road, Bijapur ",
+          "email": "gaminigowda1918@gmail.com ",
+          "phone": "7204885685"
         }
       ]
     }
   },
   {
-    "pageNumber": "",
+    "pageNumber": "60",
     "component": "Clubofficial",
     "data": {
-      "name": "",
+      "name": "IWC MUDDEBIHAL",
       "tableData": [
-        { "label": "Charter Number", "value": "" },
-        { "label": "Date of formation", "value": "" },
-        { "label": "Date of registration", "value": "" },
-        { "label": "District chairman", "value": "" },
-        { "label": "Charter president", "value": "" },
-        { "label": "Members as on 30-4-23", "value": "" }
+        { "label": "Charter Number", "value": "8278" },
+        { "label": "Date of formation", "value": "19/01/2023" },
+        { "label": "Date of registration", "value": "06/02/2023" },
+        { "label": "District chairman", "value": "Mahananda Chandargi" },
+        { "label": "Charter president", "value": "Vidya Tadasad" },
+        { "label": "Members as on 30-4-24", "value": "30" }
       ],
       "presidents": [
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "President",
+          "name": " Vidya  R Tadasad ",
+          "address": "Maruti Nagar ",
+          "email": "VidyaTadasad555@gmail.com",
+          "phone": "9.19E+11"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "Secretary",
+          "name": "Prabha Chinivar",
+          "address": "Baava international school.kuntoji.muddebihal",
+          "email": "prabhaschiniwar@gmail.com",
+          "phone": "8951618138"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "Treasure",
+          "name": "Pinky Satish Oswal  ",
+          "address": "Satish oswal .near Banashankari temple.muddebihal ",
+          "email": "Pinky 6062@gmail.com",
+          "phone": "9449610999 "
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "ISO",
+          "name": "Gouri Birader ",
+          "address": "Smt Gouri shantveer biradar, vudyanagar.MUDDEBIHAL.",
+          "email": "Gourib@73gmail.com ",
+          "phone": "9741977290 "
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "Editor",
+          "name": "Jaya Salimath ",
+          "address": "shri Girija Shanker nilay.MIG-kHB colony. Muddebihal ",
+          "email": "www.jayasalimath02@gmail.com ",
+          "phone": " "
         }
       ]
     }
   },
   {
-    "pageNumber": "",
+    "pageNumber": "61",
     "component": "Clubofficial",
     "data": {
-      "name": "",
+      "name": "IWC MUNNAVALLI",
       "tableData": [
-        { "label": "Charter Number", "value": "" },
-        { "label": "Date of formation", "value": "" },
-        { "label": "Date of registration", "value": "" },
-        { "label": "District chairman", "value": "" },
-        { "label": "Charter president", "value": "" },
-        { "label": "Members as on 30-4-23", "value": "" }
+        { "label": "Charter Number", "value": "7010" },
+        { "label": "Date of formation", "value": "20thFebruary 2021" },
+        { "label": "Date of registration", "value": "24th March 2021" },
+        { "label": "District chairman", "value": "Dr.Joyti Patil" },
+        { "label": "Charter president", "value": "Anuradha Betaogeri" },
+        { "label": "Members as on 30-4-24", "value": "17" }
       ],
       "presidents": [
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "President",
+          "name": "Sujata S Kori",
+          "address": "Shankar kori  ",
+          "email": "Sujatakori72,@gmail.com ",
+          "phone": "9900149415"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "Secretary",
+          "name": "Sharada P Dyamanagoudar ",
+          "address": "Mallikarjun nagar Bailhongal cross ",
+          "email": "Sharada8876@gmail.com",
+          "phone": "9945968344 "
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "Treasure",
+          "name": "Mukta. P Pashupati  ",
+          "address": " S R S factory near Bailhongal cross manoli",
+          "email": "muktapashupati3123@gmail.com ",
+          "phone": "7892341125 "
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "ISO",
+          "name": "Sushama M Gomadi  ",
+          "address": "Cloth merchant bazar road manoli ",
+          "email": "gomadisushma@gmail.com ",
+          "phone": "8050286011"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "Editor",
+          "name": "Vijaylaxmi Mormaker",
+          "address": "Mallikarjun nagar manoli",
+          "email": "Vijayalaxmikadam@gmail.com",
+          "phone": "7619280635 "
         }
       ]
     }
   },
   {
-    "pageNumber": "",
+    "pageNumber": "62",
     "component": "Clubofficial",
     "data": {
-      "name": "",
+      "name": "IWC VENGURAL",
       "tableData": [
-        { "label": "Charter Number", "value": "" },
-        { "label": "Date of formation", "value": "" },
-        { "label": "Date of registration", "value": "" },
-        { "label": "District chairman", "value": "" },
-        { "label": "Charter president", "value": "" },
-        { "label": "Members as on 30-4-23", "value": "" }
+        { "label": "Charter Number", "value": "5740" },
+        { "label": "Date of formation", "value": "28th June 2010" },
+        { "label": "Date of registration", "value": "14th October" },
+        { "label": "District chairman", "value": "Mrs.Raziya Naikwadi" },
+        { "label": "Charter president", "value": "Mrs.Pradnya Parab" },
+        { "label": "Members as on 30-4-24", "value": "12" }
       ],
       "presidents": [
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "President",
+          "name": "Manjusha Mahesh Arolkar ",
+          "address": "Vengurla bhatwadi",
+          "email": "manjusharolkar15@Gmail.com",
+          "phone": "9420742248 "
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "Secretary",
+          "name": "Jyoti Prassana Desai",
+          "address": "Vengurla bhatwadi ",
+          "email": "Jyotid255@gmail.com9420",
+          "phone": "9420258777"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "Treasure",
+          "name": "Shreeya Manish Parab",
+          "address": "Mahajan wadi vengurla ",
+          "email": "parabshriya@gmail.com",
+          "phone": "9420265450"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "ISO",
+          "name": "Dr Pooja Karoe",
+          "address": "Bhatawadi vengurla ",
+          "email": "dr.poojakarpe@gmail.com",
+          "phone": "9422374235"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "Editor",
+          "name": "Smita Damle",
+          "address": "Vetore vengurla",
+          "email": "smitadamle20@gmail.com ",
+          "phone": "9405758785"
         }
       ]
     }
   },
   {
-    "pageNumber": "",
+    "pageNumber": "63",
     "component": "Clubofficial",
     "data": {
-      "name": "",
+      "name": "IWC TASGAON",
       "tableData": [
-        { "label": "Charter Number", "value": "" },
-        { "label": "Date of formation", "value": "" },
-        { "label": "Date of registration", "value": "" },
-        { "label": "District chairman", "value": "" },
-        { "label": "Charter president", "value": "" },
-        { "label": "Members as on 30-4-23", "value": "" }
+        { "label": "Charter Number", "value": "5297" },
+        { "label": "Date of formation", "value": "11th Octoberb 2004" },
+        { "label": "Date of registration", "value": "3rd December 2004 " },
+        { "label": "District chairman", "value": "Mrs. Sayali Prabhu" },
+        { "label": "Charter president", "value": "Mrs.Sanchita Sawant" },
+        { "label": "Members as on 30-4-24", "value": "29" }
       ],
       "presidents": [
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "President",
+          "name": "Sunanda Tanajirao Patil ",
+          "address": "Patil Hights,plot no.24 ganesh colony,Tasgaon.dis-sangli.416312",
+          "email": "pushthelimits165@gmail.com ",
+          "phone": "8055499666"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "Secretary",
+          "name": "Laxmi Sampat Patil ",
+          "address": "Lakshmi Sampatil patil Saraswati furniture Vita road Tasgaon dis-sanglj 416312",
+          "email": "saraswatifurniture14@gmail.com ",
+          "phone": "8668622451"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "Treasure",
+          "name": "Sharmila Ravi  Salunkhe ",
+          "address": "Amrutvel Residence,ganesh colony,flat no30130",
+          "email": "Sharmilasalunkhe 6068@gmail.com",
+          "phone": "9834006900"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "ISO",
+          "name": "Sunita Kiran Patil",
+          "address": "Saraswati apartment,near mahutkar hall,gotewadi road ,tasgaon.dis-sangli.416312",
+          "email": "8600621562s@gmail.com",
+          "phone": "8600621562"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "Editor",
+          "name": "Sneha Rahul Teli",
+          "address": "Sneha Rahul Teli C/o Reshma Enterprises, Joshi Galli,Near Datta Temple,Tasgaon 416312",
+          "email": "sneharteli@gmail.com",
+          "phone": "9421655510"
         }
       ]
     }
   },
   {
-    "pageNumber": "",
+    "pageNumber": "64",
     "component": "Clubofficial",
     "data": {
-      "name": "",
+      "name": " IWC KUDAL",
       "tableData": [
-        { "label": "Charter Number", "value": "" },
-        { "label": "Date of formation", "value": "" },
-        { "label": "Date of registration", "value": "" },
-        { "label": "District chairman", "value": "" },
-        { "label": "Charter president", "value": "" },
-        { "label": "Members as on 30-4-23", "value": "" }
+        { "label": "Charter Number", "value": "5472" },
+        { "label": "Date of formation", "value": "13th February 1996" },
+        { "label": "Date of registration", "value": "17th April 1996" },
+        { "label": "District chairman", "value": "Mrs.Aparna Sahasrabhudh" },
+        { "label": "Charter president", "value": "Dr.Sayail Prabhu" },
+        { "label": "Members as on 30-4-24", "value": "34" }
       ],
       "presidents": [
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "President",
+          "name": "Sanjana Kanekar ",
+          "address": "Bazar Peth, Kudal, District Sindhudurg 416520",
+          "email": "sanjanakanekar3@gmail.com",
+          "phone": "8421440075"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "Secretary",
+          "name": "Vaishali Padte",
+          "address": "577, Main Rd, Bazar peth, Kudal, District Sindhudurg 416520",
+          "email": "padte592@ gmail.com",
+          "phone": "8087664209"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "Treasure",
+          "name": "Anagha Kesarkar",
+          "address": "Inpharma, Sateri Comple, Opp Hotel Coconut, Kudal,  District Sindhudurg 416520",
+          "email": "admin@ inpharmakudal.com",
+          "phone": "9422964043"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "ISO",
+          "name": "Apurva Vengurlekar",
+          "address": "Krishna Rajani Avenue,  Nr. HDFC Bank, 3rd Floor, Kudal, District Sindhudurg 416520",
+          "email": "apurva.vengurlekar999@gmail.com",
+          "phone": "9421260967"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "Editor",
+          "name": "Prachi Terse ",
+          "address": "1444, Sulakshana Smruti Niwas, Abhinav Nagar 2, Kudal,  District Sindhudurg 416520 ",
+          "email": "sail.prachi@gmail.com ",
+          "phone": "9421646800"
         }
       ]
     }
   },
   {
-    "pageNumber": "",
+    "pageNumber": "65",
     "component": "Clubofficial",
     "data": {
-      "name": "",
+      "name": " IWC JAMKHANDI",
       "tableData": [
-        { "label": "Charter Number", "value": "" },
-        { "label": "Date of formation", "value": "" },
-        { "label": "Date of registration", "value": "" },
-        { "label": "District chairman", "value": "" },
-        { "label": "Charter president", "value": "" },
-        { "label": "Members as on 30-4-23", "value": "" }
+        { "label": "Charter Number", "value": "2870" },
+        { "label": "Date of formation", "value": "13th November 1983" },
+        { "label": "Date of registration", "value": "2nd April 1984" },
+        { "label": "District chairman", "value": "2nd April 1984" },
+        { "label": "Charter president", "value": "Mrs.Manek Kapadla" },
+        { "label": "Members as on 30-4-24", "value": "48" }
       ],
       "presidents": [
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "President",
+          "name": "Mrs Alka Malagi",
+          "address": "HIG-11-01,KHB  colony ,Kunchnur road, Jamkhandi 587301",
+          "email": "alkamalagi1@gmail.com",
+          "phone": "9886923377"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "Secretary",
+          "name": "Mrs Girja Maitri",
+          "address": "Maitri Galli,near ole math, Jamkhandi 587301",
+          "email": "maitrigirja@gmail.com",
+          "phone": "9481083665"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "Treasure",
+          "name": "Mrs Megha Mahabalshetti",
+          "address": "Maitri Galli near ole Math, Jamkhandi 587301",
+          "email": "meghamahabalshetti06@gmail.com",
+          "phone": "9019724394, 9480385098"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "ISO",
+          "name": "Mrs Rashmi V Desai",
+          "address": "Prabhat Nagar,Kudachi Road, Jamkhandi 587301",
+          "email": "rashmivineetdesai@gmail.com",
+          "phone": "9972565333"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "Editor",
+          "name": "Mrs Shilpa M Patil",
+          "address": "Matapitru Krupa,Girishnagar, Jamkhandi 587301",
+          "email": "patilmtc24@gmail.com",
+          "phone": "9886757510"
         }
       ]
     }
   },
   {
-    "pageNumber": "",
+    "pageNumber": "66",
     "component": "Clubofficial",
     "data": {
-      "name": "",
+      "name": "IWC BAILHONGAL",
       "tableData": [
-        { "label": "Charter Number", "value": "" },
-        { "label": "Date of formation", "value": "" },
-        { "label": "Date of registration", "value": "" },
-        { "label": "District chairman", "value": "" },
-        { "label": "Charter president", "value": "" },
-        { "label": "Members as on 30-4-23", "value": "" }
+        { "label": "Charter Number", "value": "5432" },
+        { "label": "Date of formation", "value": "8th September 2006" },
+        { "label": "Date of registration", "value": "10th January 2007" },
+        { "label": "District chairman", "value": "Mrs. Sheelavati Venkatesh" },
+        { "label": "Charter president", "value": "Mrs. Shobha Kulkarni" },
+        { "label": "Members as on 30-4-24", "value": "25" }
       ],
       "presidents": [
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "President",
+          "name": "Mrs. Sumangala Jigajinni",
+          "address": "Basav Nagar,4th Main,6th cross,Bailhongal-591102",
+          "email": "sumangala.jigajinni@gmail.com",
+          "phone": "9972083710"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "Secretary",
+          "name": "Mrs. Pavithra Shetty",
+          "address": "Prabhu Nagar,Bailhongal-591102.Dist: Belagavir",
+          "email": "sumangala.jigajinni@gmail.com",
+          "phone": "9480538211"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "Treasurer",
+          "name": "Dr.Deepa Halasagi ",
+          "address": "Near New Hanuman temple, Bailhongal-591102,Dist: Belagavi",
+          "email": "deepanhalasagi@gmail.com",
+          "phone": "8861838975"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "ISO",
+          "name": "Mrs. Vijaya Kallibaddi",
+          "address": "Murgod Road, 3rd cross, Basava Nagar,Bailhongal-591102.Dist.: Belagavi",
+          "email": "kallibaddivijaya@gmail.com",
+          "phone": "8105604381"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "Editor",
+          "name": "Mrs. Usha Bellad",
+          "address": "Behind Bellad Complex.Bailhongal-591102.Dist: Belagavi",
+          "email": "ushamaheshbellad@gmail.com",
+          "phone": "9886396169"
         }
       ]
     }
   },
   {
-    "pageNumber": "",
+    "pageNumber": "67",
     "component": "Clubofficial",
     "data": {
-      "name": "",
+      "name": "IWC SANGLI MT SUNRISE",
       "tableData": [
-        { "label": "Charter Number", "value": "" },
-        { "label": "Date of formation", "value": "" },
-        { "label": "Date of registration", "value": "" },
-        { "label": "District chairman", "value": "" },
-        { "label": "Charter president", "value": "" },
-        { "label": "Members as on 30-4-23", "value": "" }
+        { "label": "Charter Number", "value": "5501" },
+        { "label": "Date of formation", "value": "30th August 2007" },
+        { "label": "Date of registration", "value": "3rd January 2008" },
+        { "label": "District chairman", "value": "Mrs. G. Meena" },
+        { "label": "Charter president", "value": "Mrs. Nanda Zadbuke" },
+        { "label": "Members as on 30-4-24", "value": "60" }
       ],
       "presidents": [
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "President",
+          "name": "Mrs. Sukhada Karmarkar ",
+          "address": "Near Mali Mangal karyalay Kupwad road Sangli ",
+          "email": "karmarkarsukhada@gmail.com",
+          "phone": "9765406597"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "Secretary",
+          "name": "Mrs. Sarita Shete",
+          "address": "Sharda Bungalow plot no 105 Yashvant nagar Sangli ",
+          "email": "saritashete72@gmail.com",
+          "phone": "9404285975"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "Treasurer",
+          "name": "Dr. Archana Walvekar",
+          "address": "Behind Rajmati Bhavan Neminathnager Vishrambaag Sangli ",
+          "email": "Walvekar.archana2@gmail.com",
+          "phone": "8055726884"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "ISO",
+          "name": "Mrs. Sunita Doshi ",
+          "address": "645/c Meenakshi Near DCC bank Pushparaj Chowk Sangli ",
+          "email": "doshi.sunita04@gmail.com",
+          "phone": "9421218681"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "Editor",
+          "name": "Mrs. Smita Doshi",
+          "address": "226 Vakhar bhag Near Gujarati highschool Sangli",
+          "email": "smitasdoshi@gmail.com",
+          "phone": "9404298933"
         }
       ]
     }
   },
   {
-    "pageNumber": "",
+    "pageNumber": "68",
     "component": "Clubofficial",
     "data": {
-      "name": "",
+      "name": "IWC RABAKAVI",
       "tableData": [
-        { "label": "Charter Number", "value": "" },
-        { "label": "Date of formation", "value": "" },
-        { "label": "Date of registration", "value": "" },
-        { "label": "District chairman", "value": "" },
-        { "label": "Charter president", "value": "" },
-        { "label": "Members as on 30-4-23", "value": "" }
+        { "label": "Charter Number", "value": "8231" },
+        { "label": "Date of formation", "value": "10th July 2022" },
+        { "label": "Date of registration", "value": "15th September 2022" },
+        { "label": "District chairman", "value": "Mrs. Mahananda Chandargi" },
+        { "label": "Charter president", "value": "Mrs. Deepa Dangi" },
+        { "label": "Members as on 30-4-24", "value": "17" }
       ],
       "presidents": [
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "President",
+          "name": "Dr. Deepali Dangi",
+          "address": "Vishwa Dental clinic Vidya Nagar Rabakavi",
+          "email": "drdeepali17@gmail.com",
+          "phone": "9449650205"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "Secretary",
+          "name": "Mrs. Sunita Dalal",
+          "address": "B.B.Dalal kambali Bazar Road Rabakavi",
+          "email": "sunitadalal99@gmail.com",
+          "phone": "9449827931"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "Treasurer",
+          "name": "Dr. Vijaylaxmi Sonar",
+          "address": "Tulsi Nivas Vidya Nagar Rabakavi ",
+          "email": "vijusonar04@gmail.com",
+          "phone": "9686477747"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "ISO",
+          "name": "Mrs. Bharati Pavate",
+          "address": "Pavate Engineer Home Vidya Nagar Rabakavi",
+          "email": "bharati.gangavati@gmail.com",
+          "phone": "9740754011"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "Editor",
+          "name": "Mrs. Prachi Dalal",
+          "address": "B.B.Dalal Kambali Bazar Road Rabakavi ",
+          "email": "prachidalal67@gmail.com",
+          "phone": "9632593699"
         }
       ]
     }
   },
   {
-    "pageNumber": "",
+    "pageNumber": "69",
     "component": "Clubofficial",
     "data": {
-      "name": "",
+      "name": "IWC BICHOLIM GOA",
       "tableData": [
-        { "label": "Charter Number", "value": "" },
-        { "label": "Date of formation", "value": "" },
-        { "label": "Date of registration", "value": "" },
-        { "label": "District chairman", "value": "" },
-        { "label": "Charter president", "value": "" },
-        { "label": "Members as on 30-4-23", "value": "" }
+        { "label": "Charter Number", "value": "6678" },
+        { "label": "Date of formation", "value": "10th October 2018" },
+        { "label": "Date of registration", "value": "25th October 2018" },
+        { "label": "District chairman", "value": "Dr. Vanita Talaulikar" },
+        { "label": "Charter president", "value": "Dr. Jyoti Sawant" },
+        { "label": "Members as on 30-4-24", "value": "30" }
       ],
       "presidents": [
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "President",
+          "name": "Mrs. Anjali Swapnil Dixit ",
+          "address": "Near Siddhivinayak Temple, Bordem Bicholim Goa 403504",
+          "email": "anjalidiwcbicholim@gmail.com",
+          "phone": "9595359081"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "Secretary",
+          "name": "Mrs. Linda Abhijit Teli ",
+          "address": "Vasudev Nagar, Near Rotary School, Bicholim Goa 403504",
+          "email": "lindaiwc317@gmail.com ",
+          "phone": "9823165054"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "Treasurer",
+          "name": "Mrs. Pooja Amol Sawant ",
+          "address": "Laxmi Niwas, Varchawada , Sarvan, Bicholim Goa 403504",
+          "email": "sawantpooja162@gmail.com ",
+          "phone": "9881480832"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "ISO",
+          "name": "Mrs. Siddhi Manguesh Salkar",
+          "address": "Above Bata showroom, Sashtiwada, Bicholim Goa 403504",
+          "email": "siddhi09.d@gmail.com",
+          "phone": "9423811129"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "Editor",
+          "name": "Mrs. Vaishali Nilin Karpe",
+          "address": "H.No 399, Ganga Niwas, Bhailipeth, Bicholim Goa 403504",
+          "email": "vaishalikarpe463@gmail.com",
+          "phone": "8390217745"
         }
       ]
     }
   },
   {
-    "pageNumber": "",
+    "pageNumber": "70",
     "component": "Clubofficial",
     "data": {
-      "name": "",
+      "name": "IWC SAWANTWADI",
       "tableData": [
-        { "label": "Charter Number", "value": "" },
-        { "label": "Date of formation", "value": "" },
-        { "label": "Date of registration", "value": "" },
-        { "label": "District chairman", "value": "" },
-        { "label": "Charter president", "value": "" },
-        { "label": "Members as on 30-4-23", "value": "" }
+        { "label": "Charter Number", "value": "2399" },
+        { "label": "Date of formation", "value": "24th January 1980" },
+        { "label": "Date of registration", "value": "9th May 1980" },
+        { "label": "District chairman", "value": "Mrs. Padmalata Manvi" },
+        { "label": "Charter president", "value": "Mrs. Padmalata Kaulgekar" },
+        { "label": "Members as on 30-4-24", "value": "40" }
       ],
       "presidents": [
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "President",
+          "name": "Mrs. Sumedha Jayaba Dhuri ",
+          "address": "B/10Deep residency,Salaiwada, Sawantwadi ",
+          "email": "sumedhadhuri@gmail.com",
+          "phone": "9405813926"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "Secretary",
+          "name": "Mrs. Vaibhavi Pradeep Shevde",
+          "address": "Yashodhan,C ward 274,Bhatwadi, Sawantwadi ",
+          "email": "vaibhavishevde02@gmail.com",
+          "phone": "9422436568"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "Treasurer",
+          "name": "Mrs. Pooja Nitin Pokale ",
+          "address": "Balaji Bhuvan, Gandhi Chowk, Sawantwadi ",
+          "email": "poojanitinpokale70@gmail.com",
+          "phone": "9420738959"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "ISO",
+          "name": "Mrs. Darshana Babar Desai",
+          "address": "Kohinoor bldg, block no 4,Juna Bazar, Sawantwadi ",
+          "email": "darshanabarbardesai805@gmail.com",
+          "phone": "9422374376"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "Editor",
+          "name": "Mrs. Devta Rajan Haval",
+          "address": "Near Dattamandir, Bhatwadi, Sawantwadi ",
+          "email": "devtahaval@gmail.com",
+          "phone": "9307419469"
         }
       ]
     }
   },
   {
-    "pageNumber": "",
+    "pageNumber": "71",
     "component": "Clubofficial",
     "data": {
-      "name": "",
+      "name": "IWC DHARWAD ",
       "tableData": [
-        { "label": "Charter Number", "value": "" },
-        { "label": "Date of formation", "value": "" },
-        { "label": "Date of registration", "value": "" },
-        { "label": "District chairman", "value": "" },
-        { "label": "Charter president", "value": "" },
-        { "label": "Members as on 30-4-23", "value": "" }
+        { "label": "Charter Number", "value": "1886" },
+        { "label": "Date of formation", "value": "16th December 1974" },
+        { "label": "Date of registration", "value": "6th February 1975" },
+        { "label": "District chairman", "value": "Mrs. Kamala lyengar" },
+        { "label": "Charter president", "value": "Mrs. Lalita Kini" },
+        { "label": "Members as on 30-4-24", "value": "44" }
       ],
       "presidents": [
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "President",
+          "name": "Mrs. Shobha Hiregoudar ",
+          "address": "Near SBI Rajaji nagar Sattur DHARWAD 580009",
+          "email": "hiregoudarshobha@gmail.com",
+          "phone": "9741115823"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "Secretary",
+          "name": "Mrs. Yashoda Angadi",
+          "address": "Near Sangam Circle Line bazar Dharwad 580008",
+          "email": "angadi.yashoda.o2gmail.com",
+          "phone": "7892196128"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "Treasurer",
+          "name": "Mrs. Jyoti Wali ",
+          "address": "Roadset road Gandhinagar Dharwad 580002",
+          "email": "Jyotigururaj1988@gmail.com",
+          "phone": "9886701687"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "ISO",
+          "name": "Mrs. Sulochana Angadi ",
+          "address": "Opp Sangam Talkies Line Bazar Dharwad 580008",
+          "email": "Sulochanahooli@gmail.com",
+          "phone": "8277197342"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "Editor",
+          "name": "Mrs. Sumangala Hiremath ",
+          "address": "#148 5th main 11th cross C.B.Nagar Saptapur Dharwad 580007",
+          "email": "Sumangalam1964@gmail.com",
+          "phone": "9481209577"
         }
       ]
     }
   },
   {
-    "pageNumber": "",
+    "pageNumber": "72",
     "component": "Clubofficial",
     "data": {
-      "name": "",
+      "name": "IWC BYADGI",
       "tableData": [
-        { "label": "Charter Number", "value": "" },
-        { "label": "Date of formation", "value": "" },
-        { "label": "Date of registration", "value": "" },
-        { "label": "District chairman", "value": "" },
-        { "label": "Charter president", "value": "" },
-        { "label": "Members as on 30-4-23", "value": "" }
+        { "label": "Charter Number", "value": "8104" },
+        { "label": "Date of formation", "value": "11th November 2021" },
+        { "label": "Date of registration", "value": "11th January 2022" },
+        { "label": "District chairman", "value": "Mrs. Ratna Behre" },
+        { "label": "Charter president", "value": "Mrs. Sandhyarani Deshpande" },
+        { "label": "Members as on 30-4-24", "value": "20" }
       ],
       "presidents": [
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "President",
+          "name": "Mrs. Kavita Soppinmath",
+          "address": "Basaveshwar Nagar Byadgi",
+          "email": "Kavitasoppinamath777@gmail.com",
+          "phone": "9481931468"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "Secretary",
+          "name": "Mrs. Roopa Basavaraj Kadekoppad",
+          "address": "Tereda Halli Road Byadgi",
+          "email": "RoopaBasavaraj2@gmail.com",
+          "phone": "9008638598"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "Treasurer",
+          "name": "Mrs. Shobha P Notad",
+          "address": "Kakol Road Byadgi",
+          "email": "Shobhanotad@gmail.com",
+          "phone": "7892361066"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "ISO",
+          "name": "Mrs. Sudha Hosamani",
+          "address": "Hounsabhavi Road Byadgi",
+          "email": "Sudhabasangouda2808@gmail.com",
+          "phone": "9449808265"
         },
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "Editor",
+          "name": "Mrs. Sushila Kalashetty",
+          "address": "Kakol Road Byadgi",
+          "email": "Sushilakalashetty@gmail.com",
+          "phone": "9880000529"
         }
       ]
     }
   },
   {
-    "pageNumber": "",
+    "pageNumber": "73",
     "component": "Clubofficial",
     "data": {
-      "name": "",
+      "name": "IWC LAXMESHWER",
       "tableData": [
-        { "label": "Charter Number", "value": "" },
-        { "label": "Date of formation", "value": "" },
-        { "label": "Date of registration", "value": "" },
-        { "label": "District chairman", "value": "" },
-        { "label": "Charter president", "value": "" },
-        { "label": "Members as on 30-4-23", "value": "" }
+        { "label": "Charter Number", "value": "5772" },
+        { "label": "Date of formation", "value": "17th July 2010" },
+        { "label": "Date of registration", "value": "20th January 2011" },
+        { "label": "District chairman", "value": "Mrs. Raziya Naikwadi" },
+        { "label": "Charter president", "value": "Mrs. Mala Dandargi" },
+        { "label": "Members as on 30-4-24", "value": "18" }
       ],
       "presidents": [
         {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        }
-      ]
-    }
-  },
-  {
-    "pageNumber": "",
-    "component": "Clubofficial",
-    "data": {
-      "name": "",
-      "tableData": [
-        { "label": "Charter Number", "value": "" },
-        { "label": "Date of formation", "value": "" },
-        { "label": "Date of registration", "value": "" },
-        { "label": "District chairman", "value": "" },
-        { "label": "Charter president", "value": "" },
-        { "label": "Members as on 30-4-23", "value": "" }
-      ],
-      "presidents": [
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        }
-      ]
-    }
-  },
-  {
-    "pageNumber": "",
-    "component": "Clubofficial",
-    "data": {
-      "name": "",
-      "tableData": [
-        { "label": "Charter Number", "value": "" },
-        { "label": "Date of formation", "value": "" },
-        { "label": "Date of registration", "value": "" },
-        { "label": "District chairman", "value": "" },
-        { "label": "Charter president", "value": "" },
-        { "label": "Members as on 30-4-23", "value": "" }
-      ],
-      "presidents": [
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        }
-      ]
-    }
-  },
-  {
-    "pageNumber": "",
-    "component": "Clubofficial",
-    "data": {
-      "name": "",
-      "tableData": [
-        { "label": "Charter Number", "value": "" },
-        { "label": "Date of formation", "value": "" },
-        { "label": "Date of registration", "value": "" },
-        { "label": "District chairman", "value": "" },
-        { "label": "Charter president", "value": "" },
-        { "label": "Members as on 30-4-23", "value": "" }
-      ],
-      "presidents": [
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        }
-      ]
-    }
-  },
-  {
-    "pageNumber": "",
-    "component": "Clubofficial",
-    "data": {
-      "name": "",
-      "tableData": [
-        { "label": "Charter Number", "value": "" },
-        { "label": "Date of formation", "value": "" },
-        { "label": "Date of registration", "value": "" },
-        { "label": "District chairman", "value": "" },
-        { "label": "Charter president", "value": "" },
-        { "label": "Members as on 30-4-23", "value": "" }
-      ],
-      "presidents": [
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        }
-      ]
-    }
-  },
-  {
-    "pageNumber": "",
-    "component": "Clubofficial",
-    "data": {
-      "name": "",
-      "tableData": [
-        { "label": "Charter Number", "value": "" },
-        { "label": "Date of formation", "value": "" },
-        { "label": "Date of registration", "value": "" },
-        { "label": "District chairman", "value": "" },
-        { "label": "Charter president", "value": "" },
-        { "label": "Members as on 30-4-23", "value": "" }
-      ],
-      "presidents": [
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        }
-      ]
-    }
-  },
-  {
-    "pageNumber": "",
-    "component": "Clubofficial",
-    "data": {
-      "name": "",
-      "tableData": [
-        { "label": "Charter Number", "value": "" },
-        { "label": "Date of formation", "value": "" },
-        { "label": "Date of registration", "value": "" },
-        { "label": "District chairman", "value": "" },
-        { "label": "Charter president", "value": "" },
-        { "label": "Members as on 30-4-23", "value": "" }
-      ],
-      "presidents": [
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        }
-      ]
-    }
-  },
-  {
-    "pageNumber": "",
-    "component": "Clubofficial",
-    "data": {
-      "name": "",
-      "tableData": [
-        { "label": "Charter Number", "value": "" },
-        { "label": "Date of formation", "value": "" },
-        { "label": "Date of registration", "value": "" },
-        { "label": "District chairman", "value": "" },
-        { "label": "Charter president", "value": "" },
-        { "label": "Members as on 30-4-23", "value": "" }
-      ],
-      "presidents": [
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        }
-      ]
-    }
-  },
-  {
-    "pageNumber": "",
-    "component": "Clubofficial",
-    "data": {
-      "name": "",
-      "tableData": [
-        { "label": "Charter Number", "value": "" },
-        { "label": "Date of formation", "value": "" },
-        { "label": "Date of registration", "value": "" },
-        { "label": "District chairman", "value": "" },
-        { "label": "Charter president", "value": "" },
-        { "label": "Members as on 30-4-23", "value": "" }
-      ],
-      "presidents": [
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        }
-      ]
-    }
-  },
-  {
-    "pageNumber": "",
-    "component": "Clubofficial",
-    "data": {
-      "name": "",
-      "tableData": [
-        { "label": "Charter Number", "value": "" },
-        { "label": "Date of formation", "value": "" },
-        { "label": "Date of registration", "value": "" },
-        { "label": "District chairman", "value": "" },
-        { "label": "Charter president", "value": "" },
-        { "label": "Members as on 30-4-23", "value": "" }
-      ],
-      "presidents": [
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        }
-      ]
-    }
-  },
-  {
-    "pageNumber": "",
-    "component": "Clubofficial",
-    "data": {
-      "name": "",
-      "tableData": [
-        { "label": "Charter Number", "value": "" },
-        { "label": "Date of formation", "value": "" },
-        { "label": "Date of registration", "value": "" },
-        { "label": "District chairman", "value": "" },
-        { "label": "Charter president", "value": "" },
-        { "label": "Members as on 30-4-23", "value": "" }
-      ],
-      "presidents": [
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        }
-      ]
-    }
-  },
-  {
-    "pageNumber": "",
-    "component": "Clubofficial",
-    "data": {
-      "name": "",
-      "tableData": [
-        { "label": "Charter Number", "value": "" },
-        { "label": "Date of formation", "value": "" },
-        { "label": "Date of registration", "value": "" },
-        { "label": "District chairman", "value": "" },
-        { "label": "Charter president", "value": "" },
-        { "label": "Members as on 30-4-23", "value": "" }
-      ],
-      "presidents": [
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        }
-      ]
-    }
-  },
-  {
-    "pageNumber": "",
-    "component": "Clubofficial",
-    "data": {
-      "name": "",
-      "tableData": [
-        { "label": "Charter Number", "value": "" },
-        { "label": "Date of formation", "value": "" },
-        { "label": "Date of registration", "value": "" },
-        { "label": "District chairman", "value": "" },
-        { "label": "Charter president", "value": "" },
-        { "label": "Members as on 30-4-23", "value": "" }
-      ],
-      "presidents": [
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        }
-      ]
-    }
-  },
-  {
-    "pageNumber": "",
-    "component": "Clubofficial",
-    "data": {
-      "name": "",
-      "tableData": [
-        { "label": "Charter Number", "value": "" },
-        { "label": "Date of formation", "value": "" },
-        { "label": "Date of registration", "value": "" },
-        { "label": "District chairman", "value": "" },
-        { "label": "Charter president", "value": "" },
-        { "label": "Members as on 30-4-23", "value": "" }
-      ],
-      "presidents": [
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        }
-      ]
-    }
-  },
-  {
-    "pageNumber": "",
-    "component": "Clubofficial",
-    "data": {
-      "name": "",
-      "tableData": [
-        { "label": "Charter Number", "value": "" },
-        { "label": "Date of formation", "value": "" },
-        { "label": "Date of registration", "value": "" },
-        { "label": "District chairman", "value": "" },
-        { "label": "Charter president", "value": "" },
-        { "label": "Members as on 30-4-23", "value": "" }
-      ],
-      "presidents": [
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        }
-      ]
-    }
-  },
-  {
-    "pageNumber": "",
-    "component": "Clubofficial",
-    "data": {
-      "name": "",
-      "tableData": [
-        { "label": "Charter Number", "value": "" },
-        { "label": "Date of formation", "value": "" },
-        { "label": "Date of registration", "value": "" },
-        { "label": "District chairman", "value": "" },
-        { "label": "Charter president", "value": "" },
-        { "label": "Members as on 30-4-23", "value": "" }
-      ],
-      "presidents": [
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        }
-      ]
-    }
-  },
-  {
-    "pageNumber": "",
-    "component": "Clubofficial",
-    "data": {
-      "name": "",
-      "tableData": [
-        { "label": "Charter Number", "value": "" },
-        { "label": "Date of formation", "value": "" },
-        { "label": "Date of registration", "value": "" },
-        { "label": "District chairman", "value": "" },
-        { "label": "Charter president", "value": "" },
-        { "label": "Members as on 30-4-23", "value": "" }
-      ],
-      "presidents": [
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        }
-      ]
-    }
-  },
-  {
-    "pageNumber": "",
-    "component": "Clubofficial",
-    "data": {
-      "name": "",
-      "tableData": [
-        { "label": "Charter Number", "value": "" },
-        { "label": "Date of formation", "value": "" },
-        { "label": "Date of registration", "value": "" },
-        { "label": "District chairman", "value": "" },
-        { "label": "Charter president", "value": "" },
-        { "label": "Members as on 30-4-23", "value": "" }
-      ],
-      "presidents": [
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        }
-      ]
-    }
-  },
-  {
-    "pageNumber": "",
-    "component": "Clubofficial",
-    "data": {
-      "name": "",
-      "tableData": [
-        { "label": "Charter Number", "value": "" },
-        { "label": "Date of formation", "value": "" },
-        { "label": "Date of registration", "value": "" },
-        { "label": "District chairman", "value": "" },
-        { "label": "Charter president", "value": "" },
-        { "label": "Members as on 30-4-23", "value": "" }
-      ],
-      "presidents": [
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        }
-      ]
-    }
-  },
-  {
-    "pageNumber": "",
-    "component": "Clubofficial",
-    "data": {
-      "name": "",
-      "tableData": [
-        { "label": "Charter Number", "value": "" },
-        { "label": "Date of formation", "value": "" },
-        { "label": "Date of registration", "value": "" },
-        { "label": "District chairman", "value": "" },
-        { "label": "Charter president", "value": "" },
-        { "label": "Members as on 30-4-23", "value": "" }
-      ],
-      "presidents": [
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        }
-      ]
-    }
-  },
-  {
-    "pageNumber": "",
-    "component": "Clubofficial",
-    "data": {
-      "name": "",
-      "tableData": [
-        { "label": "Charter Number", "value": "" },
-        { "label": "Date of formation", "value": "" },
-        { "label": "Date of registration", "value": "" },
-        { "label": "District chairman", "value": "" },
-        { "label": "Charter president", "value": "" },
-        { "label": "Members as on 30-4-23", "value": "" }
-      ],
-      "presidents": [
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        }
-      ]
-    }
-  },
-  {
-    "pageNumber": "",
-    "component": "Clubofficial",
-    "data": {
-      "name": "",
-      "tableData": [
-        { "label": "Charter Number", "value": "" },
-        { "label": "Date of formation", "value": "" },
-        { "label": "Date of registration", "value": "" },
-        { "label": "District chairman", "value": "" },
-        { "label": "Charter president", "value": "" },
-        { "label": "Members as on 30-4-23", "value": "" }
-      ],
-      "presidents": [
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        }
-      ]
-    }
-  },
-  {
-    "pageNumber": "",
-    "component": "Clubofficial",
-    "data": {
-      "name": "",
-      "tableData": [
-        { "label": "Charter Number", "value": "" },
-        { "label": "Date of formation", "value": "" },
-        { "label": "Date of registration", "value": "" },
-        { "label": "District chairman", "value": "" },
-        { "label": "Charter president", "value": "" },
-        { "label": "Members as on 30-4-23", "value": "" }
-      ],
-      "presidents": [
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        }
-      ]
-    }
-  },
-  {
-    "pageNumber": "",
-    "component": "Clubofficial",
-    "data": {
-      "name": "",
-      "tableData": [
-        { "label": "Charter Number", "value": "" },
-        { "label": "Date of formation", "value": "" },
-        { "label": "Date of registration", "value": "" },
-        { "label": "District chairman", "value": "" },
-        { "label": "Charter president", "value": "" },
-        { "label": "Members as on 30-4-23", "value": "" }
-      ],
-      "presidents": [
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        }
-      ]
-    }
-  },
-  {
-    "pageNumber": "",
-    "component": "Clubofficial",
-    "data": {
-      "name": "",
-      "tableData": [
-        { "label": "Charter Number", "value": "" },
-        { "label": "Date of formation", "value": "" },
-        { "label": "Date of registration", "value": "" },
-        { "label": "District chairman", "value": "" },
-        { "label": "Charter president", "value": "" },
-        { "label": "Members as on 30-4-23", "value": "" }
-      ],
-      "presidents": [
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        }
-      ]
-    }
-  },
-  {
-    "pageNumber": "",
-    "component": "Clubofficial",
-    "data": {
-      "name": "",
-      "tableData": [
-        { "label": "Charter Number", "value": "" },
-        { "label": "Date of formation", "value": "" },
-        { "label": "Date of registration", "value": "" },
-        { "label": "District chairman", "value": "" },
-        { "label": "Charter president", "value": "" },
-        { "label": "Members as on 30-4-23", "value": "" }
-      ],
-      "presidents": [
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        }
-      ]
-    }
-  },
-  {
-    "pageNumber": "",
-    "component": "Clubofficial",
-    "data": {
-      "name": "",
-      "tableData": [
-        { "label": "Charter Number", "value": "" },
-        { "label": "Date of formation", "value": "" },
-        { "label": "Date of registration", "value": "" },
-        { "label": "District chairman", "value": "" },
-        { "label": "Charter president", "value": "" },
-        { "label": "Members as on 30-4-23", "value": "" }
-      ],
-      "presidents": [
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        }
-      ]
-    }
-  },
-  {
-    "pageNumber": "",
-    "component": "Clubofficial",
-    "data": {
-      "name": "",
-      "tableData": [
-        { "label": "Charter Number", "value": "" },
-        { "label": "Date of formation", "value": "" },
-        { "label": "Date of registration", "value": "" },
-        { "label": "District chairman", "value": "" },
-        { "label": "Charter president", "value": "" },
-        { "label": "Members as on 30-4-23", "value": "" }
-      ],
-      "presidents": [
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        }
-      ]
-    }
-  },
-  {
-    "pageNumber": "",
-    "component": "Clubofficial",
-    "data": {
-      "name": "",
-      "tableData": [
-        { "label": "Charter Number", "value": "" },
-        { "label": "Date of formation", "value": "" },
-        { "label": "Date of registration", "value": "" },
-        { "label": "District chairman", "value": "" },
-        { "label": "Charter president", "value": "" },
-        { "label": "Members as on 30-4-23", "value": "" }
-      ],
-      "presidents": [
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        }
-      ]
-    }
-  },
-  {
-    "pageNumber": "",
-    "component": "Clubofficial",
-    "data": {
-      "name": "",
-      "tableData": [
-        { "label": "Charter Number", "value": "" },
-        { "label": "Date of formation", "value": "" },
-        { "label": "Date of registration", "value": "" },
-        { "label": "District chairman", "value": "" },
-        { "label": "Charter president", "value": "" },
-        { "label": "Members as on 30-4-23", "value": "" }
-      ],
-      "presidents": [
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        }
-      ]
-    }
-  },
-  {
-    "pageNumber": "",
-    "component": "Clubofficial",
-    "data": {
-      "name": "",
-      "tableData": [
-        { "label": "Charter Number", "value": "" },
-        { "label": "Date of formation", "value": "" },
-        { "label": "Date of registration", "value": "" },
-        { "label": "District chairman", "value": "" },
-        { "label": "Charter president", "value": "" },
-        { "label": "Members as on 30-4-23", "value": "" }
-      ],
-      "presidents": [
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        }
-      ]
-    }
-  },
-  {
-    "pageNumber": "",
-    "component": "Clubofficial",
-    "data": {
-      "name": "",
-      "tableData": [
-        { "label": "Charter Number", "value": "" },
-        { "label": "Date of formation", "value": "" },
-        { "label": "Date of registration", "value": "" },
-        { "label": "District chairman", "value": "" },
-        { "label": "Charter president", "value": "" },
-        { "label": "Members as on 30-4-23", "value": "" }
-      ],
-      "presidents": [
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        }
-      ]
-    }
-  },
-  {
-    "pageNumber": "",
-    "component": "Clubofficial",
-    "data": {
-      "name": "",
-      "tableData": [
-        { "label": "Charter Number", "value": "" },
-        { "label": "Date of formation", "value": "" },
-        { "label": "Date of registration", "value": "" },
-        { "label": "District chairman", "value": "" },
-        { "label": "Charter president", "value": "" },
-        { "label": "Members as on 30-4-23", "value": "" }
-      ],
-      "presidents": [
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        }
-      ]
-    }
-  },
-  {
-    "pageNumber": "",
-    "component": "Clubofficial",
-    "data": {
-      "name": "",
-      "tableData": [
-        { "label": "Charter Number", "value": "" },
-        { "label": "Date of formation", "value": "" },
-        { "label": "Date of registration", "value": "" },
-        { "label": "District chairman", "value": "" },
-        { "label": "Charter president", "value": "" },
-        { "label": "Members as on 30-4-23", "value": "" }
-      ],
-      "presidents": [
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "address": "",
-          "email": "",
-          "phone": ""
+          "role": "President",
+          "name": "Mrs. Rekha S Vadakannvar ",
+          "address": "Apmc yard near pheonix school Laxmeshwar, pin code 582116",
+          "email": "rekhasv6176@gimil.com",
+          "phone": "7676135409"
+        },
+        {
+          "role": "Secretary",
+          "name": "Miss. Mala A Dhandaragi ",
+          "address": "C/0 Dr  S B Javai main road Laxmeshwar ",
+          "email": "dhandargimala@gmail.com",
+          "phone": "8546985720"
+        },
+        {
+          "role": "Treasurer",
+          "name": "Miss. Manjula S Odunavar ",
+          "address": "Behind vital temple petabana Laxmeshwar ",
+          "email": "manjulaodunavar@gmail.com",
+          "phone": "8762722759"
+        },
+        {
+          "role": "ISO",
+          "name": "Miss. Nirmala G Arali",
+          "address": "Rajatageri mukti mandir road Laxmeshwar ",
+          "email": "gangdhararali73@gmil.com",
+          "phone": "9071095859"
+        },
+        {
+          "role": "Editor",
+          "name": "Miss. Sulochana B Javai ",
+          "address": "C/o Dr.S B  Javai main road Laxmeshwar ",
+          "email": "sulochanajavai@gmil.com",
+          "phone": "7338083017"
         }
       ]
     }

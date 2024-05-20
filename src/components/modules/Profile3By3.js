@@ -1,13 +1,14 @@
 import React from "react";
 import { Container, Row, Col } from "react-bootstrap";
 import ProfileCardAddress from "./ProfileCardAddress";
+import "../style/Profile3By3.css";
 
 const Profile3By3 = ({ profileHeading, imageInfos }) => {
   return (
     <>
       <Container>
         {profileHeading && (
-          <h5 className="distchair" style={{ marginBottom: "20px" }}>
+          <h5 className="distchair">
             <b>{profileHeading}</b>
           </h5>
         )}
