@@ -32,19 +32,50 @@
       ]
     }
   },
-
   {
     "pageNumber": " ",
     "component": "TwoBy1Data",
     "data": {
       "twoby1data": [
         {
-          "profileTitle": "With Batchmates at ICI",
+          "profileTitle": "PIIW Treasurer Mrs Sarita Lunani",
+          "imagesrc": "/images/innerwheel/pic1.jpg"
+        },
+        {
+          "profileTitle": "PIIWP Mina Kapoor",
+          "imagesrc": "/images/innerwheel/pic2.jpg"
+        }
+      ]
+    }
+  },
+  {
+    "pageNumber": " ",
+    "component": "TwoBy1Data",
+    "data": {
+      "twoby1data": [
+        {
+          "profileTitle": "PIIWP Dr Bina Vyas",
+          "imagesrc": "/images/innerwheel/pic5.jpg"
+        },
+        {
+          "profileTitle": "PIIWBoard Director Mrs Sarita Pingale",
+          "imagesrc": "/images/innerwheel/pic4.jpg"
+        }
+      ]
+    }
+  },
+  {
+    "pageNumber": " ",
+    "component": "TwoBy1Data",
+    "data": {
+      "twoby1data": [
+        {
+          "profileTitle": "Batchmates at ICI",
           "imagesrc": "/images/innerwheel/icibatchmates.jpg"
         },
         {
-          "profileTitle": "With IIW President Mrs Mamta Gupta",
-          "imagesrc": "/images/innerwheel/WithMamtaMadam.jpg"
+          "profileTitle": "IIW president Mrs Mamta Gupta",
+          "imagesrc": "/images/innerwheel/withMamtaMadam.jpg"
         }
       ]
     }
