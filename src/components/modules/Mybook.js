@@ -2,10 +2,7 @@ import React, { useState, useEffect, useRef } from "react";
 import HTMLFlipBook from "react-pageflip";
 import ReactGA from "react-ga4";
 import "../style/Mybook.css";
-import flipbookData from "../data/innerWheel.json";
 import Zoom from "./Zoom";
-import flipbookData01 from "../data/innerWheel01.json";
-import flipbookData02 from "../data/innerWheel02.json";
 import html2canvas from "html2canvas";
 import jsPDF from "jspdf";
 // import "@fortawesome/fontawesome-free/css/all.css";
@@ -68,47 +65,42 @@ function MyBook(props) {
   const pageFlipRef = useRef(null);
   const [zoomLevel, setZoomLevel] = useState(1);
   const [showShareOptions, setShowShareOptions] = useState(false);
-
   useEffect(() => {
-    const fullflipbookData = flipbookData.concat(
-      flipbookData01,
-      flipbookData02
-    );
-    setPages(fullflipbookData);
+    setPages(props.pages);
+  
+  const handleKeyDown = (event) => {
+    switch (event.keyCode) {
+      case 37: // Left arrow key
+        if (pageFlipRef.current && pageFlipRef.current.pageFlip) {
+          pageFlipRef.current.pageFlip().flipPrev();
+        }
+        break;
+      case 39: // Right arrow key
+        if (pageFlipRef.current && pageFlipRef.current.pageFlip) {
+          pageFlipRef.current.pageFlip().flipNext();
+        }
+        break;
+      default:
+        break;
+    }
+  };
 
-    const handleKeyDown = (event) => {
-      switch (event.keyCode) {
-        case 37: // Left arrow key
-          if (pageFlipRef.current && pageFlipRef.current.pageFlip) {
-            pageFlipRef.current.pageFlip().flipPrev();
-          }
-          break;
-        case 39: // Right arrow key
-          if (pageFlipRef.current && pageFlipRef.current.pageFlip) {
-            pageFlipRef.current.pageFlip().flipNext();
-          }
-          break;
-        default:
-          break;
-      }
-    };
+  const handleMouseClick = (event) => {
+    // Prevent flipping page when clicking on the book
+    event.stopPropagation();
+  };
 
-    const handleMouseClick = (event) => {
-      // Prevent flipping page when clicking on the book
-      event.stopPropagation();
-    };
+  // window.addEventListener("keydown", handleKeyDown);
+  // window.addEventListener("click", handleMouseClick);
 
-    window.addEventListener("keydown", handleKeyDown);
-    window.addEventListener("click", handleMouseClick);
+  // Parse URL hash and scroll to the corresponding page
 
-    // Parse URL hash and scroll to the corresponding page
-    scrollToPageFromHash();
+  return () => {
+    window.removeEventListener("keydown", handleKeyDown);
+    window.removeEventListener("click", handleMouseClick);
+  };
+}, []);
 
-    return () => {
-      window.removeEventListener("keydown", handleKeyDown);
-      window.removeEventListener("click", handleMouseClick);
-    };
-  }, []);
 
   // Function to parse URL hash and scroll to the corresponding page
   const scrollToPageFromHash = () => {
@@ -124,6 +116,7 @@ function MyBook(props) {
       }
     }
   };
+  scrollToPageFromHash();
 
   // Function to handle page link click event
   const handlePageLinkClick = (pageNumber) => (event) => {
@@ -252,7 +245,7 @@ function MyBook(props) {
           onFlip={handleFlip}
         >
           <PageCover imageSource="/images/innerwheel/coverpage.png"></PageCover>
-          {pages.map((page, index) => {
+          {props.pages.map((page, index) => {
             const Component = React.lazy(() => import(`./${page.component}`));
             return (
               <Page
