@@ -10,7 +10,7 @@
     "pageNumber": "1",
     "component": "Clubofficial",
     "data": {
-      "name": "IWC 317 NARGUND",
+      "name": "IWC 317 Nargund",
       "tableData": [
         { "label": "Charter Number", "value": "45321" },
         { "label": "Date of formation", "value": "19/2/23" },
@@ -63,7 +63,7 @@
     "pageNumber": "3",
     "component": "Clubofficial",
     "data": {
-      "name": "IWC ICHALKARANJI ",
+      "name": "IWC Ichalkaranji",
       "tableData": [
         { "label": "Charter Number", "value": "2443" },
         { "label": "Date of formation", "value": "3rd july 1980" },
@@ -97,9 +97,9 @@
         {
           "role": "ISO",
           "name": "Rakhi Anil Bangad",
-          "address": "Mahesh nagar, Behind BhagyRekha Talkies,Dist-Kolhapur, Ichalkaranji -416115          ",
-          "email": "bangadrakhi.rb@gmail.com          ",
-          "phone": "9422364019          "
+          "address": "Ramkunj, Behind Bhagy Rekha Talkies,Dist-Kolhapur, Ichalkaranji -416115",
+          "email": "bangadrakhi.rb@gmail.com",
+          "phone": "9422364019"
         },
         {
           "role": "Editor",
@@ -479,7 +479,7 @@
     "pageNumber": "11",
     "component": "Clubofficial",
     "data": {
-      "name": " Gadag Midtown ",
+      "name": "Gadag Midtown",
       "tableData": [
         { "label": "Charter Number", "value": "4230" },
         { "label": "Date of formation", "value": "12th September 1992" },
@@ -494,7 +494,7 @@
           "name": " Mrs.Preeti. V. Shivappanmath ",
           "address": " Shree nilaya near 8 no. school,Vakalageri Oni Gadag. 582103.",
           "email": "preetivishwa7855@gmail.com ",
-          "phone": " "
+          "phone": "9180000000"
         },
         {
           "role": "Secretary",
@@ -505,15 +505,15 @@
         },
         {
           "role": "Treasurer",
-          "name": "Mangala.R. Nalatwadamath.",
+          "name": "Mangala R. Nalatwadamath.",
           "address": " W/O Rachayya. R. Nalatwadamath. Vibuti Oni, Shiv - nivas Gadag 572103.   ",
           "email": "mangalrn36@gmail.com ",
           "phone": "739222263"
         },
         {
           "role": "ISO",
-          "name": "Geeta.S.Bhikshavtimath.",
-          "address": "Shivanand Nagar, Hudco Colony Near Shivanand park,Flats number 17.Gadag 582103 ",
+          "name": "Geeta S.Bhikshavtimath.",
+          "address": "Shivanand Nagar, Hudco Colony Near Shivanand park, Flats number 17.Gadag 582103 ",
           "email": "ggeetasb59@gmail.com ",
           "phone": "7760201419"
         },
@@ -584,7 +584,7 @@
     "pageNumber": "13",
     "component": "Clubofficial",
     "data": {
-      "name": "IWC Margao  ",
+      "name": "IWC Margao ",
       "tableData": [
         { "label": "Charter Number", "value": "2274" },
         { "label": "Date of formation", "value": "10th January 1979" },
@@ -1679,7 +1679,7 @@
     "pageNumber": "36",
     "component": "Clubofficial",
     "data": {
-      "name": "IWC MIRAJ",
+      "name": "IWC Miraj",
       "tableData": [
         { "label": "Charter Number", "value": "1926" },
         { "label": "Date of formation", "value": "1st July 1975" },
@@ -1731,7 +1731,7 @@
     "pageNumber": "37",
     "component": "Clubofficial",
     "data": {
-      "name": "IWC NIPANI",
+      "name": "IWC Nipani",
       "tableData": [
         { "label": "Charter Number", "value": "1901" },
         { "label": "Date of formation", "value": "15th December 1974" },
@@ -1783,7 +1783,7 @@
     "pageNumber": "38",
     "component": "Clubofficial",
     "data": {
-      "name": "IWC KOLHAPUR HERITAGE",
+      "name": "IWC Kolhapur Heritage",
       "tableData": [
         { "label": "Charter Number", "value": "5716" },
         { "label": "Date of formation", "value": "25th May 2010" },
@@ -1795,35 +1795,35 @@
       "presidents": [
         {
           "role": "President",
-          "name": "GEETA SWAROOP KADAM",
+          "name": "Geeta Swaroop Kadam",
           "address": "Next to government housing society,KOLHAPUR ",
           "email": "geetakadam54@gmail.com",
           "phone": "9922551113"
         },
         {
           "role": "Secretary",
-          "name": "ARCHANA GANESH CHOUGALE",
+          "name": "Archana Ganesh Chougale",
           "address": "nale colony Sambhaji nagar KOLHAPUR,",
           "email": "archanachougale3011@gmail.com",
           "phone": "8552904477"
         },
         {
           "role": "Treasurer",
-          "name": "SUVARNA SANJAY GANDHI",
+          "name": "Suvarna Sanjay Gandhi",
           "address": "PRATIBHA NAGAR,OPP HAWA MHAL.KOLHAPUR",
           "email": "suvarnagandhi670.sg@gmail.com",
           "phone": "9890019670"
         },
         {
-          "role": "Iso",
-          "name": "SOWMYA VIJAY KADAM",
+          "role": "ISO",
+          "name": "Sowmya Vijay Kadam",
           "address": "Punya PravahSociety,Nagala Park. KOLHAPUR",
           "email": "sowmyavijay5.sv@gmail.com",
           "phone": "9595428333"
         },
         {
           "role": "Editor",
-          "name": "NETRA DEEPAK KURBETTI",
+          "name": "Netra Deepak Kurbetti",
           "address": "Near head post office,Ramanmal,KOLHAPUR",
           "email": "netrakurbetti@rediffmail.com",
           "phone": "9763604466"
@@ -1835,7 +1835,7 @@
     "pageNumber": "39",
     "component": "Clubofficial",
     "data": {
-      "name": "IWC JAYSINGPUR",
+      "name": "IWC Jaysingpur",
       "tableData": [
         { "label": "Charter Number", "value": "5229" },
         { "label": "Date of formation", "value": "17TH July 2003 " },
@@ -1887,7 +1887,7 @@
     "pageNumber": "40",
     "component": "Clubofficial",
     "data": {
-      "name": "",
+      "name": "IWC Vasco Da Gama",
       "tableData": [
         { "label": "Charter Number", "value": "" },
         { "label": "Date of formation", "value": "" },
@@ -1899,7 +1899,7 @@
       "presidents": [
         {
           "role": "President",
-          "name": "SHUBHANGI GAWALI",
+          "name": "Shubangi Gawali",
           "address": "BITS PILANI GOA CAMPUS, Goa",
           "email": "iwcvascopresident@gmail.com",
           "phone": "9689576980"
@@ -1939,7 +1939,7 @@
     "pageNumber": "41",
     "component": "Clubofficial",
     "data": {
-      "name": "IWC HAVERI NEW GEN ADVITIYA",
+      "name": "IWC Haveri New Gen Advitiya",
       "tableData": [
         { "label": "Charter Number", "value": "8105" },
         { "label": "Date of formation", "value": "11TH September 2021" },
@@ -2043,7 +2043,7 @@
     "pageNumber": "43",
     "component": "Clubofficial",
     "data": {
-      "name": "IWC LOTE",
+      "name": "IWC Lote",
       "tableData": [
         { "label": "Charter Number", "value": "6838" },
         { "label": "Date of formation", "value": "10th October 2019" },
@@ -2095,7 +2095,7 @@
     "pageNumber": "44",
     "component": "Clubofficial",
     "data": {
-      "name": "IWC BILAGI",
+      "name": "IWC Bilagi",
       "tableData": [
         { "label": "Charter Number", "value": "8320" },
         { "label": "Date of formation", "value": "1st July 2022" },
@@ -2147,7 +2147,7 @@
     "pageNumber": "45",
     "component": "Clubofficial",
     "data": {
-      "name": "",
+      "name": "IWC Banda",
       "tableData": [
         { "label": "Charter Number", "value": "" },
         { "label": "Date of formation", "value": "" },
@@ -2199,7 +2199,7 @@
     "pageNumber": "46",
     "component": "Clubofficial",
     "data": {
-      "name": "IWC OF ISLAMPUR",
+      "name": "IWC of islampur",
       "tableData": [
         { "label": "Charter Number", "value": "" },
         { "label": "Date of formation", "value": "" },
@@ -2212,7 +2212,7 @@
         {
           "role": "President",
           "name": "Vaishali Ajit Bhosale",
-          "address": "Shivam Pride1, Flat No. 2, Shivam Colony, Islampur 415409, Tal. Walwa, Dist. Sangli, maharashtra",
+          "address": "Shivam Pride1, Flat No. 2,Islampur 415409, Tal. Walwa, Dist. Sangli, maharashtra",
           "email": "vaishalibhosale49@gmail.com",
           "phone": "9561963936"
         },
@@ -2233,7 +2233,7 @@
         {
           "role": "ISO",
           "name": "Hemangi Santosh Jangam",
-          "address": "Saie, Mahadev nagar, gajanan maharaj colony, islampur 415409, tal. walwa, dist. sangli, maharashtra",
+          "address": "Saie, Mahadev nagar,islampur 415409, tal. walwa, dist. sangli, maharashtra",
           "email": "hemangijangam8737@gmail.com",
           "phone": "7588628607"
         },
