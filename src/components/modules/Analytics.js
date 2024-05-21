@@ -1,4 +1,4 @@
-import { ReactGA } from "react";
+import ReactGA from "react-ga4";
 
 // Multiple products (previously known as trackers)
 ReactGA.initialize([
