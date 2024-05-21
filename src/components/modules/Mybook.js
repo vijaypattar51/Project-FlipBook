@@ -2,10 +2,7 @@ import React, { useState, useEffect, useRef } from "react";
 import HTMLFlipBook from "react-pageflip";
 import ReactGA from "react-ga4";
 import "../style/Mybook.css";
-import flipbookData from "../data/innerWheel.json";
 import Zoom from "./Zoom";
-import flipbookData01 from "../data/innerWheel01.json";
-import flipbookData02 from "../data/innerWheel02.json";
 import html2canvas from "html2canvas";
 import jsPDF from "jspdf";
 import "@fortawesome/fontawesome-free/css/all.css";
@@ -68,23 +65,18 @@ function MyBook(props) {
   const pageFlipRef = useRef(null);
   const [zoomLevel, setZoomLevel] = useState(1);
   const [showShareOptions, setShowShareOptions] = useState(false);
-
   useEffect(() => {
-    const fullflipbookData = flipbookData.concat(
-      flipbookData01,
-      flipbookData02
-    );
-    setPages(fullflipbookData);
+    setPages(props.pages);
 
     const handleKeyDown = (event) => {
       switch (event.keyCode) {
         case 37: // Left arrow key
-          if (pageFlipRef.current && pageFlipRef.current.pageFlip()) {
+          if (pageFlipRef.current && pageFlipRef.current.pageFlip) {
             pageFlipRef.current.pageFlip().flipPrev();
           }
           break;
         case 39: // Right arrow key
-          if (pageFlipRef.current && pageFlipRef.current.pageFlip()) {
+          if (pageFlipRef.current && pageFlipRef.current.pageFlip) {
             pageFlipRef.current.pageFlip().flipNext();
           }
           break;
@@ -136,7 +128,9 @@ function MyBook(props) {
       }
     }
   };
+  scrollToPageFromHash();
 
+  // Function to handle page link click event
   const handlePageLinkClick = (pageNumber) => (event) => {
     event.preventDefault();
     console.log(`Attempting to turn to page: ${pageNumber}`);
@@ -251,7 +245,7 @@ function MyBook(props) {
           onFlip={handleFlip}
         >
           <PageCover imageSource="/images/innerwheel/coverpage.png"></PageCover>
-          {pages.map((page, index) => {
+          {props.pages.map((page, index) => {
             const Component = React.lazy(() => import(`./${page.component}`));
             return (
               <Page

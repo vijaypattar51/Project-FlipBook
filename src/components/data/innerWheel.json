@@ -27,24 +27,55 @@
         },
         {
           "profileTitle": "My Sweet Family",
-          "imagesrc": "/images/innerwheel/withfamily.jpeg"
+          "imagesrc": "/images/innerwheel/withfamily.JPG"
         }
       ]
     }
   },
-
   {
     "pageNumber": " ",
     "component": "TwoBy1Data",
     "data": {
       "twoby1data": [
         {
-          "profileTitle": "With Batchmates at ICI",
+          "profileTitle": "PIIW Treasurer Mrs Sarita Lunani",
+          "imagesrc": "/images/innerwheel/pic1.jpg"
+        },
+        {
+          "profileTitle": "PIIWP Mina Kapoor",
+          "imagesrc": "/images/innerwheel/pic2.jpg"
+        }
+      ]
+    }
+  },
+  {
+    "pageNumber": " ",
+    "component": "TwoBy1Data",
+    "data": {
+      "twoby1data": [
+        {
+          "profileTitle": "PIIWP Dr Bina Vyas",
+          "imagesrc": "/images/innerwheel/pic5.jpg"
+        },
+        {
+          "profileTitle": "PIIWBoard Director Mrs Sarita Pingale",
+          "imagesrc": "/images/innerwheel/pic4.jpg"
+        }
+      ]
+    }
+  },
+  {
+    "pageNumber": " ",
+    "component": "TwoBy1Data",
+    "data": {
+      "twoby1data": [
+        {
+          "profileTitle": "Batchmates at ICI",
           "imagesrc": "/images/innerwheel/icibatchmates.jpg"
         },
         {
-          "profileTitle": "With IIW President Mrs Mamta Gupta",
-          "imagesrc": "/images/innerwheel/WithMamtaMadam.jpg"
+          "profileTitle": "IIW president Mrs Mamta Gupta",
+          "imagesrc": "/images/innerwheel/withMamtaMadam.jpg"
         }
       ]
     }
@@ -560,9 +591,10 @@
           "line3": "#34, Shri Kamakshi, Mukund Nagar, R.N.Shetty RoadGokul road Hubbali 580032 9591568432 svpaikoti@gmail.com"
         },
         {
-          "imagesrc": "/images/innerwheel/image8.png",
+          "imagesrc": "/images/innerwheel/shalini.jpg",
           "line1": "District CCCC",
-          "line2": "Mrs. Shalini Chaugule (District 317)"
+          "line2": "Mrs. Shalini Chaugule (District 317)",
+          "line3": "Shalini anil Chaugule,  ansh bunglow plot no. 214. Rani channamma nagar 1st stage. Belgaum- karnataka 590006 9449479944 shaliniiwd@gmail.com"
         }
       ]
     }
@@ -922,7 +954,7 @@
           "imageHeight": "90px"
         },
         {
-          "imageSource": "/images/innerwheel/Dipti.jpg",
+          "imageSource": "/images/innerwheel/Dipti.JPG",
           "profileTitle": " PDC Dipti Doshi",
           "profileSubTitle": "ISO Trainer",
           "cardWidth": "10rem",
