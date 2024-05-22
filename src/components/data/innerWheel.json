@@ -3348,5 +3348,33 @@
     "data": {
       "pageText": "<ul><b>57. Global Wellness Day Project:</b> Partner with local health organizations and fitness instructors to host a wellness fair on Global Wellness Day (June 12th) to promote healthy lifestyle choices and mental well-being.</ul><ul><b>58. International Day of Innocent Children Victims of Aggression Project:</b> Create a donation drive or fundraiser on June 4th to support orphaned children and victims of aggression around the world.</ul><ul><b>59. International Day Against Homophobia, Transphobia, and Biphobia Project:</b> Host a workshop or awareness campaign on June 17th to educate the community about the challenges faced by transgender individuals and promote inclusivity and acceptance.</ul><ul><b>60. World Elder Abuse Awareness Day Project:</b> Organize a senior citizens' day event on June 15th to raise awareness about elder abuse and provide resources and support for older adults in the community.</ul>"
     }
+  },
+  {
+    "pageNumber": "20",
+    "component": "SingleImageProfile",
+    "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
+    "data": {
+      "pageHeader": "<b>MESSAGE FOR THE DIRECTORY</b>",
+      "imageSource": "/images/innerwheel/mamta.png",
+      "profileTitle": "<h8 class=text-light ><b>Mrs Mamta Gupta</b></h8>",
+      "profileSubTitle": "<p class='text-light' style='margin: 1px;'>President International Inner Wheel</p>",
+      "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p>Dear Club President, </p> <p>I extend my warmest congratulations to you on assuming the esteemed role of Club President and welcome all your members in this first year of our second century. You have the most important position in our organisation, since the Club and its members undertake various projects under your leadership and guidance. When a positive spirit comes alive in our clubs, we inspire our communities and when our communities are inspired by our service and presence, we inspire new members. It’s a powerful cycle.</p> <p>We embark on our second century of service, with the theme for the year 2024-25 - <b>Heartbeat of Humanity-Every Beat Counts, Every Action Matters.</b> We shall continue to breathe life into this commitment through a series of goals that align with the heartbeat of humanity, e.g.</p><p><ul><li>CERVICAL CANCER PREVENTION: SAFE FUTURE -- Together, let us collaborate to raise awareness and vaccinate young girls. Target is 10 million girls 9-14 years.</li>"
+    }
+  },
+  {
+    "pageNumber": "21",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "",
+      "pageText": "<li>E-CLUB: THE WAY FORWARD FOR INNER WHEEL -- Together, let us Adopt contemporary lifestyles and technological advancements and membership growth.</li><li>EACH ONE BRING ONE -- Together, let us embark on this journey of growth.</li><li>BRANDING: EXTEND OUR REACH -- by undertaking Permanent Projects and Leveraging Our Logo -- Together, let us be reckoned as a powerful brand. </li><li>ENVIRONMENT: SAVE EARTH -- Together, let's strive towards a clean, green world where nature thrives, ecosystems flourish, and future generations can enjoy the beauty and bounty of our planet.</li><li>HARNESSING NATURE'S GIFT: RAINWATER HARVESTING --Together, let us preserve the lifeline of our planet for generations to come. </li><li>ELDERLY CARE -- Together, let us uphold 'Old is Gold' and ensure our elderly receive the love, care, and respect they deserve. </li><li>NURTURING ORPHANS -- Together, let us imagine a future where every child is cherished, protected, and empowered to pursue their dreams. </li></ul></p><p>I urge upon all of you to embrace this theme wholeheartedly, weaving its melody into every aspect of your club's activities. Together, let us strive to make a positive impact on society through innovative and constructive projects that address the needs of our community. </p><p>I commend to you the priceless advice of noted anthropologist Margaret Mead: “Never doubt that a small group of thoughtful, committed people can change the world. Indeed, it is the only thing that ever has.” Yes, we have changed the world, and will continue to change it, in a positive way!  Yes, we can do it! Yes, we will do it - together! </p>"
+    }
+  },
+  {
+    "pageNumber": "22",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "",
+      "pageText": "<p>I would like to thank you all in advance for your sincere efforts, dedication towards the goals of the Inner Wheel Year 2024-25. I am sure your club members would become heartbeat of a large section of society.</p><p>With warm regards</p><p><b>Mamta Gupta </b></p><p>President</br>International Inner Wheel</p>"
+    }
   }
 ]
