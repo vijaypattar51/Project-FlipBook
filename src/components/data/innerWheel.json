@@ -3358,7 +3358,7 @@
       "imageSource": "/images/innerwheel/mamta.png",
       "profileTitle": "<h8 class=text-light ><b>Mrs Mamta Gupta</b></h8>",
       "profileSubTitle": "<p class='text-light' style='margin: 1px;'>President International Inner Wheel</p>",
-      "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p>Dear Club President, </p> <p>I extend my warmest congratulations to you on assuming the esteemed role of Club President and welcome all your members in this first year of our second century. You have the most important position in our organisation, since the Club and its members undertake various projects under your leadership and guidance. When a positive spirit comes alive in our clubs, we inspire our communities and when our communities are inspired by our service and presence, we inspire new members. It’s a powerful cycle.</p> <p>We embark on our second century of service, with the theme for the year 2024-25 - <b>Heartbeat of Humanity-Every Beat Counts, Every Action Matters.</b> We shall continue to breathe life into this commitment through a series of goals that align with the heartbeat of humanity, e.g.</p><p><ul><li>CERVICAL CANCER PREVENTION: SAFE FUTURE -- Together, let us collaborate to raise awareness and vaccinate young girls. Target is 10 million girls 9-14 years.</li>"
+      "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p><b>Dear Club President,</b></p> <p>I extend my warmest congratulations to you on assuming the esteemed role of Club President and welcome all your members in this first year of our second century. You have the most important position in our organisation, since the Club and its members undertake various projects under your leadership and guidance. When a positive spirit comes alive in our clubs, we inspire our communities and when our communities are inspired by our service and presence, we inspire new members. It’s a powerful cycle.</p> <p>We embark on our second century of service, with the theme for the year 2024-25 - <b>Heartbeat of Humanity-Every Beat Counts, Every Action Matters.</b> We shall continue to breathe life into this commitment through a series of goals that align with the heartbeat of humanity, e.g.</p><p><ul><li>CERVICAL CANCER PREVENTION: SAFE FUTURE -- Together, let us collaborate to raise awareness and vaccinate young girls. Target is 10 million girls 9-14 years.</li>"
     }
   },
   {
@@ -3374,7 +3374,7 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
-      "pageText": "<p>I would like to thank you all in advance for your sincere efforts, dedication towards the goals of the Inner Wheel Year 2024-25. I am sure your club members would become heartbeat of a large section of society.</p><p>With warm regards</p><p><b>Mamta Gupta </b></p><p>President</br>International Inner Wheel</p>"
+      "pageText": "<p>I would like to thank you all in advance for your sincere efforts, dedication towards the goals of the Inner Wheel Year 2024-25. I am sure your club members would become heartbeat of a large section of society.</p><p>With warm regards</p><p><b>Mamta Gupta </b></br>President</br>International Inner Wheel</p>"
     }
   }
 ]
