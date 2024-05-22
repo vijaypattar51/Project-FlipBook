@@ -7,12 +7,14 @@ import flipbookData02 from "../src/components/data/innerWheel02.json";
 import amoghrmc from "../src/components/data/amoghrmc.json";
 
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import GoogleAds from "./components/modules/GoogleAds";
 
 const App = () => {
   const fullflipbookData = flipbookData.concat(flipbookData01, flipbookData02);
 
   return (
     <div className="app">
+      <GoogleAds />
       <Router>
         <Routes>
           <Route
