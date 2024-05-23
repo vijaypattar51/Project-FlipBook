@@ -5,22 +5,24 @@ function IndexPage({ imagesrc, tableofcontent, title, subtitles }) {
   return (
     <>
       <div className="indexpage-container">
-        <div className="indexpage-content" style={{ textAlign: "left" }}>
+        <div className="indexpage-content pt-1" style={{ textAlign: "left" }}>
           <h5 className="ms-5 ps-5">
             <div className="ms-3 ps-3">INDEX</div>
           </h5>
+
           {tableofcontent.map((item, index) => (
             <div key={index} className="m-0">
               <strong>{item.title}</strong>
-              <div>
+              <table>
                 {item.subtitles.map((ele, i) => {
                   return (
-                    <div>
-                      {ele.subtitle} {ele.pageNo}
-                    </div>
+                    <tr>
+                      <td style={{ width: "90%" }}>{ele.subtitle}</td>
+                      <td> {ele.pageNo}</td>
+                    </tr>
                   );
                 })}
-              </div>
+              </table>
             </div>
           ))}
         </div>
