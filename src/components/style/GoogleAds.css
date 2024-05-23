@@ -1,0 +1,17 @@
+.ads-container {
+  text-align: center;
+  background-color: #dddddd;
+  border: 1px solid #d70303;
+  padding: 10px;
+  margin: 20px 0;
+}
+
+.adsbygoogle ins {
+  text-decoration: none;
+  color: inherit;
+}
+
+.adsbygoogle img {
+  width: 400px;
+  height: 200px;
+}
