@@ -40,7 +40,7 @@ const SocialMedia = () => {
   };
 
   return (
-    <div className="social-media-share">
+    <div className="social-media-share" style={{ alignContent: "left" }}>
       <button
         className="share-button rounded-circle"
         onClick={toggleShareOptions}
