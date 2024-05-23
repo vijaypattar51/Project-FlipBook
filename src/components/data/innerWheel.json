@@ -27,7 +27,7 @@
         },
         {
           "profileTitle": "My Sweet Family",
-          "imagesrc": "/images/innerwheel/withfamily.JPG"
+          "imagesrc": "/images/innerwheel/withfamily.jpg"
         }
       ]
     }
@@ -75,7 +75,7 @@
         },
         {
           "profileTitle": "IIW president Mrs Mamta Gupta",
-          "imagesrc": "/images/innerwheel/withMamtaMadam.jpg"
+          "imagesrc": "/images/innerwheel/WithMamtaMadam.jpg"
         }
       ]
     }
@@ -592,7 +592,7 @@
         },
         {
           "imagesrc": "/images/innerwheel/shaliniC.png",
-          "line1": "District CCCC",
+          "line1": "District Editor",
           "line2": "Mrs. Shalini Chaugule (District 317)",
           "line3": "Shalini anil Chaugule,  ansh bunglow plot no. 214. Rani channamma nagar 1st stage. Belgaum- karnataka 590006 9449479944 shaliniiwd@gmail.com"
         }
@@ -758,7 +758,7 @@
     "component": "SingleImageProfile",
     "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
     "data": {
-      "pageHeader": "<b>Profile</b>",
+      "pageHeader": "<b>DISTRICT CHAIRMAN PROFILE</b>",
       "imageSource": "/images/innerwheel/jyothikiran.jpg",
       "profileTitle": "<h8 class=text-light ><b>Mrs Jyothikiran Mohan Das</b></h8>",
       "profileSubTitle": "<p class='text-light' style='margin: 1px;'>District Chairman 2024-25</p>",
@@ -778,7 +778,7 @@
     "component": "SingleImageProfile",
     "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
     "data": {
-      "pageHeader": "<b>Message</b>",
+      "pageHeader": "<b>DISTRICT CHAIRMAN MESSAGE</b>",
       "imageSource": "/images/innerwheel/jyothikiran.jpg",
       "profileTitle": "<h8 class=text-light ><b>Mrs Jyothikiran Mohan Das</b></h8>",
       "profileSubTitle": "<p class='text-light' style='margin: 1px;'>District Chairman 2024-25</p>",
@@ -806,7 +806,7 @@
     "component": "SingleImageProfile",
     "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
     "data": {
-      "pageHeader": "<b>Profile</b>",
+      "pageHeader": "<b>DISTRICT GOVERNOR MESSAGE</b>",
       "imageSource": "/images/innerwheel/DGPhoto.jpg",
       "profileTitle": "<h8 class=text-light ><b>Rtn. Sharad Pai</b></h8>",
       "profileSubTitle": "<p class='text-light' style='margin: 1px;'>District Governor 2024-25</p>",
@@ -817,7 +817,7 @@
     "pageNumber": "28",
     "component": "ChapterTitle",
     "data": {
-      "profileTitle": "Association Goals Celebrate"
+      "profileTitle": "Association Theme & Goals"
     }
   },
   {
@@ -894,7 +894,7 @@
     "pageNumber": "39",
     "component": "ChapterTitle",
     "data": {
-      "profileTitle": "DISTRICT EVENTS OF 2024"
+      "profileTitle": "DISTRICT EVENTS OF 2024-25"
     }
   },
   {
@@ -1139,6 +1139,13 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<img src='/images/innerwheel/nationalevent3.png' alt='' style='display: block; height: 450px;width: 435px;  margin-left:-25px; '>"
+    }
+  },
+  {
+    "pageNumber": "39",
+    "component": "ChapterTitle",
+    "data": {
+      "profileTitle": "DISTRICT CHAIRMEN OF 2024-25"
     }
   },
   {
@@ -1493,7 +1500,13 @@
       ]
     }
   },
-
+  {
+    "pageNumber": "39",
+    "component": "ChapterTitle",
+    "data": {
+      "profileTitle": "DISTRICT CHAIRMAN CLUB OFFICIAL VISIT"
+    }
+  },
   {
     "pageNumber": "70",
     "component": "FourColumnTable",
