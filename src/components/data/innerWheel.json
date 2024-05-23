@@ -55,9 +55,6 @@
       "twoby1data": [
         {
           "profileTitle": "IIW president Mrs Mamta Gupta",
-<<<<<<< HEAD
-          "imagesrc": "/images/innerwheel/WithMamtaMadam.jpg"
-=======
           "imagesrc": "/images/innerwheel/withMamtaMadam.jpg"
         },
         {
@@ -79,7 +76,6 @@
         {
           "profileTitle": "Batchmates at ICI",
           "imagesrc": "/images/innerwheel/icibatchmates.jpg"
->>>>>>> master
         }
       ]
     }
