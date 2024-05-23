@@ -1,17 +1,21 @@
 .ads-container {
-  text-align: center;
-  background-color: #dddddd;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: fixed;
+  bottom: 0;
+  width: 728px;
+  height: 90px;
+  z-index: 1000;
+  margin-left: 220px;
   border: 1px solid #d70303;
-  padding: 10px;
-  margin: 20px 0;
+}
+
+.ads-container.show {
+  display: flex;
 }
 
 .adsbygoogle ins {
   text-decoration: none;
   color: inherit;
-}
-
-.adsbygoogle img {
-  width: 400px;
-  height: 200px;
 }

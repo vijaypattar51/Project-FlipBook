@@ -6,7 +6,7 @@ import Zoom from "./Zoom";
 import DownloadPdf from "./DownloadPdf";
 import "@fortawesome/fontawesome-free/css/all.css";
 import SocialMedia from "./SocialMedia";
-import GoogleAds from "./GoogleAds"; // Ensure correct import
+import GoogleAds from "./GoogleAds";
 
 const PageCover = React.forwardRef(({ imageSource, children }, ref) => {
   return (
@@ -62,6 +62,7 @@ function MyBook(props) {
   const [pages, setPages] = useState([]);
   const pageFlipRef = useRef(null);
   const [zoomLevel, setZoomLevel] = useState(1);
+  const [showAds, setShowAds] = useState(false); // Define showAds state
 
   useEffect(() => {
     setPages(props.pages);
@@ -105,6 +106,18 @@ function MyBook(props) {
       window.removeEventListener("hashchange", handleHashChange);
     };
   }, [props.pages]);
+
+  useEffect(() => {
+    // Fetch showAds from config.json
+    fetch("/config.json")
+      .then((response) => response.json())
+      .then((config) => {
+        setShowAds(config.showAds);
+      })
+      .catch((error) => {
+        console.error("Failed to load the configuration:", error);
+      });
+  }, []);
 
   const scrollToPageFromHash = () => {
     const hash = window.location.hash;
@@ -185,9 +198,11 @@ function MyBook(props) {
           <SocialMedia />
         </div>
       </div>
-      <div className="ads-container">
-        <GoogleAds />
-      </div>
+      {showAds && (
+        <div className="ads-container">
+          <GoogleAds />
+        </div>
+      )}
     </div>
   );
 }

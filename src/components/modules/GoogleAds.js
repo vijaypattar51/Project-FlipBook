@@ -1,8 +1,23 @@
-import React, { useEffect } from "react";
+import React, { useEffect, useState } from "react";
 import "../style/GoogleAds.css";
 
-const AdSense = () => {
+const GoogleAds = () => {
+  const [showAds, setShowAds] = useState(false);
+
   useEffect(() => {
+    fetch("/config.json")
+      .then((response) => response.json())
+      .then((config) => {
+        setShowAds(config.showAds);
+      })
+      .catch((error) => {
+        console.error("Failed to load the configuration:", error);
+      });
+  }, []);
+
+  useEffect(() => {
+    if (!showAds) return;
+
     const script = document.createElement("script");
     script.src =
       "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1980288183789631";
@@ -24,18 +39,22 @@ const AdSense = () => {
     return () => {
       document.body.removeChild(script);
     };
-  }, []);
+  }, [showAds]);
+
+  if (!showAds) return null;
 
   return (
-    <ins
-      className="adsbygoogle"
-      style={{ display: "block" }}
-      data-ad-client="ca-pub-1980288183789631"
-      data-ad-slot="6934312420"
-      data-ad-format="auto"
-      data-full-width-responsive="true"
-    ></ins>
+    <div className="ads-container">
+      <ins
+        className="adsbygoogle"
+        style={{ display: "block" }}
+        data-ad-client="ca-pub-1980288183789631"
+        data-ad-slot="6934312420"
+        data-ad-format="auto"
+        data-full-width-responsive="true"
+      ></ins>
+    </div>
   );
 };
 
-export default AdSense;
+export default GoogleAds;
