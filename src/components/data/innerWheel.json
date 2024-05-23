@@ -552,13 +552,13 @@
           "line3": "Krutarth Bunglow, Plot No. 140, A2, Nursingh Sarswati Nagar, Nearby Shivaji University, Green Park Society, Kolhapur-416004 Maharastra 9822323396 innerwheelutkarsha29@yahoo"
         },
         {
-          "imagesrc": "/images/innerwheel/vaishali.png",
+          "imagesrc": "/images/innerwheel/vaishu.png",
           "line1": "AC Member",
           "line2": "Mrs. Vaishali Lokhande (District 317)",
           "line3": "8/1620/1, Shiv Satya Niketan, Oppo. Parijat Housing Society, Sangali Road, Ichalkarnji-416115 09822272525 vaishali.lokhande10@gmail.com"
         },
         {
-          "imagesrc": "/images/innerwheel/vir.png",
+          "imagesrc": "/images/innerwheel/viirr.png",
           "line1": "District Secretary",
           "line2": "Mrs. Viraj Kotak (District 317)",
           "line3": "Ashwini Nagar, 3rd Cross Near Geleyar Balaga School, Haveri-5861110, Karanatak 9108295925 virajkotak23@gmail.com"
@@ -3347,6 +3347,33 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<ul><b>57. Global Wellness Day Project:</b> Partner with local health organizations and fitness instructors to host a wellness fair on Global Wellness Day (June 12th) to promote healthy lifestyle choices and mental well-being.</ul><ul><b>58. International Day of Innocent Children Victims of Aggression Project:</b> Create a donation drive or fundraiser on June 4th to support orphaned children and victims of aggression around the world.</ul><ul><b>59. International Day Against Homophobia, Transphobia, and Biphobia Project:</b> Host a workshop or awareness campaign on June 17th to educate the community about the challenges faced by transgender individuals and promote inclusivity and acceptance.</ul><ul><b>60. World Elder Abuse Awareness Day Project:</b> Organize a senior citizens' day event on June 15th to raise awareness about elder abuse and provide resources and support for older adults in the community.</ul>"
+    }
+  },
+  {
+    "pageNumber": "775",
+    "component": "SingleImageProfile",
+    "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
+    "data": {
+      "pageHeader": "<b>MESSAGE FOR DISTRICT CHAIRMAN</b>",
+      "imageSource": "/images/innerwheel/mamta.png",
+      "profileTitle": "<h8 class=text-light ><b>Mrs Mamta Gupat</b></h8>",
+      "profileSubTitle": "<p class='text-light' style='margin: 1px;'> President International Inner Wheel</p>",
+      "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p> <b>Dear Esteemed District Chairman, </b></p> <p>I extend my warmest welcome and heartfelt congratulations to you for taking over as DC of your District in the first year of our second century of IW. As District Chairmen, you hold a significant role in facilitating communication, fostering a sense of belonging, and guiding your teams towards excellence. Remember that your leadership is not just about the present; it is about nurturing the leaders of tomorrow who will carry forward our vision. I encourage you to keep pushing the boundaries, embracing innovation, and promoting inclusivity. Let us work together to empower our members, strengthen our communities, and create a lasting legacy that will inspire generations to come. </p> <p><b> The theme of the year is 'Heartbeat of Humanity.'</b><i> Every Beat Counts, Every Action Matters.</i> Everything we do with the essence of our shared humanity is to honour our uniqueness, embracing whatever comes on way. What matters to all of us is inclusion, kindness, honouring our past and building a present that serves the greater good.</p>  "
+    }
+  },
+  {
+    "pageNumber": "776",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "",
+      "pageText": "<p>I am always guided by the timeless wisdom found in the Bhagavad Gita, a sacred scripture that holds profound insights and teachings applicable to our lives, both individually and collectively. I would like to share some examples from the Gita that can motivate and inspire us as members of this esteemed organization:</p><ul><li><b>Selfless Service:</b> In the performance of one's duty, one should not be driven by personal gains or rewards. Instead, focus on serving others with dedication and compassion.</li> <li><b>Resilience and Determination:</b> Endurance and perseverance are the pillars of success. In the face of challenges, remain steadfast and committed to your goals.</li> <li><b>Unity and Collaboration:</b> Recognize that we are all interconnected. Work together harmoniously, for true strength lies in unity.</li><li><b>Embracing Change:</b> Change is the law of the universe. Adapt and embrace it, for it paves the way for progress.</li><li><b>Leading by Example:</b> Leadership is not about authority; it is about setting an example through one's actions.</li></ul><p>Let us adopt these teachings and apply them in our journey with Inner Wheel during this new century and beyond. As we embrace this year’s theme, we are reaffirming our commitment to be a powerful force for good in the world. Lets’ take a pledge to remain the<b> Humanity’s Heartbeat forever.</b> With hearts overflowing with love and gratitude, let us embark on this journey with renewed vigour, knowing that together, as one Inner Wheel family, we can make a profound difference in the world.</p>"
+    }
+  },
+  {
+    "pageNumber": "777",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<p> I am sure under your guidance all your clubs and its members would excel in serving the humanity. Thank you all in advance for resonating in the hearts of humanity. </p><p><b>Mamta Gupta </b></p><p>President </p><p>International Inner Wheel </p>"
     }
   }
 ]
