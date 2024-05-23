@@ -38,28 +38,12 @@
     "data": {
       "twoby1data": [
         {
-          "profileTitle": "PIIW Treasurer Mrs Sarita Lunani",
-          "imagesrc": "/images/innerwheel/pic1.jpg"
-        },
-        {
           "profileTitle": "PIIWP Mina Kapoor",
           "imagesrc": "/images/innerwheel/pic2.jpg"
-        }
-      ]
-    }
-  },
-  {
-    "pageNumber": " ",
-    "component": "TwoBy1Data",
-    "data": {
-      "twoby1data": [
+        },
         {
           "profileTitle": "PIIWP Dr Bina Vyas",
-          "imagesrc": "/images/innerwheel/pic5.jpg"
-        },
-        {
-          "profileTitle": "PIIWBoard Director Mrs Sarita Pingale",
-          "imagesrc": "/images/innerwheel/pic4.jpg"
+          "imagesrc": "/images/innerwheel/pic3.jpg"
         }
       ]
     }
@@ -69,13 +53,29 @@
     "component": "TwoBy1Data",
     "data": {
       "twoby1data": [
-        {
-          "profileTitle": "Batchmates at ICI",
-          "imagesrc": "/images/innerwheel/icibatchmates.jpg"
-        },
         {
           "profileTitle": "IIW president Mrs Mamta Gupta",
           "imagesrc": "/images/innerwheel/withMamtaMadam.jpg"
+        },
+        {
+          "profileTitle": "PIIW Treasurer Mrs Sarita Lunani",
+          "imagesrc": "/images/innerwheel/pic5.jpg"
+        }
+      ]
+    }
+  },
+  {
+    "pageNumber": " ",
+    "component": "TwoBy1Data",
+    "data": {
+      "twoby1data": [
+        {
+          "profileTitle": "Association EC Members",
+          "imagesrc": "/images/innerwheel/ecmembers.jpg"
+        },
+        {
+          "profileTitle": "Batchmates at ICI",
+          "imagesrc": "/images/innerwheel/icibatchmates.jpg"
         }
       ]
     }
@@ -1117,7 +1117,7 @@
     "pageNumber": "55",
     "component": "ChapterTitle",
     "data": {
-      "profileTitle": "NATIONAL EVENTS 2024-25"
+      "profileTitle": "NATIONAL EVENTS <br> 2024-25"
     }
   },
   {
