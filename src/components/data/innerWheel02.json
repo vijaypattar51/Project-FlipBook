@@ -1,6 +1,6 @@
 [
   {
-    "pageNumber": "179",
+    "pageNumber": "202",
     "component": "ChapterTitle",
     "data": {
       "profileTitle": "CLUB OFFICIALS OF 2024-2025"
@@ -2979,8 +2979,7 @@
     "pageNumber": "64",
     "component": "Clubofficial",
     "data": {
-      "name": " IWC KUDAL"
-      ,
+      "name": " IWC KUDAL",
       "tableData": [
         { "label": "Charter Number", "value": "5472" },
         { "label": "Date of formation", "value": "13th February 1996" },
