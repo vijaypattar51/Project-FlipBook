@@ -552,13 +552,13 @@
           "line3": "Krutarth Bunglow, Plot No. 140, A2, Nursingh Sarswati Nagar, Nearby Shivaji University, Green Park Society, Kolhapur-416004 Maharastra 9822323396 innerwheelutkarsha29@yahoo"
         },
         {
-          "imagesrc": "/images/innerwheel/vaishali.png",
+          "imagesrc": "/images/innerwheel/vaishu.png",
           "line1": "AC Member",
           "line2": "Mrs. Vaishali Lokhande (District 317)",
           "line3": "8/1620/1, Shiv Satya Niketan, Oppo. Parijat Housing Society, Sangali Road, Ichalkarnji-416115 09822272525 vaishali.lokhande10@gmail.com"
         },
         {
-          "imagesrc": "/images/innerwheel/vir.png",
+          "imagesrc": "/images/innerwheel/viirr.png",
           "line1": "District Secretary",
           "line2": "Mrs. Viraj Kotak (District 317)",
           "line3": "Ashwini Nagar, 3rd Cross Near Geleyar Balaga School, Haveri-5861110, Karanatak 9108295925 virajkotak23@gmail.com"
@@ -2719,6 +2719,36 @@
     }
   },
   {
+    "pageNumber": "87",
+    "component": "MapandCard",
+    "data": {
+      "profileTitle": ""
+    }
+  },
+  {
+    "pageNumber": "88",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "Map of IW District 317 ",
+      "pageText": "<img src='/images/innerwheel/map.png' alt='A' style='display: block;height: 350px;width: 400px;  margin-left:-25px; background:gray;'/><p>District 317 comprises of Northern part of Karnataka,Southern part of Maharashtra and entire State of Goa with members from 62 clubs</p>"
+    }
+  },
+  {
+    "pageNumber": "89",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "INNER WHEEL DISTRICT 317-STATE WISE REVENUE DISTRICT WISE CLUBS ",
+      "pageText": "<img src='/images/innerwheel/table1.png' alt='A' style='display: block;height: 400px;width: 400px;  margin-left:-25px; background:gray;/'>"
+    }
+  },
+  {
+    "pageNumber": "90",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<img src='/images/innerwheel/table2.png' alt='A' style='display: block;height: 450px;width: 400px;  margin-left:-25px; background:gray;/'>"
+    }
+  },
+  {
     "pageNumber": "94",
     "component": "ChapterTitle",
     "data": {
@@ -3363,6 +3393,33 @@
     }
   },
   {
+    "pageNumber": "775",
+    "component": "SingleImageProfile",
+    "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
+    "data": {
+      "pageHeader": "<b>MESSAGE FOR DISTRICT CHAIRMAN</b>",
+      "imageSource": "/images/innerwheel/mamta.png",
+      "profileTitle": "<h8 class=text-light ><b>Mrs Mamta Gupat</b></h8>",
+      "profileSubTitle": "<p class='text-light' style='margin: 1px;'> President International Inner Wheel</p>",
+      "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p> <b>Dear Esteemed District Chairman, </b></p> <p>I extend my warmest welcome and heartfelt congratulations to you for taking over as DC of your District in the first year of our second century of IW. As District Chairmen, you hold a significant role in facilitating communication, fostering a sense of belonging, and guiding your teams towards excellence. Remember that your leadership is not just about the present; it is about nurturing the leaders of tomorrow who will carry forward our vision. I encourage you to keep pushing the boundaries, embracing innovation, and promoting inclusivity. Let us work together to empower our members, strengthen our communities, and create a lasting legacy that will inspire generations to come. </p> <p><b> The theme of the year is 'Heartbeat of Humanity.'</b><i> Every Beat Counts, Every Action Matters.</i> Everything we do with the essence of our shared humanity is to honour our uniqueness, embracing whatever comes on way. What matters to all of us is inclusion, kindness, honouring our past and building a present that serves the greater good.</p>  "
+    }
+  },
+  {
+    "pageNumber": "776",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "",
+      "pageText": "<p>I am always guided by the timeless wisdom found in the Bhagavad Gita, a sacred scripture that holds profound insights and teachings applicable to our lives, both individually and collectively. I would like to share some examples from the Gita that can motivate and inspire us as members of this esteemed organization:</p><ul><li><b>Selfless Service:</b> In the performance of one's duty, one should not be driven by personal gains or rewards. Instead, focus on serving others with dedication and compassion.</li> <li><b>Resilience and Determination:</b> Endurance and perseverance are the pillars of success. In the face of challenges, remain steadfast and committed to your goals.</li> <li><b>Unity and Collaboration:</b> Recognize that we are all interconnected. Work together harmoniously, for true strength lies in unity.</li><li><b>Embracing Change:</b> Change is the law of the universe. Adapt and embrace it, for it paves the way for progress.</li><li><b>Leading by Example:</b> Leadership is not about authority; it is about setting an example through one's actions.</li></ul><p>Let us adopt these teachings and apply them in our journey with Inner Wheel during this new century and beyond. As we embrace this year’s theme, we are reaffirming our commitment to be a powerful force for good in the world. Lets’ take a pledge to remain the<b> Humanity’s Heartbeat forever.</b> With hearts overflowing with love and gratitude, let us embark on this journey with renewed vigour, knowing that together, as one Inner Wheel family, we can make a profound difference in the world.</p>"
+    }
+  },
+  {
+    "pageNumber": "777",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<p> I am sure under your guidance all your clubs and its members would excel in serving the humanity. Thank you all in advance for resonating in the hearts of humanity. </p><p><b>Mamta Gupta </b></p><p>President </p><p>International Inner Wheel </p>"
+    }
+  },
+  {
     "pageNumber": "20",
     "component": "SingleImageProfile",
     "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
@@ -3388,6 +3445,22 @@
     "data": {
       "pageTitle": "",
       "pageText": "<p>I would like to thank you all in advance for your sincere efforts, dedication towards the goals of the Inner Wheel Year 2024-25. I am sure your club members would become heartbeat of a large section of society.</p><p>With warm regards</p><p><b>Mamta Gupta </b></br>President</br>International Inner Wheel</p>"
+    }
+  },
+  {
+    "pageNumber": "1",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "IIW Theme",
+      "pageText": "<p><b>THEME LOGO</b> is a pictorial depiction -- where heart is shown as a map of the world, depicted in strokes of vibrant colours representing diverse cultures across the globe. The centre line portrays a heartbeat. Together, this symbolizes the heartbeat of humanity—a unified pulse that transcends borders and cultures, connecting us all as one global community.</p><p>As we embark on our second century of service, I am thrilled to present the theme for the year 2024-25 -<b>'Heartbeat of Humanity'-Every Beat Counts, Every Action Matters.</b></p><p>We experienced a total turmoil. The entire civilization suffered with pandemic and now wars are raging, above all there is a digital pandemonium, still we are able to create a symphony of modern existence. In the middle of all this chaos, there remains a timeless truth—the power of authentic human connection. It is this connection that binds us together, transcending borders, cultures, and languages.</p><p>Everything we do with the essence of our shared humanity is to honour our uniqueness, embracing whatever comes on our way. What matters to all of us is inclusion, kindness, honouring our past and building a present that serves the greater good.</p><p>Just like a heartbeat sustains life, our collective efforts, compassion, and dedication breathe life into the communities we touch around the globe.</p>"
+    }
+  },
+  {
+    "pageNumber": "2",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "",
+      "pageText": "<p>In the last century, our leaders gave us meaningful themes and under their guidance, when we undertook projects and launched several programs for the welfare of society, we shined a light to brighten our future and felt that our heart beats for humanity.</p><p>Friends, I am sure whenever we have been privileged to serve our communities, each one of us has felt it—the quickening of our pulse, the stirring of our soul. It's that unique feeling, that heartbeat of connection that propels us forward.</p><p>IN the century gone by, a large section of society across borders benefitted from the benevolence and generosity of our members. Through our actions, we help the blind to see, the deaf to hear, feed the hungry, heal the sick, and impart education. We bring hope, we bring peace, and we do God's work on earth.</p><p>It is a privilege and an honour to be able to serve humanity in such meaningful ways, and we must seize this opportunity with gratitude and humility. Together, we are unstoppable. Together, we are the heartbeat of humanity. With every beat of our hearts, we have the opportunity to make a difference. Every act of kindness, no matter how small, has the power to ripple outward and touch the lives of others.</p><p><b>Heartbeat of Humanity--</b> As we embrace this theme, we are reaffirming our commitment to be a powerful force for good in the world. Lets’ take a pledge to remain the <b>Humanity’s Heartbeat forever.</b></p>"
     }
   }
 ]
