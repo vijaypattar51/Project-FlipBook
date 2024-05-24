@@ -27,7 +27,7 @@
         },
         {
           "profileTitle": "My Sweet Family",
-          "imagesrc": "/images/innerwheel/withfamily.JPG"
+          "imagesrc": "/images/innerwheel/withfamily.jpg"
         }
       ]
     }
@@ -592,7 +592,7 @@
         },
         {
           "imagesrc": "/images/innerwheel/shaliniC.png",
-          "line1": "District CCCC",
+          "line1": "District Editor",
           "line2": "Mrs. Shalini Chaugule (District 317)",
           "line3": "Shalini anil Chaugule,  ansh bunglow plot no. 214. Rani channamma nagar 1st stage. Belgaum- karnataka 590006 9449479944 shaliniiwd@gmail.com"
         }
@@ -680,37 +680,54 @@
     "component": "SingleImageProfile",
     "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
     "data": {
-      "pageHeader": "Profile",
-      "imageSource": "/images/innerwheel/Trish.jpg",
-      "profileTitle": "<h8 class=text-light><b>Trish Douglas</b></h8>",
-      "profileSubTitle": "<p class='text-light' style='margin: 1px;'>GB &I</p><p class='text-light' style='margin: 1px;'>IIW presidents- 2024-25</p>",
-      "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p>Trish Douglas, Club: Montrose, District: 1, Country: GB&I, Approx. members 11900. As a successful hotelier for over 30 years, I would describe myself as a people person with a caring attitude. My 34 years membership of Inner Wheel have taught me how important these qualities are. I lead from the front yet firmly believe in teamwork in Inner Wheel as in business. Inner Wheel has given me many positive experiences, especially through my involvement in International Service - my absolute passion. I was delighted to be invited to join the Committee organizing the new IIW Covid 19 Charity, had the honor of serving as your Vice President, I would use all this experience for the advancement of Inner Wheel.</p><p>The unprecedented worldwide pandemic with its many restrictions has only served to underline how important our ideals of personal service are. Working together in friendship and with International Understanding we have, through the dedication, kindness and generosity of members proved that Together We Can. Indeed, our first virtual International Inner Wheel Convention demonstrated our commitment to Lead the Change, encouraging us to embrace the three-year social project for the empowerment of women and girls everywhere.</p>"
+      "pageHeader": "<b>MESSAGE FOR DISTRICT CHAIRMAN</b>",
+      "imageSource": "/images/innerwheel/mamta.png",
+      "profileTitle": "<h8 class=text-light ><b>Mrs Mamta Gupta</b></h8>",
+      "profileSubTitle": "<p class='text-light' style='margin: 1px;'> President International Inner Wheel</p>",
+      "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p> <b>Dear Esteemed District Chairman, </b></p> <p>I extend my warmest welcome and heartfelt congratulations to you for taking over as DC of your District in the first year of our second century of IW. As District Chairmen, you hold a significant role in facilitating communication, fostering a sense of belonging, and guiding your teams towards excellence. Remember that your leadership is not just about the present; it is about nurturing the leaders of tomorrow who will carry forward our vision. I encourage you to keep pushing the boundaries, embracing innovation, and promoting inclusivity. Let us work together to empower our members, strengthen our communities, and create a lasting legacy that will inspire generations to come. </p> <p><b> The theme of the year is 'Heartbeat of Humanity.'</b><i> Every Beat Counts, Every Action Matters.</i> Everything we do with the essence of our shared humanity is to honour our uniqueness, embracing whatever comes on way. What matters to all of us is inclusion, kindness, honouring our past and building a present that serves the greater good.</p>  "
     }
   },
   {
     "pageNumber": "19",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<p>Strong Women, Stronger World.</p><p>In 1924, 27 forward-thinking, determined, dedicated ladies wishing to serve, were inspired to found our great organization. With that same determination, dedication, and ambition, I will be inspired to pick up the baton and move resolutely towards an inviting new century of Inner Wheel.</p>"
+      "pageTitle": "",
+      "pageText": "<p>I am always guided by the timeless wisdom found in the Bhagavad Gita, a sacred scripture that holds profound insights and teachings applicable to our lives, both individually and collectively. I would like to share some examples from the Gita that can motivate and inspire us as members of this esteemed organization:</p><ul><li><b>Selfless Service:</b> In the performance of one's duty, one should not be driven by personal gains or rewards. Instead, focus on serving others with dedication and compassion.</li> <li><b>Resilience and Determination:</b> Endurance and perseverance are the pillars of success. In the face of challenges, remain steadfast and committed to your goals.</li> <li><b>Unity and Collaboration:</b> Recognize that we are all interconnected. Work together harmoniously, for true strength lies in unity.</li><li><b>Embracing Change:</b> Change is the law of the universe. Adapt and embrace it, for it paves the way for progress.</li><li><b>Leading by Example:</b> Leadership is not about authority; it is about setting an example through one's actions.</li></ul><p>Let us adopt these teachings and apply them in our journey with Inner Wheel during this new century and beyond. As we embrace this year’s theme, we are reaffirming our commitment to be a powerful force for good in the world. Lets’ take a pledge to remain the<b> Humanity’s Heartbeat forever.</b> With hearts overflowing with love and gratitude, let us embark on this journey with renewed vigour, knowing that together, as one Inner Wheel family, we can make a profound difference in the world.</p>"
     }
   },
   {
     "pageNumber": "20",
-    "component": "SingleImageProfile",
-    "data": {
-      "pageHeader": "<b>Message</b>",
-      "imageSource": "/images/innerwheel/Trish.jpg",
-      "profileTitle": "<h8 class='text-light'><b>Trish Douglas</b></h8>",
-      "profileSubTitle": "<p class='text-light' style='margin: 1px;'>GB &I</p><p class='text-light' style='margin: 1px;'>IIW presidents- 2024-25</p>",
-      "profileText": "<style>.profile-text p { margin: 0 0 5px; }</style><p>My Dear Friends,</p> <p>It is with a great sense of honour that I take over the role of International Inner Wheel President for our Centennial Year, a year in which, with your help, we can 'Shine a Light' on all the amazing work that we do in the name of Inner Wheel around the world.</p><p> I chose 'Shine a Light' because sometimes the light does not 'Shine' on all the marvelous projects we are involved in. This past year we have been asked to 'Work Wonders,' and now we have to 'Shine a Light' on all the work wonders we have done and will be doing in this very special year ahead.</p><p> An action goal for 'Shine a Light' - Support mental health and well-being. The action goal is to raise awareness about mental health, provide support and resources for those struggling with mental health issues and promote a culture of self-care, empathy, and compassion.</p><p> 'Project Brighten Lives' A centenary project to celebrate 100 years of Inner Wheel.</p>"
-    }
-  },
-
-  {
-    "pageNumber": "21",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<p> An environmental project to fit with the resources of clubs or districts - 'Shine a Light' on improving public areas for community enjoyment; raising money to refresh or rebuild community facilities (money can be raised by clubs and districts to fund larger projects such as these)</p><p>Simple projects to 'Shine a Light on providing and maintaining gardens for public use or for enjoyment of residents in retirement homes, I'm sure all of us have a retirement home in our town, or a YMCA garden that needs refreshed, let us all 'Brighten Lives'.</p><p>In some countries Inner Wheel could 'Shine a Light' on school projects, ie planting trees, this helps our environment as our climate is changing rapidly- from unseasonal heatwaves and torrential rain to extreme floods,storms, wildfires and prolonged droughts.</p><p> My dear fellow members I wish you all well in this our Centennial Year, I know that you will all 'Shine a Light' throughout the world in the name of our wonderful organisation - Inner Wheel!</p><p> My love to you all </p><p> Trish x</p>"
+      "pageText": "<p> I am sure under your guidance all your clubs and its members would excel in serving the humanity. Thank you all in advance for resonating in the hearts of humanity. </p><p><b>Mamta Gupta </b></p><p>President </p><p>International Inner Wheel </p>"
+    }
+  },
+  {
+    "pageNumber": "21",
+    "component": "SingleImageProfile",
+    "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
+    "data": {
+      "pageHeader": "<b>MESSAGE FOR THE DIRECTORY</b>",
+      "imageSource": "/images/innerwheel/mamta.png",
+      "profileTitle": "<h8 class=text-light ><b>Mrs Mamta Gupta</b></h8>",
+      "profileSubTitle": "<p class='text-light' style='margin: 1px;'>President International Inner Wheel</p>",
+      "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p><b>Dear Club President,</b></p> <p>I extend my warmest congratulations to you on assuming the esteemed role of Club President and welcome all your members in this first year of our second century. You have the most important position in our organisation, since the Club and its members undertake various projects under your leadership and guidance. When a positive spirit comes alive in our clubs, we inspire our communities and when our communities are inspired by our service and presence, we inspire new members. It’s a powerful cycle.</p> <p>We embark on our second century of service, with the theme for the year 2024-25 - <b>Heartbeat of Humanity-Every Beat Counts, Every Action Matters.</b> We shall continue to breathe life into this commitment through a series of goals that align with the heartbeat of humanity, e.g.</p><p><ul><li>CERVICAL CANCER PREVENTION: SAFE FUTURE -- Together, let us collaborate to raise awareness and vaccinate young girls. Target is 10 million girls 9-14 years.</li>"
+    }
+  },
+  {
+    "pageNumber": "22",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "",
+      "pageText": "<li>E-CLUB: THE WAY FORWARD FOR INNER WHEEL -- Together, let us Adopt contemporary lifestyles and technological advancements and membership growth.</li><li>EACH ONE BRING ONE -- Together, let us embark on this journey of growth.</li><li>BRANDING: EXTEND OUR REACH -- by undertaking Permanent Projects and Leveraging Our Logo -- Together, let us be reckoned as a powerful brand. </li><li>ENVIRONMENT: SAVE EARTH -- Together, let's strive towards a clean, green world where nature thrives, ecosystems flourish, and future generations can enjoy the beauty and bounty of our planet.</li><li>HARNESSING NATURE'S GIFT: RAINWATER HARVESTING --Together, let us preserve the lifeline of our planet for generations to come. </li><li>ELDERLY CARE -- Together, let us uphold 'Old is Gold' and ensure our elderly receive the love, care, and respect they deserve. </li><li>NURTURING ORPHANS -- Together, let us imagine a future where every child is cherished, protected, and empowered to pursue their dreams. </li></ul></p><p>I urge upon all of you to embrace this theme wholeheartedly, weaving its melody into every aspect of your club's activities. Together, let us strive to make a positive impact on society through innovative and constructive projects that address the needs of our community. </p><p>I commend to you the priceless advice of noted anthropologist Margaret Mead: “Never doubt that a small group of thoughtful, committed people can change the world. Indeed, it is the only thing that ever has.” Yes, we have changed the world, and will continue to change it, in a positive way!  Yes, we can do it! Yes, we will do it - together! </p>"
+    }
+  },
+  {
+    "pageNumber": "23",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "",
+      "pageText": "<p>I would like to thank you all in advance for your sincere efforts, dedication towards the goals of the Inner Wheel Year 2024-25. I am sure your club members would become heartbeat of a large section of society.</p><p>With warm regards</p><p><b>Mamta Gupta </b></br>President</br>International Inner Wheel</p>"
     }
   },
 
@@ -758,7 +775,7 @@
     "component": "SingleImageProfile",
     "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
     "data": {
-      "pageHeader": "<b>Profile</b>",
+      "pageHeader": "<b>DISTRICT CHAIRMAN PROFILE</b>",
       "imageSource": "/images/innerwheel/jyothikiran.jpg",
       "profileTitle": "<h8 class=text-light ><b>Mrs Jyothikiran Mohan Das</b></h8>",
       "profileSubTitle": "<p class='text-light' style='margin: 1px;'>District Chairman 2024-25</p>",
@@ -778,7 +795,7 @@
     "component": "SingleImageProfile",
     "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
     "data": {
-      "pageHeader": "<b>Message</b>",
+      "pageHeader": "<b>DISTRICT CHAIRMAN MESSAGE</b>",
       "imageSource": "/images/innerwheel/jyothikiran.jpg",
       "profileTitle": "<h8 class=text-light ><b>Mrs Jyothikiran Mohan Das</b></h8>",
       "profileSubTitle": "<p class='text-light' style='margin: 1px;'>District Chairman 2024-25</p>",
@@ -806,7 +823,7 @@
     "component": "SingleImageProfile",
     "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
     "data": {
-      "pageHeader": "<b>Profile</b>",
+      "pageHeader": "<b>DISTRICT GOVERNOR MESSAGE</b>",
       "imageSource": "/images/innerwheel/DGPhoto.jpg",
       "profileTitle": "<h8 class=text-light ><b>Rtn. Sharad Pai</b></h8>",
       "profileSubTitle": "<p class='text-light' style='margin: 1px;'>District Governor 2024-25</p>",
@@ -817,7 +834,7 @@
     "pageNumber": "33",
     "component": "ChapterTitle",
     "data": {
-      "profileTitle": "Association Goals Celebrate"
+      "profileTitle": "Association Theme & Goals"
     }
   },
   {
@@ -964,7 +981,7 @@
     "pageNumber": "54",
     "component": "ChapterTitle",
     "data": {
-      "profileTitle": "DISTRICT EVENTS OF 2024"
+      "profileTitle": "DISTRICT EVENTS OF 2024-25"
     }
   },
   {
@@ -1219,7 +1236,14 @@
     }
   },
   {
-    "pageNumber": "65",
+    "pageNumber": "60",
+    "component": "ChapterTitle",
+    "data": {
+      "profileTitle": "DISTRICT CHAIRMAN 2024-25"
+    }
+  },
+  {
+    "pageNumber": "64",
     "component": "Profile3By3",
     "data": {
       "profileHeading": "DISTRICT CHAIRMAN 2024-25",
@@ -1570,7 +1594,13 @@
       ]
     }
   },
-
+  {
+    "pageNumber": "39",
+    "component": "ChapterTitle",
+    "data": {
+      "profileTitle": "DISTRICT CHAIRMAN CLUB OFFICIAL VISIT"
+    }
+  },
   {
     "pageNumber": "68",
     "component": "FourColumnTable",
@@ -3444,61 +3474,6 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<ul><b>57. Global Wellness Day Project:</b> Partner with local health organizations and fitness instructors to host a wellness fair on Global Wellness Day (June 12th) to promote healthy lifestyle choices and mental well-being.</ul><ul><b>58. International Day of Innocent Children Victims of Aggression Project:</b> Create a donation drive or fundraiser on June 4th to support orphaned children and victims of aggression around the world.</ul><ul><b>59. International Day Against Homophobia, Transphobia, and Biphobia Project:</b> Host a workshop or awareness campaign on June 17th to educate the community about the challenges faced by transgender individuals and promote inclusivity and acceptance.</ul><ul><b>60. World Elder Abuse Awareness Day Project:</b> Organize a senior citizens' day event on June 15th to raise awareness about elder abuse and provide resources and support for older adults in the community.</ul>"
-    }
-  },
-  {
-    "pageNumber": "170",
-    "component": "SingleImageProfile",
-    "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
-    "data": {
-      "pageHeader": "<b>MESSAGE FOR DISTRICT CHAIRMAN</b>",
-      "imageSource": "/images/innerwheel/mamta.png",
-      "profileTitle": "<h8 class=text-light ><b>Mrs Mamta Gupat</b></h8>",
-      "profileSubTitle": "<p class='text-light' style='margin: 1px;'> President International Inner Wheel</p>",
-      "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p> <b>Dear Esteemed District Chairman, </b></p> <p>I extend my warmest welcome and heartfelt congratulations to you for taking over as DC of your District in the first year of our second century of IW. As District Chairmen, you hold a significant role in facilitating communication, fostering a sense of belonging, and guiding your teams towards excellence. Remember that your leadership is not just about the present; it is about nurturing the leaders of tomorrow who will carry forward our vision. I encourage you to keep pushing the boundaries, embracing innovation, and promoting inclusivity. Let us work together to empower our members, strengthen our communities, and create a lasting legacy that will inspire generations to come. </p> <p><b> The theme of the year is 'Heartbeat of Humanity.'</b><i> Every Beat Counts, Every Action Matters.</i> Everything we do with the essence of our shared humanity is to honour our uniqueness, embracing whatever comes on way. What matters to all of us is inclusion, kindness, honouring our past and building a present that serves the greater good.</p>  "
-    }
-  },
-  {
-    "pageNumber": "171",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageTitle": "",
-      "pageText": "<p>I am always guided by the timeless wisdom found in the Bhagavad Gita, a sacred scripture that holds profound insights and teachings applicable to our lives, both individually and collectively. I would like to share some examples from the Gita that can motivate and inspire us as members of this esteemed organization:</p><ul><li><b>Selfless Service:</b> In the performance of one's duty, one should not be driven by personal gains or rewards. Instead, focus on serving others with dedication and compassion.</li> <li><b>Resilience and Determination:</b> Endurance and perseverance are the pillars of success. In the face of challenges, remain steadfast and committed to your goals.</li> <li><b>Unity and Collaboration:</b> Recognize that we are all interconnected. Work together harmoniously, for true strength lies in unity.</li><li><b>Embracing Change:</b> Change is the law of the universe. Adapt and embrace it, for it paves the way for progress.</li><li><b>Leading by Example:</b> Leadership is not about authority; it is about setting an example through one's actions.</li></ul><p>Let us adopt these teachings and apply them in our journey with Inner Wheel during this new century and beyond. As we embrace this year’s theme, we are reaffirming our commitment to be a powerful force for good in the world. Lets’ take a pledge to remain the<b> Humanity’s Heartbeat forever.</b> With hearts overflowing with love and gratitude, let us embark on this journey with renewed vigour, knowing that together, as one Inner Wheel family, we can make a profound difference in the world.</p>"
-    }
-  },
-  {
-    "pageNumber": "173",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageText": "<p> I am sure under your guidance all your clubs and its members would excel in serving the humanity. Thank you all in advance for resonating in the hearts of humanity. </p><p><b>Mamta Gupta </b></p><p>President </p><p>International Inner Wheel </p>"
-    }
-  },
-  {
-    "pageNumber": "174",
-    "component": "SingleImageProfile",
-    "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
-    "data": {
-      "pageHeader": "<b>MESSAGE FOR THE DIRECTORY</b>",
-      "imageSource": "/images/innerwheel/mamta.png",
-      "profileTitle": "<h8 class=text-light ><b>Mrs Mamta Gupta</b></h8>",
-      "profileSubTitle": "<p class='text-light' style='margin: 1px;'>President International Inner Wheel</p>",
-      "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p><b>Dear Club President,</b></p> <p>I extend my warmest congratulations to you on assuming the esteemed role of Club President and welcome all your members in this first year of our second century. You have the most important position in our organisation, since the Club and its members undertake various projects under your leadership and guidance. When a positive spirit comes alive in our clubs, we inspire our communities and when our communities are inspired by our service and presence, we inspire new members. It’s a powerful cycle.</p> <p>We embark on our second century of service, with the theme for the year 2024-25 - <b>Heartbeat of Humanity-Every Beat Counts, Every Action Matters.</b> We shall continue to breathe life into this commitment through a series of goals that align with the heartbeat of humanity, e.g.</p><p><ul><li>CERVICAL CANCER PREVENTION: SAFE FUTURE -- Together, let us collaborate to raise awareness and vaccinate young girls. Target is 10 million girls 9-14 years.</li>"
-    }
-  },
-  {
-    "pageNumber": "175",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageTitle": "",
-      "pageText": "<li>E-CLUB: THE WAY FORWARD FOR INNER WHEEL -- Together, let us Adopt contemporary lifestyles and technological advancements and membership growth.</li><li>EACH ONE BRING ONE -- Together, let us embark on this journey of growth.</li><li>BRANDING: EXTEND OUR REACH -- by undertaking Permanent Projects and Leveraging Our Logo -- Together, let us be reckoned as a powerful brand. </li><li>ENVIRONMENT: SAVE EARTH -- Together, let's strive towards a clean, green world where nature thrives, ecosystems flourish, and future generations can enjoy the beauty and bounty of our planet.</li><li>HARNESSING NATURE'S GIFT: RAINWATER HARVESTING --Together, let us preserve the lifeline of our planet for generations to come. </li><li>ELDERLY CARE -- Together, let us uphold 'Old is Gold' and ensure our elderly receive the love, care, and respect they deserve. </li><li>NURTURING ORPHANS -- Together, let us imagine a future where every child is cherished, protected, and empowered to pursue their dreams. </li></ul></p><p>I urge upon all of you to embrace this theme wholeheartedly, weaving its melody into every aspect of your club's activities. Together, let us strive to make a positive impact on society through innovative and constructive projects that address the needs of our community. </p><p>I commend to you the priceless advice of noted anthropologist Margaret Mead: “Never doubt that a small group of thoughtful, committed people can change the world. Indeed, it is the only thing that ever has.” Yes, we have changed the world, and will continue to change it, in a positive way!  Yes, we can do it! Yes, we will do it - together! </p>"
-    }
-  },
-  {
-    "pageNumber": "176",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageTitle": "",
-      "pageText": "<p>I would like to thank you all in advance for your sincere efforts, dedication towards the goals of the Inner Wheel Year 2024-25. I am sure your club members would become heartbeat of a large section of society.</p><p>With warm regards</p><p><b>Mamta Gupta </b></br>President</br>International Inner Wheel</p>"
     }
   },
   {
