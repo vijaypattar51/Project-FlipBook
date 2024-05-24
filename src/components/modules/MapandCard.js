@@ -16,16 +16,13 @@ const MapAndCard = (pageText) => {
             <h6 class="card-title">Association Statistics</h6>
             <ul class="ps-1">
               <li className="text-start">
-                New clubs: <strong>75</strong>
+                New clubs: <strong>62</strong>
               </li>
               <li className="text-start">
-                New Members: <strong>1601</strong>
+                Total Members: <strong>56,902</strong>
               </li>
               <li className="text-start">
-                Total Members: <strong>54693</strong>
-              </li>
-              <li className="text-start">
-                Total clubs: <strong>1650</strong>
+                Total clubs: <strong>1724</strong>
               </li>
             </ul>
           </div>
