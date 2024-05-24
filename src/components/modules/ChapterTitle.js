@@ -27,9 +27,11 @@ function ChapterTitle({ profileTitle }) {
             }}
           >
             <div>
-              <h1 className="cardesign" style={{ textAlign: "center" }}>
-                {profileTitle}
-              </h1>
+              <h1
+                className="cardesign"
+                style={{ textAlign: "center" }}
+                dangerouslySetInnerHTML={{ __html: profileTitle }}
+              ></h1>
             </div>
           </div>
         </div>

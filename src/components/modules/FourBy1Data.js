@@ -26,15 +26,21 @@ const FourBy1Data = ({ fourby1data, pageTitle, item }) => {
               >
                 <div className="flipbooktext">
                   <p
-                    className="fw-bold pt-1 px-0 pb-0 m-0 text-white"
+                    className="fw-bold pt-1 px-0 pb-0 m-0 text-dark"
                     style={{ fontSize: "12px" }}
                   >
                     {item.line1}
                   </p>
-                  <p className="fw-bold p-0 m-0" style={{ fontSize: "11px" }}>
+                  <p
+                    className="fw-bold p-0 m-0 text-light"
+                    style={{ fontSize: "11px" }}
+                  >
                     {item.line2}
                   </p>
-                  <p className="minimize" style={{ fontSize: "11px" }}>
+                  <p
+                    className="minimize text-light"
+                    style={{ fontSize: "11px" }}
+                  >
                     {item.line3}
                   </p>
                 </div>

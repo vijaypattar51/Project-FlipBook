@@ -3,9 +3,10 @@ import HTMLFlipBook from "react-pageflip";
 import "../modules/Analytics.js";
 import "../style/Mybook.css";
 import Zoom from "./Zoom";
-import html2canvas from "html2canvas";
-import jsPDF from "jspdf";
+import DownloadPdf from "./DownloadPdf";
 import "@fortawesome/fontawesome-free/css/all.css";
+import SocialMedia from "./SocialMedia";
+import GoogleAds from "./GoogleAds";
 
 const PageCover = React.forwardRef(({ imageSource, children }, ref) => {
   return (
@@ -26,8 +27,8 @@ const Page = React.forwardRef((props, ref) => {
   const { backgroundImage } = props;
   const pageStyle = {
     backgroundImage: backgroundImage ? `url(${backgroundImage})` : "none",
-    width: "100%", // Set width to 100%
-    height: "100%", // Set height to 100%
+    width: "100%",
+    height: "100%",
   };
 
   return (
@@ -61,19 +62,20 @@ function MyBook(props) {
   const [pages, setPages] = useState([]);
   const pageFlipRef = useRef(null);
   const [zoomLevel, setZoomLevel] = useState(1);
-  const [showShareOptions, setShowShareOptions] = useState(false);
+  const [showAds, setShowAds] = useState(false); // Define showAds state
+
   useEffect(() => {
     setPages(props.pages);
 
     const handleKeyDown = (event) => {
       switch (event.keyCode) {
         case 37: // Left arrow key
-          if (pageFlipRef.current && pageFlipRef.current.pageFlip) {
+          if (pageFlipRef.current && pageFlipRef.current.pageFlip()) {
             pageFlipRef.current.pageFlip().flipPrev();
           }
           break;
         case 39: // Right arrow key
-          if (pageFlipRef.current && pageFlipRef.current.pageFlip) {
+          if (pageFlipRef.current && pageFlipRef.current.pageFlip()) {
             pageFlipRef.current.pageFlip().flipNext();
           }
           break;
@@ -82,18 +84,12 @@ function MyBook(props) {
       }
     };
 
-    const handleMouseClick = (event) => {
-      // Prevent flipping page when clicking on the book
-      event.stopPropagation();
-    };
-
     const handleHashChange = () => {
       scrollToPageFromHash();
     };
 
     window.addEventListener("keydown", handleKeyDown);
-    window.addEventListener("click", handleMouseClick);
-    window.addEventListener("hashchange", handleHashChange); // Listen for hash changes
+    window.addEventListener("hashchange", handleHashChange);
 
     const checkFlipBookInstance = () => {
       if (pageFlipRef.current && pageFlipRef.current.pageFlip()) {
@@ -107,9 +103,20 @@ function MyBook(props) {
 
     return () => {
       window.removeEventListener("keydown", handleKeyDown);
-      window.removeEventListener("click", handleMouseClick);
-      window.removeEventListener("hashchange", handleHashChange); // Remove hash change listener
+      window.removeEventListener("hashchange", handleHashChange);
     };
+  }, [props.pages]);
+
+  useEffect(() => {
+    // Fetch showAds from config.json
+    fetch("/config.json")
+      .then((response) => response.json())
+      .then((config) => {
+        setShowAds(config.showAds);
+      })
+      .catch((error) => {
+        console.error("Failed to load the configuration:", error);
+      });
   }, []);
 
   const scrollToPageFromHash = () => {
@@ -125,17 +132,12 @@ function MyBook(props) {
       }
     }
   };
-  scrollToPageFromHash();
 
-  // Function to handle page link click event
   const handlePageLinkClick = (pageNumber) => (event) => {
     event.preventDefault();
-    console.log(`Attempting to turn to page: ${pageNumber}`);
     if (pageFlipRef.current && pageFlipRef.current.pageFlip()) {
-      console.log("pageFlip instance is available.");
       pageFlipRef.current.pageFlip().turnToPage(pageNumber);
       window.location.hash = `page-${pageNumber}`;
-      console.log(`Successfully turned to page: ${pageNumber}`);
     } else {
       console.error("pageFlip instance is not available.");
     }
@@ -143,78 +145,8 @@ function MyBook(props) {
 
   const handleFlip = (event) => {
     const currentPageIndex = event.data;
+    console.log(`Flipped to page index: ${currentPageIndex}`);
     window.location.hash = `page-${currentPageIndex}`;
-  };
-  const downloadPdf = () => {
-    const pagesToRender = [];
-
-    // Iterate over all pages and capture their content
-    for (let i = 0; i < pages.length; i++) {
-      const pageElement = document.getElementById(`page-${i}`);
-      if (pageElement) {
-        // Capture content of all pages, visible or not
-        pagesToRender.push(html2canvas(pageElement));
-      } else {
-        console.error(`Page ${i} element not found.`);
-      }
-    }
-
-    // Once all pages are captured, create the PDF
-    Promise.all(pagesToRender).then((canvasPages) => {
-      const pdf = new jsPDF();
-      canvasPages.forEach((canvas, index) => {
-        if (index !== 0) {
-          pdf.addPage();
-        }
-        pdf.addImage(
-          canvas,
-          "JPEG",
-          0,
-          0,
-          pdf.internal.pageSize.width,
-          pdf.internal.pageSize.height
-        );
-      });
-
-      // Save the PDF with all the pages
-      pdf.save("flipbook.pdf");
-    });
-  };
-
-  const shareViaEmail = () => {
-    const url = window.location.href;
-    window.location.href = `mailto:?subject=Check%20out%20this%20flipbook&body=${encodeURIComponent(
-      url
-    )}`;
-  };
-
-  const shareOnWhatsApp = () => {
-    const url = window.location.href;
-    window.open(`whatsapp://send?text=${encodeURIComponent(url)}`);
-  };
-
-  const copyLinkToClipboard = () => {
-    const url = window.location.href;
-    navigator.clipboard
-      .writeText(url)
-      .then(() => {
-        alert("Link copied to clipboard!");
-      })
-      .catch((error) => {
-        console.error("Failed to copy:", error);
-      });
-  };
-
-  const shareOnFacebook = () => {
-    const url = window.location.href;
-    window.open(
-      `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url)}`,
-      "_blank"
-    );
-  };
-
-  const toggleShareOptions = () => {
-    setShowShareOptions(!showShareOptions);
   };
 
   return (
@@ -259,34 +191,18 @@ function MyBook(props) {
               </Page>
             );
           })}
-          <PageCover imageSource="/images/innerwheel/backpage.png"></PageCover>
+          <PageCover imageSource="/images/innerwheel/lastcover.png"></PageCover>
         </HTMLFlipBook>
-        {/* <button onClick={downloadPdf}>Download as PDF</button> */}
         <div className="sidebar">
-          <button
-            className="share-button rounded-circle"
-            onClick={toggleShareOptions}
-          >
-            <i className="fas fa-share"></i>
-          </button>
-          {showShareOptions && (
-            <div className="share-options">
-              <button onClick={shareViaEmail}>
-                <i className="fas fa-envelope"></i>
-              </button>
-              <button onClick={shareOnFacebook}>
-                <i className="fab fa-facebook"></i>
-              </button>
-              <button onClick={shareOnWhatsApp}>
-                <i className="fab fa-whatsapp"></i>
-              </button>
-              <button onClick={copyLinkToClipboard}>
-                <i className="fas fa-copy"></i>
-              </button>
-            </div>
-          )}
+          <DownloadPdf pages={pages} />
+          <SocialMedia />
         </div>
       </div>
+      {showAds && (
+        <div className="ads-container">
+          <GoogleAds />
+        </div>
+      )}
     </div>
   );
 }
