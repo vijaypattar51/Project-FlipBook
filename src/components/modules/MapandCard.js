@@ -32,14 +32,14 @@ const MapAndCard = (pageText) => {
             <h6 class="card-title">IIW Statistics</h6>
             <ul class="ps-1">
               <li className="text-start">
-                Countries:<strong>100</strong>
+                Countries:<strong>103</strong>
               </li>
               <li className="text-start">Districts:</li>
               <li className="text-start">
                 Clubs:<strong>4000</strong>
               </li>
               <li className="text-start">
-                Members:<strong>1,20,000</strong>
+                Members:<strong>1,55,000</strong>
               </li>
             </ul>
           </div>
@@ -49,10 +49,10 @@ const MapAndCard = (pageText) => {
             <h6 class="card-title">District 317 statistics</h6>
             <ul class="ps-1">
               <li className="text-start">
-                Number of clubs:<strong>70</strong>
+                Number of clubs:<strong>74</strong>
               </li>
               <li className="text-start">
-                Number of Members:<strong>3096</strong>
+                Number of Members:<strong>3250</strong>
               </li>
             </ul>
           </div>
