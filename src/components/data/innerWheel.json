@@ -374,7 +374,7 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
-      "pageText": "<p> With her belief in ‘Change, Challenge and Opportunity’, she rallies Inner Wheel members worldwide to unite in transforming challenges into opportunities for positive changes, with her mantra of reading<h8 class='fw-bold'> IMPOSSIBLE as I M POSSIBLE.</h8></p><p><b>Mamta Gupta </b></p><p>President </p><p>International Inner Wheel </p>"
+      "pageText": "<p> With her belief in ‘Change, Challenge and Opportunity’, she rallies Inner Wheel members worldwide to unite in transforming challenges into opportunities for positive changes, with her mantra of reading<h8 class='fw-bold'> IMPOSSIBLE as I M POSSIBLE.</h8></p><p><b>Mamta Gupta </b></p><p>President </p><p>International Inner Wheel </p><br><br><style> .clubofficial-card::before, .clubofficial-card::after {  top: 50% !important;  }</style> <p class='clubofficial-card d-flex justify-content-center flex-column px-5 bg-primary text-light' style='height:100%;width:100%;text-align:center;position:relative;overflow:hidden; text:center; margin-left: -2px;margin-top:5px;'><span class='fs-4 fw-bold  pt-2'><span class='h2 text-secondary'>Inner Wheel Trivia !!!</span><br> When was the first Inner Wheel Club in India established, and where was it located?</span><br>The first Inner Wheel Club in India was established in 1955 in Ahmedabad.</p>"
     }
   },
   {
