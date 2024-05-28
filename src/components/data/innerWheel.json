@@ -962,7 +962,7 @@
     "pageNumber": "59",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<img src='/images/innerwheel/nationalevent3.png' alt='' style='display: block; height: 450px;width: 435px;  margin-left:-25px; '>"
+      "pageText": "<img src='/images/innerwheel/northzone.jpeg' alt='' style='display: block; height: 450px;width: 435px;  margin-left:-25px; '>"
     }
   },
   {
@@ -2885,24 +2885,23 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "SAMPLE FOR THE CLUB BANNER",
-      "pageText": "<img src='/images/innerwheel/banner.jpeg' alt='flipbookagenda1 Image' style='height:50%; width:100%'><h5 style='margin-left:60px; margin-top:10px;'>SAMPLE FOR THE CLUB FLAG</h5><img src='/images/innerwheel/sampleagenda2.png' alt='innerwheelagenda1' style='height:10%; width:50%; margin-left:90px;'>"
+      "pageText": "<img src='/images/innerwheel/banner.jpeg' alt='flipbookagenda1 Image' style='height:45%; width:90%; margin-left:30px;'><h5 style='margin-left:60px; margin-top:10px;'>SAMPLE FOR THE CLUB FLAG</h5><img src='/images/innerwheel/sampleagenda2.png' alt='innerwheelagenda1' style='height:10%; width:50%; margin-left:90px;'>"
     }
   },
   {
     "pageNumber": "130",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageTitle": "Sample of Club Letter Head Format for 2024-25",
-      "pageText": "<img src='/images/innerwheel/letterhead.jpeg' alt=sampleagenda3 Image' style='height:100%; width:100%'>"
+      "pageTitle": "SAMPLE OF CLUB LETTER HEAD FORMAT FOR 2024-25",
+      "pageText": "<img src='/images/innerwheel/letterhead.jpeg' alt=sampleagenda3 Image' style='height:70%; width:70%;margin-left:50px;'/>"
     }
   },
-
   {
     "pageNumber": "131",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "INNER WHEEL CLUB ENVELOPE",
-      "pageText": "<img src='/images/innerwheel/clubinstallation.jpeg' alt='sampleagenda4 Image' style='height:50%; width:50%;margin-left:90px;'>"
+      "pageText": "<img src='/images/innerwheel/sampleagenda4.png' alt='sampleagenda4 Image' style='height:50%; width:50%;margin-left:80px;'>"
     }
   },
   {
@@ -2910,7 +2909,15 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "FORMAT OF THE INVITATION FOR CLUB INSTALLATION",
-      "pageText": "<img src='/images/innerwheel/dcofficialvisit.jpeg' alt='sampleagenda5' style='height:50%; width:50%;margin-left:90px;'><h5 style='margin-top:10px;'>Format Of The Invitation For District Chairman's Official Visit Public function</h5><img src='/images/innerwheel/sampleagenda6.png' alt='sampleagenda6' style='height:50%; width:50%;margin-left:90px;'>"
+      "pageText": "<img src='/images/innerwheel/dcofficialvisit.jpeg' alt='sampleagenda5' style='height:70%; width:70%;margin-left:50px;'>"
+    }
+  },
+  {
+    "pageNumber": "131",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "FORMAT OF THE INVITATION FOR DISTRICT CHAIRMAN'S OFFICIAL VISIT PUBLIC FUNCTION",
+      "pageText": "<img src='/images/innerwheel/sampleagenda6.png' alt='sampleagenda6' style='height:100%; width:100%;margin-left:20px;'>"
     }
   },
   {
