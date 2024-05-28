@@ -2877,7 +2877,7 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "SAMPLE FOR THE CLUB BANNER",
-      "pageText": "<img src='/images/innerwheel/sampleagenda1.png' alt='flipbookagenda1 Image' style='height:50%; width:100%'><h5 style='margin-left:60px; margin-top:10px;'>SAMPLE FOR THE CLUB FLAG</h5><img src='/images/innerwheel/sampleagenda2.png' alt='innerwheelagenda1' style='height:10%; width:50%; margin-left:90px;'>"
+      "pageText": "<img src='/images/innerwheel/banner.jpeg' alt='flipbookagenda1 Image' style='height:50%; width:100%'><h5 style='margin-left:60px; margin-top:10px;'>SAMPLE FOR THE CLUB FLAG</h5><img src='/images/innerwheel/sampleagenda2.png' alt='innerwheelagenda1' style='height:10%; width:50%; margin-left:90px;'>"
     }
   },
   {
@@ -2885,7 +2885,7 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "Sample of Club Letter Head Format for 2024-25",
-      "pageText": "<img src='/images/innerwheel/sampleagenda3.png' alt=sampleagenda3 Image' style='height:100%; width:100%'>"
+      "pageText": "<img src='/images/innerwheel/letterhead.jpeg' alt=sampleagenda3 Image' style='height:100%; width:100%'>"
     }
   },
 
@@ -2894,7 +2894,7 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "INNER WHEEL CLUB ENVELOPE",
-      "pageText": "<img src='/images/innerwheel/sampleagenda4.png' alt='sampleagenda4 Image' style='height:50%; width:50%;margin-left:90px;'>"
+      "pageText": "<img src='/images/innerwheel/clubinstallation.jpeg' alt='sampleagenda4 Image' style='height:50%; width:50%;margin-left:90px;'>"
     }
   },
   {
@@ -2902,7 +2902,7 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "FORMAT OF THE INVITATION FOR CLUB INSTALLATION",
-      "pageText": "<img src='/images/innerwheel/sampleagenda5.png' alt='sampleagenda5' style='height:50%; width:50%;margin-left:90px;'><h5 style='margin-top:10px;'>Format Of The Invitation For District Chairman's Official Visit Public function</h5><img src='/images/innerwheel/sampleagenda6.png' alt='sampleagenda6' style='height:50%; width:50%;margin-left:90px;'>"
+      "pageText": "<img src='/images/innerwheel/dcofficialvisit.jpeg' alt='sampleagenda5' style='height:50%; width:50%;margin-left:90px;'><h5 style='margin-top:10px;'>Format Of The Invitation For District Chairman's Official Visit Public function</h5><img src='/images/innerwheel/sampleagenda6.png' alt='sampleagenda6' style='height:50%; width:50%;margin-left:90px;'>"
     }
   },
   {
