@@ -81,7 +81,349 @@
     }
   },
   {
+    "pageNumber": "1",
+    "component": "Indexpage",
+    "data": {
+      "imagesrc": "/images/innerwheel/Group 302.png",
+      "tableofcontent": [
+        {
+          "title": "PARTICULARS",
+          "subtitles": [
+            {
+              "subtitle": "Inner Wheel Prayer",
+              "pageNo": 3
+            },
+            {
+              "subtitle": "Founder of Inner Wheel-Mrs. Margarette Oliver Golding",
+              "pageNo": 5
+            }
+          ]
+        },
+        {
+          "title": "CONTACTS",
+          "subtitles": [
+            {
+              "subtitle": "ITW Executive Committee",
+              "pageNo": 6
+            },
+            {
+              "subtitle": "Association Executive Committee 2023-24.",
+              "pageNo": 8
+            },
+            {
+              "subtitle": "District Executive Committee 2023-24",
+              "pageNo": 9
+            },
+            {
+              "subtitle": "District CCCC Committee.",
+              "pageNo": 13
+            }
+          ]
+        },
+        {
+          "title": "PROFILES & MESSAGES",
+          "subtitles": [
+            {
+              "subtitle": "Profile of IW President-Trish Douglas.",
+              "pageNo": 6
+            },
+            {
+              "subtitle": "Message by IW President-Trish Douglas",
+              "pageNo": 8
+            },
+            {
+              "subtitle": "Profile of Association President-Preeti Gugnani",
+              "pageNo": 9
+            },
+            {
+              "subtitle": "Proffle of District Chairman-Vaishali Lokhande.",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Message by Association President-Preeti Gugnani..",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Message by District Chairman-Vaishali Lokhande.",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Message by Rotary District Governor.",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Association President Goals",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Key Persons of District Events.",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "District Events 2023-24",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "District Chairman 2023-24",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Association Council Members 2023-24.",
+              "pageNo": 13
+            }
+          ]
+        },
+        {
+          "title": "DISTRICT CHAIRMAN'S VISIT",
+          "subtitles": [
+            {
+              "subtitle": "District Chairman's Official Visits to Clube",
+              "pageNo": 3
+            },
+            {
+              "subtitle": "Checklist for clubs for District Chairman's Visit",
+              "pageNo": 5
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "pageNumber": "2",
+    "component": "Indexpage",
+    "data": {
+      "imagesrc": "/images/innerwheel/Group 302.png",
+      "tableofcontent": [
+        {
+          "title": "INNER WHEEL AT A GLANCE",
+          "subtitles": [
+            {
+              "subtitle": "IW Past President's & Themes.",
+              "pageNo": 6
+            },
+            {
+              "subtitle": "Post Association President's of India.",
+              "pageNo": 8
+            },
+            {
+              "subtitle": "Post District Chairman of District 317.",
+              "pageNo": 9
+            },
+            {
+              "subtitle": "International inner Wheel Conventions",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Association of W Districts in india.",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Triennial Conferences",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Membership Statistics..",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "District 317-State Wise Revenue District Wise Clubs.",
+              "pageNo": 13
+            }
+          ]
+        },
+        {
+          "title": "INNER WHEEL AT A GLANCE",
+          "subtitles": [
+            {
+              "subtitle": "What is Inner Wheel?",
+              "pageNo": 6
+            },
+            {
+              "subtitle": "Significance of Inner Wheel Emblem..",
+              "pageNo": 8
+            },
+            {
+              "subtitle": "Flashback",
+              "pageNo": 9
+            },
+            {
+              "subtitle": "Glimpses of Inner Wheel",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Journey of Inner Wheel...",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Journey of IIW District 317..",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Inner Wheel Abbreviations.",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Hierarchy of Inner Wheel",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Who can become a member?",
+              "pageNo": 13
+            }
+          ]
+        },
+        {
+          "title": "PROTOCOL IN INNER WHEEL",
+          "subtitles": [
+            {
+              "subtitle": "Protocol Classification.",
+              "pageNo": 6
+            },
+            {
+              "subtitle": "Seating arrangements at various meetings",
+              "pageNo": 8
+            },
+            {
+              "subtitle": "Addressing the Inner Wheel Dignitaries",
+              "pageNo": 9
+            },
+            {
+              "subtitle": "Protocols of Meetings",
+              "pageNo": 3
+            },
+            {
+              "subtitle": "Certain Facts for your attention...",
+              "pageNo": 5
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "pageNumber": "3",
+    "component": "Indexpage",
+    "data": {
+      "imagesrc": "/images/innerwheel/Group 302.png",
+      "tableofcontent": [
+        {
+          "title": "",
+          "subtitles": [
+            {
+              "subtitle": "Induction of New Members & Welcome Oath",
+              "pageNo": 5
+            }
+          ]
+        },
+        {
+          "title": "SAMPLE FORMATS & AGENDAS",
+          "subtitles": [
+            {
+              "subtitle": "Club Bonner & Club Flag ",
+              "pageNo": 6
+            },
+            {
+              "subtitle": "Club Letterhead ",
+              "pageNo": 8
+            },
+            {
+              "subtitle": "Club Envelope..",
+              "pageNo": 9
+            },
+            {
+              "subtitle": "Invitation for installation...",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Agenda for Annual General Meeting ",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Agenda for Installation Ceremony..",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Agenda for Club EC Meeting ",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Agenda for GB Meeting ",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Agenda for District Chairman's Visit.",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Charter Presentation Function Agenda.",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Elections in Inner Wheel",
+              "pageNo": 13
+            }
+          ]
+        },
+        {
+          "title": "GUIDELINES, ROLES, RESPONSIBILITIES OF CLUB OFFICIALS",
+          "subtitles": [
+            {
+              "subtitle": "Guidelines for Club President.",
+              "pageNo": 6
+            },
+            {
+              "subtitle": "Quidelines for Club Vice President",
+              "pageNo": 8
+            },
+            {
+              "subtitle": "Guidelines for Club Secretary",
+              "pageNo": 9
+            },
+            {
+              "subtitle": "Guidelines for Club Treasurer..",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Format for Bank Resolutions.....",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Guidelines for Club ISO",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Club Correspondent/Editor..",
+              "pageNo": 13
+            },
+            {
+              "subtitle": "Month Wise Project Diary.",
+              "pageNo": 13
+            }
+          ]
+        },
+        {
+          "title": "CLUB DETAILS IN THE DISTRICT 317",
+          "subtitles": [
+            {
+              "subtitle": "Club-wise Officials",
+              "pageNo": 6
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
     "pageNumber": "4",
+    "component": "ChapterTitle",
+    "data": {
+      "profileTitle": "PARTICULARS"
+    }
+  },
+  {
+    "pageNumber": "5",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "Inner Wheel Prayer",
@@ -89,7 +431,7 @@
     }
   },
   {
-    "pageNumber": "5",
+    "pageNumber": "6",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "इनरव्हील प्रार्थना",
@@ -97,7 +439,7 @@
     }
   },
   {
-    "pageNumber": "6",
+    "pageNumber": "7",
     "component": "SingleImageProfile",
     "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
     "data": {
@@ -109,7 +451,7 @@
     }
   },
   {
-    "pageNumber": "7",
+    "pageNumber": "8",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
@@ -117,21 +459,28 @@
     }
   },
   {
-    "pageNumber": "8",
+    "pageNumber": "9",
+    "component": "ChapterTitle",
+    "data": {
+      "profileTitle": "CONTACTS"
+    }
+  },
+  {
+    "pageNumber": "10",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<img src='images/innerwheel/page 07.jpg'alt='t' style='height:450px;width:400px;'/>"
     }
   },
   {
-    "pageNumber": "9",
+    "pageNumber": "11",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<img src='images/innerwheel/page08.jpg'alt='t' style='height:450px;width:400px;'/>"
     }
   },
   {
-    "pageNumber": "10",
+    "pageNumber": "12",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "INTERNATIONAL GOVERNING BODY",
@@ -139,7 +488,7 @@
     }
   },
   {
-    "pageNumber": "11",
+    "pageNumber": "13",
     "component": "FourBy1Data",
     "data": {
       "pageTitle": "Association Executive Committee 2024-25",
@@ -172,7 +521,7 @@
     }
   },
   {
-    "pageNumber": "12",
+    "pageNumber": "14",
     "component": "FourBy1Data",
     "data": {
       "pageTitle": "Association Executive Committee 2024-25",
@@ -200,7 +549,7 @@
   },
 
   {
-    "pageNumber": "13",
+    "pageNumber": "15",
     "component": "FourBy1Data",
     "data": {
       "pageTitle": "District Executive Committee 2024-25",
@@ -233,7 +582,7 @@
     }
   },
   {
-    "pageNumber": "14",
+    "pageNumber": "16",
     "component": "FourBy1Data",
     "data": {
       "pageTitle": "District Executive Committee 2024-25",
@@ -266,7 +615,7 @@
     }
   },
   {
-    "pageNumber": "15",
+    "pageNumber": "17",
     "component": "FourBy1Data",
     "data": {
       "pageTitle": "District Executive Committee 2024-25",
@@ -281,7 +630,7 @@
     }
   },
   {
-    "pageNumber": "16",
+    "pageNumber": "18",
     "component": "OnebyFourProfile",
     "data": {
       "pageHeader": "District Constitutional & Credential Committee",
@@ -335,18 +684,18 @@
     }
   },
   {
-    "pageNumber": "17",
+    "pageNumber": "19",
     "component": "ChapterTitle",
     "data": {
       "profileTitle": "Profiles & Messages"
     }
   },
   {
-    "pageNumber": "18",
+    "pageNumber": "20",
     "component": "SingleImageProfile",
     "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
     "data": {
-      "pageHeader": "<b>PROFILE OF IIWP PRESIDENT</b>",
+      "pageHeader": "<b>PROFILE OF IIW PRESIDENT</b>",
       "imageSource": "/images/innerwheel/mamta.png",
       "profileTitle": "<h8 class=text-light ><b>Mrs Mamta Gupta</b></h8>",
       "profileSubTitle": "<p class='text-light' style='margin: 1px;'> President International Inner Wheel</p>",
@@ -354,7 +703,7 @@
     }
   },
   {
-    "pageNumber": "19",
+    "pageNumber": "21",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
@@ -362,7 +711,7 @@
     }
   },
   {
-    "pageNumber": "20",
+    "pageNumber": "22",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
@@ -370,7 +719,7 @@
     }
   },
   {
-    "pageNumber": "21",
+    "pageNumber": "23",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
@@ -378,7 +727,7 @@
     }
   },
   {
-    "pageNumber": "18",
+    "pageNumber": "24",
     "component": "SingleImageProfile",
     "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
     "data": {
@@ -390,7 +739,7 @@
     }
   },
   {
-    "pageNumber": "19",
+    "pageNumber": "25",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
@@ -398,14 +747,14 @@
     }
   },
   {
-    "pageNumber": "20",
+    "pageNumber": "26",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<p> I am sure under your guidance all your clubs and its members would excel in serving the humanity. Thank you all in advance for resonating in the hearts of humanity. </p><p><b>Mamta Gupta </b></p><p>President </p><p>International Inner Wheel </p>"
     }
   },
   {
-    "pageNumber": "21",
+    "pageNumber": "27",
     "component": "SingleImageProfile",
     "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
     "data": {
@@ -417,7 +766,7 @@
     }
   },
   {
-    "pageNumber": "22",
+    "pageNumber": "28",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
@@ -425,7 +774,7 @@
     }
   },
   {
-    "pageNumber": "23",
+    "pageNumber": "29",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
@@ -434,7 +783,7 @@
   },
 
   {
-    "pageNumber": "18",
+    "pageNumber": "30",
     "component": "SingleImageProfile",
     "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
     "data": {
@@ -446,7 +795,7 @@
     }
   },
   {
-    "pageNumber": "19",
+    "pageNumber": "31",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
@@ -454,7 +803,7 @@
     }
   },
   {
-    "pageNumber": "20",
+    "pageNumber": "32",
     "component": "SingleImageProfile",
     "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
     "data": {
@@ -466,14 +815,14 @@
     }
   },
   {
-    "pageNumber": "21",
+    "pageNumber": "33",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<p>Lets eschew the “I” and truly serve together as a team to build better future for our Clubs, Districts and our organizations. </p> <p>Get set to embark on a journey of a lifetime, an opportunity not to be missed and display your leadership with humility and simplicity. </p><p>Combined with Inner Wheel’s core values of friendship, Personal service and International understanding I believe integrity, diversity and leadership to be the Inner Wheel masterplan for the future. </p> <p>I look forward to us working together Celebrating Life, Celebrating Inner Wheel to ensure the continued success for our great organization. </p> <p>I am sure you will enjoy and take pride in being at the helm of your prestigious District. God bless you. </p> <p>Wish you a happening Inner Wheel year ahead !!!!!</p> <p>With Warm greetings</p> <p>Sunita Jain</p>"
     }
   },
   {
-    "pageNumber": "22",
+    "pageNumber": "34",
     "component": "SingleImageProfile",
     "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
     "data": {
@@ -485,7 +834,7 @@
     }
   },
   {
-    "pageNumber": "23",
+    "pageNumber": "35",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
@@ -493,7 +842,7 @@
     }
   },
   {
-    "pageNumber": "24",
+    "pageNumber": "36",
     "component": "SingleImageProfile",
     "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
     "data": {
@@ -505,7 +854,7 @@
     }
   },
   {
-    "pageNumber": "25",
+    "pageNumber": "37",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
@@ -513,7 +862,7 @@
     }
   },
   {
-    "pageNumber": "26",
+    "pageNumber": "38",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
@@ -521,7 +870,7 @@
     }
   },
   {
-    "pageNumber": "27",
+    "pageNumber": "39",
     "component": "SingleImageProfile",
     "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
     "data": {
@@ -533,189 +882,255 @@
     }
   },
   {
-    "pageNumber": "28",
-    "component": "ChapterTitle",
-    "data": {
-      "profileTitle": "Association Theme & Goals"
-    }
-  },
-  {
-    "pageNumber": "29",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageText": "<img src='/images/innerwheel/goalstitle.jpg' alt='C' style='display: block; height: 450px;width: 435px;  margin-left:-25px;'/>"
-    }
-  },
-  {
-    "pageNumber": "30",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageText": "<img src='/images/innerwheel/goalc1.png' alt='C' style='display: block; height: 450px;width: 435px;  margin-left:-25px;'/>"
-    }
-  },
-  {
-    "pageNumber": "31",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageText": "<img src='/images/innerwheel/goalc2.png' alt='E' style='display: block; height: 450px;width: 435px;  margin-left:-25px;'/>"
-    }
-  },
-  {
-    "pageNumber": "32",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageText": "<img src='/images/innerwheel/goalc3.png' alt='L' style='display: block; height: 450px;width: 435px;  margin-left:-25px;'/>"
-    }
-  },
-  {
-    "pageNumber": "33",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageText": "<img src='/images/innerwheel/goalc4.png' alt='E' style='display: block; height: 450px; width: 435px; margin-left:-25px;'/>"
-    }
-  },
-  {
-    "pageNumber": "34",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageText": "<img src='/images/innerwheel/goalc5.png' alt='B' style='display: block; height: 450px;width: 435px; margin-left:-25px;'/>"
-    }
-  },
-  {
-    "pageNumber": "35",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageText": "<img src='/images/innerwheel/goalc6.png' alt='R' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
-    }
-  },
-  {
-    "pageNumber": "36",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageText": "<img src='/images/innerwheel/goalc7.png' alt='A' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
-    }
-  },
-  {
-    "pageNumber": "37",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageText": "<img src='/images/innerwheel/goalc8.png' alt='T' style='display: block; height: 450px;width: 435px;  margin-left:-28px;'/>"
-    }
-  },
-  {
-    "pageNumber": "38",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageText": "<img src='/images/innerwheel/goalc9.png' alt='E' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
-    }
-  },
-  {
-    "pageNumber": "44",
-    "component": "ChapterTitle",
-    "data": {
-      "profileTitle": "Roadmap to Service"
-    }
-  },
-  {
-    "pageNumber": "45",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageText": "<img src='/images/innerwheel/roadmap1.jpg' alt='A' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
-    }
-  },
-  {
-    "pageNumber": "46",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageText": "<img src='/images/innerwheel/roadmap2.jpg' alt='B' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
-    }
-  },
-  {
-    "pageNumber": "47",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageText": "<img src='/images/innerwheel/roadmap3.jpg' alt='C' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
-    }
-  },
-  {
-    "pageNumber": "48",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageText": "<img src='/images/innerwheel/roadmap4.jpg' alt='D' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
-    }
-  },
-  {
-    "pageNumber": "49",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageText": "<img src='/images/innerwheel/roadmap5.jpg' alt='E' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
-    }
-  },
-  {
-    "pageNumber": "50",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageText": "<img src='/images/innerwheel/roadmap6.jpg' alt='F' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
-    }
-  },
-  {
-    "pageNumber": "51",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageText": "<img src='/images/innerwheel/roadmap7.jpg' alt='G' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
-    }
-  },
-  {
-    "pageNumber": "52",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageText": "<img src='/images/innerwheel/roadmap8.jpg' alt='H' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
-    }
-  },
-  {
-    "pageNumber": "53",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageText": "<img src='/images/innerwheel/roadmap9.jpg' alt='I' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
-    }
-  },
-  {
-    "pageNumber": "39",
+    "pageNumber": "40",
     "component": "ChapterTitle",
     "data": {
       "profileTitle": "IIW Theme & Goals"
     }
   },
   {
-    "pageNumber": "40",
+    "pageNumber": "41",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<img src='/images/innerwheel/iiwpresident1.jpg' alt='E' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
     }
   },
   {
-    "pageNumber": "41",
+    "pageNumber": "42",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<img src='/images/innerwheel/iiwpresident2.jpg' alt='E' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
     }
   },
   {
-    "pageNumber": "41",
+    "pageNumber": "43",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<img src='/images/innerwheel/iiwpresident3.jpg' alt='E' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
     }
   },
   {
-    "pageNumber": "42",
+    "pageNumber": "44",
+    "component": "ChapterTitle",
+    "data": {
+      "profileTitle": " IIW Theme"
+    }
+  },
+  {
+    "pageNumber": "1",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "IIW Theme",
+      "pageText": "<p><b>THEME LOGO</b> is a pictorial depiction -- where heart is shown as a map of the world, depicted in strokes of vibrant colours representing diverse cultures across the globe. The centre line portrays a heartbeat. Together, this symbolizes the heartbeat of humanity—a unified pulse that transcends borders and cultures, connecting us all as one global community.</p><p>As we embark on our second century of service, I am thrilled to present the theme for the year 2024-25 -<b>'Heartbeat of Humanity'-Every Beat Counts, Every Action Matters.</b></p><p>We experienced a total turmoil. The entire civilization suffered with pandemic and now wars are raging, above all there is a digital pandemonium, still we are able to create a symphony of modern existence. In the middle of all this chaos, there remains a timeless truth—the power of authentic human connection. It is this connection that binds us together, transcending borders, cultures, and languages.</p><p>Everything we do with the essence of our shared humanity is to honour our uniqueness, embracing whatever comes on our way. What matters to all of us is inclusion, kindness, honouring our past and building a present that serves the greater good.</p><p>Just like a heartbeat sustains life, our collective efforts, compassion, and dedication breathe life into the communities we touch around the globe.</p>"
+    }
+  },
+  {
+    "pageNumber": "2",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "",
+      "pageText": "<p>In the last century, our leaders gave us meaningful themes and under their guidance, when we undertook projects and launched several programs for the welfare of society, we shined a light to brighten our future and felt that our heart beats for humanity.</p><p>Friends, I am sure whenever we have been privileged to serve our communities, each one of us has felt it—the quickening of our pulse, the stirring of our soul. It's that unique feeling, that heartbeat of connection that propels us forward.</p><p>IN the century gone by, a large section of society across borders benefitted from the benevolence and generosity of our members. Through our actions, we help the blind to see, the deaf to hear, feed the hungry, heal the sick, and impart education. We bring hope, we bring peace, and we do God's work on earth.</p><p>It is a privilege and an honour to be able to serve humanity in such meaningful ways, and we must seize this opportunity with gratitude and humility. Together, we are unstoppable. Together, we are the heartbeat of humanity. With every beat of our hearts, we have the opportunity to make a difference. Every act of kindness, no matter how small, has the power to ripple outward and touch the lives of others.</p><p><b>Heartbeat of Humanity--</b> As we embrace this theme, we are reaffirming our commitment to be a powerful force for good in the world. Lets’ take a pledge to remain the <b>Humanity’s Heartbeat forever.</b></p>"
+    }
+  },
+  {
+    "pageNumber": "44",
+    "component": "ChapterTitle",
+    "data": {
+      "profileTitle": "Association Theme & Goals"
+    }
+  },
+  {
+    "pageNumber": "45",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<img src='/images/innerwheel/goalstitle.jpg' alt='C' style='display: block; height: 450px;width: 435px;  margin-left:-25px;'/>"
+    }
+  },
+  {
+    "pageNumber": "46",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<img src='/images/innerwheel/goalc1.png' alt='C' style='display: block; height: 450px;width: 435px;  margin-left:-25px;'/>"
+    }
+  },
+  {
+    "pageNumber": "47",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<img src='/images/innerwheel/goalc2.png' alt='E' style='display: block; height: 450px;width: 435px;  margin-left:-25px;'/>"
+    }
+  },
+  {
+    "pageNumber": "48",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<img src='/images/innerwheel/goalc3.png' alt='L' style='display: block; height: 450px;width: 435px;  margin-left:-25px;'/>"
+    }
+  },
+  {
+    "pageNumber": "49",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<img src='/images/innerwheel/goalc4.png' alt='E' style='display: block; height: 450px; width: 435px; margin-left:-25px;'/>"
+    }
+  },
+  {
+    "pageNumber": "50",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<img src='/images/innerwheel/goalc5.png' alt='B' style='display: block; height: 450px;width: 435px; margin-left:-25px;'/>"
+    }
+  },
+  {
+    "pageNumber": "51",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<img src='/images/innerwheel/goalc6.png' alt='R' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
+    }
+  },
+  {
+    "pageNumber": "52",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<img src='/images/innerwheel/goalc7.png' alt='A' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
+    }
+  },
+  {
+    "pageNumber": "53",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<img src='/images/innerwheel/goalc8.png' alt='T' style='display: block; height: 450px;width: 435px;  margin-left:-28px;'/>"
+    }
+  },
+  {
+    "pageNumber": "54",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<img src='/images/innerwheel/goalc9.png' alt='E' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
+    }
+  },
+  {
+    "pageNumber": "55",
+    "component": "ChapterTitle",
+    "data": {
+      "profileTitle": "Roadmap to Service"
+    }
+  },
+  {
+    "pageNumber": "56",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<img src='/images/innerwheel/roadmap1.jpg' alt='A' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
+    }
+  },
+  {
+    "pageNumber": "57",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<img src='/images/innerwheel/roadmap2.jpg' alt='B' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
+    }
+  },
+  {
+    "pageNumber": "58",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<img src='/images/innerwheel/roadmap3.jpg' alt='C' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
+    }
+  },
+  {
+    "pageNumber": "59",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<img src='/images/innerwheel/roadmap4.jpg' alt='D' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
+    }
+  },
+  {
+    "pageNumber": "60",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<img src='/images/innerwheel/roadmap5.jpg' alt='E' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
+    }
+  },
+  {
+    "pageNumber": "61",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<img src='/images/innerwheel/roadmap6.jpg' alt='F' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
+    }
+  },
+  {
+    "pageNumber": "62",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<img src='/images/innerwheel/roadmap7.jpg' alt='G' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
+    }
+  },
+  {
+    "pageNumber": "63",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<img src='/images/innerwheel/roadmap8.jpg' alt='H' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
+    }
+  },
+  {
+    "pageNumber": "64",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<img src='/images/innerwheel/roadmap9.jpg' alt='I' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
+    }
+  },
+  {
+    "pageNumber": "65",
+    "component": "ChapterTitle",
+    "data": {
+      "profileTitle": "NATIONAL EVENTS <br> 2024-25"
+    }
+  },
+  {
+    "pageNumber": "66",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<img src='/images/innerwheel/nationalevent1.png' alt='' style='display: block; height: 450px;width: 435px;  margin-left:-25px; '>"
+    }
+  },
+  {
+    "pageNumber": "67",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<img src='/images/innerwheel/nationalevent2.png' alt='' style='display: block; height: 470px;width: 435px;  margin-left:-25px; '>"
+    }
+  },
+  {
+    "pageNumber": "68",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<img src='/images/innerwheel/nationalevent3.png' alt='' style='display: block; height: 450px;width: 435px;  margin-left:-25px; '>"
+    }
+  },
+  {
+    "pageNumber": "69",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<img src='/images/innerwheel/events.jpg' alt='' style='display: block; height: 450px;width: 435px;  margin-left:-25px; '>"
+    }
+  },
+  {
+    "pageNumber": "70",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<img src='/images/innerwheel/events.jpg' alt='' style='display: block; height: 450px;width: 435px;  margin-left:-25px; '>"
+    }
+  },
+
+  {
+    "pageNumber": "71",
     "component": "ChapterTitle",
     "data": {
       "profileTitle": "DISTRICT EVENTS OF 2024-25"
     }
   },
   {
-    "pageNumber": "40",
+    "pageNumber": "72",
     "component": "Profile2BY2",
     "data": {
       "imageInfos": [
@@ -757,7 +1172,7 @@
   },
 
   {
-    "pageNumber": "40",
+    "pageNumber": "73",
     "component": "Profile2BY2",
     "data": {
       "imageInfos": [
@@ -798,7 +1213,7 @@
     }
   },
   {
-    "pageNumber": "41",
+    "pageNumber": "74",
     "component": "Profile2BY2",
     "data": {
       "imageInfos": [
@@ -848,7 +1263,7 @@
     }
   },
   {
-    "pageNumber": "42",
+    "pageNumber": "75",
     "component": "Profile2BY2",
     "data": {
       "imageInfos": [
@@ -890,7 +1305,7 @@
     }
   },
   {
-    "pageNumber": "43",
+    "pageNumber": "76",
     "component": "Profile2BY2",
     "data": {
       "imageInfos": [
@@ -930,65 +1345,16 @@
       "profileSub2": "Host : IWC BAGALKOT"
     }
   },
+
   {
-    "pageNumber": "55",
-    "component": "ChapterTitle",
-    "data": {
-      "profileTitle": "NATIONAL EVENTS <br> 2024-25"
-    }
-  },
-  {
-    "pageNumber": "56",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageText": "<img src='/images/innerwheel/nationalevent1.png' alt='' style='display: block; height: 450px;width: 435px;  margin-left:-25px; '>"
-    }
-  },
-  {
-    "pageNumber": "57",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageText": "<img src='/images/innerwheel/nationalevent2.png' alt='' style='display: block; height: 470px;width: 435px;  margin-left:-25px; '>"
-    }
-  },
-  {
-    "pageNumber": "58",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageText": "<img src='/images/innerwheel/nationalevent3.png' alt='' style='display: block; height: 450px;width: 435px;  margin-left:-25px; '>"
-    }
-  },
-  {
-    "pageNumber": "59",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageText": "<img src='/images/innerwheel/events.jpg' alt='' style='display: block; height: 450px;width: 435px;  margin-left:-25px; '>"
-    }
-  },
-  {
-    "pageNumber": "60",
-    "component": "ChapterTitle",
-    "data": {
-      "profileTitle": "Events Calendar of 2024-25"
-    }
-  },
-  {
-    "pageNumber": "61",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageTitle": "",
-      "pageText": "<h5 style='margin-top:20px'>FIRST ASSOCIATION MEETING</h5><style>table{border-collapse:collapse;width:80%}th,td{border:1px solid black;padding:5px}th{background-color:#f2f2f2}</style><table><tr><th>SLNO.</th><th>NAME</th><th>DATE</th><th>PLACE</th></tr><tr><td>1</td><td>First Association Executive Meeting</td><td>15th June, 2024</td><td>Gwalior</td></tr><tr><td>2</td><td>First Association Council Meeting</td><td>17th and 18th June, 2024</td><td>Gwalior</td></tr></table> <h5 style='margin-top:20px'>ZONAL MEETS</h5><style>table{border-collapse:collapse;width:80%}th,td{border:1px solid black;padding:5px}th{background-color:#f2f2f2}</style><table><tr><th>SLNO.</th><th>NAME</th><DATE></th><th>DATE</th><th>PLACE</th></tr><td>1</td><td>East Zone</td><td>10th and 11th August, 2024</td><td>Host District 325</td></tr><tr><td>2</td><td>West Zone</td><td>31st August, 1st September</td><td>Host District 317</td></tr><tr><td>3</td><td>South Zone</td><td>7th and 8th September</td><td>Host District 298</td></tr><tr><td>4</td><td>North Zone</td><td>14th and 15th September</td><td>Host District 307</td></tr></table> <h5 style='margin-top:20px'>SECOND ASSOCIATION MEETING</h5><style>table{border-collapse:collapse;width:80%}th,td{border:1px solid black;padding:5px}th{background-color:#f2f2f2}</style><table><tr><th>SL No.</th><th>NAME</th><th>DATE</th><th>PLACE</th></tr><tr><td>1</td><td>Second Association Executive Meeting</td><td>18th and 19th November</td><td>Rishikesh<br> Host District 310</td></tr><tr><td>2</td><td>Second Association Council Meeting</td><td>Second Association Council Meeting</td><td>Rishikesh<br> Host District 308</td></tr><tr><td>3</td><td>17th Triennail Conference 2025</td><td>7th, 8th and 9th February,2025</td><td>New Dehli<br> Host District 301</td></tr></table>"
-    }
-  },
-  {
-    "pageNumber": "60",
+    "pageNumber": "77",
     "component": "ChapterTitle",
     "data": {
       "profileTitle": "DISTRICT CHAIRMAN 2024-25"
     }
   },
   {
-    "pageNumber": "64",
+    "pageNumber": "78",
     "component": "Profile3By3",
     "data": {
       "profileHeading": "DISTRICT CHAIRMAN 2024-25",
@@ -1106,7 +1472,7 @@
   },
 
   {
-    "pageNumber": "65",
+    "pageNumber": "79",
     "component": "Profile3By3",
     "data": {
       "profileHeading": "DISTRICT CHAIRMAN 2024-25",
@@ -1223,7 +1589,7 @@
     }
   },
   {
-    "pageNumber": "66",
+    "pageNumber": "80",
     "component": "Profile3By3",
     "data": {
       "profileHeading": "DISTRICT CHAIRMAN 2024-25",
@@ -1340,6 +1706,357 @@
     }
   },
   {
+    "pageNumber": "178",
+    "component": "Profile3By3",
+    "data": {
+      "profileHeading": "ASSOCIATION COUNCIL MEMBERS 2024-2025",
+      "imageInfos": [
+        {
+          "imageSource": "/images/innerwheel/RR.png",
+          "profileTitle": "<b> Mrs. Sreedevi</b>",
+          "address": "No43,SriRamNagar,KondurPost, NearJyothiNagarGround,Cuddalore-607006",
+          "district": "<b>IWC Hubbali MT</b>",
+          "contactNo": "94869 86900",
+          "emailId": "psrideviindrakumar@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
+        },
+        {
+          "imageSource": "/images/innerwheel/urvashi.png",
+          "profileTitle": "<b> Mrs. Urvashi</b>",
+          "address": "9A,MapleAvenu harivilla,dlfchattarpurfarms ndelhi 110074",
+          "district": "<b>IWC Hubbali MT</b>",
+          "contactNo": "9873574129",
+          "emailId": "iwurvashi@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
+        },
+        {
+          "imageSource": "/images/innerwheel/sreedevi.png",
+          "profileTitle": "<b> Mrs. G. Sreedevi</b>",
+          "address": "Bardoli emschool Bank colony Bhimavaram Andhrapradesh 534201",
+          "district": "<b>IWC Hubbali MT</b>",
+          "contactNo": "9441655056",
+          "emailId": "gandhamsd@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
+        },
+        {
+          "imageSource": "/images/innerwheel/sheel.png",
+          "profileTitle": "<b> Mrs. Sheela Deshmukh</b>",
+          "address": " 80, hanumnagar, nagpur 440009 ",
+          "district": "<b>IWC Hubbali MT</b>",
+          "contactNo": "9028218151",
+          "emailId": "sheeladeshmukhdist303@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
+        },
+        {
+          "imageSource": "/images/innerwheel/been.png",
+          "profileTitle": "<b> Mrs. Beena Shah</b>",
+          "address": "nearsaify market, 63, bombaybazar, khandwa 450001",
+          "district": "<b>IWC Hubbali MT</b>",
+          "contactNo": "9425928780",
+          "emailId": "shahbeena@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
+        },
+        {
+          "imageSource": "/images/innerwheel/nish.png",
+          "profileTitle": "<b> Mrs. Nisha Khandpur </b>",
+          "address": "189, vivekvihar, newsagenarroad, sodala, jaipur, rajasthan, 302019",
+          "district": "<b>IWC Hubbali MT</b>",
+          "contactNo": "9829077721",
+          "emailId": "nisha.khandpur@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
+        },
+        {
+          "imageSource": "/images/innerwheel/tej.png",
+          "profileTitle": "<b> Mrs. Dr Tejal Desai</b>",
+          "address": "Dr Tejal Desai 606/NityanandApartment,Luncikui,Navsari 396445 ",
+          "district": "<b>IWC Hubbali MT</b>",
+          "contactNo": "9879208822",
+          "emailId": "iwtsanjay4@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
+        },
+        {
+          "imageSource": "/images/innerwheel/rita.png",
+          "profileTitle": "<b> Mrs. Rita Sharma</b>",
+          "address": "20DRaniKaBagh Amritsar 143001 Punjab",
+          "district": "<b>IWC Hubbali MT</b>",
+          "contactNo": "9815266314",
+          "emailId": "ritasharmaD307@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
+        },
+        {
+          "imageSource": "/images/innerwheel/seema.png",
+          "profileTitle": "<b> Mrs. Semma Kapoor</b>",
+          "address": "37,Louis Philipp TheMall,Shimla-171001 HimachalPradesh ",
+          "district": "<b>IWC Hubbali MT</b>",
+          "contactNo": "9318779000",
+          "emailId": "iwd308seemakapoor@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
+        }
+      ]
+    }
+  },
+  {
+    "pageNumber": "179",
+    "component": "Profile3By3",
+    "data": {
+      "profileHeading": "ASSOCIATION COUNCIL MEMBERS 2024-2025",
+      "imageInfos": [
+        {
+          "imageSource": "/images/innerwheel/suri.png",
+          "profileTitle": "<b> Mrs.SURINDERKAURMONGA </b>",
+          "address": "#2825, Street no 1, VISHALNAGAR BATHINDA 151001,PUNJAB",
+          "district": "<b>IWC Hubbali MT</b>",
+          "contactNo": "9417230727",
+          "emailId": "iwd309bti@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
+        },
+        {
+          "imageSource": "/images/innerwheel/ani.png",
+          "profileTitle": "<b> Mrs. ANITA SINGH</b>",
+          "address": "Mr Mukesh Pal Singh D - 136 Shivaji Park , Meerut UP Pincode 250004",
+          "district": "<b>IWC Hubbali MT</b>",
+          "contactNo": "9927128222",
+          "emailId": "anitasingh20D310@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
+        },
+        {
+          "imageSource": "/images/innerwheel/sand.png",
+          "profileTitle": "<b> Mrs.: SANDHYA GUPT  </b>",
+          "address": " Gomtikun 7/196A,SwaroopNagar Opp offline cafe 2.0 Kanpur - 208002",
+          "district": "<b>IWC Hubbali MT</b>",
+          "contactNo": "9935084514",
+          "emailId": "sandhyaiwd311@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
+        },
+        {
+          "imageSource": "/images/innerwheel/sush.png",
+          "profileTitle": "<b> Mrs.SUSHMA AGRAWAL  </b>",
+          "address": "12/26AlkapuriColony,CircuitHouse Allahabad 211001. ",
+          "district": "<b>IWC Hubbali MT</b>",
+          "contactNo": "9415130980",
+          "emailId": "sushma.agrawal1@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
+        },
+        {
+          "imageSource": "/images/innerwheel/rachanam.png",
+          "profileTitle": "<b> Mrs.RACHANA MALPANI</b>",
+          "address": "MalpaniHouse, Sangamner 422605 District Ahmeadnagar Maharashtra",
+          "district": "<b>IWC Hubbali MT</b>",
+          "contactNo": "9822322164",
+          "emailId": "rachnamalpanidist313@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
+        },
+        {
+          "imageSource": "/images/innerwheel/pallavi.png",
+          "profileTitle": "<b> Mrs. Pallavi Vikram Choksi   </b>",
+          "address": "Shubh Manga 20 Presidency Society, Mumbai400049.",
+          "district": "<b>IWC Hubbali MT</b>",
+          "contactNo": "9820865481",
+          "emailId": "choksipallavi.dist314@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
+        },
+        {
+          "imageSource": "/images/innerwheel/vijayak.png",
+          "profileTitle": "<b> Mrs.K.VIJAYALAKSHMI </b>",
+          "address": " 9-466,CRNagar 1stline, Chilakaluripet-522616 Palnadu District,Andhrapradesh.",
+          "district": "<b>IWC Hubbali MT</b>",
+          "contactNo": "9849569040",
+          "emailId": "kvltpr@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
+        },
+        {
+          "imageSource": "/images/innerwheel/sug.png",
+          "profileTitle": "<b> Mrs. G.SUMITRA RAJESH</b>",
+          "address": "G.SUMITRARAJESH NO7-7-2-4, DHONE,NANDYAL(DT)A.P,PIN-518222",
+          "district": "<b>IWC Hubbali MT</b>",
+          "contactNo": "8897171827",
+          "emailId": "sumitra.iwd316@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
+        },
+        {
+          "imageSource": "/images/innerwheel/Baishali.jpg",
+          "profileTitle": "<b> Mrs. Vaishali Lokhande</b>",
+          "address": "8/1620/1, Shiv-Satya Niketan, Ichalkaranji - 416115 Dist:Kolhapur",
+          "district": "<b>IWC Hubbali MT</b>",
+          "contactNo": "9822272525",
+          "emailId": "Vaishali.lokhandeiwd317@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
+        }
+      ]
+    }
+  },
+  {
+    "pageNumber": "180",
+    "component": "Profile3By3",
+    "data": {
+      "profileHeading": "ASSOCIATION COUNCIL MEMBERS 2024-2025",
+      "imageInfos": [
+        {
+          "imageSource": "/images/innerwheel/poo.png",
+          "profileTitle": "<b> Mrs.POORNIMA RAVI </b>",
+          "address": "Ishaana, Madikeri- 571 201 Kodagu District Karnataka",
+          "district": "<b>IWC Hubbali MT</b>",
+          "contactNo": "9886562870",
+          "emailId": "poornimaiwd318@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
+        },
+        {
+          "imageSource": "/images/innerwheel/rek.png",
+          "profileTitle": "<b> Mrs. REKHA SRIDHAR</b>",
+          "address": "#12, 29th Main BTM 2nd Stage Bangalore-560076",
+          "district": "<b>IWC Hubbali MT</b>",
+          "contactNo": "9900518702",
+          "emailId": "rekhasridhariwd319@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
+        },
+        {
+          "imageSource": "/images/innerwheel/annn.png",
+          "profileTitle": "<b> Mrs. ANITHA NANJAIAH </b>",
+          "address": " 10F-2C, L.S.Puram, Mettupalayam- 641301 Coimbatore District",
+          "district": "<b>IWC Hubbali MT</b>",
+          "contactNo": "9443423217",
+          "emailId": "anithnanjdist320@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
+        },
+        {
+          "imageSource": "/images/innerwheel/nata.png",
+          "profileTitle": "<b> Mrs. ANITHAS NATARAJAN</b>",
+          "address": "515/A, Nagercoil-629003,Tamilnadu  ",
+          "district": "<b>IWC Hubbali MT</b>",
+          "contactNo": "9894037095",
+          "emailId": "anithanatarajan.iwd321@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
+        },
+        {
+          "imageSource": "/images/innerwheel/arat.png",
+          "profileTitle": "<b> Mrs.ARATHI NARAYANAN </b>",
+          "address": "85/14 Sri Rangam Avenue, Egmore, Chennai 600008 ",
+          "district": "<b>IWC Hubbali MT</b>",
+          "contactNo": "8056024443",
+          "emailId": "arathi.iwd323@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
+        },
+        {
+          "imageSource": "/images/innerwheel/geettt.png",
+          "profileTitle": "<b> Mrs. GEETA SARIN</b>",
+          "address": "House no 036,Greenhouse ,Nongrimhill,SHILLONG793003 ",
+          "district": "<b>IWC Hubbali MT</b>",
+          "contactNo": "9436700861",
+          "emailId": "geetasarin09@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
+        },
+        {
+          "imageSource": "/images/innerwheel/ragini.png",
+          "profileTitle": "<b> Mrs. RAGINI RANI </b>",
+          "address": " ShriVilla, Maripur Muzaffarpur 842003",
+          "district": "<b>IWC Hubbali MT</b>",
+          "contactNo": "9204056493",
+          "emailId": "ragini23.iwc@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
+        },
+        {
+          "imageSource": "/images/innerwheel/rasi.png",
+          "profileTitle": "<b> Mrs. RASIKA BAHADUR</b>",
+          "address": " 4/18 Bhilai District Durg Chattisgarh 490020",
+          "district": "<b>IWC Hubbali MT</b>",
+          "contactNo": "9425292801",
+          "emailId": "rasikadc100326@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
+        },
+        {
+          "imageSource": "/images/innerwheel/dipan.png",
+          "profileTitle": "<b> Mrs. DIPANNI TAGOOPTU</b>",
+          "address": "6/1C,MiddletonStreet Kolkata 700071",
+          "district": "<b>IWC Hubbali MT</b>",
+          "contactNo": "9831309708",
+          "emailId": "iwd329dipannita@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "170px",
+          "imageWidth": "70px",
+          "imageHeight": "70px"
+        }
+      ]
+    }
+  },
+  {
     "pageNumber": "39",
     "component": "ChapterTitle",
     "data": {
@@ -1431,11 +2148,6 @@
           "column2": "ATHANI",
           "column3": "BIJAPUR NORTH",
           "column4": "BIJAPUR WE CARE"
-        },
-        {
-          "column1": "SEPTEMBER 24TH",
-          "column2": "KOLHAPUR SUNRISE",
-          "column3": "JAYSINGPUR HERITAGE"
         }
       ]
     }
@@ -2588,6 +3300,280 @@
     }
   },
   {
+    "pageNumber": "181",
+    "component": "FourColumnTable",
+    "data": {
+      "profileTitle": "INTERNATIONAL INNER WHEEL CONVENTIONS",
+      "tableHeader": ["YEAR", "CONVENTION", "VENUE", "I.I.W.PRESIDENT"],
+      "tableRows": [
+        {
+          "column1": "1970",
+          "column2": "I",
+          "column3": "Hague",
+          "column4": "Helena Foster,GB&I"
+        },
+        {
+          "column1": "1973",
+          "column2": "II",
+          "column3": "Copenhagen",
+          "column4": "Brite Fangel,Denmark"
+        },
+        {
+          "column1": "1976",
+          "column2": "III",
+          "column3": "Sydney",
+          "column4": "Gwen Davles, Austrillia"
+        },
+        {
+          "column1": "1979",
+          "column2": "IV",
+          "column3": "Brighton",
+          "column4": "Elizbeth Bier Reitsma,Netherlands"
+        },
+        {
+          "column1": "1982",
+          "column2": "V",
+          "column3": "Paris",
+          "column4": "Jenette Petit,GB&I"
+        },
+        {
+          "column1": "1985",
+          "column2": "VI",
+          "column3": "Oriando",
+          "column4": "Ragnhild Oglaend,Norway"
+        },
+        {
+          "column1": "1988",
+          "column2": "VII",
+          "column3": "Stavanger",
+          "column4": "Dora Bailey,GB&I"
+        },
+        {
+          "column1": "1991",
+          "column2": "VIII",
+          "column3": "Hague",
+          "column4": "Margaret Spenning,Norway"
+        },
+        {
+          "column1": "1994",
+          "column2": "IX",
+          "column3": "Sydney",
+          "column4": "Anita Agrawal,India"
+        },
+        {
+          "column1": "1997",
+          "column2": "X",
+          "column3": "Berlin",
+          "column4": "Beth Mcneill,New Zealand"
+        },
+        {
+          "column1": "2000",
+          "column2": "XI",
+          "column3": "Stockholm",
+          "column4": "Lillan Pettigrew,Canada"
+        },
+        {
+          "column1": "2003",
+          "column2": "XII",
+          "column3": "Florence",
+          "column4": "Solveing Svensson,Sweden"
+        },
+        {
+          "column1": "2006",
+          "column2": "XIII",
+          "column3": "New Zealand",
+          "column4": "Ema Fandal,Norway"
+        },
+        {
+          "column1": "2009",
+          "column2": "XIV",
+          "column3": "Malaysia",
+          "column4": "Suzanne Veilsen,Denmark"
+        },
+        {
+          "column1": "2012",
+          "column2": "XV",
+          "column3": "Istanabul",
+          "column4": "Catharine Refabet"
+        },
+        {
+          "column1": "2015",
+          "column2": "XVI",
+          "column3": "Denmark",
+          "column4": "Abha Gupta,India"
+        },
+        {
+          "column1": "2018",
+          "column2": "XV",
+          "column3": "Australia",
+          "column4": "Dr.Kapila Gupta"
+        },
+        {
+          "column1": "2021",
+          "column2": "XVI",
+          "column3": "India",
+          "column4": "Dr.Bina Vyas"
+        },
+        {
+          "column1": "2024",
+          "column2": "XVII",
+          "column3": "Manchester",
+          "column4": "Trish Douglas"
+        }
+      ]
+    }
+  },
+  {
+    "pageNumber": "182",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "Association of IW Districts in India",
+      "pageText": "<p>Associations were formed in the year 1976 & affiliated to International Inner Wheel comprising of all the Inner Wheel Clubs spread in 27 Inner Wheel Districts all over India.</p> <style>table { border-collapse: collapse; width: 100%; } th, td { border: 1px solid black; padding: 0px; padding-left:5px } th { background-color: #f2f2f2; }</style><table > <tr> <td>District 298</td> <td>Tamil Nadu,Pondicherry</td> </tr> <tr> <td>District 301</td> <td>Delhi,Haryana,Uttar Pradesh</td> </tr> <tr> <td>District 302</td> <td>Andhra Pradesh</td> </tr> <tr> <td>District 303</td> <td>Maharashtra</td> </tr> <tr> <td>District 304</td> <td>Madhya Pradesh,Gujarat</td> </tr> <tr> <td>District 305</td> <td>Madhya Pradesh,Rajasthan, Gujarat</td> </tr> <tr> <td>District 306</td> <td>Gujarat,Maharashtra,Daman&Diu</td> </tr> <tr> <td>District 307</td> <td>Punjab,Himachal Pradesh,J&K</td> </tr> <tr> <td>District 308</td> <td>Chandigarh,Haryana,Himachal Pradesh,Punjab,Uttar Pradesh,Uttarakhand</td> </tr> <tr> <td>district 309</td> <td>Haryana,Punjab,Rajasthan</td> </tr> <tr> <td>District 310</td> <td>Uttar Pradesh</td> </tr> <tr> <td>District 311</td> <td>Uttar Pradesh,Uttarakhand</td> </tr> <tr> <td>District 312</td> <td>Uttar Pradesh,Madhya Pradesh</td> </tr> <tr> <td>District 313</td> <td>Maharashtra</td> </tr> <tr> <td>Dristrict 314</td> <td>Maharashtra</td> </tr> <tr> <td>District 315</td> <td>Andhra Pradesh</td> </tr> <tr> <td>District 316</td> <td>Karnataka,Andhra Pradesh</td> </tr> <tr> <td>District 317</td> <td>Karnataka,Maharashtra,Goa</td> </tr> <tr> <td>District 318</td> <td>Karnataka</td> </tr> <tr> <td>District 319</td> <td>Karnataka,Andhra Pradesh</td> </tr> <tr> <td>District 320</td> <td>Tamil Nadu,Kerala</td> </tr> <tr> <td>District 321</td> <td>Kerala,Tamil Nadu</td> </tr> <tr> <td>District 323</td> <td>Tamil Nadu</td> </tr> <tr> <td>District 324</td> <td>Assam,Meghalaya,West Bengal,Sikkim,& Nagaland</td> </tr> </table>"
+    }
+  },
+  {
+    "pageNumber": "183",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<style>table { border-collapse: collapse; width: 100%; } th, td { border: 1px solid black; padding: 0px; padding-left:5px } th { background-color: #f2f2f2; }</style><table > <tr> <td>District 325</td> <td>Bihar,Jharkhand</td></tr> <tr> <td>District 326</td> <td>Odisha,Chhattisgarh,Madhya Pradesh</td> </tr> <tr> <td>District 329</td> <td>West Bengal,Andaman Nicobar</td> </tr> </table>"
+    }
+  },
+  {
+    "pageNumber": "184",
+    "component": "FiveColumnTable",
+    "data": {
+      "profileTitle": "TRIENNIAL CONFERENCE HELD",
+      "tableHeader": [
+        "YEAR",
+        "TRIENNIAL CONFERENCE",
+        "VENUE",
+        "ASSO.PRESIDENT",
+        "DISTRICT"
+      ],
+      "tableRows": [
+        {
+          "column1": "76-77",
+          "column2": "I",
+          "column3": "Bombay",
+          "column4": "Raksha Mehta",
+          "column5": "314"
+        },
+        {
+          "column1": "79-80",
+          "column2": "II",
+          "column3": "Bhopal",
+          "column4": "Saroj Lalwani",
+          "column5": "304"
+        },
+        {
+          "column1": "82-83",
+          "column2": "III",
+          "column3": "Trivandrum",
+          "column4": "Muriel Sikumaran",
+          "column5": "321"
+        },
+        {
+          "column1": "85-56",
+          "column2": "IV",
+          "column3": "Delhi",
+          "column4": "Shubh Manchanda",
+          "column5": "301"
+        },
+        {
+          "column1": "88-89",
+          "column2": "V",
+          "column3": "Vijaywada",
+          "column4": "Maitri Gandhi",
+          "column5": "302"
+        },
+        {
+          "column1": "91-92",
+          "column2": "VI",
+          "column3": "Bombay",
+          "column4": "Asha Bajaj",
+          "column5": "314"
+        },
+        {
+          "column1": "94-95",
+          "column2": "VII",
+          "column3": "Cochin",
+          "column4": "Vimal Abraham",
+          "column5": "321"
+        },
+        {
+          "column1": "97-98",
+          "column2": "VIII",
+          "column3": "Coimbatore",
+          "column4": "Shanta Mooken",
+          "column5": "320"
+        },
+        {
+          "column1": "00-01",
+          "column2": "IX",
+          "column3": "Chennai",
+          "column4": "Kamala Radhakrishnan",
+          "column5": "323"
+        },
+        {
+          "column1": "03-04",
+          "column2": "X",
+          "column3": "Pune",
+          "column4": "Roshan Chindy",
+          "column5": "313"
+        },
+        {
+          "column1": "06-07",
+          "column2": "XI",
+          "column3": "Mumbai",
+          "column4": "Dr.Pallavi Shah",
+          "column5": "314"
+        },
+        {
+          "column1": "09-10",
+          "column2": "XII",
+          "column3": "Varanasi",
+          "column4": "Nandini Bhargava",
+          "column5": "312"
+        },
+        {
+          "column1": "12-13",
+          "column2": "XIII",
+          "column3": "Hyderabad",
+          "column4": "SaritanLunani",
+          "column5": "302"
+        },
+        {
+          "column1": "15-16",
+          "column2": "XIV",
+          "column3": "Kolkata",
+          "column4": "Mamta Agarwal",
+          "column5": "329"
+        },
+        {
+          "column1": "18-19",
+          "column2": "XV",
+          "column3": "Pune",
+          "column4": "Smita Pingale",
+          "column5": "313"
+        },
+        {
+          "column1": "21-22",
+          "column2": "XVI",
+          "column3": "Varanasi",
+          "column4": "Saroj Katiyar",
+          "column5": "311"
+        },
+        {
+          "column1": "24-25",
+          "column2": "XVII",
+          "column3": "Delhi",
+          "column4": "Sunita Jain",
+          "column5": "305"
+        }
+      ]
+    }
+  },
+  {
     "pageNumber": "94",
     "component": "ChapterTitle",
     "data": {
@@ -3231,21 +4217,129 @@
       "pageText": "<ul><b>57. Global Wellness Day Project:</b> Partner with local health organizations and fitness instructors to host a wellness fair on Global Wellness Day (June 12th) to promote healthy lifestyle choices and mental well-being.</ul><ul><b>58. International Day of Innocent Children Victims of Aggression Project:</b> Create a donation drive or fundraiser on June 4th to support orphaned children and victims of aggression around the world.</ul><ul><b>59. International Day Against Homophobia, Transphobia, and Biphobia Project:</b> Host a workshop or awareness campaign on June 17th to educate the community about the challenges faced by transgender individuals and promote inclusivity and acceptance.</ul><ul><b>60. World Elder Abuse Awareness Day Project:</b> Organize a senior citizens' day event on June 15th to raise awareness about elder abuse and provide resources and support for older adults in the community.</ul>"
     }
   },
-
   {
-    "pageNumber": "1",
-    "component": "EmptyHTMLPage",
+    "pageNumber": "185",
+    "component": "ChapterTitle",
     "data": {
-      "pageTitle": "IIW Theme",
-      "pageText": "<p><b>THEME LOGO</b> is a pictorial depiction -- where heart is shown as a map of the world, depicted in strokes of vibrant colours representing diverse cultures across the globe. The centre line portrays a heartbeat. Together, this symbolizes the heartbeat of humanity—a unified pulse that transcends borders and cultures, connecting us all as one global community.</p><p>As we embark on our second century of service, I am thrilled to present the theme for the year 2024-25 -<b>'Heartbeat of Humanity'-Every Beat Counts, Every Action Matters.</b></p><p>We experienced a total turmoil. The entire civilization suffered with pandemic and now wars are raging, above all there is a digital pandemonium, still we are able to create a symphony of modern existence. In the middle of all this chaos, there remains a timeless truth—the power of authentic human connection. It is this connection that binds us together, transcending borders, cultures, and languages.</p><p>Everything we do with the essence of our shared humanity is to honour our uniqueness, embracing whatever comes on our way. What matters to all of us is inclusion, kindness, honouring our past and building a present that serves the greater good.</p><p>Just like a heartbeat sustains life, our collective efforts, compassion, and dedication breathe life into the communities we touch around the globe.</p>"
+      "profileTitle": "MONTH-WISE PROJECT DIARY"
     }
   },
   {
-    "pageNumber": "2",
+    "pageNumber": "186",
+
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "MONTH WISE PROJECT DIARY ",
+      "pageText": "<h6 style='text-align:center;'>PROJECTS FOR THE YEAR 2024-25  </h6> <h6 style='background-color:blue; text-align:center;'> IIW THEME-SHINE A LIGHT ASSOCIATION GOAL-TRAIL BLAZER</h6> <p><b>Dear Presidents,</b> </p> <p> You can select the project from the Month wise project diary Carry out the project according to the need in addition to your continuity projects.</p> <p> <b> Note: </b>Plan for joint projects with nearby clubs in large scale. For branding of inner Wheel, always put Inner Wheel logo and banner in projects. </p><h5> APRIL TO JUNE:</h5> <p><ol><li>Get old material from outgoing President to get some idea regarding work as President. <li>Plan budget for the year with the help of outgoing President and outgoing and incoming Treasurer.</li> <li>Attend the E-COTI program, and District Assembly.</p>  "
+    }
+  },
+  {
+    "pageNumber": "187",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": " ",
+      "pageText": " <h5> JULY-EARTH CARE MONTH </h5> Installation ceremony of new team and induct new members. Strive towards increasing membership. Send installation report in brief along with one photo in the given format only by mail to District Secretary (Do not send hard copies of report or photos)</p>  <p><b>Keep our Forests Green, Keep our Oceans Blue, Make our Planet a better place to Live In'. </b></p> <p><ul> <li>Slogan of this month is 'plant a Tree and Plant a Hope for Future' </li> <li> Project Brighten lives'- A centenary project to celebrate 100 years of inner Wheel. An environmental project to fit with the resources of clubs or districts - 'Shine a light' on improving public areas for community enjoyment.</li><li> Planting trees will help our environment as climate is changing rapidly- from   unseasonal heatwaves and rain to extreme floods,storms,wildfires and prolonged droughts.</li>  <li> cultivate the students to form mini forests in the premises of schools and colleges with help of forest department.</li><li>Workshops on kitchen gardens, water harvesting system and gorbage to garden-orgcnic own sapling. from seeds to grow their own sapling. </li></ul></p> "
+    }
+  },
+  {
+    "pageNumber": "188",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
-      "pageText": "<p>In the last century, our leaders gave us meaningful themes and under their guidance, when we undertook projects and launched several programs for the welfare of society, we shined a light to brighten our future and felt that our heart beats for humanity.</p><p>Friends, I am sure whenever we have been privileged to serve our communities, each one of us has felt it—the quickening of our pulse, the stirring of our soul. It's that unique feeling, that heartbeat of connection that propels us forward.</p><p>IN the century gone by, a large section of society across borders benefitted from the benevolence and generosity of our members. Through our actions, we help the blind to see, the deaf to hear, feed the hungry, heal the sick, and impart education. We bring hope, we bring peace, and we do God's work on earth.</p><p>It is a privilege and an honour to be able to serve humanity in such meaningful ways, and we must seize this opportunity with gratitude and humility. Together, we are unstoppable. Together, we are the heartbeat of humanity. With every beat of our hearts, we have the opportunity to make a difference. Every act of kindness, no matter how small, has the power to ripple outward and touch the lives of others.</p><p><b>Heartbeat of Humanity--</b> As we embrace this theme, we are reaffirming our commitment to be a powerful force for good in the world. Lets’ take a pledge to remain the <b>Humanity’s Heartbeat forever.</b></p>"
+      "pageText": "<p><ul><li>Seed bombing can be done with the guidance of agricultural officers.</li><li>Plant trees in school and college gardens, roadsides, take the help of forest department for providing plants.</li><li>Plan for tree parks and provide benches and walking paths at gardens with the help of city development authority.</li></ul></p><h6><b>Reduce, Reuse, Repair and Recycle</b></h6><ul><li>Public Awareness campaigns on ban on plastic.</li><li>Plastic free educational institutes and offices - Awareness program in offices, schools and colleges on plastic polluters (plastic covers, used Bisleri bottles, plastic food containers, plastic glasses, plates etc.)</li><li>Awareness program on waste management, segregation and proper disposal of waste etc.</li></ul><h6><b>Conservation of Water:</b></h6><p style='color:black;'><b>Water conservation projects can be done anywhere and in any kind of structure.</b></p><p><ul><li>Rainwater harvesting, grey water recycling (recycle the used water for reusing)</li><li>Increased ground water banking and conjunctive use.</li></ul></p>"
+    }
+  },
+  {
+    "pageNumber": "189",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "",
+      "pageText": "<h6><b>Reduce, Reuse, Repair and Recycle</b></h6><ul><li>Create awareness of solar energy. Promote usage and installation of solar panels, street lights, heaters, solar energy based equipments.</li></ul></p> <h6><b>Garbage to garden</b></h6><ul><li>Composting is an effective step towards the green future.</li><li>Projects on recycling and composting of waste of garden and kitchen.</li></ul></p><h6><b>Clean Drinking Water</b></h6><ul><li>Saving water campaign.</li><li>Talks on water pollution, R.O.V's, other methods of awareness.</li></ul></p><h5><b>AUGUST</b></h5><h6><b>Expansion of Inner Wheel</b></h6><h4>Action Goal</h4><p>Each one - Reach One -Induct One</p><p>Collection of membership fees and remitting to district by Club Treasurer.</p><p>Arrange lectures on Inner Wheel information for new members with the help of Club CCC. Publish the Inner Wheel projects at newspaper and social media.</p>"
+    }
+  },
+  {
+    "pageNumber": "190",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "",
+      "pageText": "<h6><b>Membership Growth</b></h6><p><ul><li>Inspire the members to bring new eligible members. Let us focus on youngsters and professionals. Attracting new members - increasing members in a club.</li><li>Club should be honor the members to have bring the new members. It will be inspiring for all.</li><li>Increase in the club membership by 20%</li><li>Retention of old members in club by 95%</li><li>Sponsor a new Inner Wheel club and New Gen clubs in your neighborhood.</li><li>Every existing club should add a minimum of 10 new members. Recruit new members, retain current members and invite former members to rejoin.</li></ul></p><h6><b>Observe World Breast feeding awareness promotion week</b></h6><p><ul><li>Hang the posters of Breast feeding guidance, benefits, educate the mothers etc. in hospitals, lactation rooms at bus stands, railway stations etc.</li><li>Providing nutrition kit to lactating members.</li><li>Promote awareness of human milk bank - Donating breast milk by lactating mothers.</li></ul></p>"
+    }
+  },
+  {
+    "pageNumber": "191",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<h6><b>Women Health</b></h6><ul><li>Breast cancer awareness program - Self-examination of breasts training and mammography camps for women.</li></ul> <h6><b>Friendship Day Celebration</b></h6><ul><li>Celebrate friendship day at your club with other NGO's and ladies clubs</li><li>Celebrate Independence day. You can donate T-shirts to orphanage children for their march pass.</li><li> We have to focus on child education including academic support, career guidance and skill building, nutrition and hygiene requirements, and health care.</li><li>Provide school fees, uniforms and educational material. Distribute masks to orphanage children</li><li>Organize anti plastic campaign at busy junctions.</li></ul> <h6><b>Fund Raining Program - </b></h6><p>Plan for fund raising events for the financial help for the projects.</p>"
+    }
+  },
+  {
+    "pageNumber": "192",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<h5>SEPTEMBER</h5><h4>Action Goal</h4><h6>HEALTH CARE MONTH</h6><b>Health -Hygiene- Happiness</b><p>Health Projects and literacy, empowerment and sustainable development. Positive health days 29th September - World Heart Day - 'The first wealth is Health'</p><p><b>Cervical cancer and breast cancer awareness programs - Increase screening camps for breast and cervical cancers and promote early detection.</b></p><ul><li>Organize breast cancer awareness and screening camp.</li><li>Organize cervical cancer awareness and screening camp.</li><li>Organize cervical cancer prevention campaign through seminars - cervical cancer is the only cancer that is preventable and curable with early vaccination.</li><li>Screening - Organize screening camps in rural areas with the help of Gynecologists, health centers etc.</li><li>Distribution of pamphlets/ posters of Dengue prevention.</li><li>Health awareness programs for youngsters/adults in college based on addiction of alcohol, tobacco and other drugs, stress, nutrition and physical activity.</li></ul>"
+    }
+  },
+  {
+    "pageNumber": "193",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": " <ul><li>Take the project of adaption of health care centers. Donation of medical equipment is to government hospitals, primary health care centers at rural based/small towns.</li><li>Provide safety trainings and things to health workers.</li><li>Menstrual Hygiene - Increase awareness and accessibility by audio video or print among adolescent girls about the need and usage of sanitary napkins. Arrange for lectures on menstrual hygiene for adolescent girls in schools and colleges. Ensure safe disposal of sanitary napkins in an environmentally friendly manner is of utmost importance.</li><li>Self-hygiene - Usage of masks, sanitizers, and cleanliness at home and nearby places is necessary. Hand was hand sanitation camps in all possible sections of life.</li><li>Organize health checkup camps like Osteoporosis, Eye Checkup, Cancer detection, Diabetes detection, Anemia checkup and treatment, Dental checkup etc.</li></ul>"
+    }
+  },
+  {
+    "pageNumber": "194",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<h5>OCTOBER</h5><h4>Action Goal</h4><p style='margin-bottom: -2px';>Support mental health and well- being .10th October mental Health day.Replace I with WE turn ILLNESS into WELLNESS .Raise awareness about mental health,provide support and resources for those struggling with mental health issues and promote a culture of self -care ,empathy and compassion.</p><ul><li> Hemaglobin check up at schools,colleges,slums & labor colonies at least 2 camps per club.</li><li>  Distribution of iron folic acid supplements.</li><li> Deworming of school children children &adults.</li> <li>Talk about healthy balanced diet rich in iron, vitamins & minerals in schools, colleges and slum area.</li> Action Goal-\" Learn Today Lead Tomorrow\" Educate a Girl & Brighten the future of Country.<li>  Open E -learning centers for school children as well as adults.</li> <li>Vacational Courses of e -learning should be introduced at all government aided schools.</li> <li>Organize workshops for adults for tech support & guidance</li><li> Collect funds for helping e-learning in orphanages.</li><li> Volunteer your time to teach basic e-education to unpriveliged students.</li><li> Spread awareness through print,audio and visual methods about hazards of tobacco consumption in school children & college students.</li><li> Focus on good social environment, moral education, character building, counselling on eradicate drug consumption.</li></ul>"
+    }
+  },
+  {
+    "pageNumber": "195",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<h5>NOVEMBER</h5><h4>Action Goal</h4><ul><li> Emphasis on branding & promotion of inner wheel through advertisements of prominent places in your city.</li><li>  Let's make inner wheel a household name dedicated to spreading Friendship & service.publish all your projects throughout the year in the local news papers and news media.Arrange press conference to highlight IW activities. </li><li> Posters to be placed at prominent places in the city with emergency phone no.list of police,fire brigade,ambulance,hospitals etc.along with inner wheel club name & logo.pasting laser stickers with IW logos behind the trucks,autos or any vehicles.</li><li>  Branding of inner wheel by adopting roads,traffic islands of signals,gardens,bus stops,and prominent places in the city.Install display bill boards on highway and important road junctions.</li><li>Distribute cloth bags with inner wheel logos at vegetable market.Donate big canopies/umbrellas with inner wheel logos for vegetable vendors.</li></ul>"
+    }
+  },
+  {
+    "pageNumber": "196",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<h6>World Diabetes Day</h6><ul><li>Awareness camps on diabetes and blood pressure.</li><li>At least a club should conduct one health camp for detection and prevention of diabetes and blood pressure.</li><li>Organize health camps in old age homes, senior citizen clubs, teachers, bank employes etc.</li><li>Organize health camps in villages.</li></ul><h4>Action Goal</h4><ul><li>ORPHANGE AND OLD AGE HOME CARE MONTH</li><li>Conquering Loneliness- Spreading Smiles</li><li>Select the incoming club office bearers of your club and send the details to District Secretary and District Vice Chairman.</li><li>Adopt Orphanages/Old Age Homes and fulfill most of their basic needs on urgent basis</li><li>Sponsor food, clean drinking water, clothes, blankets and boarding facilities.</li><li>Provide school fees, educational supplies, and sport equipment's to orphanages.</li><li>Become a personal advocate of a child through mentoring & fostering.</li></ul>"
+    }
+  },
+  {
+    "pageNumber": "197",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<ul><li>Health awareness by checkup and classes by doctors for old age to keep active and boost their morale.</li><li>Visit old age homes, speak to the residents, play games with them and if possible, celebrate a happy occasion with them. Weekly two days of activities to charge up old age people by college students to bridge the generation gap</li><li>Visit Orphanages, focus on prevention of malnourishment in orphans & distribute nutritional food to malnourished orphans.</li><li>Visit remand homes, try to understand the problems of children and treat them with love and affection.</li><li>Organize medical and dental checkup camps for children at orphanages and for elderly at old age homes.</li><li>Hold life skill camps for orphans that include trade skills such as cooking, sewing, painting, singing, fashion designing etc.</li><li>Organize picnics, film shows for the inmates of orphanage and old age homes.</li></ul>"
+    }
+  },
+  {
+    "pageNumber": "198",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<h5>JANUARY</h5><h4>Action Goal</h4><p>Health awareness by checkup and classes by doctors for old age to keep active and boost their morale.</p><h4>Awareness of Government Welfare Schemes Celebrate International Inner Wheel Day on 10th January.</h4><p>Send half yearly reports of club projects to District Chairman, District Secretary & District Vice Chairman with photos by email only.</p><ul><li>Motivate members and send maximum registration. IWC Kolhapur Sunrise will be hosting both the events.</li><li> Send the club information form (received from IIW) duly filled with the name and address of incoming club secretary to District Secretary.</li><li>Organize skill training at schools.</li><li>Awareness of free legal services for women & Children.</li><li>Awareness programs on government schemes for women at villages, labours, mahila mandals, stree shakti groups & slum.</li><li>Celebrate the republic day with school children by arranging lectures, organize public shows of heroes of India.</li></ul>"
+    }
+  },
+  {
+    "pageNumber": "199",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<ul><li>Provide wheelchair, walkers, and artificial limbs to physically challenged peoples.</li><li>Visit schools of specially challenged children and distribute things they might need like learning and sport materials etc. Arrange cultural activities, sports etc. for the special schools in and around your place.</li><li>Conduct health checkup camps for the inmates of special schools.</li></ul><h5> FEBRUARY/MARCH</h5><h4>Action Goal</h4><h6>STREE SHAKTI MONTH</h6><h6>\"We are tough - We are ambitious - We are different\"</h6> <ul><li>To encourage more women to startup businesses and thrive, Inner Wheel is designing and entrepreneurial ecosystem to uplift and encourage the women entrepreneurs in the nation.</li><li>Develop financial literacy and save money coordinate with government officials, banks, MSME to inculcate the knowledge of various funds available and help the poor and needy women to start a small business.</li><li>Invest in income generating activity schemes, skilling projects to all level of women.</li><li>Women entrepreneurs to been courage to increase their online visibility, share experience, information and support each other to achieve success.</li></ul>"
+    }
+  },
+  {
+    "pageNumber": "200",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<ul><li>Celebrate International Women's Day with other women organizations and felicitate women achievers in different field. Focus on your club member's health. Arrange yoga or Zumba classes, go for swimming, walking, jogging. Be fit and make your society fit. Organize vocational training programs for women in rural areas and arrange lectures on financial management, empower women with the latest technology used in day-to-day life.</li></ul><h5>APRIL & MAY</h5><h4>Action Goal</h4><h6>REJUVENATE MONTH</h6><h4>\"Enjoy - Be yourself\"</h4><p>Send half yearly report along with May and June project plans.Attend the District Assembly. Send the names of voting delegates to District Secretary.</p><ul><li>Organize seminars and holiday camps for school children family get together of club members, picnic for a group of economically backward girls.</li><li>Organize career guidance workshops for 10th & 12th girls.</li><li>Arrange fun time meeting in your club, various competitions for your club members along with family.</li><li>Arrange yoga and meditation workshops.</li><li>Arrange friendship exchange programs with other district clubs.</li></ul> "
+    }
+  },
+  {
+    "pageNumber": "201",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<h2 style='color:blue;'>JUNE</h2><h4>Action Goal</h4><h4>The conclusion</h4><h4>\"Start to an end\"</h4><p>Encourage the incoming office bearers to attend the Clubs officers training institute.</p><p>Attend the district assembly in large numbers.</p><p>Donation of notebooks, school fees, and uniforms for the needy children.</p>"
     }
   }
 ]
