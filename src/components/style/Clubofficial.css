@@ -19,13 +19,13 @@
 
 .clubofficial-card::before {
   left: -10px;
-  transform: translateY(-50%);
+  transform: translateY(-290%);
 }
 
 /* Right semi-circle */
 .clubofficial-card::after {
   right: -10px;
-  transform: translateY(-50%);
+  transform: translateY(-290%);
 }
 
 .president-table {
@@ -37,7 +37,7 @@
 
 .president-card {
   width: 175px;
-  height: 90px;
+  height: 88px;
   border-radius: 0;
   animation: sway 5s forwards; /* Animation duration set to 5 seconds */
 }
@@ -65,13 +65,18 @@
   justify-content: center;
   margin-left: -5px;
   margin-right: 16px;
+  margin-top: 2px;
+}
+
+.fifth-card .president-hanging {
+  top: -22px;
 }
 
 .fifth-card {
   display: flex;
   justify-content: center;
   margin-left: -50px;
-  position: relative;
+  position: fixed;
 }
 
 /* Left semi-circle for fifth card */

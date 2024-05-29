@@ -19,12 +19,6 @@ const Clubofficial = ({ name, tableData, presidents }) => {
   // Divide presidents array into chunks of two
   const presidentChunks = chunkArray(presidents, 2);
 
-  // Calculate the total number of cards
-  const totalCards = presidentChunks.reduce(
-    (acc, chunk) => acc + chunk.length,
-    0
-  );
-
   return (
     <Card className="clubofficial-card">
       <Card.Body className="bg-secondary">
@@ -46,7 +40,7 @@ const Clubofficial = ({ name, tableData, presidents }) => {
         {presidentChunks.map((chunk, chunkIndex) => (
           <Row key={chunkIndex} className="president-card-row">
             {" "}
-            {chunk.map(({ role, name, address, email, phone }, idx) => {
+            {chunk.map(({ role, name, email, phone }, idx) => {
               const cardIndex = chunkIndex * 2 + idx;
               const isFifthCard = cardIndex === 4;
               return (
@@ -62,23 +56,25 @@ const Clubofficial = ({ name, tableData, presidents }) => {
                 >
                   {cardIndex < 5 && (
                     <Card
-                      className={`president-card bg-tertiary xs={6}${
+                      className={`president-card bg-tertiary${
                         isFifthCard ? " fifth-card" : ""
                       }`}
                     >
-                      <div className="president-hanging"></div>
+                      <div
+                        className={`president-hanging${
+                          isFifthCard ? " fifth-card-hanging" : ""
+                        }`}
+                      ></div>
                       <div className="president-para">
                         <span style={{ fontSize: "12px", fontWeight: "bold" }}>
                           {role}
                         </span>
                         <br />
-                        <span style={{ fontSize: "10px" }}>{name}</span>
+                        <span style={{ fontSize: "14px" }}>{name}</span>
                         <br />
-                        <span style={{ fontSize: "8px" }}>{address}</span>
+                        <span style={{ fontSize: "10px" }}>{email}</span>
                         <br />
-                        <span style={{ fontSize: "8px" }}>{email}</span>
-                        <br />
-                        <span style={{ fontSize: "8px" }}>{phone}</span>
+                        <span style={{ fontSize: "10px" }}>{phone}</span>
                       </div>
                     </Card>
                   )}
