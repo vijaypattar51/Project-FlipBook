@@ -111,7 +111,7 @@
               "pageNo": 13
             },
             {
-              "subtitle": "District Executive Committee 2023-24",
+              "subtitle": "District Executive Committee 2024-25",
               "pageNo": 15
             },
             {
@@ -277,7 +277,7 @@
               "pageNo": 117
             },
             {
-              "subtitle": "Significance Of Inner Wheel Embel ",
+              "subtitle": "Significance Of Inner Wheel Emblem ",
               "pageNo": 118
             },
             {
@@ -297,7 +297,7 @@
               "pageNo": 130
             },
             {
-              "subtitle": "Inner Whhel Abbrevations ",
+              "subtitle": "Inner Whhel Abbreviations ",
               "pageNo": 132
             }
           ]
@@ -349,7 +349,7 @@
             },
 
             {
-              "subtitle": "Welcome Ooath TO New Member",
+              "subtitle": "Welcome Oath TO New Member",
               "pageNo": 147
             },
             {
@@ -370,7 +370,7 @@
               "pageNo": 150
             },
             {
-              "subtitle": "Club Envelop",
+              "subtitle": "Club Envelope",
               "pageNo": 151
             },
             {
@@ -762,7 +762,7 @@
     "pageNumber": "20",
     "component": "ChapterTitle",
     "data": {
-      "profileTitle": "Profiles & Messages"
+      "profileTitle": "PROFILES AND MESSAGES"
     }
   },
   {
@@ -960,7 +960,7 @@
     "pageNumber": "41",
     "component": "ChapterTitle",
     "data": {
-      "profileTitle": "IIW Theme & Goals"
+      "profileTitle": "IIW THEME AND GOALS"
     }
   },
   {
@@ -1004,7 +1004,7 @@
     "pageNumber": "47",
     "component": "ChapterTitle",
     "data": {
-      "profileTitle": "Association Theme & Goals"
+      "profileTitle": "ASSOCIATION THEME AND GOALS"
     }
   },
   {
@@ -1081,7 +1081,7 @@
     "pageNumber": "58",
     "component": "ChapterTitle",
     "data": {
-      "profileTitle": "Roadmap to Service"
+      "profileTitle": "ROADMAP TO SERVICE"
     }
   },
   {
@@ -1778,7 +1778,7 @@
     "pageNumber": "84",
     "component": "Profile3By3",
     "data": {
-      "profileHeading": "ASSOCIATION COUNCIL MEMBERS 2024-2025",
+      "profileHeading": "ASSOCIATION COUNCIL MEMBERS 2024-25",
       "imageInfos": [
         {
           "imageSource": "/images/innerwheel/RR.png",
@@ -1895,7 +1895,7 @@
     "pageNumber": "85",
     "component": "Profile3By3",
     "data": {
-      "profileHeading": "ASSOCIATION COUNCIL MEMBERS 2024-2025",
+      "profileHeading": "ASSOCIATION COUNCIL MEMBERS 2024-25",
       "imageInfos": [
         {
           "imageSource": "/images/innerwheel/suri.png",
@@ -2012,7 +2012,7 @@
     "pageNumber": "86",
     "component": "Profile3By3",
     "data": {
-      "profileHeading": "ASSOCIATION COUNCIL MEMBERS 2024-2025",
+      "profileHeading": "ASSOCIATION COUNCIL MEMBERS 2024-25",
       "imageInfos": [
         {
           "imageSource": "/images/innerwheel/poo.png",
@@ -2129,7 +2129,7 @@
     "pageNumber": "87",
     "component": "ChapterTitle",
     "data": {
-      "profileTitle": "DISTRICT CHAIRMAN CLUB OFFICIAL VISIT"
+      "profileTitle": "DISTRICT CHAIRMAN'S CLUB OFFICIAL VISIT"
     }
   },
   {
@@ -2372,7 +2372,7 @@
     "pageNumber": "92",
     "component": "ChapterTitle",
     "data": {
-      "profileTitle": "Inner Wheel At Glance"
+      "profileTitle": "INNER WHEEL AT GLANCE"
     }
   },
   {
@@ -3866,7 +3866,7 @@
     "pageNumber": "138",
     "component": "ChapterTitle",
     "data": {
-      "profileTitle": "PROTOCOL IN INNERWHEEL"
+      "profileTitle": "PROTOCOL IN INNER WHEEL"
     }
   },
   {
@@ -4227,7 +4227,7 @@
     "pageNumber": "184",
     "component": "ChapterTitle",
     "data": {
-      "profileTitle": "Project Bank"
+      "profileTitle": "PROJECT BANK"
     }
   },
   {
