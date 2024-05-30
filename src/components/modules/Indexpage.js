@@ -1,6 +1,6 @@
 import React from "react";
 import "../style/Indexpage.css";
-function IndexPage({ imagesrc, tableofcontent, title, subtitles }) {
+function IndexPage({ imagesrc, tableofcontent, basepath }) {
   console.log("IndexPage");
 
   const DynamicLink = ({ url, linkText, pageNumber }) => {
@@ -30,8 +30,8 @@ function IndexPage({ imagesrc, tableofcontent, title, subtitles }) {
                     <tr>
                       <td style={{ width: "90%" }}>
                         <DynamicLink
-                          url="/innerwheel"
-                          pageNumber={ele.pageNo + 5}
+                          url={basepath}
+                          pageNumber={ele.pageNo + 6}
                           linkText={ele.subtitle}
                         />
                       </td>

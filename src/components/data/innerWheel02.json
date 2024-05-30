@@ -3130,34 +3130,34 @@
       ],
       "presidents": [
         {
-          "role": "",
-          "name": "",
-          "email": "",
-          "phone": ""
+          "role": "President",
+          "name": "Mrs. Kalpana Avinash Patil",
+          "email": "kalpnapatil111@gmail.com",
+          "phone": "9175075609"
         },
         {
-          "role": "",
-          "name": "",
-          "email": "",
-          "phone": ""
+          "role": "Secretary",
+          "name": "Mrs. Maya Ramchandra Nalvade",
+          "email": "mayanalvade322@gmail.com",
+          "phone": "7498050717"
         },
         {
-          "role": "",
-          "name": "",
-          "email": "",
-          "phone": ""
+          "role": "Treasurer",
+          "name": "Mrs. Sunita Uday Thorat",
+          "email": "sunita.Pranju2008@gmail.com",
+          "phone": "8999293533"
         },
         {
-          "role": "",
-          "name": "",
-          "email": "",
-          "phone": ""
+          "role": "ISO",
+          "name": "Mrs. Dr. Varsha Sandip Kumbhar",
+          "email": "varshakumbhar29@gmail.com",
+          "phone": "9423260719"
         },
         {
-          "role": "",
-          "name": "",
-          "email": "",
-          "phone": ""
+          "role": "Editor",
+          "name": "Mrs. Dr.Vandana Arun Satpute",
+          "email": "vandanasatpute15@gmail.com",
+          "phone": "9960382362"
         }
       ]
     }
