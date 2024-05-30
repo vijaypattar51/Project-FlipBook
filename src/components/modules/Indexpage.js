@@ -17,8 +17,11 @@ function IndexPage({ imagesrc, tableofcontent, title, subtitles }) {
                 {item.subtitles.map((ele, i) => {
                   return (
                     <tr>
-                      <td style={{ width: "90%" }}>{ele.subtitle}</td>
-                      <td> {ele.pageNo}</td>
+                      <td style={{ width: "90%" }}>
+                        <a href="#" {...ele.pageNo}>
+                          {ele.subtitle}
+                        </a>
+                      </td>
                     </tr>
                   );
                 })}
