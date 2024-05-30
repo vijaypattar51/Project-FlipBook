@@ -91,11 +91,11 @@
           "subtitles": [
             {
               "subtitle": "Inner Wheel Prayer",
-              "pageNo": 3
+              "pageNo": 5
             },
             {
               "subtitle": "Founder of Inner Wheel-Mrs. Margarette Oliver Golding",
-              "pageNo": 5
+              "pageNo": 6
             }
           ]
         },
@@ -103,20 +103,20 @@
           "title": "CONTACTS",
           "subtitles": [
             {
-              "subtitle": "ITW Executive Committee",
-              "pageNo": 6
+              "subtitle": "ITW Executive Committee 2024-25",
+              "pageNo": 10
             },
             {
-              "subtitle": "Association Executive Committee 2023-24.",
-              "pageNo": 8
+              "subtitle": "Association Executive Committee 2024-25.",
+              "pageNo": 13
             },
             {
               "subtitle": "District Executive Committee 2023-24",
-              "pageNo": 9
+              "pageNo": 15
             },
             {
               "subtitle": "District CCCC Committee.",
-              "pageNo": 13
+              "pageNo": 18
             }
           ]
         },
@@ -124,65 +124,68 @@
           "title": "PROFILES & MESSAGES",
           "subtitles": [
             {
-              "subtitle": "Profile of IW President-Trish Douglas.",
-              "pageNo": 6
+              "subtitle": "Profile of IIW President",
+              "pageNo": 20
             },
             {
-              "subtitle": "Message by IW President-Trish Douglas",
-              "pageNo": 8
+              "subtitle": "Message by IIW President",
+              "pageNo": 24
             },
             {
-              "subtitle": "Profile of Association President-Preeti Gugnani",
-              "pageNo": 9
+              "subtitle": "Profile of Association President",
+              "pageNo": 30
             },
             {
-              "subtitle": "Proffle of District Chairman-Vaishali Lokhande.",
-              "pageNo": 13
+              "subtitle": "Message by Association President",
+              "pageNo": 32
             },
             {
-              "subtitle": "Message by Association President-Preeti Gugnani..",
-              "pageNo": 13
+              "subtitle": "Profile of District Chairman",
+              "pageNo": 34
             },
             {
-              "subtitle": "Message by District Chairman-Vaishali Lokhande.",
-              "pageNo": 13
+              "subtitle": "Message by District Chairman",
+              "pageNo": 36
             },
             {
               "subtitle": "Message by Rotary District Governor.",
-              "pageNo": 13
-            },
-            {
-              "subtitle": "Association President Goals",
-              "pageNo": 13
-            },
-            {
-              "subtitle": "Key Persons of District Events.",
-              "pageNo": 13
-            },
-            {
-              "subtitle": "District Events 2023-24",
-              "pageNo": 13
-            },
-            {
-              "subtitle": "District Chairman 2023-24",
-              "pageNo": 13
-            },
-            {
-              "subtitle": "Association Council Members 2023-24.",
-              "pageNo": 13
+              "pageNo": 39
             }
           ]
         },
         {
-          "title": "DISTRICT CHAIRMAN'S VISIT",
+          "title": "IIW THEME AND GOALS",
           "subtitles": [
             {
-              "subtitle": "District Chairman's Official Visits to Clube",
-              "pageNo": 3
-            },
+              "subtitle": "IIW Theme",
+              "pageNo": 41
+            }
+          ]
+        },
+        {
+          "title": "ASSOCIATION THEME AND GOAL",
+          "subtitles": [
             {
-              "subtitle": "Checklist for clubs for District Chairman's Visit",
-              "pageNo": 5
+              "subtitle": "Association Presidents Goals.",
+              "pageNo": 47
+            }
+          ]
+        },
+        {
+          "title": "ROADMAP TO SERVICE",
+          "subtitles": [
+            {
+              "subtitle": "Roadmap To Service",
+              "pageNo": 58
+            }
+          ]
+        },
+        {
+          "title": "NATIONAL EVENTS 2024-25",
+          "subtitles": [
+            {
+              "subtitle": "National Events 2024-25",
+              "pageNo": 68
             }
           ]
         }
@@ -196,105 +199,106 @@
       "imagesrc": "/images/innerwheel/Group 302.png",
       "tableofcontent": [
         {
-          "title": "INNER WHEEL AT A GLANCE",
+          "title": "DISTRICT EVENTS 2024-25",
           "subtitles": [
             {
-              "subtitle": "IW Past President's & Themes.",
-              "pageNo": 6
+              "subtitle": "District Events And Key Persons Of 2024-25",
+              "pageNo": 74
             },
             {
-              "subtitle": "Post Association President's of India.",
-              "pageNo": 8
+              "subtitle": "District Chairman 2024-25",
+              "pageNo": 79
             },
             {
-              "subtitle": "Post District Chairman of District 317.",
-              "pageNo": 9
-            },
-            {
-              "subtitle": "International inner Wheel Conventions",
-              "pageNo": 13
-            },
-            {
-              "subtitle": "Association of W Districts in india.",
-              "pageNo": 13
-            },
-            {
-              "subtitle": "Triennial Conferences",
-              "pageNo": 13
-            },
-            {
-              "subtitle": "Membership Statistics..",
-              "pageNo": 13
-            },
-            {
-              "subtitle": "District 317-State Wise Revenue District Wise Clubs.",
-              "pageNo": 13
+              "subtitle": "Association Council Members 2024-25",
+              "pageNo": 83
             }
           ]
         },
         {
-          "title": "INNER WHEEL AT A GLANCE",
+          "title": "DISTRICT CHAIRMAN'S CLUB OFFICIAL VISIT",
           "subtitles": [
             {
-              "subtitle": "What is Inner Wheel?",
-              "pageNo": 6
+              "subtitle": "District Chairman's Visit With Your Clubs ",
+              "pageNo": 87
             },
             {
-              "subtitle": "Significance of Inner Wheel Emblem..",
-              "pageNo": 8
+              "subtitle": "Checklist For Clubs For District Chairman's Visit",
+              "pageNo": 89
+            }
+          ]
+        },
+        {
+          "title": "INNER WHEEL AT GLANCE",
+          "subtitles": [
+            {
+              "subtitle": "Past IIW Presidents And Themes",
+              "pageNo": 92
+            },
+            {
+              "subtitle": "Past Association Presidents Of India",
+              "pageNo": 96
+            },
+            {
+              "subtitle": "The Architects Of IIW District-317",
+              "pageNo": 98
+            },
+            {
+              "subtitle": "International IW Conventions ",
+              "pageNo": 105
+            },
+            {
+              "subtitle": "Triennial Conferences ",
+              "pageNo": 106
+            },
+            {
+              "subtitle": "Association Of IW Districts In India",
+              "pageNo": 107
+            },
+            {
+              "subtitle": "Membership Statistics",
+              "pageNo": 109
+            }
+          ]
+        },
+        {
+          "title": "KNOW YOUR INNER WHEEL ",
+          "subtitles": [
+            {
+              "subtitle": "What Is Inner Wheel? ",
+              "pageNo": 114
+            },
+            {
+              "subtitle": "Why  Join Inner Wheel? ",
+              "pageNo": 115
+            },
+            {
+              "subtitle": "Significance Of 10th January",
+              "pageNo": 117
+            },
+            {
+              "subtitle": "Significance Of Inner Wheel Embel ",
+              "pageNo": 118
             },
             {
               "subtitle": "Flashback",
-              "pageNo": 9
+              "pageNo": 120
             },
             {
-              "subtitle": "Glimpses of Inner Wheel",
-              "pageNo": 13
+              "subtitle": "Glimpses Of Inner Wheel History",
+              "pageNo": 122
             },
             {
-              "subtitle": "Journey of Inner Wheel...",
-              "pageNo": 13
+              "subtitle": "Journey In Inner Wheel",
+              "pageNo": 127
             },
             {
-              "subtitle": "Journey of IIW District 317..",
-              "pageNo": 13
+              "subtitle": "Journey In Inner Wheel District-317 ",
+              "pageNo": 130
             },
             {
-              "subtitle": "Inner Wheel Abbreviations.",
-              "pageNo": 13
-            },
-            {
-              "subtitle": "Hierarchy of Inner Wheel",
-              "pageNo": 13
-            },
-            {
-              "subtitle": "Who can become a member?",
-              "pageNo": 13
-            }
-          ]
-        },
-        {
-          "title": "PROTOCOL IN INNER WHEEL",
-          "subtitles": [
-            {
-              "subtitle": "Protocol Classification.",
-              "pageNo": 6
-            },
-            {
-              "subtitle": "Seating arrangements at various meetings",
-              "pageNo": 8
-            },
-            {
-              "subtitle": "Addressing the Inner Wheel Dignitaries",
-              "pageNo": 9
-            },
-            {
-              "subtitle": "Protocols of Meetings",
-              "pageNo": 3
-            },
-            {
-              "subtitle": "Certain Facts for your attention...",
-              "pageNo": 5
+              "subtitle": "Inner Whhel Abbrevations ",
+              "pageNo": 132
             }
           ]
         }
@@ -311,103 +315,174 @@
           "title": "",
           "subtitles": [
             {
-              "subtitle": "Induction of New Members & Welcome Oath",
-              "pageNo": 5
+              "subtitle": "Hierarchy Of Inner Wheel",
+              "pageNo": 133
+            },
+            {
+              "subtitle": "Who Can Become a Member? ",
+              "pageNo": 133
             }
           ]
         },
         {
-          "title": "SAMPLE FORMATS & AGENDAS",
+          "title": "PROTOCOL IN INNER WHEEL",
           "subtitles": [
             {
-              "subtitle": "Club Bonner & Club Flag ",
-              "pageNo": 6
+              "subtitle": "Protocol Classification ",
+              "pageNo": 138
             },
             {
-              "subtitle": "Club Letterhead ",
-              "pageNo": 8
+              "subtitle": "Seating Arrangements At Various Meeting",
+              "pageNo": 139
             },
             {
-              "subtitle": "Club Envelope..",
-              "pageNo": 9
+              "subtitle": "Addressing The Inner Wheel Dignitaries",
+              "pageNo": 141
             },
             {
-              "subtitle": "Invitation for installation...",
-              "pageNo": 13
+              "subtitle": "Protocol During Meetings",
+              "pageNo": 143
             },
             {
-              "subtitle": "Agenda for Annual General Meeting ",
-              "pageNo": 13
+              "subtitle": "Certain Facts For Your Attention",
+              "pageNo": 145
+            },
+
+            {
+              "subtitle": "Welcome Ooath TO New Member",
+              "pageNo": 147
             },
             {
-              "subtitle": "Agenda for Installation Ceremony..",
-              "pageNo": 13
-            },
-            {
-              "subtitle": "Agenda for Club EC Meeting ",
-              "pageNo": 13
-            },
-            {
-              "subtitle": "Agenda for GB Meeting ",
-              "pageNo": 13
-            },
-            {
-              "subtitle": "Agenda for District Chairman's Visit.",
-              "pageNo": 13
-            },
-            {
-              "subtitle": "Charter Presentation Function Agenda.",
-              "pageNo": 13
-            },
-            {
-              "subtitle": "Elections in Inner Wheel",
-              "pageNo": 13
+              "subtitle": "Membership Form",
+              "pageNo": 147
             }
           ]
         },
         {
-          "title": "GUIDELINES, ROLES, RESPONSIBILITIES OF CLUB OFFICIALS",
+          "title": "SAMPLE FORMATS AND AGENDAS",
           "subtitles": [
             {
-              "subtitle": "Guidelines for Club President.",
-              "pageNo": 6
+              "subtitle": "Club Banner And Club Flag ",
+              "pageNo": 149
             },
             {
-              "subtitle": "Quidelines for Club Vice President",
-              "pageNo": 8
+              "subtitle": "Club Letter Head",
+              "pageNo": 150
             },
             {
-              "subtitle": "Guidelines for Club Secretary",
-              "pageNo": 9
+              "subtitle": "Club Envelop",
+              "pageNo": 151
             },
             {
-              "subtitle": "Guidelines for Club Treasurer..",
-              "pageNo": 13
+              "subtitle": "Invitation For Installation",
+              "pageNo": 152
             },
             {
-              "subtitle": "Format for Bank Resolutions.....",
-              "pageNo": 13
+              "subtitle": "Invitation For Chairman's Official Visit",
+              "pageNo": 153
+            },
+
+            {
+              "subtitle": "Agenda's For Installation Ceremony",
+              "pageNo": 156
             },
             {
-              "subtitle": "Guidelines for Club ISO",
-              "pageNo": 13
+              "subtitle": "Agenda's For Club Executive Committee Meeting ",
+              "pageNo": 157
             },
             {
-              "subtitle": "Club Correspondent/Editor..",
-              "pageNo": 13
+              "subtitle": "Agenda's For General Body Meeting",
+              "pageNo": 158
             },
             {
-              "subtitle": "Month Wise Project Diary.",
-              "pageNo": 13
+              "subtitle": "Agenda's For District Chairman's Visit ",
+              "pageNo": 159
+            },
+            {
+              "subtitle": "Agenda's For Charter Presentation Function (New Club)",
+              "pageNo": 160
+            },
+            {
+              "subtitle": "Election Importance And Procedure",
+              "pageNo": 162
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "pageNumber": "4",
+    "component": "Indexpage",
+    "data": {
+      "imagesrc": "/images/innerwheel/Group 302.png",
+      "tableofcontent": [
+        {
+          "title": "GUIDELICES,ROLES AND RESPONSIBILITIES OF CLUB OFFICIALS",
+          "subtitles": [
+            {
+              "subtitle": "Club President",
+              "pageNo": 171
+            },
+            {
+              "subtitle": "Club Vice President/IIP",
+              "pageNo": 173
+            },
+            {
+              "subtitle": "Club Secretary",
+              "pageNo": 173
+            },
+            {
+              "subtitle": "Reporting Format",
+              "pageNo": 174
+            },
+            {
+              "subtitle": "Club Treasurer",
+              "pageNo": 175
+            },
+
+            {
+              "subtitle": "Format For Dues",
+              "pageNo": 179
+            },
+            {
+              "subtitle": "Format For Bank Resolutions ",
+              "pageNo": 180
+            },
+            {
+              "subtitle": "Club ISO ",
+              "pageNo": 181
+            },
+            {
+              "subtitle": "Club Correspondent/ Editor ",
+              "pageNo": 182
             }
           ]
         },
         {
-          "title": "CLUB DETAILS IN THE DISTRICT 317",
+          "title": "PROJECT BANK",
           "subtitles": [
             {
-              "subtitle": "Club-wise Officials",
-              "pageNo": 6
+              "subtitle": "Important Days And Projects",
+              "pageNo": 183
+            }
+          ]
+        },
+        {
+          "title": "MONTH-WISE PROJECT DIARY",
+          "subtitles": [
+            {
+              "subtitle": "Projects For The Year 2024-25",
+              "pageNo": 197
+            }
+          ]
+        },
+        {
+          "title": "CLUB LEADERS IN THE DISTRICT-317 2024-25 ",
+          "subtitles": [
+            {
+              "subtitle": "Club-Wise Officials",
+              "pageNo": 213
             }
           ]
         }
@@ -416,14 +491,14 @@
   },
 
   {
-    "pageNumber": "4",
+    "pageNumber": "5",
     "component": "ChapterTitle",
     "data": {
       "profileTitle": "PARTICULARS"
     }
   },
   {
-    "pageNumber": "5",
+    "pageNumber": "6",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "Inner Wheel Prayer",
@@ -431,7 +506,7 @@
     }
   },
   {
-    "pageNumber": "6",
+    "pageNumber": "7",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "इनरव्हील प्रार्थना",
@@ -439,7 +514,7 @@
     }
   },
   {
-    "pageNumber": "7",
+    "pageNumber": "8",
     "component": "SingleImageProfile",
     "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
     "data": {
@@ -451,7 +526,7 @@
     }
   },
   {
-    "pageNumber": "8",
+    "pageNumber": "9",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
@@ -459,28 +534,28 @@
     }
   },
   {
-    "pageNumber": "9",
+    "pageNumber": "10",
     "component": "ChapterTitle",
     "data": {
       "profileTitle": "CONTACTS"
     }
   },
   {
-    "pageNumber": "10",
+    "pageNumber": "11",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<img src='images/innerwheel/page 07.jpg'alt='t' style='height:450px;width:400px;'/>"
     }
   },
   {
-    "pageNumber": "11",
+    "pageNumber": "12",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<img src='images/innerwheel/page08.jpg'alt='t' style='height:450px;width:400px;'/>"
     }
   },
   {
-    "pageNumber": "12",
+    "pageNumber": "13",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "INTERNATIONAL GOVERNING BODY",
@@ -488,7 +563,7 @@
     }
   },
   {
-    "pageNumber": "13",
+    "pageNumber": "14",
     "component": "FourBy1Data",
     "data": {
       "pageTitle": "Association Executive Committee 2024-25",
@@ -521,7 +596,7 @@
     }
   },
   {
-    "pageNumber": "14",
+    "pageNumber": "15",
     "component": "FourBy1Data",
     "data": {
       "pageTitle": "Association Executive Committee 2024-25",
@@ -549,7 +624,7 @@
   },
 
   {
-    "pageNumber": "15",
+    "pageNumber": "16",
     "component": "FourBy1Data",
     "data": {
       "pageTitle": "District Executive Committee 2024-25",
@@ -582,7 +657,7 @@
     }
   },
   {
-    "pageNumber": "16",
+    "pageNumber": "17",
     "component": "FourBy1Data",
     "data": {
       "pageTitle": "District Executive Committee 2024-25",
@@ -615,7 +690,7 @@
     }
   },
   {
-    "pageNumber": "17",
+    "pageNumber": "18",
     "component": "FourBy1Data",
     "data": {
       "pageTitle": "District Executive Committee 2024-25",
@@ -630,7 +705,7 @@
     }
   },
   {
-    "pageNumber": "18",
+    "pageNumber": "19",
     "component": "OnebyFourProfile",
     "data": {
       "pageHeader": "District Constitutional & Credential Committee",
@@ -684,14 +759,14 @@
     }
   },
   {
-    "pageNumber": "19",
+    "pageNumber": "20",
     "component": "ChapterTitle",
     "data": {
       "profileTitle": "Profiles & Messages"
     }
   },
   {
-    "pageNumber": "20",
+    "pageNumber": "21",
     "component": "SingleImageProfile",
     "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
     "data": {
@@ -703,7 +778,7 @@
     }
   },
   {
-    "pageNumber": "21",
+    "pageNumber": "22",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
@@ -711,7 +786,7 @@
     }
   },
   {
-    "pageNumber": "22",
+    "pageNumber": "23",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
@@ -719,7 +794,7 @@
     }
   },
   {
-    "pageNumber": "23",
+    "pageNumber": "24",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
@@ -727,7 +802,7 @@
     }
   },
   {
-    "pageNumber": "24",
+    "pageNumber": "25",
     "component": "SingleImageProfile",
     "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
     "data": {
@@ -739,7 +814,7 @@
     }
   },
   {
-    "pageNumber": "25",
+    "pageNumber": "26",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
@@ -747,14 +822,14 @@
     }
   },
   {
-    "pageNumber": "26",
+    "pageNumber": "27",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<p> I am sure under your guidance all your clubs and its members would excel in serving the humanity. Thank you all in advance for resonating in the hearts of humanity. </p><p><b>Mamta Gupta </b></p><p>President </p><p>International Inner Wheel </p>"
     }
   },
   {
-    "pageNumber": "27",
+    "pageNumber": "28",
     "component": "SingleImageProfile",
     "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
     "data": {
@@ -766,7 +841,7 @@
     }
   },
   {
-    "pageNumber": "28",
+    "pageNumber": "29",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
@@ -774,7 +849,7 @@
     }
   },
   {
-    "pageNumber": "29",
+    "pageNumber": "30",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
@@ -783,7 +858,7 @@
   },
 
   {
-    "pageNumber": "30",
+    "pageNumber": "31",
     "component": "SingleImageProfile",
     "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
     "data": {
@@ -795,7 +870,7 @@
     }
   },
   {
-    "pageNumber": "31",
+    "pageNumber": "32",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
@@ -803,7 +878,7 @@
     }
   },
   {
-    "pageNumber": "32",
+    "pageNumber": "33",
     "component": "SingleImageProfile",
     "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
     "data": {
@@ -815,14 +890,14 @@
     }
   },
   {
-    "pageNumber": "33",
+    "pageNumber": "34",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<p>Lets eschew the “I” and truly serve together as a team to build better future for our Clubs, Districts and our organizations. </p> <p>Get set to embark on a journey of a lifetime, an opportunity not to be missed and display your leadership with humility and simplicity. </p><p>Combined with Inner Wheel’s core values of friendship, Personal service and International understanding I believe integrity, diversity and leadership to be the Inner Wheel masterplan for the future. </p> <p>I look forward to us working together Celebrating Life, Celebrating Inner Wheel to ensure the continued success for our great organization. </p> <p>I am sure you will enjoy and take pride in being at the helm of your prestigious District. God bless you. </p> <p>Wish you a happening Inner Wheel year ahead !!!!!</p> <p>With Warm greetings</p> <p>Sunita Jain</p>"
     }
   },
   {
-    "pageNumber": "34",
+    "pageNumber": "35",
     "component": "SingleImageProfile",
     "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
     "data": {
@@ -834,7 +909,7 @@
     }
   },
   {
-    "pageNumber": "35",
+    "pageNumber": "36",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
@@ -842,7 +917,7 @@
     }
   },
   {
-    "pageNumber": "36",
+    "pageNumber": "37",
     "component": "SingleImageProfile",
     "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
     "data": {
@@ -854,7 +929,7 @@
     }
   },
   {
-    "pageNumber": "37",
+    "pageNumber": "38",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
@@ -862,7 +937,7 @@
     }
   },
   {
-    "pageNumber": "38",
+    "pageNumber": "39",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
@@ -870,7 +945,7 @@
     }
   },
   {
-    "pageNumber": "39",
+    "pageNumber": "40",
     "component": "SingleImageProfile",
     "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
     "data": {
@@ -882,42 +957,35 @@
     }
   },
   {
-    "pageNumber": "40",
+    "pageNumber": "41",
     "component": "ChapterTitle",
     "data": {
       "profileTitle": "IIW Theme & Goals"
     }
   },
   {
-    "pageNumber": "41",
+    "pageNumber": "42",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<img src='/images/innerwheel/iiwpresident1.jpg' alt='E' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
     }
   },
   {
-    "pageNumber": "42",
+    "pageNumber": "43",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<img src='/images/innerwheel/iiwpresident2.jpg' alt='E' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
     }
   },
   {
-    "pageNumber": "43",
+    "pageNumber": "44",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<img src='/images/innerwheel/iiwpresident3.jpg' alt='E' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
     }
   },
   {
-    "pageNumber": "44",
-    "component": "ChapterTitle",
-    "data": {
-      "profileTitle": " IIW Theme"
-    }
-  },
-  {
-    "pageNumber": "1",
+    "pageNumber": "45",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "IIW Theme",
@@ -925,7 +993,7 @@
     }
   },
   {
-    "pageNumber": "2",
+    "pageNumber": "46",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
@@ -933,189 +1001,175 @@
     }
   },
   {
-    "pageNumber": "44",
+    "pageNumber": "47",
     "component": "ChapterTitle",
     "data": {
       "profileTitle": "Association Theme & Goals"
     }
   },
   {
-    "pageNumber": "45",
+    "pageNumber": "48",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<img src='/images/innerwheel/goalstitle.jpg' alt='C' style='display: block; height: 450px;width: 435px;  margin-left:-25px;'/>"
     }
   },
   {
-    "pageNumber": "46",
+    "pageNumber": "49",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<img src='/images/innerwheel/goalc1.png' alt='C' style='display: block; height: 450px;width: 435px;  margin-left:-25px;'/>"
     }
   },
   {
-    "pageNumber": "47",
+    "pageNumber": "50",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<img src='/images/innerwheel/goalc2.png' alt='E' style='display: block; height: 450px;width: 435px;  margin-left:-25px;'/>"
     }
   },
   {
-    "pageNumber": "48",
+    "pageNumber": "51",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<img src='/images/innerwheel/goalc3.png' alt='L' style='display: block; height: 450px;width: 435px;  margin-left:-25px;'/>"
     }
   },
   {
-    "pageNumber": "49",
+    "pageNumber": "52",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<img src='/images/innerwheel/goalc4.png' alt='E' style='display: block; height: 450px; width: 435px; margin-left:-25px;'/>"
     }
   },
   {
-    "pageNumber": "50",
+    "pageNumber": "53",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<img src='/images/innerwheel/goalc5.png' alt='B' style='display: block; height: 450px;width: 435px; margin-left:-25px;'/>"
     }
   },
   {
-    "pageNumber": "51",
+    "pageNumber": "54",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<img src='/images/innerwheel/goalc6.png' alt='R' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
     }
   },
   {
-    "pageNumber": "52",
+    "pageNumber": "55",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<img src='/images/innerwheel/goalc7.png' alt='A' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
     }
   },
   {
-    "pageNumber": "53",
+    "pageNumber": "56",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<img src='/images/innerwheel/goalc8.png' alt='T' style='display: block; height: 450px;width: 435px;  margin-left:-28px;'/>"
     }
   },
   {
-    "pageNumber": "54",
+    "pageNumber": "57",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<img src='/images/innerwheel/goalc9.png' alt='E' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
     }
   },
   {
-    "pageNumber": "55",
+    "pageNumber": "58",
     "component": "ChapterTitle",
     "data": {
       "profileTitle": "Roadmap to Service"
     }
   },
   {
-    "pageNumber": "56",
+    "pageNumber": "59",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<img src='/images/innerwheel/roadmap1.jpg' alt='A' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
     }
   },
   {
-    "pageNumber": "57",
+    "pageNumber": "60",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<img src='/images/innerwheel/roadmap2.jpg' alt='B' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
     }
   },
   {
-    "pageNumber": "58",
+    "pageNumber": "61",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<img src='/images/innerwheel/roadmap3.jpg' alt='C' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
     }
   },
   {
-    "pageNumber": "59",
+    "pageNumber": "62",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<img src='/images/innerwheel/roadmap4.jpg' alt='D' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
     }
   },
   {
-    "pageNumber": "60",
+    "pageNumber": "63",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<img src='/images/innerwheel/roadmap5.jpg' alt='E' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
     }
   },
   {
-    "pageNumber": "61",
+    "pageNumber": "64",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<img src='/images/innerwheel/roadmap6.jpg' alt='F' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
     }
   },
   {
-    "pageNumber": "62",
+    "pageNumber": "65",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<img src='/images/innerwheel/roadmap7.jpg' alt='G' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
     }
   },
   {
-    "pageNumber": "63",
+    "pageNumber": "66",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<img src='/images/innerwheel/roadmap8.jpg' alt='H' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
     }
   },
   {
-    "pageNumber": "64",
+    "pageNumber": "67",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<img src='/images/innerwheel/roadmap9.jpg' alt='I' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
     }
   },
   {
-    "pageNumber": "65",
+    "pageNumber": "68",
     "component": "ChapterTitle",
     "data": {
       "profileTitle": "NATIONAL EVENTS <br> 2024-25"
     }
   },
   {
-    "pageNumber": "66",
+    "pageNumber": "69",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<img src='/images/innerwheel/nationalevent1.png' alt='' style='display: block; height: 450px;width: 435px;  margin-left:-25px; '>"
+      "pageText": "<img src='/images/innerwheel/conference.jpeg' alt='' style='display: block; height: 445px;width: 435px;  margin-left:-25px; '>"
     }
   },
   {
-    "pageNumber": "67",
+    "pageNumber": "70",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<img src='/images/innerwheel/nationalevent2.png' alt='' style='display: block; height: 470px;width: 435px;  margin-left:-25px; '>"
     }
   },
   {
-    "pageNumber": "68",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageText": "<img src='/images/innerwheel/nationalevent3.png' alt='' style='display: block; height: 450px;width: 435px;  margin-left:-25px; '>"
-    }
-  },
-  {
-    "pageNumber": "69",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageText": "<img src='/images/innerwheel/events.jpg' alt='' style='display: block; height: 450px;width: 435px;  margin-left:-25px; '>"
-    }
-  },
-  {
-    "pageNumber": "70",
+    "pageNumber": "71",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<img src='/images/innerwheel/events.jpg' alt='' style='display: block; height: 450px;width: 435px;  margin-left:-25px; '>"
@@ -1123,14 +1177,29 @@
   },
 
   {
-    "pageNumber": "71",
+    "pageNumber": "72",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<img src='/images/innerwheel/northzone.jpeg' alt='' style='display: block; height: 450px;width: 435px;  margin-left:-25px; '>"
+    }
+  },
+  {
+    "pageNumber": "73",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<img src='/images/innerwheel/southzone.jpeg' alt='' style='display: block; height: 450px;width: 435px;  margin-left:-25px; '>"
+    }
+  },
+
+  {
+    "pageNumber": "74",
     "component": "ChapterTitle",
     "data": {
       "profileTitle": "DISTRICT EVENTS OF 2024-25"
     }
   },
   {
-    "pageNumber": "72",
+    "pageNumber": "75",
     "component": "Profile2BY2",
     "data": {
       "imageInfos": [
@@ -1172,7 +1241,7 @@
   },
 
   {
-    "pageNumber": "73",
+    "pageNumber": "76",
     "component": "Profile2BY2",
     "data": {
       "imageInfos": [
@@ -1213,7 +1282,7 @@
     }
   },
   {
-    "pageNumber": "74",
+    "pageNumber": "77",
     "component": "Profile2BY2",
     "data": {
       "imageInfos": [
@@ -1263,7 +1332,7 @@
     }
   },
   {
-    "pageNumber": "75",
+    "pageNumber": "78",
     "component": "Profile2BY2",
     "data": {
       "imageInfos": [
@@ -1305,7 +1374,7 @@
     }
   },
   {
-    "pageNumber": "76",
+    "pageNumber": "79",
     "component": "Profile2BY2",
     "data": {
       "imageInfos": [
@@ -1347,14 +1416,14 @@
   },
 
   {
-    "pageNumber": "77",
+    "pageNumber": "80",
     "component": "ChapterTitle",
     "data": {
       "profileTitle": "DISTRICT CHAIRMAN 2024-25"
     }
   },
   {
-    "pageNumber": "78",
+    "pageNumber": "81",
     "component": "Profile3By3",
     "data": {
       "profileHeading": "DISTRICT CHAIRMAN 2024-25",
@@ -1472,7 +1541,7 @@
   },
 
   {
-    "pageNumber": "79",
+    "pageNumber": "82",
     "component": "Profile3By3",
     "data": {
       "profileHeading": "DISTRICT CHAIRMAN 2024-25",
@@ -1589,7 +1658,7 @@
     }
   },
   {
-    "pageNumber": "80",
+    "pageNumber": "83",
     "component": "Profile3By3",
     "data": {
       "profileHeading": "DISTRICT CHAIRMAN 2024-25",
@@ -1706,7 +1775,7 @@
     }
   },
   {
-    "pageNumber": "178",
+    "pageNumber": "84",
     "component": "Profile3By3",
     "data": {
       "profileHeading": "ASSOCIATION COUNCIL MEMBERS 2024-2025",
@@ -1823,7 +1892,7 @@
     }
   },
   {
-    "pageNumber": "179",
+    "pageNumber": "85",
     "component": "Profile3By3",
     "data": {
       "profileHeading": "ASSOCIATION COUNCIL MEMBERS 2024-2025",
@@ -1940,7 +2009,7 @@
     }
   },
   {
-    "pageNumber": "180",
+    "pageNumber": "86",
     "component": "Profile3By3",
     "data": {
       "profileHeading": "ASSOCIATION COUNCIL MEMBERS 2024-2025",
@@ -2057,14 +2126,14 @@
     }
   },
   {
-    "pageNumber": "39",
+    "pageNumber": "87",
     "component": "ChapterTitle",
     "data": {
       "profileTitle": "DISTRICT CHAIRMAN CLUB OFFICIAL VISIT"
     }
   },
   {
-    "pageNumber": "70",
+    "pageNumber": "88",
     "component": "FourColumnTable",
     "data": {
       "profileTitle": "DISTRICT CHAIRMAN'S OFFICIAL VISITS TO CLUBS",
@@ -2153,7 +2222,7 @@
     }
   },
   {
-    "pageNumber": "71",
+    "pageNumber": "89",
     "component": "FourColumnTable",
     "data": {
       "profileTitle": "DISTRICT CHAIRMAN'S OFFICIAL VISITS TO CLUBS",
@@ -2261,7 +2330,7 @@
     }
   },
   {
-    "pageNumber": "72",
+    "pageNumber": "90",
     "component": "TextWithPoints",
     "data": {
       "pageTitle": "CHECK LIST FOR CLUBS FOR DISTRICT",
@@ -2281,7 +2350,7 @@
     }
   },
   {
-    "pageNumber": "73",
+    "pageNumber": "91",
     "component": "TextWithPoints",
     "data": {
       "pageTitle": "CHECK LIST FOR CLUBS FOR DISTRICT",
@@ -2300,14 +2369,14 @@
     }
   },
   {
-    "pageNumber": "74",
+    "pageNumber": "92",
     "component": "ChapterTitle",
     "data": {
       "profileTitle": "Inner Wheel At Glance"
     }
   },
   {
-    "pageNumber": "76",
+    "pageNumber": "93",
     "component": "FourColumnTable",
     "data": {
       "profileTitle": "IIW PAST PRESIDENT'S & THEMES",
@@ -2401,7 +2470,7 @@
     }
   },
   {
-    "pageNumber": "77",
+    "pageNumber": "94",
     "component": "FourColumnTable",
     "data": {
       "profileTitle": "IIW PAST PRESIDENT'S & THEMES",
@@ -2489,7 +2558,7 @@
     }
   },
   {
-    "pageNumber": "78",
+    "pageNumber": "95",
     "component": "FourColumnTable",
     "data": {
       "profileTitle": "IIW PAST PRESIDENT'S & THEMES",
@@ -2601,7 +2670,7 @@
     }
   },
   {
-    "pageNumber": "79",
+    "pageNumber": "96",
     "component": "FourColumnTable",
     "data": {
       "profileTitle": "IIW PAST PRESIDENT'S & THEMES",
@@ -2684,7 +2753,7 @@
   },
 
   {
-    "pageNumber": "80",
+    "pageNumber": "97",
     "component": "FiveColumnTable",
     "data": {
       "profileTitle": "PAST ASSOCIATION PRESIDENT'S OF INDIA",
@@ -2855,7 +2924,7 @@
     }
   },
   {
-    "pageNumber": "81",
+    "pageNumber": "98",
     "component": "FiveColumnTable",
     "data": {
       "profileTitle": "PAST ASSOCIATION PRESIDENT'S OF INDIA",
@@ -3042,7 +3111,7 @@
   },
 
   {
-    "pageNumber": "82",
+    "pageNumber": "99",
     "component": "FiveColumnTable",
     "data": {
       "profileTitle": "PAST DISTRICT CHAIRMAN OF DISTRICT 317",
@@ -3115,7 +3184,28 @@
     }
   },
   {
-    "pageNumber": "84",
+    "pageNumber": "100",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": ""
+    }
+  },
+  {
+    "pageNumber": "101",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": ""
+    }
+  },
+  {
+    "pageNumber": "102",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": ""
+    }
+  },
+  {
+    "pageNumber": "103",
     "component": "FiveColumnTable",
     "data": {
       "profileTitle": "PAST DISTRICT CHAIRMAN OF DISTRICT 317",
@@ -3180,7 +3270,7 @@
     }
   },
   {
-    "pageNumber": "85",
+    "pageNumber": "104",
     "component": "FiveColumnTable",
     "data": {
       "profileTitle": "PAST DISTRICT CHAIRMAN OF DISTRICT 317",
@@ -3232,7 +3322,7 @@
     }
   },
   {
-    "pageNumber": "86",
+    "pageNumber": "105",
     "component": "FiveColumnTable",
     "data": {
       "profileTitle": "PAST DISTRICT CHAIRMAN OF DISTRICT 317",
@@ -3269,38 +3359,9 @@
       ]
     }
   },
+
   {
-    "pageNumber": "87",
-    "component": "MapandCard",
-    "data": {
-      "profileTitle": ""
-    }
-  },
-  {
-    "pageNumber": "88",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageTitle": "Map of IW District 317 ",
-      "pageText": "<img src='/images/innerwheel/map.png' alt='A' style='display: block;height: 350px;width: 400px;  margin-left:-25px; background:gray;'/><p>District 317 comprises of Northern part of Karnataka,Southern part of Maharashtra and entire State of Goa with members from 62 clubs</p>"
-    }
-  },
-  {
-    "pageNumber": "89",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageTitle": "INNER WHEEL DISTRICT 317-STATE WISE REVENUE DISTRICT WISE CLUBS ",
-      "pageText": "<img src='/images/innerwheel/table1.png' alt='A' style='display: block;height: 400px;width: 400px;  margin-left:-25px; background:gray;/'>"
-    }
-  },
-  {
-    "pageNumber": "90",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageText": "<img src='/images/innerwheel/table2.png' alt='A' style='display: block;height: 450px;width: 400px;  margin-left:-25px; background:gray;/'>"
-    }
-  },
-  {
-    "pageNumber": "181",
+    "pageNumber": "106",
     "component": "FourColumnTable",
     "data": {
       "profileTitle": "INTERNATIONAL INNER WHEEL CONVENTIONS",
@@ -3424,22 +3485,7 @@
     }
   },
   {
-    "pageNumber": "182",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageTitle": "Association of IW Districts in India",
-      "pageText": "<p>Associations were formed in the year 1976 & affiliated to International Inner Wheel comprising of all the Inner Wheel Clubs spread in 27 Inner Wheel Districts all over India.</p> <style>table { border-collapse: collapse; width: 100%; } th, td { border: 1px solid black; padding: 0px; padding-left:5px } th { background-color: #f2f2f2; }</style><table > <tr> <td>District 298</td> <td>Tamil Nadu,Pondicherry</td> </tr> <tr> <td>District 301</td> <td>Delhi,Haryana,Uttar Pradesh</td> </tr> <tr> <td>District 302</td> <td>Andhra Pradesh</td> </tr> <tr> <td>District 303</td> <td>Maharashtra</td> </tr> <tr> <td>District 304</td> <td>Madhya Pradesh,Gujarat</td> </tr> <tr> <td>District 305</td> <td>Madhya Pradesh,Rajasthan, Gujarat</td> </tr> <tr> <td>District 306</td> <td>Gujarat,Maharashtra,Daman&Diu</td> </tr> <tr> <td>District 307</td> <td>Punjab,Himachal Pradesh,J&K</td> </tr> <tr> <td>District 308</td> <td>Chandigarh,Haryana,Himachal Pradesh,Punjab,Uttar Pradesh,Uttarakhand</td> </tr> <tr> <td>district 309</td> <td>Haryana,Punjab,Rajasthan</td> </tr> <tr> <td>District 310</td> <td>Uttar Pradesh</td> </tr> <tr> <td>District 311</td> <td>Uttar Pradesh,Uttarakhand</td> </tr> <tr> <td>District 312</td> <td>Uttar Pradesh,Madhya Pradesh</td> </tr> <tr> <td>District 313</td> <td>Maharashtra</td> </tr> <tr> <td>Dristrict 314</td> <td>Maharashtra</td> </tr> <tr> <td>District 315</td> <td>Andhra Pradesh</td> </tr> <tr> <td>District 316</td> <td>Karnataka,Andhra Pradesh</td> </tr> <tr> <td>District 317</td> <td>Karnataka,Maharashtra,Goa</td> </tr> <tr> <td>District 318</td> <td>Karnataka</td> </tr> <tr> <td>District 319</td> <td>Karnataka,Andhra Pradesh</td> </tr> <tr> <td>District 320</td> <td>Tamil Nadu,Kerala</td> </tr> <tr> <td>District 321</td> <td>Kerala,Tamil Nadu</td> </tr> <tr> <td>District 323</td> <td>Tamil Nadu</td> </tr> <tr> <td>District 324</td> <td>Assam,Meghalaya,West Bengal,Sikkim,& Nagaland</td> </tr> </table>"
-    }
-  },
-  {
-    "pageNumber": "183",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageText": "<style>table { border-collapse: collapse; width: 100%; } th, td { border: 1px solid black; padding: 0px; padding-left:5px } th { background-color: #f2f2f2; }</style><table > <tr> <td>District 325</td> <td>Bihar,Jharkhand</td></tr> <tr> <td>District 326</td> <td>Odisha,Chhattisgarh,Madhya Pradesh</td> </tr> <tr> <td>District 329</td> <td>West Bengal,Andaman Nicobar</td> </tr> </table>"
-    }
-  },
-  {
-    "pageNumber": "184",
+    "pageNumber": "107",
     "component": "FiveColumnTable",
     "data": {
       "profileTitle": "TRIENNIAL CONFERENCE HELD",
@@ -3574,14 +3620,60 @@
     }
   },
   {
-    "pageNumber": "94",
+    "pageNumber": "108",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "Association of IW Districts in India",
+      "pageText": "<p>Associations were formed in the year 1976 & affiliated to International Inner Wheel comprising of all the Inner Wheel Clubs spread in 27 Inner Wheel Districts all over India.</p> <style>table { border-collapse: collapse; width: 100%; } th, td { border: 1px solid black; padding: 0px; padding-left:5px } th { background-color: #f2f2f2; }</style><table > <tr> <td>District 298</td> <td>Tamil Nadu,Pondicherry</td> </tr> <tr> <td>District 301</td> <td>Delhi,Haryana,Uttar Pradesh</td> </tr> <tr> <td>District 302</td> <td>Andhra Pradesh</td> </tr> <tr> <td>District 303</td> <td>Maharashtra</td> </tr> <tr> <td>District 304</td> <td>Madhya Pradesh,Gujarat</td> </tr> <tr> <td>District 305</td> <td>Madhya Pradesh,Rajasthan, Gujarat</td> </tr> <tr> <td>District 306</td> <td>Gujarat,Maharashtra,Daman&Diu</td> </tr> <tr> <td>District 307</td> <td>Punjab,Himachal Pradesh,J&K</td> </tr> <tr> <td>District 308</td> <td>Chandigarh,Haryana,Himachal Pradesh,Punjab,Uttar Pradesh,Uttarakhand</td> </tr> <tr> <td>district 309</td> <td>Haryana,Punjab,Rajasthan</td> </tr> <tr> <td>District 310</td> <td>Uttar Pradesh</td> </tr> <tr> <td>District 311</td> <td>Uttar Pradesh,Uttarakhand</td> </tr> <tr> <td>District 312</td> <td>Uttar Pradesh,Madhya Pradesh</td> </tr> <tr> <td>District 313</td> <td>Maharashtra</td> </tr> <tr> <td>Dristrict 314</td> <td>Maharashtra</td> </tr> <tr> <td>District 315</td> <td>Andhra Pradesh</td> </tr> <tr> <td>District 316</td> <td>Karnataka,Andhra Pradesh</td> </tr> <tr> <td>District 317</td> <td>Karnataka,Maharashtra,Goa</td> </tr> <tr> <td>District 318</td> <td>Karnataka</td> </tr> <tr> <td>District 319</td> <td>Karnataka,Andhra Pradesh</td> </tr> <tr> <td>District 320</td> <td>Tamil Nadu,Kerala</td> </tr> <tr> <td>District 321</td> <td>Kerala,Tamil Nadu</td> </tr> <tr> <td>District 323</td> <td>Tamil Nadu</td> </tr> <tr> <td>District 324</td> <td>Assam,Meghalaya,West Bengal,Sikkim,& Nagaland</td> </tr> </table>"
+    }
+  },
+  {
+    "pageNumber": "109",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<style>table { border-collapse: collapse; width: 100%; } th, td { border: 1px solid black; padding: 0px; padding-left:5px } th { background-color: #f2f2f2; }</style><table > <tr> <td>District 325</td> <td>Bihar,Jharkhand</td></tr> <tr> <td>District 326</td> <td>Odisha,Chhattisgarh,Madhya Pradesh</td> </tr> <tr> <td>District 329</td> <td>West Bengal,Andaman Nicobar</td> </tr> </table>"
+    }
+  },
+  {
+    "pageNumber": "110",
+    "component": "MapandCard",
+    "data": {
+      "profileTitle": ""
+    }
+  },
+  {
+    "pageNumber": "111",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "Map of IW District 317 ",
+      "pageText": "<img src='/images/innerwheel/map.png' alt='A' style='display: block;height: 350px;width: 400px;  margin-left:-25px; background:gray;'/><p>District 317 comprises of Northern part of Karnataka,Southern part of Maharashtra and entire State of Goa with members from 62 clubs</p>"
+    }
+  },
+  {
+    "pageNumber": "112",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "INNER WHEEL DISTRICT 317-STATE WISE REVENUE DISTRICT WISE CLUBS ",
+      "pageText": "<img src='/images/innerwheel/table1.png' alt='A' style='display: block;height: 400px;width: 400px;  margin-left:-25px; background:gray;/'>"
+    }
+  },
+  {
+    "pageNumber": "113",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<img src='/images/innerwheel/table2.png' alt='A' style='display: block;height: 450px;width: 400px;  margin-left:-25px; background:gray;/'>"
+    }
+  },
+
+  {
+    "pageNumber": "114",
     "component": "ChapterTitle",
     "data": {
       "profileTitle": "KNOW YOUR INNER WHEEL"
     }
   },
   {
-    "pageNumber": "95",
+    "pageNumber": "115",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "WHAT IS INNER WHEEL?",
@@ -3590,7 +3682,7 @@
     }
   },
   {
-    "pageNumber": "96",
+    "pageNumber": "116",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "WHY JOIN INNER WHEEL?",
@@ -3598,7 +3690,7 @@
     }
   },
   {
-    "pageNumber": "97",
+    "pageNumber": "117",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "WHY JOIN INNER WHEEL?",
@@ -3606,7 +3698,7 @@
     }
   },
   {
-    "pageNumber": "98",
+    "pageNumber": "118",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
@@ -3615,7 +3707,7 @@
   },
 
   {
-    "pageNumber": "99",
+    "pageNumber": "119",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "SIGNIFICANCE OF THE INNER WHEEL EMBLEM",
@@ -3623,7 +3715,7 @@
     }
   },
   {
-    "pageNumber": "100",
+    "pageNumber": "120",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
@@ -3631,7 +3723,7 @@
     }
   },
   {
-    "pageNumber": "101",
+    "pageNumber": "121",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "FLASH BACK",
@@ -3639,7 +3731,7 @@
     }
   },
   {
-    "pageNumber": "102",
+    "pageNumber": "122",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
@@ -3647,7 +3739,7 @@
     }
   },
   {
-    "pageNumber": "103",
+    "pageNumber": "123",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "GLIMPSES OF INNER WHEEL HISTORY",
@@ -3655,7 +3747,7 @@
     }
   },
   {
-    "pageNumber": "104",
+    "pageNumber": "124",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
@@ -3663,7 +3755,7 @@
     }
   },
   {
-    "pageNumber": "105",
+    "pageNumber": "125",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
@@ -3671,7 +3763,7 @@
     }
   },
   {
-    "pageNumber": "106",
+    "pageNumber": "126",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
@@ -3679,7 +3771,7 @@
     }
   },
   {
-    "pageNumber": "107",
+    "pageNumber": "127",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
@@ -3688,7 +3780,7 @@
   },
 
   {
-    "pageNumber": "108",
+    "pageNumber": "128",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "JOURNEY OF INNER WHEEL",
@@ -3696,7 +3788,7 @@
     }
   },
   {
-    "pageNumber": "109",
+    "pageNumber": "129",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
@@ -3704,7 +3796,7 @@
     }
   },
   {
-    "pageNumber": "110",
+    "pageNumber": "130",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
@@ -3712,7 +3804,7 @@
     }
   },
   {
-    "pageNumber": "111",
+    "pageNumber": "131",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "JOURNEY OF IW DISTRICT 317",
@@ -3721,7 +3813,7 @@
   },
 
   {
-    "pageNumber": "112",
+    "pageNumber": "132",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
@@ -3730,7 +3822,7 @@
   },
 
   {
-    "pageNumber": "113",
+    "pageNumber": "133",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "INNER WHEEL ABBREVIATIONS",
@@ -3738,7 +3830,7 @@
     }
   },
   {
-    "pageNumber": "114",
+    "pageNumber": "134",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "KNOW YOUR HIERARCHY IN INNER WHEEL ",
@@ -3746,7 +3838,7 @@
     }
   },
   {
-    "pageNumber": "115",
+    "pageNumber": "135",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "KNOW YOUR HIERARCHY IN INNER WHEEL",
@@ -3754,7 +3846,7 @@
     }
   },
   {
-    "pageNumber": "116",
+    "pageNumber": "136",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "Who Can Become a Member?",
@@ -3762,7 +3854,7 @@
     }
   },
   {
-    "pageNumber": "117",
+    "pageNumber": "137",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
@@ -3771,21 +3863,21 @@
   },
 
   {
-    "pageNumber": "118",
+    "pageNumber": "138",
     "component": "ChapterTitle",
     "data": {
       "profileTitle": "PROTOCOL IN INNERWHEEL"
     }
   },
   {
-    "pageNumber": "119",
+    "pageNumber": "139",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<h5><b>PROTOCOL IN INNERWHEEL</b></h5><p>Protocol, carried effectively maintains the decorum of any meeting and adds dignity. Protocol is the formal etiquette and procedure for formal ceremonies. It is a code of behavior and set of courtesies, which add grace, beauty, and dignity to any function. It also enhances the stature of all those who observe these customs and creates an ambience of goodwill and happiness all around.</p><p>Inner Wheel being an international organization and having different layers of administration has plenty of scope for both – the need to follow certain decorum and the desirability of observing proprieties.</p><h5><b>PROTOCOL CLASSIFICATION</b></h5> <p style='margin-bottom: 5px;'>Protocol has many facets and must be applied and followed in different ways.</p><ul style='margin: 2px;'>1. Correspondence</ul><ul style='margin: 2px;'> 2. Seating arrangements at various meetings.</ul><ul style='margin: 2px;'>  3. Addressing the Inner Wheel Dignitaries.</ul><ul style='margin: 2px;'>  4. Visits of Inner Wheel Dignitaries.</ul>  <p><h5><b>CORRESPONDENCE</b></h5> <p style='margin-bottom: 2px;'>Line of Communication Correspondence should be from </p><ul style='margin-bottom: 2px;'>Club----------->District</ul><ul style='margin-bottom: 2px;'> District-----------> Association</ul> <ul>Association----------->IIW </ul><p style='margin-top: -14px;'>Only greeting cards, invitations, newsletters can be sent directly to IIW.</p>"
     }
   },
   {
-    "pageNumber": "120",
+    "pageNumber": "140",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<h5 class='text-secondary' style='text-align: left;'><b>SEATING ARRANGEMENTS AT VARIOUS MEETINGS CLUB LEVEL</b></h5><table border='1' style='text-align: center; width: 100%;'><tr style='height: 50px;'><th>TREA</th><th>IPP</th><th>Chief Guest</th><th>Pres</th><th>VP</th><th>Sec</th><th>ISO</th></tr></table><p><ul><li>During District Chairman's Official visit to the club, the District Chairman is the Chief Guest and thus sits where it is written Chief Guest.</li><li>For Club Projects and Programs instead of IPP Project Chairman should be seated.</li><li>If Association President or Guest of Honour is also present then they will sit between the President and Vice President.</li><li>Place of Honour is to be given on the Dais to any other Association Officer present.</li></ul></p>"
@@ -3793,7 +3885,7 @@
   },
 
   {
-    "pageNumber": "121",
+    "pageNumber": "141",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<h5 class='text-secondary'><b>District Level</b></h5><p>This is to be followed at the District Meetings such as District Assembly/ Conference.</p><h5 class='text-secondary' style='text-align: left;'><b> DISTRICT CONFERENCE/ASSEMBLY – DC MEETING & BUSINESS SESSION</b></h5><table border='1' style='text-align: center; width: 100%;'><tr style='height: 50px;'><th>DIST. ISO</th><th>DIST. TREA</th><th>AC MEM</th><th>ASSN. PRES</th><th>DIST. CHMN</th><th>DIST. VC</th><th>DIST. SEC</th><th>DIST. ESO</th><th>DIST. EDIT</th></tr></table><ul><li> If Association President is not present then the seating arrangements remain the same except that Association President’s Chair is not kept.</li><li> All other Inner Wheel Dignitaries Past District Chairmen Past and Present Association Officers to be seated in the front row.</li><li>Rotary Governor is also to be seated in the front row.</li></ul></p><h5 Class='text-secondary' style='text-align: left;'><b>FOR CONFERANCE INAUGURAL SESSION/CHAIRMAN'S INSTALLATION CEREMONY</b></h5> <img src='/images/innerwheel/conferenceinaugural.png' alt='Chief Guest Image' style='width: 400px; height: 60px;'/>"
@@ -3801,14 +3893,14 @@
   },
 
   {
-    "pageNumber": "122",
+    "pageNumber": "142",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<h5 style='text-align: left;'><b>ADDRESSING THE INNER WHEEL DIGNITARIES </b></h5><h5> <b>Club Function </b></h5><p><ul><li>Club President presides over all the meetings, she must be addressed first. All others including District Chairman/Chief Guest will be addressed after addressing the President.</li><li>If District Chairman is present, then she will be addressed after the Club President.</li><li>If both the Association President/District Chairman are present, then after the Club President, the Association President and then the District Chairman will be addressed.</li><li>If the District Chairman is present, she will be the Chief Guest.</li></ul></p><h5><b>District Function</b></h5> <ul><li>Chairman presides and to be addressed first.</li><li>If Association President is present, she is next.</li><li>If IIW President is present, then she will be addressed first and Association President after her.</li><li>Association President is the Chief Guest at the District Conference/ District Assembly. All others could only be guest speakers or Guests of Honour. But avoid calling others.</li></ul></p>"
     }
   },
   {
-    "pageNumber": "123",
+    "pageNumber": "143",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<ul><li>All PDC, Past and Present Association Officers, District EC Members (if not on the dais) are to be seated in the first row.<li>IIW or Association Officers are addressed before District Executive, PDC, dignitaries, and Members of Inner Wheel.</li><li>The above will be addressed before acknowledging Rotary dignitaries and guests.</li><li>The spouses of the District Chairman and District Officers, if present, must be seated in the first row, and their presence to be acknowledged.</li><li>The first lady of Rotary District also must be seated in the front row, and her presence to be acknowledged.</li></ul></p><p>Inner Wheel is an International Organization based on the Motto of Friendship, Service, and International Understanding. Administratively, it functions at 4 levels. India is the 2nd largest Association. Inner Wheel is totally democratic at all levels. Every office is an elected one and every Club has a right to vote. IIW is governed by a Constitution and it is amended every 3 years at the IIW Convention. Once in three years an International Convention is held, proposals are submitted to amend the Constitution.</p> <p>A conference of the Association or the Triennial Conference is held once in three years and amendments to the bylaws of the Association of Inner Wheel Clubs in India are passed by a majority of the Voting delegates.</p>"
@@ -3816,42 +3908,42 @@
   },
 
   {
-    "pageNumber": "124",
+    "pageNumber": "144",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<h5 style='text-align: left;'><b>MEETINGS CLUB LEVEL</b></h5><p>It is usual for Clubs to meet monthly although some Clubs do prefer to meet fortnightly. Where Clubs have a speaker at the meeting, the business session should be transacted before the speaker arrives.</p><h2 class='text-secondary'><b>The following is a suggested procedure:</b></h2> <ul><li>President’s opening remarks</li><li>Apologies for absence</li><li>Minutes of the previous meeting to be read, confirmed and signed.</li><li>Matters arising</li><li>Finance</li><li>Any other business</li></ul></p> <h5><b>QUORUM OF MEETING</b></h5><p>20% of the Members of the Club form Quorum for the General Body Meeting and 4 Members form Quorum for the Executive Meetings respectively. At least 10 General Body Meetings should be held in one year and Executive Meetings should be held depending on the needs of the Club.</p>"
     }
   },
   {
-    "pageNumber": "125",
+    "pageNumber": "145",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<h5><b>MEETINGS DISTRICT LEVEL</b></h5><p>30% of the District Committee or any Standing Committee shall constitute a Quorum. The District Committee shall meet at least twice a year (held during July Assembly and December Conference time). Meetings of the District Executive Committee shall be held as often as necessary.</p><h5 style='text-align: left;'><b>VISITS OF INNER WHEEL DIGNITARIES</b></h5> <ul><li>Club President receives the District Chairman.</li><li>District Chairman/Club President receives the Association President.</li><li>The Visiting dignitary must be seen off by District Chairman / Club President.</li></ul>"
     }
   },
   {
-    "pageNumber": "125",
+    "pageNumber": "146",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<h5 style='text-align: left;'><b> Certain Facts for your Attention Please</b></h5><ul><li>Be prompt in replying, especially to an invitation.</li><li>Each invitation card of Club / District must have District Number.</li><li>It must have at least one full R.S.V.P. address with Pincode and telephone number for acknowledgment.</li><li>Colour of Inner Wheel emblem, badges and collar should be uniform.</li><li>Colour of Badges and Ribbon of the Collar: Royal Blue for Clubs. Light Blue for District.</li><li>Wear your lapel pin at all meetings. If chairing a meeting, wear the Collar.</li><li>We are Members of Inner Wheel and not Inner Wheelers.</li><li>Don’t use or encourage the use of Chairperson, it is Chairman.</li><li>Don’t print International Inner Wheel on your stationary.</li><li>Use only Inner Wheel District Number and not Rotary District Number.</li><li>Use the name of the Club as it is given in the Charter.</li><li>Club Charter must be handed over at the Club Installation and preferably shown to the Chairman during her official visit.</li><li>Inner Wheel prayer to be read at the start of an Inner Wheel meeting.</li><li>Be aware of Rules, Constitutions and Bye Laws. Do not hesitate to refer to them as often as necessary.</li><li>Check that you have the latest copy and not any outdated one.</li><li>Check that the Clubs / District E.C. Members also have the latest copies.</li></p>"
     }
   },
   {
-    "pageNumber": "126",
+    "pageNumber": "147",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<ul><li>Do not ask the invited Inner Wheel Member or guest for any contribution, sunshine or raffle.</li><li>Do not impose yourself on others, while visiting other cities, districts or countries.</li><li>Share news, views and responsibilities with your E.C. Members.</li><li>Be impartial, fair and just in case of any dispute.</li></ul></p>"
     }
   },
   {
-    "pageNumber": "127",
+    "pageNumber": "148",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<h5><b>INDUCTION OF NEW MEMBERS & WELCOME OATH</b></h5> <p>At the General Body Meeting, the President/Past President or any other Inner Wheel dignitary present can induct the new Member. The person inducting shall read the objects of Inner Wheel and address each of the new Members by name and say,</p><p><b> \"You have been invited to become a Member of this Inner Wheel Club because we are sure you will welcome the responsibilities if friendship and service that membership brings with it. We believe that you will enjoy being a member of our truly international organization and take a full and active part in all that this club offers. We do hope that you will feel you are among friends and enjoy participating in all the aspects of Inner Wheel. The President will call upon all present to stand and addressing the new member say, (Say name of person) _ _ _ _ _ _ _ _ _ _ _ _ _ _  on behalf of the members of the Inner Wheel club of _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ I welcome you and (addressing the club) I introduce this new member to you and ask to extend your friendship to her\". <b></p>"
     }
   },
   {
-    "pageNumber": "128",
+    "pageNumber": "149",
     "component": "ChapterTitle",
     "data": {
       "profileTitle": "SAMPLE FORMATS & AGENDAS"
@@ -3859,24 +3951,24 @@
   },
 
   {
-    "pageNumber": "129",
+    "pageNumber": "150",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "SAMPLE FOR THE CLUB BANNER",
-      "pageText": "<img src='/images/innerwheel/sampleagenda1.png' alt='flipbookagenda1 Image' style='height:50%; width:100%'><h5 style='margin-left:60px; margin-top:10px;'>SAMPLE FOR THE CLUB FLAG</h5><img src='/images/innerwheel/sampleagenda2.png' alt='innerwheelagenda1' style='height:10%; width:50%; margin-left:90px;'>"
+      "pageText": "<img src='/images/innerwheel/banner.jpeg' alt='flipbookagenda1 Image' style='height:50%; width:100%'><h5 style='margin-left:60px; margin-top:10px;'>SAMPLE FOR THE CLUB FLAG</h5><img src='/images/innerwheel/sampleagenda2.png' alt='innerwheelagenda1' style='height:10%; width:50%; margin-left:90px;'>"
     }
   },
   {
-    "pageNumber": "130",
+    "pageNumber": "151",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "Sample of Club Letter Head Format for 2024-25",
-      "pageText": "<img src='/images/innerwheel/sampleagenda3.png' alt=sampleagenda3 Image' style='height:100%; width:100%'>"
+      "pageText": "<img src='/images/innerwheel/letterhead.jpeg' alt=sampleagenda3 Image' style='height:400px; width:100%'>"
     }
   },
 
   {
-    "pageNumber": "131",
+    "pageNumber": "152",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "INNER WHEEL CLUB ENVELOPE",
@@ -3884,15 +3976,23 @@
     }
   },
   {
-    "pageNumber": "132",
+    "pageNumber": "153",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "FORMAT OF THE INVITATION FOR CLUB INSTALLATION",
-      "pageText": "<img src='/images/innerwheel/sampleagenda5.png' alt='sampleagenda5' style='height:50%; width:50%;margin-left:90px;'><h5 style='margin-top:10px;'>Format Of The Invitation For District Chairman's Official Visit Public function</h5><img src='/images/innerwheel/sampleagenda6.png' alt='sampleagenda6' style='height:50%; width:50%;margin-left:90px;'>"
+      "pageText": "<img src='/images/innerwheel/clubinstallation.jpeg' alt='sampleagenda5' style='height:100%; width:80%;margin-left:40px;'>"
     }
   },
   {
-    "pageNumber": "133",
+    "pageNumber": "154",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "Format Of The Invitation For District Chairman's Official Visit Public function",
+      "pageText": "<img src='/images/innerwheel/dcofficialvisit.jpeg' alt='sampleagenda6' style='height:100%; width:80%;margin-left:40px;'>"
+    }
+  },
+  {
+    "pageNumber": "155",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "Agenda Of Annual General Meeting",
@@ -3900,7 +4000,7 @@
     }
   },
   {
-    "pageNumber": "134",
+    "pageNumber": "156",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
@@ -3909,7 +4009,7 @@
   },
 
   {
-    "pageNumber": "135",
+    "pageNumber": "157",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "SAMPLE AGENDA FOR MEETINGS",
@@ -3917,7 +4017,7 @@
     }
   },
   {
-    "pageNumber": "136",
+    "pageNumber": "158",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "SAMPLE AGENDA FOR MEETINGS",
@@ -3925,7 +4025,7 @@
     }
   },
   {
-    "pageNumber": "137",
+    "pageNumber": "159",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
@@ -3934,7 +4034,7 @@
   },
 
   {
-    "pageNumber": "138",
+    "pageNumber": "160",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "Agenda-District Chairman's Visit",
@@ -3942,7 +4042,7 @@
     }
   },
   {
-    "pageNumber": "139",
+    "pageNumber": "161",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "CHARTER PRESENTATION FUNCTION AGENDA",
@@ -3950,7 +4050,7 @@
     }
   },
   {
-    "pageNumber": "140",
+    "pageNumber": "162",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
@@ -3958,14 +4058,14 @@
     }
   },
   {
-    "pageNumber": "141",
+    "pageNumber": "163",
     "component": "ChapterTitle",
     "data": {
       "profileTitle": "ELECTIONS IN INNER WHEEL"
     }
   },
   {
-    "pageNumber": "142",
+    "pageNumber": "164",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "ELECTIONS IN INNER WHEEL GENERAL RULES FOR ELIGIBILITY OF MEMBER TO VOTE IN ELECTION",
@@ -3973,7 +4073,7 @@
     }
   },
   {
-    "pageNumber": "143",
+    "pageNumber": "165",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
@@ -3981,7 +4081,7 @@
     }
   },
   {
-    "pageNumber": "144",
+    "pageNumber": "166",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
@@ -3989,7 +4089,7 @@
     }
   },
   {
-    "pageNumber": "145",
+    "pageNumber": "167",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "Sample Proposal Form For Club Elections (Not On Club Letterhead)",
@@ -3997,7 +4097,7 @@
     }
   },
   {
-    "pageNumber": "145",
+    "pageNumber": "168",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "Sample Proposal Form For Club Elections (Not On Club Letterhead)",
@@ -4005,7 +4105,7 @@
     }
   },
   {
-    "pageNumber": "146",
+    "pageNumber": "169",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "Now A Days, IIW ASSOCIATION And District 317 Is Practicing Electronic Balloting. Please Read The Instructions Of E Balloting",
@@ -4013,7 +4113,7 @@
     }
   },
   {
-    "pageNumber": "147",
+    "pageNumber": "170",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
@@ -4021,14 +4121,14 @@
     }
   },
   {
-    "pageNumber": "148",
+    "pageNumber": "171",
     "component": "ChapterTitle",
     "data": {
       "profileTitle": "GUIDELINES ROLES & RESPONSIBILITIES OF CLUB OFFICIALS"
     }
   },
   {
-    "pageNumber": "149",
+    "pageNumber": "172",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "GUIDELINES",
@@ -4036,7 +4136,7 @@
     }
   },
   {
-    "pageNumber": "150",
+    "pageNumber": "173",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
@@ -4044,7 +4144,7 @@
     }
   },
   {
-    "pageNumber": "150",
+    "pageNumber": "174",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
@@ -4052,7 +4152,7 @@
     }
   },
   {
-    "pageNumber": "151",
+    "pageNumber": "175",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
@@ -4060,7 +4160,7 @@
     }
   },
   {
-    "pageNumber": "152",
+    "pageNumber": "176",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
@@ -4068,7 +4168,7 @@
     }
   },
   {
-    "pageNumber": "153",
+    "pageNumber": "177",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
@@ -4076,7 +4176,7 @@
     }
   },
   {
-    "pageNumber": "154",
+    "pageNumber": "178",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
@@ -4084,7 +4184,7 @@
     }
   },
   {
-    "pageNumber": "155",
+    "pageNumber": "179",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
@@ -4092,7 +4192,7 @@
     }
   },
   {
-    "pageNumber": "156",
+    "pageNumber": "180",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
@@ -4100,7 +4200,7 @@
     }
   },
   {
-    "pageNumber": "157",
+    "pageNumber": "181",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "A.FORMAT OF RESOLUTION FOR OPENING BANK ACCOUNT OF THE CLUB",
@@ -4108,7 +4208,7 @@
     }
   },
   {
-    "pageNumber": "158",
+    "pageNumber": "182",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "GUIDELINES FOR CLUB ISO:",
@@ -4116,7 +4216,7 @@
     }
   },
   {
-    "pageNumber": "159",
+    "pageNumber": "183",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "CLUB - CORRESPONDENT / EDITOR",
@@ -4124,14 +4224,14 @@
     }
   },
   {
-    "pageNumber": "160",
+    "pageNumber": "184",
     "component": "ChapterTitle",
     "data": {
       "profileTitle": "Project Bank"
     }
   },
   {
-    "pageNumber": "161",
+    "pageNumber": "185",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "Important Days And Projects",
@@ -4140,28 +4240,28 @@
     }
   },
   {
-    "pageNumber": "162",
+    "pageNumber": "186",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<ul><b> 6. World Nature Conservation Day (July 28th) -</b>  Host a tree-planting event or clean-up initiative to protect the environment and preserve natural habitats for wildlife. Educate the community on the importance of conservation and sustainable living practices.</ul><ul><b>7. World Senior Citizens Day (August 21st) -</b> <li>Organize a community event to celebrate senior citizens in your area. This could include providing a meal, entertainment, and companionship for seniors who may be lonely or isolated.</li><li> Offer free health check-ups and medical consultations for senior citizens, focusing on issues that affect their age group such as arthritis, osteoporosis, and dementia.</li><li>Create a mentoring program where young people are paired with senior citizens to learn from their wisdom and life experiences.</li></ul><ul><b>8. International Youth Day (August 12th)- </b><li>Conduct a workshop or seminar on mental health awareness and self-care for young people, focusing on the unique challenges they face in today's society.</li><li> Organize a fundraising event to support orphaned youth, providing them with educational opportunities, mentorship, and emotional support.</li><li>Invite transgender individuals to share their stories and experiences with young people, raising awareness and promoting acceptance and inclusion.</li></ul>"
     }
   },
   {
-    "pageNumber": "163",
+    "pageNumber": "187",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<ul><b>9. National Dog Day (August 26th)-</b><li> Partner with local animal shelters to promote pet adoption and responsible pet ownership, encouraging people to consider adopting a senior dog in need of a loving home.</li><li> Host a dog-friendly community event, such as a dog walk or agility competition, to raise awareness about the benefits of having a furry companion and the importance of caring for animals.</li><li>Arrange a pet therapy session at a senior living facility or orphanage, bringing joy and comfort to residents and children through interactions with trained therapy dogs.</li></ul><ul><b>10. International Day of Charity (September 5th) -</b> Organize a charity drive to collect donations for orphanages or organizations supporting vulnerable populations, such as orphans, transgender individuals, and senior citizens.</ul><ul><b>11. World Suicide Prevention Day (September 10th) -</b> Host a mental health awareness event focusing on suicide prevention and support resources for individuals in need, including seniors who may be at risk.</ul><ul><b>12. International Day of Peace (September 21st) - </b>Organize a community cleanup or environmental conservation project to promote peace and harmony among different groups, including orphans, transgender individuals, and senior citizens.</ul>"
     }
   },
   {
-    "pageNumber": "164",
+    "pageNumber": "188",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<ul><b>13. World Rivers Day (last Sunday in September) - </b>Raise awareness about the importance of clean waterways for health and the environment by organizing a river cleaning event or educational program for seniors, orphans, and transgender individuals.</ul><ul><b>14. International Day of Older Persons (October 1st) - </b>Host a senior citizen appreciation event with activities, workshops, and resources to promote health and well-being in the elderly population, including support for LGBTQ+ seniors.</ul><ul><b>15. World Habitat Day (October 4th) -</b> A project focusing on creating sustainable and healthy living environments for all, including marginalized groups like orphans and senior citizens. This could involve building affordable housing, creating community gardens, and improving access to healthcare and social services.</ul><ul><b>16. International Day of the Girl Child (October 11th) -</b> A project empowering orphaned girls and transgender youth through education, mentorship, and leadership development opportunities. This could involve organizing workshops on self-esteem, career planning, and sexual health, as well as advocating for their rights and access to resources.</ul><ul><b>17. World Food Day (October 16th) - </b>A project addressing food insecurity among senior citizens and orphans by organizing food drives, meal delivery services, and community gardens. This could also involve educating the community about the importance of sustainable food practices and reducing food waste.</ul>"
     }
   },
   {
-    "pageNumber": "165",
+    "pageNumber": "189",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<ul><b>18. International Day for the Eradication of Poverty (October 17th) -</b> A project supporting marginalized groups like orphans, senior citizens, and transgender individuals by providing access to education, skills training, and employment opportunities. This could involve partnerships with local businesses and organizations to create job placement programs and entrepreneurship initiatives.</ul><ul><b>19. International Day of Older Persons (October 1st) - </b>A project promoting the health and well-being of senior citizens through fitness classes, wellness workshops, and social activities. This could also involve advocating for policies that protect and support the rights of older adults, including access to healthcare and social services.</ul><ul><b>20. World Diabetes Day (November 14) -</b> A project focused on promoting education and awareness about diabetes, healthy lifestyle choices, and the importance of regular health check-ups for prevention and management of the disease.</ul><ul><b>21. National Adoption Day (November 20) -</b> A project aimed at raising awareness about the importance of adopting orphaned children and providing them with a loving and nurturing family environment.</ul><ul><b>22. Transgender Day of Remembrance (November 20) - </b>A project focused on honoring and remembering transgender individuals who have lost their lives due to hate crimes and discrimination, while also promoting acceptance and support for the transgender community.</ul>"
@@ -4169,63 +4269,63 @@
   },
 
   {
-    "pageNumber": "166",
+    "pageNumber": "190",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<ul><b>23. International Day of Solidarity with the Palestinian People (November 29) - </b>A project focused on raising awareness about the plight of Palestinian refugees and supporting initiatives that provide humanitarian aid, education, and healthcare services to vulnerable populations in Palestine.</ul><ul><b>24. Thanksgiving (November 25) -</b> A project focused on organizing events and activities to show appreciation and support for senior citizens in the community, such as hosting a Thanksgiving meal or organizing a volunteer day to help with household chores or gardening tasks for elderly individuals.</ul><ul><b>25. World Soil Day (December 5th) - </b>Create a project focused on raising awareness about sustainable soil management practices and the importance of healthy soil for food security and environmental conservation.</ul><ul><b>26. International Day of Persons with Disabilities (December 3rd) -</b> Develop a project that promotes inclusivity and accessibility for persons with disabilities, such as organizing a workshop on disability rights and advocating for equal opportunities in education and employment.</ul><ul><b>27. International Volunteer Day (December 5th) - </b>Encourage participation in volunteer activities that benefit marginalized communities, such as organizing a clean-up campaign in a local park or volunteering at a shelter for homeless individuals.</ul>"
     }
   },
   {
-    "pageNumber": "167",
+    "pageNumber": "191",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<ul><b>28. International Day of Older Persons (December 1st) -</b> Plan a project that celebrates and honors senior citizens, such as hosting an intergenerational event that brings together older adults and youth for mutual learning and sharing.</ul><ul><b>29. Human Rights Day (December 10th) -</b> Organize a project that highlights the rights of marginalized groups, such as hosting a panel discussion on LGBTQ+ rights and advocating for greater acceptance and equality for transgender individuals.</ul><ul><b>30. World Wetlands Day (February 2nd) - </b>A project focused on educating people about the importance of wetlands in maintaining a healthy environment and preserving biodiversity.</ul><ul><b>31. World Cancer Day (February 4th) - </b>A project that raises awareness about cancer prevention, detection, and treatment options, particularly for marginalized communities and disadvantaged populations.</ul><ul><b>32. National Orphan Day (February 6th) -</b> A project that provides support and resources for orphaned children, including education, healthcare, and emotional support.</ul><ul><b>33. International Day of Women and Girls in Science (February 11th) -</b> A project that promotes gender equality in STEM fields and encourages young girls to pursue careers in science, technology, engineering, and mathematics.</ul>"
     }
   },
   {
-    "pageNumber": "168",
+    "pageNumber": "192",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": " <ul><b>34. World Day of Social Justice (February 20th) -</b> A project that addresses social inequalities and injustices, with a focus on marginalized groups such as transgender individuals, senior citizens, and orphaned children.</ul><ul><b>35. World Rare Disease Day (February 28th) -</b> A project that raises awareness about rare diseases and advocates for better healthcare and treatment options for individuals affected by them.</ul><ul><b>36. World Wetlands Day - </b>Create a campaign to raise awareness about the importance of wetlands in maintaining biodiversity and mitigating climate change. This project can include educational workshops, clean-up activities, and advocacy for wetland conservation.</ul><ul><b>37. National Heart Month - </b>Organize a health fair focused on educating the community about heart health, promoting healthy lifestyle choices, and offering free health screenings. This project can also include fundraising for organizations that support research and treatment of heart disease.</ul><ul><b>38. National Orphan's Day -</b> Partner with local orphanages and organizations that support orphaned children to provide educational and recreational activities for them. This project can also include fundraising to support the basic needs and education of orphaned children.</ul>"
     }
   },
   {
-    "pageNumber": "169",
+    "pageNumber": "193",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<ul><b>39. International Day of Zero Tolerance for Female Genital Mutilation - </b>Organize a workshop or panel discussion to educate the community about the harmful effects of female genital mutilation and advocate for its elimination. This project can also include outreach to at-risk communities and collaboration with organizations working to end this practice.</ul><ul><b>40. National Senior Citizens Day -</b> Plan a day of appreciation for senior citizens in the community, including activities such as a senior prom, health and wellness workshops, and volunteer opportunities for seniors. This project can also include advocating for better healthcare and social services for seniors.</ul><ul><b>41. World Water Day Project -</b> Educate communities on water conservation strategies and the importance of clean water for health and the environment</ul><ul><b>42. International Women's Day Project -</b> focus on supporting orphaned girls and providing them with opportunities for education and empowerment</ul><ul><b>43. International Day of Forests Project -</b> organize tree planting events in senior citizen communities to promote environmental conservation and improve air quality</ul><ul><b>44. World Health Day Project - </b>provide health education and resources to transgender individuals, who often face barriers to accessing healthcare services</ul>"
     }
   },
   {
-    "pageNumber": "170",
+    "pageNumber": "194",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<ul><b>45. International Day for the Elimination of Racial Discrimination Project -</b> organize intergenerational workshops and events to promote understanding and acceptance of transgender individuals among senior citizens.</ul><ul><b>46. Earth Day Clean-up Project (April 22nd) -</b> Organize a community clean-up event on Earth Day to remove litter and improve the environment in your local area.</ul><ul><b>47. Health and Wellness Fair (National Public Health Week in April) -</b> Host a health and wellness fair featuring educational workshops, free health screenings, and information on healthy living for the community.</ul><ul><b>48. Orphanage Volunteer Day (National Child Abuse Prevention Month in April) -</b> Volunteer at a local orphanage to spend time with and support orphaned children in need of love and care.</ul><ul><b>49. Transgender Awareness Training (International Transgender Day of Visibility on April 1st) -</b> Hold a training session for the community to raise awareness and promote understanding of transgender rights and issues.</ul><ul><b>50. Senior Citizens' Social Inclusion Project (National Volunteer Week in April) -</b> Organize social outings, activities, and companionship for senior citizens in assisted living facilities to combat feelings of loneliness and isolation.</ul>"
     }
   },
   {
-    "pageNumber": "171",
+    "pageNumber": "195",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<ul><b>51. World Environment Day:</b> Organize a clean-up event in your community or start a recycling program to raise awareness about the importance of preserving our environment.</ul><ul><b>52. World Health Day:</b> Host a health fair with free screenings and information on various health topics, or organize a fundraiser to support a local health clinic or organization.</ul><ul><b>53. International Day of Families:</b> Create a mentoring program for orphaned children or host a family fun day for senior citizens and their families to promote intergenerational bonding.</ul><ul><b>54. International Day Against Homophobia, Transphobia and Biphobia:</b> Organize a panel discussion or workshop on LGBTQ+ rights and issues, or host a fundraiser for an organization that supports transgender individuals.</ul><ul><b>55. International Day of Older Persons:</b> Plan a day of activities and entertainment for senior citizens in your community, or volunteer at a nursing home to provide companionship and support for elderly residents.</ul><ul><b>56. World Environment Day Project:</b> Organize a community clean-up event on World Environment Day (June 5th) to raise awareness about the importance of protecting our planet and reducing waste.</ul>"
     }
   },
   {
-    "pageNumber": "172",
+    "pageNumber": "196",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<ul><b>57. Global Wellness Day Project:</b> Partner with local health organizations and fitness instructors to host a wellness fair on Global Wellness Day (June 12th) to promote healthy lifestyle choices and mental well-being.</ul><ul><b>58. International Day of Innocent Children Victims of Aggression Project:</b> Create a donation drive or fundraiser on June 4th to support orphaned children and victims of aggression around the world.</ul><ul><b>59. International Day Against Homophobia, Transphobia, and Biphobia Project:</b> Host a workshop or awareness campaign on June 17th to educate the community about the challenges faced by transgender individuals and promote inclusivity and acceptance.</ul><ul><b>60. World Elder Abuse Awareness Day Project:</b> Organize a senior citizens' day event on June 15th to raise awareness about elder abuse and provide resources and support for older adults in the community.</ul>"
     }
   },
   {
-    "pageNumber": "185",
+    "pageNumber": "197",
     "component": "ChapterTitle",
     "data": {
       "profileTitle": "MONTH-WISE PROJECT DIARY"
     }
   },
   {
-    "pageNumber": "186",
+    "pageNumber": "198",
 
     "component": "EmptyHTMLPage",
     "data": {
@@ -4234,7 +4334,7 @@
     }
   },
   {
-    "pageNumber": "187",
+    "pageNumber": "199",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": " ",
@@ -4242,7 +4342,7 @@
     }
   },
   {
-    "pageNumber": "188",
+    "pageNumber": "200",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
@@ -4250,7 +4350,7 @@
     }
   },
   {
-    "pageNumber": "189",
+    "pageNumber": "201",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
@@ -4258,7 +4358,7 @@
     }
   },
   {
-    "pageNumber": "190",
+    "pageNumber": "202",
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
@@ -4266,77 +4366,77 @@
     }
   },
   {
-    "pageNumber": "191",
+    "pageNumber": "203",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<h6><b>Women Health</b></h6><ul><li>Breast cancer awareness program - Self-examination of breasts training and mammography camps for women.</li></ul> <h6><b>Friendship Day Celebration</b></h6><ul><li>Celebrate friendship day at your club with other NGO's and ladies clubs</li><li>Celebrate Independence day. You can donate T-shirts to orphanage children for their march pass.</li><li> We have to focus on child education including academic support, career guidance and skill building, nutrition and hygiene requirements, and health care.</li><li>Provide school fees, uniforms and educational material. Distribute masks to orphanage children</li><li>Organize anti plastic campaign at busy junctions.</li></ul> <h6><b>Fund Raining Program - </b></h6><p>Plan for fund raising events for the financial help for the projects.</p>"
     }
   },
   {
-    "pageNumber": "192",
+    "pageNumber": "204",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<h5>SEPTEMBER</h5><h4>Action Goal</h4><h6>HEALTH CARE MONTH</h6><b>Health -Hygiene- Happiness</b><p>Health Projects and literacy, empowerment and sustainable development. Positive health days 29th September - World Heart Day - 'The first wealth is Health'</p><p><b>Cervical cancer and breast cancer awareness programs - Increase screening camps for breast and cervical cancers and promote early detection.</b></p><ul><li>Organize breast cancer awareness and screening camp.</li><li>Organize cervical cancer awareness and screening camp.</li><li>Organize cervical cancer prevention campaign through seminars - cervical cancer is the only cancer that is preventable and curable with early vaccination.</li><li>Screening - Organize screening camps in rural areas with the help of Gynecologists, health centers etc.</li><li>Distribution of pamphlets/ posters of Dengue prevention.</li><li>Health awareness programs for youngsters/adults in college based on addiction of alcohol, tobacco and other drugs, stress, nutrition and physical activity.</li></ul>"
     }
   },
   {
-    "pageNumber": "193",
+    "pageNumber": "205",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": " <ul><li>Take the project of adaption of health care centers. Donation of medical equipment is to government hospitals, primary health care centers at rural based/small towns.</li><li>Provide safety trainings and things to health workers.</li><li>Menstrual Hygiene - Increase awareness and accessibility by audio video or print among adolescent girls about the need and usage of sanitary napkins. Arrange for lectures on menstrual hygiene for adolescent girls in schools and colleges. Ensure safe disposal of sanitary napkins in an environmentally friendly manner is of utmost importance.</li><li>Self-hygiene - Usage of masks, sanitizers, and cleanliness at home and nearby places is necessary. Hand was hand sanitation camps in all possible sections of life.</li><li>Organize health checkup camps like Osteoporosis, Eye Checkup, Cancer detection, Diabetes detection, Anemia checkup and treatment, Dental checkup etc.</li></ul>"
     }
   },
   {
-    "pageNumber": "194",
+    "pageNumber": "206",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<h5>OCTOBER</h5><h4>Action Goal</h4><p style='margin-bottom: -2px';>Support mental health and well- being .10th October mental Health day.Replace I with WE turn ILLNESS into WELLNESS .Raise awareness about mental health,provide support and resources for those struggling with mental health issues and promote a culture of self -care ,empathy and compassion.</p><ul><li> Hemaglobin check up at schools,colleges,slums & labor colonies at least 2 camps per club.</li><li>  Distribution of iron folic acid supplements.</li><li> Deworming of school children children &adults.</li> <li>Talk about healthy balanced diet rich in iron, vitamins & minerals in schools, colleges and slum area.</li> Action Goal-\" Learn Today Lead Tomorrow\" Educate a Girl & Brighten the future of Country.<li>  Open E -learning centers for school children as well as adults.</li> <li>Vacational Courses of e -learning should be introduced at all government aided schools.</li> <li>Organize workshops for adults for tech support & guidance</li><li> Collect funds for helping e-learning in orphanages.</li><li> Volunteer your time to teach basic e-education to unpriveliged students.</li><li> Spread awareness through print,audio and visual methods about hazards of tobacco consumption in school children & college students.</li><li> Focus on good social environment, moral education, character building, counselling on eradicate drug consumption.</li></ul>"
     }
   },
   {
-    "pageNumber": "195",
+    "pageNumber": "207",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<h5>NOVEMBER</h5><h4>Action Goal</h4><ul><li> Emphasis on branding & promotion of inner wheel through advertisements of prominent places in your city.</li><li>  Let's make inner wheel a household name dedicated to spreading Friendship & service.publish all your projects throughout the year in the local news papers and news media.Arrange press conference to highlight IW activities. </li><li> Posters to be placed at prominent places in the city with emergency phone no.list of police,fire brigade,ambulance,hospitals etc.along with inner wheel club name & logo.pasting laser stickers with IW logos behind the trucks,autos or any vehicles.</li><li>  Branding of inner wheel by adopting roads,traffic islands of signals,gardens,bus stops,and prominent places in the city.Install display bill boards on highway and important road junctions.</li><li>Distribute cloth bags with inner wheel logos at vegetable market.Donate big canopies/umbrellas with inner wheel logos for vegetable vendors.</li></ul>"
     }
   },
   {
-    "pageNumber": "196",
+    "pageNumber": "208",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<h6>World Diabetes Day</h6><ul><li>Awareness camps on diabetes and blood pressure.</li><li>At least a club should conduct one health camp for detection and prevention of diabetes and blood pressure.</li><li>Organize health camps in old age homes, senior citizen clubs, teachers, bank employes etc.</li><li>Organize health camps in villages.</li></ul><h4>Action Goal</h4><ul><li>ORPHANGE AND OLD AGE HOME CARE MONTH</li><li>Conquering Loneliness- Spreading Smiles</li><li>Select the incoming club office bearers of your club and send the details to District Secretary and District Vice Chairman.</li><li>Adopt Orphanages/Old Age Homes and fulfill most of their basic needs on urgent basis</li><li>Sponsor food, clean drinking water, clothes, blankets and boarding facilities.</li><li>Provide school fees, educational supplies, and sport equipment's to orphanages.</li><li>Become a personal advocate of a child through mentoring & fostering.</li></ul>"
     }
   },
   {
-    "pageNumber": "197",
+    "pageNumber": "209",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<ul><li>Health awareness by checkup and classes by doctors for old age to keep active and boost their morale.</li><li>Visit old age homes, speak to the residents, play games with them and if possible, celebrate a happy occasion with them. Weekly two days of activities to charge up old age people by college students to bridge the generation gap</li><li>Visit Orphanages, focus on prevention of malnourishment in orphans & distribute nutritional food to malnourished orphans.</li><li>Visit remand homes, try to understand the problems of children and treat them with love and affection.</li><li>Organize medical and dental checkup camps for children at orphanages and for elderly at old age homes.</li><li>Hold life skill camps for orphans that include trade skills such as cooking, sewing, painting, singing, fashion designing etc.</li><li>Organize picnics, film shows for the inmates of orphanage and old age homes.</li></ul>"
     }
   },
   {
-    "pageNumber": "198",
+    "pageNumber": "210",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<h5>JANUARY</h5><h4>Action Goal</h4><p>Health awareness by checkup and classes by doctors for old age to keep active and boost their morale.</p><h4>Awareness of Government Welfare Schemes Celebrate International Inner Wheel Day on 10th January.</h4><p>Send half yearly reports of club projects to District Chairman, District Secretary & District Vice Chairman with photos by email only.</p><ul><li>Motivate members and send maximum registration. IWC Kolhapur Sunrise will be hosting both the events.</li><li> Send the club information form (received from IIW) duly filled with the name and address of incoming club secretary to District Secretary.</li><li>Organize skill training at schools.</li><li>Awareness of free legal services for women & Children.</li><li>Awareness programs on government schemes for women at villages, labours, mahila mandals, stree shakti groups & slum.</li><li>Celebrate the republic day with school children by arranging lectures, organize public shows of heroes of India.</li></ul>"
     }
   },
   {
-    "pageNumber": "199",
+    "pageNumber": "211",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<ul><li>Provide wheelchair, walkers, and artificial limbs to physically challenged peoples.</li><li>Visit schools of specially challenged children and distribute things they might need like learning and sport materials etc. Arrange cultural activities, sports etc. for the special schools in and around your place.</li><li>Conduct health checkup camps for the inmates of special schools.</li></ul><h5> FEBRUARY/MARCH</h5><h4>Action Goal</h4><h6>STREE SHAKTI MONTH</h6><h6>\"We are tough - We are ambitious - We are different\"</h6> <ul><li>To encourage more women to startup businesses and thrive, Inner Wheel is designing and entrepreneurial ecosystem to uplift and encourage the women entrepreneurs in the nation.</li><li>Develop financial literacy and save money coordinate with government officials, banks, MSME to inculcate the knowledge of various funds available and help the poor and needy women to start a small business.</li><li>Invest in income generating activity schemes, skilling projects to all level of women.</li><li>Women entrepreneurs to been courage to increase their online visibility, share experience, information and support each other to achieve success.</li></ul>"
     }
   },
   {
-    "pageNumber": "200",
+    "pageNumber": "212",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<ul><li>Celebrate International Women's Day with other women organizations and felicitate women achievers in different field. Focus on your club member's health. Arrange yoga or Zumba classes, go for swimming, walking, jogging. Be fit and make your society fit. Organize vocational training programs for women in rural areas and arrange lectures on financial management, empower women with the latest technology used in day-to-day life.</li></ul><h5>APRIL & MAY</h5><h4>Action Goal</h4><h6>REJUVENATE MONTH</h6><h4>\"Enjoy - Be yourself\"</h4><p>Send half yearly report along with May and June project plans.Attend the District Assembly. Send the names of voting delegates to District Secretary.</p><ul><li>Organize seminars and holiday camps for school children family get together of club members, picnic for a group of economically backward girls.</li><li>Organize career guidance workshops for 10th & 12th girls.</li><li>Arrange fun time meeting in your club, various competitions for your club members along with family.</li><li>Arrange yoga and meditation workshops.</li><li>Arrange friendship exchange programs with other district clubs.</li></ul> "
     }
   },
   {
-    "pageNumber": "201",
+    "pageNumber": "213",
     "component": "EmptyHTMLPage",
     "data": {
       "pageText": "<h2 style='color:blue;'>JUNE</h2><h4>Action Goal</h4><h4>The conclusion</h4><h4>\"Start to an end\"</h4><p>Encourage the incoming office bearers to attend the Clubs officers training institute.</p><p>Attend the district assembly in large numbers.</p><p>Donation of notebooks, school fees, and uniforms for the needy children.</p>"
