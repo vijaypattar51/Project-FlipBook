@@ -2,6 +2,17 @@ import React from "react";
 import "../style/Indexpage.css";
 function IndexPage({ imagesrc, tableofcontent, title, subtitles }) {
   console.log("IndexPage");
+
+  const DynamicLink = ({ url, linkText, pageNumber }) => {
+    const dynamicUrl = `${url}#page-${pageNumber}`;
+
+    return (
+      <div>
+        <a href={dynamicUrl}>{linkText}</a>
+      </div>
+    );
+  };
+
   return (
     <>
       <div className="indexpage-container">
@@ -17,7 +28,13 @@ function IndexPage({ imagesrc, tableofcontent, title, subtitles }) {
                 {item.subtitles.map((ele, i) => {
                   return (
                     <tr>
-                      <td style={{ width: "90%" }}>{ele.subtitle}</td>
+                      <td style={{ width: "90%" }}>
+                        <DynamicLink
+                          url="/innerwheel"
+                          pageNumber={ele.pageNo + 5}
+                          linkText={ele.subtitle}
+                        />
+                      </td>
                       <td> {ele.pageNo}</td>
                     </tr>
                   );
