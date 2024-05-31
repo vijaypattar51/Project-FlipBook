@@ -860,6 +860,42 @@
       "pageText": "<p>I would like to thank you all in advance for your sincere efforts, dedication towards the goals of the Inner Wheel Year 2024-25. I am sure your club members would become heartbeat of a large section of society.</p><p>With warm regards</p><p><b>Mamta Gupta </b></br>President</br>International Inner Wheel</p>"
     }
   },
+  {
+    "pageNumber": "31",
+    "component": "SingleImageProfile",
+    "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
+    "data": {
+      "pageHeader": "<b>PROFILE OF ASSOCIATION PRESIDENT</b>",
+      "imageSource": "/images/innerwheel/sunitajain.png",
+      "profileTitle": "<h8 class=text-light ><b>Mrs Sunita Jain</b></h8>",
+      "profileSubTitle": "<p class='text-light' style='margin: 1px;'>Association President & National Representative 2024-25</p>",
+      "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p>Ms. Sunita Jain an Academician, an entrepreneur, a leader with determination to do her bit, takes over as the 49th President of the Association of Inner Wheel Clubs in India in this very special first year of the second century of Inner Wheel. </p> <p>Born in a very religious and an established Business Family of Gwalior, her humble beginnings are a testimony to her indomitable spirit of ‘Faring Forward’. With a Master’s degree in Science, Research Scholar for a year, left Research work midway, she professed teaching as her career. She is currently heading a Senior Secondary CBSE School at Gwalior very efficiently.</p> <p>A proud grandmother of three granddaughters and a mother of two lovely daughters, she never fails to fulfill her responsibility in either of the roles. Her rock support, her husband Rotarian Abhay Jain, was the most influential man in her life, who constantly persevered and encouraged her to pursue her dreams.</p><p>Her journey of associating herself with Inner Wheel began in 1995, wherein she was inducted as a member of Inner Wheel Club of Gwalior.  Not complacent, she strove to do something really remarkable in the field of ‘Social Welfare’.   Driven by this desire, took up as Club President in 2010, where the main focus was to support Under Privileged, Needy, Physically Handicapped and Cancer Patients. </p>  "
+    }
+  },
+  {
+    "pageNumber": "32",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "",
+      "pageText": "<p><h8 class='fw-bold'>Received many awards as Club President:</p> <ul><h8 class='fw-bold'>• Best President’s award</h8></ul> <ul><h8 class='fw-bold'>• Maximum Membership Growth</h8></ul><ul><h8 class='fw-bold'>• Massive Medical help</h8></ul> <ul><h8 class='fw-bold'>• Best Educational Services</h8></ul> <ul><h8 class='fw-bold'>• Best Environmental Protection ambassador</h8></ul><p>She entered the district in 2013 as District Editor. She became the District Chairman of 305, in 2017 –18. Her contribution has been immense in expanding and enriching the district.</p> <ul><h8 class='fw-bold'>•Started EK NAYI PAHEL:</h8> Same project same day by all the clubs of the District On the 10th of each month</ul> <ul>•Added <h8 class='fw-bold'>five</h8> New Clubs</ul> <ul>•Added 301 new members, 88 in one single day on 10th January.</ul> <ul>•Gave <h8 class='fw-bold'>76 happy</h8> Schools</ul> <ul>•Conducted <h8 class='fw-bold'>26 Menstrual Health</h8> & Hygiene camps under SUBALA</ul>"
+    }
+  },
+  {
+    "pageNumber": "32",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "",
+      "pageText": "<p>A great visionary, she worked for the upliftment of the weaker sections of the society, extending education to orphans, differently enabled, catering to the needs of the leper homes, old homes, women empowerment, granting vocational skills, providing literacy to the rural women and many more. Played a Stellar role in imparting free education to children of weaker section of the society and slums. </p> <p>She Shone a Light in the life of Slum dwellers and people of remote villagers who had no reason to be awake after the Sun would set as there was no electricity in those areas by her Remarkable project of <h8 class='fw-bold'> SOLAR LAMPS </h8> made out of plastic water bottles. She promoted it far and wide by giving Inter District Training. </p> <ul>• Attended five Triennials and three Conventions as Voting delegate, </ul> <ul>• Attended all the National and Zonal Events since 2017 till date</ul> <ul>• On the International level, Ms. Sunita Jain represented India, at the International Inner Wheel Rally at Istanbul, as a speaker.</ul> <ul>• Shared her thoughts and ideas on Membership Retention in the Seminar at Manchester Convention.</ul><p>Loaded with leadership qualities, she is a Lady with her crystal-clear goals, an excellent orator, a bedrock of optimism, possessing an unbeatable desire to give back to the society, has created infinite opportunities for a whole lot of people around her.</p>"
+    }
+  },
+  {
+    "pageNumber": "32",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "",
+      "pageText": "<p>She is the <h8 class='fw-bold'>Chair Person of Principals Association of CBSE Schools SAHODAYA,</h8> Gwalior Chapter.<h8 class='fw-bold'> Advisory for various Educational Organizations and Societies.</h8> <br> Member of various social organizations ………</p> <p>Life Member of<h8 class='fw-bold'> Narayan Sewa Sansthan, Andhashram and Helpage India</h8> . Regular member of Red <h8 class='fw-bold'>Cross society, Ahsaas, Spit Free India and Chouraha Shikska</h8>. With a great many Awards and Recognitions to her name, she works silently yet igniting minds and hearts of people around with positive thoughts. </p> <p>In 2023-24 she served as Association Vice President and Deputy National Representative, wherein she was invited as Chief Guest for various district events. Also attended the National and Zonal events.</p> <p>‘Never to quit and find a way through dead ends’, is the message that she conveys to one and all. She believes in:</p><style> .clubofficial-card::before, .clubofficial-card::after {  top: 50% !important;  }</style> <p class='clubofficial-card d-flex justify-content-center flex-column px-5' style='height:150px;width:100%;top:50%;background-color:pink;text-align:center;position:relative;overflow:hidden; text:center; margin-top:-10px;margin-left: -2px;'><span class='fs-4 fw-bold'><q  class='text-white' style='fw-bold'>If you can't fly then run, if you can't run then walk, if you can't walk then crawl, but whatever you do you have to keep moving forward.</q></span><br style='color:white;'>- Martin Luther King Jr.</p>"
+    }
+  },
 
   {
     "pageNumber": "31",
