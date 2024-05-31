@@ -1,0 +1,28 @@
+.img-fluid {
+  height: 270px;
+  width: 350px;
+  background-color: grey;
+}
+
+.map-card {
+  width: 380px;
+  height: 150px;
+  margin-left: 18px;
+  margin-top: -16px;
+}
+
+@media (max-width: 767px) {
+  .img-fluid {
+    height: 270px;
+    width: 350px;
+    background-color: grey;
+    margin-left: 30px;
+  }
+
+  .map-card {
+    width: 380px;
+    height: 150px;
+    margin-left: 40px;
+    margin-top: -16px;
+  }
+}

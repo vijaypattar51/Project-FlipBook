@@ -1,3 +1,8 @@
+.happy-logo {
+  width: 80px;
+  height: 80px;
+}
+
 .album-web {
   display: flex;
   justify-content: center;
@@ -7,6 +12,7 @@
   background-repeat: no-repeat;
   height: 100vh;
   overflow: hidden;
+  margin-top: -80px;
 }
 
 .page {
