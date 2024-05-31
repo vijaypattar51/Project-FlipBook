@@ -4147,7 +4147,7 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "FORMAT OF THE INVITATION FOR CLUB INSTALLATION",
-      "pageText": "<img src='/images/innerwheel/clubinstallation.jpeg' alt='sampleagenda5' style='height:90%; width:80%;margin-left:40px;'>"
+      "pageText": "<img src='/images/innerwheel/clubinstallation.jpeg' alt='sampleagenda5' style='height:90%; width:75%;margin-left:45px;'>"
     }
   },
   {
@@ -4155,7 +4155,7 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "Format Of The Invitation For District Chairman's Official Visit Public function",
-      "pageText": "<img src='/images/innerwheel/dcofficialvisit.jpeg' alt='sampleagenda6' style='height:90%; width:80%;margin-left:40px;'>"
+      "pageText": "<img src='/images/innerwheel/dcofficialvisit.jpeg' alt='sampleagenda6' style='height:90%; width:75%;margin-left:45px;'>"
     }
   },
   {
