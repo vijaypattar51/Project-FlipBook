@@ -85,6 +85,7 @@
     "component": "Indexpage",
     "data": {
       "imagesrc": "/images/innerwheel/Group 302.png",
+      "basepath": "/innerwheel",
       "tableofcontent": [
         {
           "title": "PARTICULARS",
@@ -197,6 +198,7 @@
     "component": "Indexpage",
     "data": {
       "imagesrc": "/images/innerwheel/Group 302.png",
+      "basepath": "/innerwheel",
       "tableofcontent": [
         {
           "title": "DISTRICT EVENTS 2024-25",
@@ -310,6 +312,7 @@
     "component": "Indexpage",
     "data": {
       "imagesrc": "/images/innerwheel/Group 302.png",
+      "basepath": "/innerwheel",
       "tableofcontent": [
         {
           "title": "",
@@ -416,6 +419,7 @@
     "component": "Indexpage",
     "data": {
       "imagesrc": "/images/innerwheel/Group 302.png",
+      "basepath": "/innerwheel",
       "tableofcontent": [
         {
           "title": "GUIDELICES,ROLES AND RESPONSIBILITIES OF CLUB OFFICIALS",
@@ -4143,7 +4147,7 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "FORMAT OF THE INVITATION FOR CLUB INSTALLATION",
-      "pageText": "<img src='/images/innerwheel/clubinstallation.jpeg' alt='sampleagenda5' style='height:100%; width:80%;margin-left:40px;'>"
+      "pageText": "<img src='/images/innerwheel/clubinstallation.jpeg' alt='sampleagenda5' style='height:90%; width:80%;margin-left:40px;'>"
     }
   },
   {
@@ -4151,7 +4155,7 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "Format Of The Invitation For District Chairman's Official Visit Public function",
-      "pageText": "<img src='/images/innerwheel/dcofficialvisit.jpeg' alt='sampleagenda6' style='height:100%; width:80%;margin-left:40px;'>"
+      "pageText": "<img src='/images/innerwheel/dcofficialvisit.jpeg' alt='sampleagenda6' style='height:90%; width:80%;margin-left:40px;'>"
     }
   },
   {
