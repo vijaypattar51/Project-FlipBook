@@ -151,6 +151,19 @@ function MyBook(props) {
 
   return (
     <div className="bg-container">
+      <div className="happy-logo-top-left">
+        <a
+          href="https://happynenapu.com"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <img
+            className="happy-logo"
+            src="/images/innerwheel/happynenapulogo.png"
+            alt="Happy-Logo"
+          />
+        </a>
+      </div>
       <div className="album-web">
         <Zoom zoomLevel={zoomLevel} setZoomLevel={setZoomLevel} />
         <HTMLFlipBook
