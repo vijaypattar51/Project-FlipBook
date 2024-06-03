@@ -12,7 +12,7 @@ const Profileoneimage = () => {
           <Card style={{ width: "20px", height: "20px" }}>
             <Card.Img
               variant="left"
-              src="/images/innerwheel/Trish.jpg"
+              src="images/innerwheel/Trish.jpg"
               alt="Card Image"
             />
           </Card>

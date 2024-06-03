@@ -3,7 +3,7 @@ import HTMLFlipBook from "react-pageflip";
 import "../modules/Analytics.js";
 import "../style/Mybook.css";
 import Zoom from "./Zoom";
-import DownloadPdf from "./DownloadPdf";
+// import DownloadPdf from "./DownloadPdf";
 import "@fortawesome/fontawesome-free/css/all.css";
 import SocialMedia from "./SocialMedia";
 import GoogleAds from "./GoogleAds";
@@ -35,7 +35,7 @@ const Page = React.forwardRef((props, ref) => {
     <div className="page" ref={ref} style={pageStyle}>
       <div className="page-content">
         <div className="logo-container">
-          <img className="logo" src="/images/innerwheel/logo.png" alt="Logo" />
+          <img className="logo" src="images/innerwheel/logo.png" alt="Logo" />
         </div>
         <div
           className={`${
@@ -159,7 +159,7 @@ function MyBook(props) {
         >
           <img
             className="happy-logo"
-            src="/images/innerwheel/happynenapulogo.png"
+            src="images/innerwheel/happynenapulogo.png"
             alt="Happy-Logo"
           />
         </a>
@@ -186,7 +186,7 @@ function MyBook(props) {
           ref={pageFlipRef}
           onFlip={handleFlip}
         >
-          <PageCover imageSource="/images/innerwheel/cover.jpg"></PageCover>
+          <PageCover imageSource="images/innerwheel/cover.jpg"></PageCover>
           {props.pages.map((page, index) => {
             const Component = React.lazy(() => import(`./${page.component}`));
             return (
@@ -204,10 +204,10 @@ function MyBook(props) {
               </Page>
             );
           })}
-          <PageCover imageSource="/images/innerwheel/lastcover.png"></PageCover>
+          <PageCover imageSource="images/innerwheel/lastcover.png"></PageCover>
         </HTMLFlipBook>
         <div className="sidebar">
-          <DownloadPdf pages={pages} />
+          {/* <DownloadPdf pages={pages} /> */}
           <SocialMedia />
         </div>
       </div>

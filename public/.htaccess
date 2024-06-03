@@ -1,4 +1,7 @@
 Options -MultiViews
 RewriteEngine On
+RewriteBase /assets/
+RewriteRule ^index\.html$ - [L]
 RewriteCond %{REQUEST_FILENAME} !-f
-RewriteRule ^ index.html [QSA,L]
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule . /assets/index.html [L]

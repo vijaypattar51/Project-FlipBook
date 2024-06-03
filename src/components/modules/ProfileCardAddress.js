@@ -43,7 +43,7 @@ const ProfileCardAddress = ({
           >
             <Card.Img
               variant="top"
-              src={process.env.PUBLIC_URL + imageSource}
+              src={imageSource}
               className="custom-profile-pic bg-primary"
               style={{
                 width: cardStyle.imageWidth,
