@@ -6,11 +6,11 @@
       "twoby1data": [
         {
           "profileTitle": "Talent Show at ICI",
-          "imagesrc": "/images/innerwheel/talentshow.jpg"
+          "imagesrc": "images/innerwheel/talentshow.jpg"
         },
         {
           "profileTitle": "With AP Sunita Jain",
-          "imagesrc": "/images/innerwheel/withpresident.jpg"
+          "imagesrc": "images/innerwheel/withpresident.jpg"
         }
       ]
     }
@@ -23,11 +23,11 @@
       "twoby1data": [
         {
           "profileTitle": "Felicitation to IIWP Mamta Gupta",
-          "imagesrc": "/images/innerwheel/felicitationtoMrsMamta.jpg"
+          "imagesrc": "images/innerwheel/felicitationtoMrsMamta.jpg"
         },
         {
           "profileTitle": "My Sweet Family",
-          "imagesrc": "/images/innerwheel/withfamily.jpg"
+          "imagesrc": "images/innerwheel/withfamily.jpg"
         }
       ]
     }
@@ -39,11 +39,11 @@
       "twoby1data": [
         {
           "profileTitle": "With PIIWP Mina Kapoor",
-          "imagesrc": "/images/innerwheel/pic2.jpg"
+          "imagesrc": "images/innerwheel/pic2.jpg"
         },
         {
           "profileTitle": "With PIIWP Dr Bina Vyas",
-          "imagesrc": "/images/innerwheel/pic5.jpg"
+          "imagesrc": "images/innerwheel/pic5.jpg"
         }
       ]
     }
@@ -55,11 +55,11 @@
       "twoby1data": [
         {
           "profileTitle": "With IIW President Mamta Gupta",
-          "imagesrc": "/images/innerwheel/WithMamtaMadam.jpg"
+          "imagesrc": "images/innerwheel/WithMamtaMadam.jpg"
         },
         {
           "profileTitle": "With PIIW Treasurer Mrs Sarita Lunani",
-          "imagesrc": "/images/innerwheel/withpiiw.jpg"
+          "imagesrc": "images/innerwheel/withpiiw.jpg"
         }
       ]
     }
@@ -71,11 +71,11 @@
       "twoby1data": [
         {
           "profileTitle": "With Association EC Members",
-          "imagesrc": "/images/innerwheel/ecmembers.jpg"
+          "imagesrc": "images/innerwheel/ecmembers.jpg"
         },
         {
           "profileTitle": "With Batchmates at ICI",
-          "imagesrc": "/images/innerwheel/icibatchmates.jpg"
+          "imagesrc": "images/innerwheel/icibatchmates.jpg"
         }
       ]
     }
@@ -84,8 +84,8 @@
     "pageNumber": "1",
     "component": "Indexpage",
     "data": {
-      "imagesrc": "/images/innerwheel/Group 302.png",
-      "basepath": "/innerwheel",
+      "imagesrc": "images/innerwheel/Group 302.png",
+      "basepath": "innerwheel",
       "tableofcontent": [
         {
           "title": "PARTICULARS",
@@ -197,8 +197,8 @@
     "pageNumber": "2",
     "component": "Indexpage",
     "data": {
-      "imagesrc": "/images/innerwheel/Group 302.png",
-      "basepath": "/innerwheel",
+      "imagesrc": "images/innerwheel/Group 302.png",
+      "basepath": "innerwheel",
       "tableofcontent": [
         {
           "title": "DISTRICT EVENTS 2024-25",
@@ -311,8 +311,8 @@
     "pageNumber": "3",
     "component": "Indexpage",
     "data": {
-      "imagesrc": "/images/innerwheel/Group 302.png",
-      "basepath": "/innerwheel",
+      "imagesrc": "images/innerwheel/Group 302.png",
+      "basepath": "innerwheel",
       "tableofcontent": [
         {
           "title": "",
@@ -418,8 +418,8 @@
     "pageNumber": "4",
     "component": "Indexpage",
     "data": {
-      "imagesrc": "/images/innerwheel/Group 302.png",
-      "basepath": "/innerwheel",
+      "imagesrc": "images/innerwheel/Group 302.png",
+      "basepath": "innerwheel",
       "tableofcontent": [
         {
           "title": "GUIDELICES,ROLES AND RESPONSIBILITIES OF CLUB OFFICIALS",
@@ -523,7 +523,7 @@
     "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
     "data": {
       "pageHeader": "<q class=highlight ><b>The Candle that lit the flame of Inner Wheel</b></q>",
-      "imageSource": "/images/innerwheel/golding.jpg",
+      "imageSource": "images/innerwheel/golding.jpg",
       "profileTitle": "<h8 class=text-light><b>Mrs. Margarette Oliver Golding</b></h8>",
       "profileSubTitle": "<p class='text-light' style='margin: 1px;'>(Founder Of Inner Wheel, Manchester U.K)</p>",
       "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p>Mrs. Margarette Oliver Golding took the first step to form Inner Wheel in 1932, which today is considered as one of the largest organisations of women in the world to promote true friendship, to encourage the ideals of personal service, to foster International Understanding.</p> <p>Mrs. Margarette Oliver Golding - The candle that lit the flame of Inner Wheel, was born in the town of Hay-on-Wye and was of Welsh origin. She was a trained nurse and served as such during the first World War.</p> <p>Paul Harris formed the first Rotary Club in Chicago in the year 1905.</p> <p>Mrs. Margarette Oliver Golding called for a meeting for the purpose of setting up a Club on the Rotary lines on 15th November 1923 at Harriots Turkish Baths in Deansgate, Manchester. Jay French writes - \"It was a curious first meeting place, held in the cooling room of the baths. \"On being asked much later why such an extra-ordinary \"choice of venue\" had been made. Mrs. Golding admitted bravely that it had been the only room that she could get for nothing. This thriftiness has always been guiding factor of Inner Wheel.</p>"
@@ -573,25 +573,25 @@
       "pageTitle": "Association Executive Committee 2024-25",
       "fourby1data": [
         {
-          "imagesrc": "/images/innerwheel/sunitaa.png",
+          "imagesrc": "images/innerwheel/sunitaa.png",
           "line1": "ASSOCIATION PRESIDENT & NATIONAL REPRESENTATIVE",
           "line2": "MRS. SUNITA JAIN (DISTRICT 305) ",
           "line3": "T-1, T-3, Parikalp Home, A- 37/38, Harishankar Puram,  Gwalior - 474002 (MP), India,+91 9425115409, 9244984451, iwindiasunitajainap@gmail.com"
         },
         {
-          "imagesrc": "/images/innerwheel/jyothiM.png",
+          "imagesrc": "images/innerwheel/jyothiM.png",
           "line1": "ASSOCIATION VICE PRESIDENT & DEPUTY NATIONAL REPRESENTATIVE",
           "line2": " MRS. JYOTI MAHIPAL (DISTRICT 329)",
           "line3": "PS Astoria, 12 A, Rawdon Street, 8th Floor,  Kolkata - 700017, India , +91 9748414168,jvmahipal329@gmail.com"
         },
         {
-          "imagesrc": "/images/innerwheel/preetiG.png",
+          "imagesrc": "images/innerwheel/preetiG.png",
           "line1": "IMMEDIATE PAST ASSOCIATION PRESIDENT",
           "line2": "MRS. PREETI GUGNANI (DISTRICT 301) ",
           "line3": "399/19, Green Road, Rohtak - 124001, (Haryana), India, +91 9991260000, 7506200000 ,iwindiapreetigugnani@gmail.com, preetigugnani@gmail.com"
         },
         {
-          "imagesrc": "/images/innerwheel/urvashiM.png",
+          "imagesrc": "images/innerwheel/urvashiM.png",
           "line1": "HONORARY ASSOCIATION SECRETARY",
           "line2": "DR. URVASHI MITTAL (DISTRICT 301)",
           "line3": "Farm 8 - D, Hari Villa, North Drive, DLF Chhatarpur Farms, New Delhi - 110074, India, +91 9873574129, iwurvashi@gmail.com, iwindurvashi@gmail.com "
@@ -606,19 +606,19 @@
       "pageTitle": "Association Executive Committee 2024-25",
       "fourby1data": [
         {
-          "imagesrc": "/images/innerwheel/rachan.png",
+          "imagesrc": "images/innerwheel/rachan.png",
           "line1": "HONORARY ASSOCIATION TREASURER",
           "line2": "MRS. RACHANA M MALPANI (DISTRICT 313) ",
           "line3": "Malpani House, IG Road, Sangamner - 422605, District Ahmeadnagar, Maharashtra,+91 9822322164,rachnamalpanidist313@gmail.com"
         },
         {
-          "imagesrc": "/images/innerwheel/azhag.png",
+          "imagesrc": "images/innerwheel/azhag.png",
           "line1": "ASSOCIATION CCCC",
           "line2": "MRS. AZHAGU ANNAMALAI (DISTRICT 323) ",
           "line3": "180, Kapaleshwarar Nagar Beach Main Road, Kapaleshwarar Nagar, Neelangarai, Chennai - 600115, India, +91 9381030963 / 9566054020, azhagu.annamalai@gmail.com"
         },
         {
-          "imagesrc": "/images/innerwheel/anita.png",
+          "imagesrc": "images/innerwheel/anita.png",
           "line1": "NATIONAL EDITOR",
           "line2": "MRS. ANITA JAIN (DISTRICT 301) ",
           "line3": "1104, D-3, D Block, The Pranayam, Sector 82 - 85, Faridabad-121002, (Haryana), India, +91 99110086060,anitajain0308@gmail.com"
@@ -634,25 +634,25 @@
       "pageTitle": "District Executive Committee 2024-25",
       "fourby1data": [
         {
-          "imagesrc": "/images/innerwheel/img1.png",
+          "imagesrc": "images/innerwheel/img1.png",
           "line1": "Dristrict Chairman",
           "line2": " Mrs. JyothiKiran Das (District 317) ",
           "line3": "Hotel Aradhana Delux Near Bus Stand And Railway Station, Bagalkot-587101, Karnataka 9945519932 jkmdas@gmail.com"
         },
         {
-          "imagesrc": "/images/innerwheel/utkarsha.png",
+          "imagesrc": "images/innerwheel/utkarsha.png",
           "line1": "Dristrict Vice Chairman",
           "line2": "Mrs. Utkarsha Patil (District 317)",
           "line3": "Krutarth Bunglow, Plot No. 140, A2, Nursingh Sarswati Nagar, Nearby Shivaji University, Green Park Society, Kolhapur-416004 Maharastra 9822323396 innerwheelutkarsha29@yahoo"
         },
         {
-          "imagesrc": "/images/innerwheel/vaishu.png",
+          "imagesrc": "images/innerwheel/vaishu.png",
           "line1": "AC Member",
           "line2": "Mrs. Vaishali Lokhande (District 317)",
           "line3": "8/1620/1, Shiv Satya Niketan, Oppo. Parijat Housing Society, Sangali Road, Ichalkarnji-416115 09822272525 vaishali.lokhande10@gmail.com"
         },
         {
-          "imagesrc": "/images/innerwheel/viirr.png",
+          "imagesrc": "images/innerwheel/viirr.png",
           "line1": "District Secretary",
           "line2": "Mrs. Viraj Kotak (District 317)",
           "line3": "Ashwini Nagar, 3rd Cross Near Geleyar Balaga School, Haveri-5861110, Karanatak 9108295925 virajkotak23@gmail.com"
@@ -667,25 +667,25 @@
       "pageTitle": "District Executive Committee 2024-25",
       "fourby1data": [
         {
-          "imagesrc": "/images/innerwheel/harr.png",
+          "imagesrc": "images/innerwheel/harr.png",
           "line1": "District Treasurer",
           "line2": "Mrs. Harshada Marathe (District 317)",
           "line3": "C/o Sutanju Sizera Pvt. Ltd. 79, Station Road, Ichalkaranji-416115, Maharastra 9822770250 harshadamarathe6665@gmail.com"
         },
         {
-          "imagesrc": "/images/innerwheel/vashu.png",
+          "imagesrc": "images/innerwheel/vashu.png",
           "line1": "District  ESO",
           "line2": "Mrs. Vasundhara Kole (District 317)",
           "line3": "C.S. No. 237, Nandini Road, Shahu Nagar, Jaysingpur-416101 Dist. Kolhapur Maharastra 8888914403 vasundharaiwd317@gmail.com"
         },
         {
-          "imagesrc": "/images/innerwheel/sahan.png",
+          "imagesrc": "images/innerwheel/sahan.png",
           "line1": "District ISO",
           "line2": "Mrs. Sahana Paikoti (District 317)",
           "line3": "#34, Shri Kamakshi, Mukund Nagar, R.N.Shetty RoadGokul road Hubbali 580032 9591568432 svpaikoti@gmail.com"
         },
         {
-          "imagesrc": "/images/innerwheel/shaliniC.png",
+          "imagesrc": "images/innerwheel/shaliniC.png",
           "line1": "District Editor",
           "line2": "Mrs. Shalini Chaugule (District 317)",
           "line3": "Ansh bunglow plot no. 214. Rani channamma nagar 1st stage. Belgaum- karnataka 590006 9449479944 shaliniiwd@gmail.com"
@@ -714,7 +714,7 @@
     "data": {
       "pageHeader": "District Constitutional & Credential Committee",
       "pageSubHeader": "Constitutional & Credential Committee Chairman",
-      "imageSource": "/images/innerwheel/Jyotimadiman.jpg",
+      "imageSource": "images/innerwheel/Jyotimadiman.jpg",
       "profileTitle": "PDC Mrs. Jyoti Madiman",
       "address": "Madiman Complex, Next to Canara Bank, Deshpande Nagar Neeligin Road, Hubballi, Karnataka - 580029",
       "district": "<b>IWC Hubbali MT</b>",
@@ -724,7 +724,7 @@
       "cardHeight": "255px",
       "profileData": [
         {
-          "imageSource": "/images/innerwheel/radhikag.jpeg",
+          "imageSource": "images/innerwheel/radhikag.jpeg",
           "profileTitle": "<div style='font-size: 9px;'>PDC Mrs. Radhika Gokhale</div>",
           "profileSubTitle": "<p  class='text-light' style='font-size: 7px; margin:2px;'>IWC Hubbali Midtown</p><p class='text-light' style='font-size: 7px; margin:2px;'>9448053337</p>",
           "cardWidth": "6rem",
@@ -733,7 +733,7 @@
           "imageHeight": "77px"
         },
         {
-          "imageSource": "/images/innerwheel/sayalip1.jpeg",
+          "imageSource": "images/innerwheel/sayalip1.jpeg",
           "profileTitle": "<div style='font-size: 10px;'>PDC Dr. Sayali Prabhu</div>",
           "profileSubTitle": "<p  class='text-light' style='font-size: 8px; margin:1px;'>IWC Kudal</p><p  class='text-light' style='font-size: 8px; margin:1px;'>9422434365</p>",
           "cardWidth": "6rem",
@@ -742,7 +742,7 @@
           "imageHeight": "80px"
         },
         {
-          "imageSource": "/images/innerwheel/vanitat.jpeg",
+          "imageSource": "images/innerwheel/vanitat.jpeg",
           "profileTitle": "<div style='font-size: 9px;'>IWC Dr. Vanita Talaulikar</div>",
           "profileSubTitle": "<p  class='text-light' style='font-size: 8px; margin:1px;'>IWC Ponda Hillitown</p><p  class='text-light' style='font-size: 7px; margin:1px;'>9422593623</p>",
           "cardWidth": "6rem",
@@ -751,7 +751,7 @@
           "imageHeight": "80px"
         },
         {
-          "imageSource": "/images/innerwheel/latak.jpeg",
+          "imageSource": "images/innerwheel/latak.jpeg",
           "profileTitle": "<div style='font-size: 10px;'>PDC Lata Kittur</div>",
           "profileSubTitle": "<p  class='text-light' style='font-size: 8px; margin:1px;'>IWC Belgahhuum</p><p  class='text-light' style='font-size: 8px; margin:1px;'>9449505836</p>",
           "cardWidth": "6rem",
@@ -775,7 +775,7 @@
     "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
     "data": {
       "pageHeader": "<b>PROFILE OF IIW PRESIDENT</b>",
-      "imageSource": "/images/innerwheel/mamta.png",
+      "imageSource": "images/innerwheel/mamta.png",
       "profileTitle": "<h8 class=text-light ><b>Mrs Mamta Gupta</b></h8>",
       "profileSubTitle": "<p class='text-light' style='margin: 1px;'> President International Inner Wheel</p>",
       "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style> <p><h8 class='fw-bold'>Mamta Gupta,</h8> born in the sacred environs of Mathura and Vrindavan, holds a Bachelor of Science degree. Entering the realm of Inner Wheel in 2001, she swiftly ascended to leadership roles, leaving an indelible mark at every turn.</p> <p>As<h8 class='fw-bold'> President of the IWC of Central Calcutta</h8> in 2006-07, Mamta's tenure was characterized by boundless enthusiasm and a relentless pursuit of excellence. She acquired a sprawling 10,000+ sq. ft. land for her dream project \"Apnalay\" - a Home for the elderly. Serving as both Secretary and Trust President, she oversaw the construction of “Apnalay”, now a sanctuary for 24 guests. Her leadership prowess shone through as the club gained the status of the largest in the district through strategic member’s induction.</p> <p>Stepping into the role of<h8 class='fw-bold'> District Chairman</h8> in 2015-16, Mamta's visionary leadership ushered in a new era of innovation. From releasing a comprehensive history book chronicling the legacy of existing 51 clubs to launching the first E-newsletter and E bulletin, her tenure was marked by significant advancements. The membership drive saw a whopping increase of 198 new members, the formation of 7 new clubs, and the establishment of Kolkata New Gen Club - the first of its kind. Hosting the 14th Triennial conference was another notable </p>"
@@ -811,7 +811,7 @@
     "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
     "data": {
       "pageHeader": "<b>MESSAGE FOR DISTRICT CHAIRMAN</b>",
-      "imageSource": "/images/innerwheel/mamta.png",
+      "imageSource": "images/innerwheel/mamta.png",
       "profileTitle": "<h8 class=text-light ><b>Mrs Mamta Gupta</b></h8>",
       "profileSubTitle": "<p class='text-light' style='margin: 1px;'> President International Inner Wheel</p>",
       "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p> <b>Dear Esteemed District Chairman, </b></p> <p>I extend my warmest welcome and heartfelt congratulations to you for taking over as DC of your District in the first year of our second century of IW. As District Chairmen, you hold a significant role in facilitating communication, fostering a sense of belonging, and guiding your teams towards excellence. Remember that your leadership is not just about the present; it is about nurturing the leaders of tomorrow who will carry forward our vision. I encourage you to keep pushing the boundaries, embracing innovation, and promoting inclusivity. Let us work together to empower our members, strengthen our communities, and create a lasting legacy that will inspire generations to come. </p> <p><b> The theme of the year is 'Heartbeat of Humanity.'</b><i> Every Beat Counts, Every Action Matters.</i> Everything we do with the essence of our shared humanity is to honour our uniqueness, embracing whatever comes on way. What matters to all of us is inclusion, kindness, honouring our past and building a present that serves the greater good.</p>  "
@@ -838,7 +838,7 @@
     "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
     "data": {
       "pageHeader": "<b>MESSAGE FOR THE DIRECTORY</b>",
-      "imageSource": "/images/innerwheel/mamta.png",
+      "imageSource": "images/innerwheel/mamta.png",
       "profileTitle": "<h8 class=text-light ><b>Mrs Mamta Gupta</b></h8>",
       "profileSubTitle": "<p class='text-light' style='margin: 1px;'>President International Inner Wheel</p>",
       "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p><b>Dear Club President,</b></p> <p>I extend my warmest congratulations to you on assuming the esteemed role of Club President and welcome all your members in this first year of our second century. You have the most important position in our organisation, since the Club and its members undertake various projects under your leadership and guidance. When a positive spirit comes alive in our clubs, we inspire our communities and when our communities are inspired by our service and presence, we inspire new members. It’s a powerful cycle.</p> <p>We embark on our second century of service, with the theme for the year 2024-25 - <b>Heartbeat of Humanity-Every Beat Counts, Every Action Matters.</b> We shall continue to breathe life into this commitment through a series of goals that align with the heartbeat of humanity, e.g.</p><p><ul><li>CERVICAL CANCER PREVENTION: SAFE FUTURE -- Together, let us collaborate to raise awareness and vaccinate young girls. Target is 10 million girls 9-14 years.</li>"
@@ -866,7 +866,7 @@
     "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
     "data": {
       "pageHeader": "<b>PROFILE OF ASSOCIATION PRESIDENT</b>",
-      "imageSource": "/images/innerwheel/sunitajain.png",
+      "imageSource": "images/innerwheel/sunitajain.png",
       "profileTitle": "<h8 class=text-light ><b>Mrs Sunita Jain</b></h8>",
       "profileSubTitle": "<p class='text-light' style='margin: 1px;'>Association President & National Representative 2024-25</p>",
       "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p>Ms. Sunita Jain an Academician, an entrepreneur, a leader with determination to do her bit, takes over as the 49th President of the Association of Inner Wheel Clubs in India in this very special first year of the second century of Inner Wheel. </p> <p>Born in a very religious and an established Business Family of Gwalior, her humble beginnings are a testimony to her indomitable spirit of ‘Faring Forward’. With a Master’s degree in Science, Research Scholar for a year, left Research work midway, she professed teaching as her career. She is currently heading a Senior Secondary CBSE School at Gwalior very efficiently.</p> <p>A proud grandmother of three granddaughters and a mother of two lovely daughters, she never fails to fulfill her responsibility in either of the roles. Her rock support, her husband Rotarian Abhay Jain, was the most influential man in her life, who constantly persevered and encouraged her to pursue her dreams.</p><p>Her journey of associating herself with Inner Wheel began in 1995, wherein she was inducted as a member of Inner Wheel Club of Gwalior.  Not complacent, she strove to do something really remarkable in the field of ‘Social Welfare’.   Driven by this desire, took up as Club President in 2010, where the main focus was to support Under Privileged, Needy, Physically Handicapped and Cancer Patients. </p>  "
@@ -903,7 +903,7 @@
     "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
     "data": {
       "pageHeader": "<b>MESSAGE FOR THE DIRECTORY</b>",
-      "imageSource": "/images/innerwheel/sunitajain.png",
+      "imageSource": "images/innerwheel/sunitajain.png",
       "profileTitle": "<h8 class=text-light ><b>Mrs Sunita Jain</b></h8>",
       "profileSubTitle": "<p class='text-light' style='margin: 1px;'>Association President & National Representative 2024-25</p>",
       "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p>Dear District Chairman/ Editor, </p> <p>Accept my greetings on being elected to the post of District Chairman/Editor of Mrs Jyothikiran Mohan Das for the year 2024-25. </p> <p>I’m happy to share thoughts with you all through your District Directory. This is the first step to show your creativity and devotion towards your post and your organization. District Directory is the most important document in Inner Wheel and very useful tool for communication. I compliment you for your initiative to publish this important tool. </p> <p>I take this opportunity with great pleasure to send good wishes to all the new team leaders and members through this very first publication. I request all Inner Wheel members to invest their time and means in big meaningful projects. May everyone’s efforts help the District to walk towards a successful journey.</p>  "
@@ -923,7 +923,7 @@
     "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
     "data": {
       "pageHeader": "<h5><b> ASSOCIATION PRESIDENT’S MESSAGE FOR SOUVENIR</b></h5>",
-      "imageSource": "/images/innerwheel/sunitajain.png",
+      "imageSource": "images/innerwheel/sunitajain.png",
       "profileTitle": "<h8 class=text-light ><b>Mrs Sunita Jain</b></h8>",
       "profileSubTitle": "<p class='text-light' style='margin: 1px;'>Association President & National Representative 2024-25</p>",
       "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p>Dear District Chairman/ Fellow IW members,<p> <p>At the outset let me congratulate you and all leaders in the District and Clubs for taking over the leadership mantle at this most exciting time in the Inner Wheel calendar. Inner Wheel year 2024-25 is a historic year as it is the first year of the new century where you will be writing the first chapter as District Chairman. </p> <p>Let the leadership be built on the value of integrity and ethics to ensure that you make a difference and set an example for the year ahead. Be a team player as together we can always achieve more. </p> <p>Our success lies in touching more lives and making a difference. Let’s be the harbingers of change. A change from the past to a change to the future and the better. <p> <p>Let us do all that we need to improve our public image. Let the world be told of the good that we do to give a ray of hope for a better tomorrow to so many whose lives we touch. </p>"
@@ -942,7 +942,7 @@
     "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
     "data": {
       "pageHeader": "<b>DISTRICT CHAIRMAN PROFILE</b>",
-      "imageSource": "/images/innerwheel/jyothikiran.jpg",
+      "imageSource": "images/innerwheel/jyothikiran.jpg",
       "profileTitle": "<h8 class=text-light ><b>Mrs Jyothikiran Mohan Das</b></h8>",
       "profileSubTitle": "<p class='text-light' style='margin: 1px;'>District Chairman 2024-25</p>",
       "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p>Jyothikiran Das was born in Mysore and brought up in Bangalore. She is a dynamic and brilliant personality by herself, sweet and Smiling face and Commitment and Dedication at service. She has excelled in academics, cultural activities & sports in School and college. She has completed her MBA in Marketing Management. Her paper Presentation on Depletion of Ozone layer and Water Analysis has bagged state level Awards. She has worked as guest lecturer, Resource person for personality Development Programs, delivered many lectures on cyber crime and women safety & organized state level women conference on women empowerment. She was conferred Adarsha Mahila award and District award for her social service and entrepreneurship. Presently she is the Chairman of renowned ACT Amrita International School.</p> <p>Joining Inner Wheel in 2012-13 and as Club President in 2015-16 she completed 108 projects and her club received Moti Bhai Doshi Award, hosted 42nd District Conference of Samyukta, established open defecation Free Village, First E Shala by donating E Learning software, orchestrated Retina Implantation to an orphan blind girl, organised mass marriage, Women Rally on Save Girl Child and many more ."
@@ -962,7 +962,7 @@
     "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
     "data": {
       "pageHeader": "<b>DISTRICT CHAIRMAN MESSAGE</b>",
-      "imageSource": "/images/innerwheel/jyothikiran.jpg",
+      "imageSource": "images/innerwheel/jyothikiran.jpg",
       "profileTitle": "<h8 class=text-light ><b>Mrs Jyothikiran Mohan Das</b></h8>",
       "profileSubTitle": "<p class='text-light' style='margin: 1px;'>District Chairman 2024-25</p>",
       "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p>My Dear Esteemed Inner Wheel Friends,</p> <p>It is with great pleasure and pride that I address you as the chairman of our esteemed service organization. I am committed to serving our organization with dedication, passion, and integrity. I am also excited about the opportunities and challenges that lie ahead in my new role and expect to have your continued support as I embark on this new journey.</p> <p>In Inner Wheel , this year marks the beginning of New Century!!! A new Era of Hope and Positivity!!! Horizon of New dreams and Aspirations!!! Welcome The new Opportunities and Challenges!!! Friends,Birds of the same feather flock together! Give wings to your Dreams!!!!!!!!!! Sky is the limit!!!!With wings of Success and as a team with common goal let us soar high and serve the underprivileged!! Unchi Udaan hi Lakshya he!!!!!</p> <p>As we embark on a mission to make a positive impact on our community, it is imperative that we reflect upon the wise words of Mother Teresa, who emphasized the importance of love in our acts of giving.</p>"
@@ -990,7 +990,7 @@
     "backgroundimagesrc": "/public/images/innerwheel/path.jpg",
     "data": {
       "pageHeader": "<b>DISTRICT GOVERNOR MESSAGE</b>",
-      "imageSource": "/images/innerwheel/DGPhoto.jpg",
+      "imageSource": "images/innerwheel/DGPhoto.jpg",
       "profileTitle": "<h8 class=text-light ><b>Rtn. Sharad Pai</b></h8>",
       "profileSubTitle": "<p class='text-light' style='margin: 1px;'>District Governor 2024-25</p>",
       "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p>Dear Ms. Jyoti Kiran Das,</p><p> I am sure that this message finds you in good spirits. Allow me to take a moment to extend my heartfelt congratulations on your ascent as the District Chairman 2024-25 of IWD 317. Your dedication and leadership within our Inner Wheel District have been truly inspiring, and I have every confidence that you will excel in this new role. Your passion for service and commitment to our community are invaluable assets that will undoubtedly guide us to new heights of success and impact. As you embark on this journey, please be assured that you have my unwavering support besides the entire Inner Wheel community. We are here to assist you in any way possible and to work together to achieve our shared goals. Wishing you all the best as you assume this important responsibility. May your tenure be marked by meaningful accomplishments, fulfilling experiences, and lasting friendships. With Warmest Regards, <p>Rtn. Sharad Pai</p> <p>District Governor 2024-25</p></p>"
@@ -1007,21 +1007,21 @@
     "pageNumber": "42",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<img src='/images/innerwheel/iiwpresident1.jpg' alt='E' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
+      "pageText": "<img src='images/innerwheel/iiwpresident1.jpg' alt='E' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
     }
   },
   {
     "pageNumber": "43",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<img src='/images/innerwheel/iiwpresident2.jpg' alt='E' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
+      "pageText": "<img src='images/innerwheel/iiwpresident2.jpg' alt='E' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
     }
   },
   {
     "pageNumber": "44",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<img src='/images/innerwheel/iiwpresident3.jpg' alt='E' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
+      "pageText": "<img src='images/innerwheel/iiwpresident3.jpg' alt='E' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
     }
   },
   {
@@ -1051,70 +1051,70 @@
     "pageNumber": "48",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<img src='/images/innerwheel/goalstitle.jpg' alt='C' style='display: block; height: 450px;width: 435px;  margin-left:-25px;'/>"
+      "pageText": "<img src='images/innerwheel/goalstitle.jpg' alt='C' style='display: block; height: 450px;width: 435px;  margin-left:-25px;'/>"
     }
   },
   {
     "pageNumber": "49",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<img src='/images/innerwheel/goalc1.png' alt='C' style='display: block; height: 450px;width: 435px;  margin-left:-25px;'/>"
+      "pageText": "<img src='images/innerwheel/goalc1.png' alt='C' style='display: block; height: 450px;width: 435px;  margin-left:-25px;'/>"
     }
   },
   {
     "pageNumber": "50",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<img src='/images/innerwheel/goalc2.png' alt='E' style='display: block; height: 450px;width: 435px;  margin-left:-25px;'/>"
+      "pageText": "<img src='images/innerwheel/goalc2.png' alt='E' style='display: block; height: 450px;width: 435px;  margin-left:-25px;'/>"
     }
   },
   {
     "pageNumber": "51",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<img src='/images/innerwheel/goalc3.png' alt='L' style='display: block; height: 450px;width: 435px;  margin-left:-25px;'/>"
+      "pageText": "<img src='images/innerwheel/goalc3.png' alt='L' style='display: block; height: 450px;width: 435px;  margin-left:-25px;'/>"
     }
   },
   {
     "pageNumber": "52",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<img src='/images/innerwheel/goalc4.png' alt='E' style='display: block; height: 450px; width: 435px; margin-left:-25px;'/>"
+      "pageText": "<img src='images/innerwheel/goalc4.png' alt='E' style='display: block; height: 450px; width: 435px; margin-left:-25px;'/>"
     }
   },
   {
     "pageNumber": "53",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<img src='/images/innerwheel/goalc5.png' alt='B' style='display: block; height: 450px;width: 435px; margin-left:-25px;'/>"
+      "pageText": "<img src='images/innerwheel/goalc5.png' alt='B' style='display: block; height: 450px;width: 435px; margin-left:-25px;'/>"
     }
   },
   {
     "pageNumber": "54",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<img src='/images/innerwheel/goalc6.png' alt='R' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
+      "pageText": "<img src='images/innerwheel/goalc6.png' alt='R' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
     }
   },
   {
     "pageNumber": "55",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<img src='/images/innerwheel/goalc7.png' alt='A' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
+      "pageText": "<img src='images/innerwheel/goalc7.png' alt='A' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
     }
   },
   {
     "pageNumber": "56",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<img src='/images/innerwheel/goalc8.png' alt='T' style='display: block; height: 450px;width: 435px;  margin-left:-28px;'/>"
+      "pageText": "<img src='images/innerwheel/goalc8.png' alt='T' style='display: block; height: 450px;width: 435px;  margin-left:-28px;'/>"
     }
   },
   {
     "pageNumber": "57",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<img src='/images/innerwheel/goalc9.png' alt='E' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
+      "pageText": "<img src='images/innerwheel/goalc9.png' alt='E' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
     }
   },
   {
@@ -1128,63 +1128,63 @@
     "pageNumber": "59",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<img src='/images/innerwheel/roadmap1.jpg' alt='A' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
+      "pageText": "<img src='images/innerwheel/roadmap1.jpg' alt='A' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
     }
   },
   {
     "pageNumber": "60",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<img src='/images/innerwheel/roadmap2.jpg' alt='B' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
+      "pageText": "<img src='images/innerwheel/roadmap2.jpg' alt='B' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
     }
   },
   {
     "pageNumber": "61",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<img src='/images/innerwheel/roadmap3.jpg' alt='C' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
+      "pageText": "<img src='images/innerwheel/roadmap3.jpg' alt='C' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
     }
   },
   {
     "pageNumber": "62",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<img src='/images/innerwheel/roadmap4.jpg' alt='D' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
+      "pageText": "<img src='images/innerwheel/roadmap4.jpg' alt='D' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
     }
   },
   {
     "pageNumber": "63",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<img src='/images/innerwheel/roadmap5.jpg' alt='E' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
+      "pageText": "<img src='images/innerwheel/roadmap5.jpg' alt='E' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
     }
   },
   {
     "pageNumber": "64",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<img src='/images/innerwheel/roadmap6.jpg' alt='F' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
+      "pageText": "<img src='images/innerwheel/roadmap6.jpg' alt='F' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
     }
   },
   {
     "pageNumber": "65",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<img src='/images/innerwheel/roadmap7.jpg' alt='G' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
+      "pageText": "<img src='images/innerwheel/roadmap7.jpg' alt='G' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
     }
   },
   {
     "pageNumber": "66",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<img src='/images/innerwheel/roadmap8.jpg' alt='H' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
+      "pageText": "<img src='images/innerwheel/roadmap8.jpg' alt='H' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
     }
   },
   {
     "pageNumber": "67",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<img src='/images/innerwheel/roadmap9.jpg' alt='I' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
+      "pageText": "<img src='images/innerwheel/roadmap9.jpg' alt='I' style='display: block;height: 450px;width: 435px;  margin-left:-25px;'/>"
     }
   },
   {
@@ -1198,21 +1198,21 @@
     "pageNumber": "69",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<img src='/images/innerwheel/conference.jpeg' alt='' style='display: block; height: 445px;width: 435px;  margin-left:-25px; '>"
+      "pageText": "<img src='images/innerwheel/conference.jpeg' alt='' style='display: block; height: 445px;width: 435px;  margin-left:-25px; '>"
     }
   },
   {
     "pageNumber": "70",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<img src='/images/innerwheel/nationalevent2.png' alt='' style='display: block; height: 470px;width: 435px;  margin-left:-25px; '>"
+      "pageText": "<img src='images/innerwheel/nationalevent2.png' alt='' style='display: block; height: 470px;width: 435px;  margin-left:-25px; '>"
     }
   },
   {
     "pageNumber": "71",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<img src='/images/innerwheel/events.jpg' alt='' style='display: block; height: 450px;width: 435px;  margin-left:-25px; '>"
+      "pageText": "<img src='images/innerwheel/events.jpg' alt='' style='display: block; height: 450px;width: 435px;  margin-left:-25px; '>"
     }
   },
 
@@ -1220,14 +1220,14 @@
     "pageNumber": "72",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<img src='/images/innerwheel/northzone.jpeg' alt='' style='display: block; height: 450px;width: 435px;  margin-left:-25px; '>"
+      "pageText": "<img src='images/innerwheel/northzone.jpeg' alt='' style='display: block; height: 450px;width: 435px;  margin-left:-25px; '>"
     }
   },
   {
     "pageNumber": "73",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<img src='/images/innerwheel/southzone.jpeg' alt='' style='display: block; height: 450px;width: 435px;  margin-left:-25px; '>"
+      "pageText": "<img src='images/innerwheel/southzone.jpeg' alt='' style='display: block; height: 450px;width: 435px;  margin-left:-25px; '>"
     }
   },
 
@@ -1244,7 +1244,7 @@
     "data": {
       "imageInfos": [
         {
-          "imageSource": "/images/innerwheel/ratna.JPG",
+          "imageSource": "images/innerwheel/ratna.JPG",
           "profileTitle": "PAS Mrs Ratna Behere",
           "profileSubTitle": "Chief Guest",
           "cardWidth": "10rem",
@@ -1253,7 +1253,7 @@
           "imageHeight": "90px"
         },
         {
-          "imageSource": "/images/innerwheel/Jyotimadiman.jpg",
+          "imageSource": "images/innerwheel/Jyotimadiman.jpg",
           "profileTitle": " PDC Mrs Jyoti Madiman",
           "profileSubTitle": "Presidents Trainer",
           "cardWidth": "10rem",
@@ -1262,7 +1262,7 @@
           "imageHeight": "90px"
         },
         {
-          "imageSource": "/images/innerwheel/Radhika.jpg",
+          "imageSource": "images/innerwheel/Radhika.jpg",
           "profileTitle": "PDC Mrs Radhika Gokhale",
           "profileSubTitle": "Secretary Trainer",
           "cardWidth": "10rem",
@@ -1286,7 +1286,7 @@
     "data": {
       "imageInfos": [
         {
-          "imageSource": "/images/innerwheel/Vidyut.jpg",
+          "imageSource": "images/innerwheel/Vidyut.jpg",
           "profileTitle": "PAT Dr Vidyut Shah",
           "profileSubTitle": "Treasurer Trainer",
           "cardWidth": "10rem",
@@ -1295,7 +1295,7 @@
           "imageHeight": "90px"
         },
         {
-          "imageSource": "/images/innerwheel/Dipti.JPG",
+          "imageSource": "images/innerwheel/Dipti.JPG",
           "profileTitle": " PDC Dipti Doshi",
           "profileSubTitle": "ISO Trainer",
           "cardWidth": "10rem",
@@ -1304,7 +1304,7 @@
           "imageHeight": "90px"
         },
         {
-          "imageSource": "/images/innerwheel/Baishali.jpg",
+          "imageSource": "images/innerwheel/Baishali.jpg",
           "profileTitle": "ACM Mrs Vaishali Lokhande",
           "profileSubTitle": "Editors Trainer AC member",
           "cardWidth": "10rem",
@@ -1327,7 +1327,7 @@
     "data": {
       "imageInfos": [
         {
-          "imageSource": "/images/innerwheel/Divya.jpg",
+          "imageSource": "images/innerwheel/Divya.jpg",
           "profileTitle": "PDC Divya Deshpande",
           "profileSubTitle": "Convener",
           "cardWidth": "10rem",
@@ -1336,7 +1336,7 @@
           "imageHeight": "90px"
         },
         {
-          "imageSource": "/images/innerwheel/Rashmi.jpg",
+          "imageSource": "images/innerwheel/Rashmi.jpg",
           "profileTitle": " Mrs Rashmi Desai",
           "profileSubTitle": "Event Chairman",
           "cardWidth": "10rem",
@@ -1345,7 +1345,7 @@
           "imageHeight": "90px"
         },
         {
-          "imageSource": "/images/innerwheel/Anupama.jpg",
+          "imageSource": "images/innerwheel/Anupama.jpg",
           "profileTitle": "Mrs Anupama Patil",
           "profileSubTitle": "Event Secretary",
           "cardWidth": "10rem",
@@ -1354,7 +1354,7 @@
           "imageHeight": "90px"
         },
         {
-          "imageSource": "/images/innerwheel/Alka.jpg",
+          "imageSource": "images/innerwheel/Alka.jpg",
           "profileTitle": "Mrs Alka Malagi",
           "profileSubTitle": "Club President",
           "cardWidth": "10rem",
@@ -1377,7 +1377,7 @@
     "data": {
       "imageInfos": [
         {
-          "imageSource": "/images/innerwheel/Revati.jpg",
+          "imageSource": "images/innerwheel/Revati.jpg",
           "profileTitle": "PDC Dr Revati Huilgol",
           "profileSubTitle": "Convener",
           "cardWidth": "10rem",
@@ -1386,7 +1386,7 @@
           "imageHeight": "90px"
         },
         {
-          "imageSource": "/images/innerwheel/Shilpa.jpg",
+          "imageSource": "images/innerwheel/Shilpa.jpg",
           "profileTitle": " Mrs Shilpa Patel",
           "profileSubTitle": "Rally Chairman",
           "cardWidth": "10rem",
@@ -1396,7 +1396,7 @@
         },
 
         {
-          "imageSource": "/images/innerwheel/ashadas.jpg",
+          "imageSource": "images/innerwheel/ashadas.jpg",
           "profileTitle": "Asha Das",
           "profileSubTitle": "Rally Secretary",
           "cardWidth": "10rem",
@@ -1419,7 +1419,7 @@
     "data": {
       "imageInfos": [
         {
-          "imageSource": "/images/innerwheel/Varsha.jpg",
+          "imageSource": "images/innerwheel/Varsha.jpg",
           "profileTitle": "Mrs Varsha K S",
           "profileSubTitle": "Conference Chairman",
           "cardWidth": "10rem",
@@ -1428,7 +1428,7 @@
           "imageHeight": "90px"
         },
         {
-          "imageSource": "/images/innerwheel/umamane.jpg",
+          "imageSource": "images/innerwheel/umamane.jpg",
           "profileTitle": "Mrs Uma Mane",
           "profileSubTitle": "Conference Secretary",
           "cardWidth": "10rem",
@@ -1437,7 +1437,7 @@
           "imageHeight": "90px"
         },
         {
-          "imageSource": "/images/innerwheel/Shreelata.jpg",
+          "imageSource": "images/innerwheel/Shreelata.jpg",
           "profileTitle": " Mrs Shreelata Heranjal",
           "profileSubTitle": "Club President",
           "cardWidth": "10rem",
@@ -1469,7 +1469,7 @@
       "profileHeading": "DISTRICT CHAIRMAN 2024-25",
       "imageInfos": [
         {
-          "imageSource": "/images/innerwheel/Selviilango.jpg",
+          "imageSource": "images/innerwheel/Selviilango.jpg",
           "profileTitle": "<b>Mrs. Selviilango</b>",
           "address": "Kumbakonam, Tanjore District Tamilnadu - 612001, India",
           "district": "<b>District 298</b>",
@@ -1481,7 +1481,7 @@
           "imageHeight": "70px"
         },
         {
-          "imageSource": "/images/innerwheel/ManishaKaushik301.jpg",
+          "imageSource": "images/innerwheel/ManishaKaushik301.jpg",
           "profileTitle": "<b>Dr Manisha Kaushik</b>",
           "address": "601 Sapphire Court, Essel Towers. MG Road, Opp Metro Pillar No. 124. Gurgaon-122002",
           "district": "<b>District 301</b>",
@@ -1493,7 +1493,7 @@
           "imageHeight": "70px"
         },
         {
-          "imageSource": "/images/innerwheel/LaxmiSriniwas302.jpg",
+          "imageSource": "images/innerwheel/LaxmiSriniwas302.jpg",
           "profileTitle": "<b>A. Lakshmi Srinivas</b>",
           "address": "Flat No.201, Sri Aditya Kondapalli Residency, Near Krishi Bhavan R&B junction, Vizianagaram, Ap -535001",
           "district": "<b>District 302</b>",
@@ -1505,7 +1505,7 @@
           "imageHeight": "70px"
         },
         {
-          "imageSource": "/images/innerwheel/JayshreePhophale303.jpg",
+          "imageSource": "images/innerwheel/JayshreePhophale303.jpg",
           "profileTitle": "<b>Jayshree Pophale</b>",
           "address": "Vijayshree Bungalow, Plot no. 11, Satana Naka, Malegaon - 423203, Dst Nashik, Maharashtra",
           "district": "<b>District 303</b>",
@@ -1517,7 +1517,7 @@
           "imageHeight": "70px"
         },
         {
-          "imageSource": "/images/innerwheel/MeenakshiSharma304.jpg",
+          "imageSource": "images/innerwheel/MeenakshiSharma304.jpg",
           "profileTitle": "<b>Meenakshi Sharma</b>",
           "address": "80, Anurag Nagar Near Shalimar Township, A B Road, Indore MP 452010",
           "district": "<b>District 304</b>",
@@ -1529,7 +1529,7 @@
           "imageHeight": "70px"
         },
         {
-          "imageSource": "/images/innerwheel/SwatiGupta305.jpg",
+          "imageSource": "images/innerwheel/SwatiGupta305.jpg",
           "profileTitle": "<b>Swati Gupta</b>",
           "address": "E-44, RIICO Chambal Industrial Area, KITA -324003 Rajasthan",
           "district": "<b>District 305</b>",
@@ -1541,7 +1541,7 @@
           "imageHeight": "70px"
         },
         {
-          "imageSource": "/images/innerwheel/BhavitaDeore306.jpg",
+          "imageSource": "images/innerwheel/BhavitaDeore306.jpg",
           "profileTitle": "<b>Bhavita Deore</b>",
           "address": "62/Pramod Nagar, Sector no 2, Opp Utkarsh Dairy,Deopur, Dhule-424002 Maharashtra",
           "district": "<b>District 306</b>",
@@ -1553,7 +1553,7 @@
           "imageHeight": "70px"
         },
         {
-          "imageSource": "/images/innerwheel/ManmohanSuri307.jpg",
+          "imageSource": "images/innerwheel/ManmohanSuri307.jpg",
           "profileTitle": "<b>Manmohan Suri</b>",
           "address": "RV Industries GT Road Goraya-144409, District Jalandhar, Punjab ",
           "district": "<b>District 307</b>",
@@ -1565,7 +1565,7 @@
           "imageHeight": "70px"
         },
         {
-          "imageSource": "/images/innerwheel/SujataAhuja308.jpg",
+          "imageSource": "images/innerwheel/SujataAhuja308.jpg",
           "profileTitle": "<b>Sujata Ahuja</b>",
           "address": "32 Civil Lines, Behind Roadways Bus stand, Roorkee, 247667 Dist Haridwar, Uttarakhand",
           "district": "<b>District 308</b>",
@@ -1587,7 +1587,7 @@
       "profileHeading": "DISTRICT CHAIRMAN 2024-25",
       "imageInfos": [
         {
-          "imageSource": "/images/innerwheel/SumanGupta309.jpg",
+          "imageSource": "images/innerwheel/SumanGupta309.jpg",
           "profileTitle": "<b>DR. Suman Gupta</b>",
           "address": "Vaishali, Behind Chahal palace, Near Bhakra Bridge, Nabha Road, Patiala- 147001 Punjab",
           "district": "<b>District 309</b>",
@@ -1599,7 +1599,7 @@
           "imageHeight": "70px"
         },
         {
-          "imageSource": "/images/innerwheel/VishalPriyaTandon310.jpg",
+          "imageSource": "images/innerwheel/VishalPriyaTandon310.jpg",
           "profileTitle": "<b>Vishalpriya Tandon</b>",
           "address": "Vishal Mansion Opposite Rana International School Kailsa Road Amroha UP - 244221",
           "district": "<b>District 310</b>",
@@ -1611,7 +1611,7 @@
           "imageHeight": "70px"
         },
         {
-          "imageSource": "/images/innerwheel/NeeluDhakrey311.jpg",
+          "imageSource": "images/innerwheel/NeeluDhakrey311.jpg",
           "profileTitle": "<b>Neelu Singh Dhakrey</b>",
           "address": "38B/1D/13F, Vishnu Vihar colony, Sewla Sarai, Gwalior Road, Agra 282009",
           "district": "<b>District 311</b>",
@@ -1623,7 +1623,7 @@
           "imageHeight": "70px"
         },
         {
-          "imageSource": "/images/innerwheel/AshaAgarwal312.jpg",
+          "imageSource": "images/innerwheel/AshaAgarwal312.jpg",
           "profileTitle": "<b>Asha Agarwal</b>",
           "address": "B1/87E, Goenka Kothi, Goenka Lane, Assi, Varanasi-221005",
           "district": "<b>District 312</b>",
@@ -1635,7 +1635,7 @@
           "imageHeight": "70px"
         },
         {
-          "imageSource": "/images/innerwheel/ShobhnaPalekar313.jpg",
+          "imageSource": "images/innerwheel/ShobhnaPalekar313.jpg",
           "profileTitle": "<b>DR Shobhana Palekar</b>",
           "address": "A302 Vasant Vihar, MCCH SOC Plot no 66, Panvel 410206, Maharashtra ",
           "district": "<b>District 313</b>",
@@ -1647,7 +1647,7 @@
           "imageHeight": "70px"
         },
         {
-          "imageSource": "/images/innerwheel/PreranaRaichur314.jpg",
+          "imageSource": "images/innerwheel/PreranaRaichur314.jpg",
           "profileTitle": "<b>Prerana Raichur</b>",
           "address": "701/702, Paramount, Hiranandani Estate, Ghodbunder Road, Thane (West) Pin - 400607",
           "district": "<b>District 314</b>",
@@ -1659,7 +1659,7 @@
           "imageHeight": "70px"
         },
         {
-          "imageSource": "/images/innerwheel/MPremlatha315.jpg",
+          "imageSource": "images/innerwheel/MPremlatha315.jpg",
           "profileTitle": "<b>M Premalatha</b>",
           "address": "5-6-208, Saraswati Nagar, Nizamabad 503001",
           "district": "<b>District 315</b>",
@@ -1671,7 +1671,7 @@
           "imageHeight": "70px"
         },
         {
-          "imageSource": "/images/innerwheel/SushmaPatangay316.jpg",
+          "imageSource": "images/innerwheel/SushmaPatangay316.jpg",
           "profileTitle": "<b>Sushma Patangay</b>",
           "address": "Sri. Lakshmi Venkateshwar Nilaya, H.No. 7-5-186, Jawahar Nagar, Raichur...584103",
           "district": "<b>District 316</b>",
@@ -1683,7 +1683,7 @@
           "imageHeight": "70px"
         },
         {
-          "imageSource": "/images/innerwheel/jyothikiran.jpg",
+          "imageSource": "images/innerwheel/jyothikiran.jpg",
           "profileTitle": "<b>Jyothikiran Das</b>",
           "address": "Hotel Anugraha Deluxe, Near Bus stand and Railway Station, BAGALKOT 587101, KARNATAKA",
           "district": "<b>District 317</b>",
@@ -1704,7 +1704,7 @@
       "profileHeading": "DISTRICT CHAIRMAN 2024-25",
       "imageInfos": [
         {
-          "imageSource": "/images/innerwheel/VaishaliKudwa318.jpg",
+          "imageSource": "images/innerwheel/VaishaliKudwa318.jpg",
           "profileTitle": "<b>Vaishali V Kudva</b>",
           "address": "Kudva Nivas Koppa Road Balehonnur -577112 Chickmaglur",
           "district": "<b>District 318</b>",
@@ -1716,7 +1716,7 @@
           "imageHeight": "70px"
         },
         {
-          "imageSource": "/images/innerwheel/SrimathiMaster319.jpg",
+          "imageSource": "images/innerwheel/SrimathiMaster319.jpg",
           "profileTitle": "<b>Srimathi Master</b>",
           "address": "447, 22nd Cross, 11th Main, Banashankari 2nd Stage, Bangalore - 560 070",
           "district": "<b>District 319</b>",
@@ -1728,7 +1728,7 @@
           "imageHeight": "70px"
         },
         {
-          "imageSource": "/images/innerwheel/JagrutiAswin320.jpg",
+          "imageSource": "images/innerwheel/JagrutiAswin320.jpg",
           "profileTitle": "<b>Jagruthi Asvin</b>",
           "address": "Home Club - IWC Tirupur No 23 .Bungalow road .Tirupur 641602 Tamil Nadu",
           "district": "<b>District 320</b>",
@@ -1740,7 +1740,7 @@
           "imageHeight": "70px"
         },
         {
-          "imageSource": "/images/innerwheel/Swaranlatha321.jpg",
+          "imageSource": "images/innerwheel/Swaranlatha321.jpg",
           "profileTitle": "<b>Dr Swarnalatha Arunachalam</b>",
           "address": "Tirunelveli A18, 3rd Street Municipal Colony, Maharaja Nagar Tirunrlveli -627011",
           "district": "<b>District 321</b>",
@@ -1752,7 +1752,7 @@
           "imageHeight": "70px"
         },
         {
-          "imageSource": "/images/innerwheel/Nasira323.jpg",
+          "imageSource": "images/innerwheel/Nasira323.jpg",
           "profileTitle": "<b>Fathima Nasira</b>",
           "address": "Home Club- IWC Madras North B4 Rajparis Ishwaryam No 6 A Ranjit Road Chennai 600085 Tamilnadu",
           "district": "<b>District 323</b>",
@@ -1764,7 +1764,7 @@
           "imageHeight": "70px"
         },
         {
-          "imageSource": "/images/innerwheel/AninditaDeyPal324.jpg",
+          "imageSource": "images/innerwheel/AninditaDeyPal324.jpg",
           "profileTitle": "<b>Anindita Dey</b>",
           "address": "Home Club – IWC Silchar 5A, Block A, Eureka Heights Silpukhuri, Guwahati 781003",
           "district": "<b>District 324</b>",
@@ -1776,7 +1776,7 @@
           "imageHeight": "70px"
         },
         {
-          "imageSource": "/images/innerwheel/AlaknandaBaksi325.jpg",
+          "imageSource": "images/innerwheel/AlaknandaBaksi325.jpg",
           "profileTitle": "<b>Alakananda Baksi</b>",
           "address": "Nalmala block, Vijaya Heritage, Phase 6th & 7th Off to Marine Drive, Jamshedpur, Jharkhand - 831005",
           "district": "<b>District 325</b>",
@@ -1788,7 +1788,7 @@
           "imageHeight": "70px"
         },
         {
-          "imageSource": "/images/innerwheel/SandhyaRaniMishra326.jpg",
+          "imageSource": "images/innerwheel/SandhyaRaniMishra326.jpg",
           "profileTitle": "<b>Sandhyarani Mishra</b>",
           "address": "Home Club -IWC Bhubaneswar Ekarma D-7 112 Kendriya Vihar PO Bhubaneswar -751028 Odisha",
           "district": "<b>District 326</b>",
@@ -1800,7 +1800,7 @@
           "imageHeight": "70px"
         },
         {
-          "imageSource": "/images/innerwheel/IndraniBasuMalik329.jpg",
+          "imageSource": "images/innerwheel/IndraniBasuMalik329.jpg",
           "profileTitle": "<b>Dr. Indrani Basu Mallik</b>",
           "address": "Home Club- IWC Calcutta North East P.185, C.I.T Road Scheme 6 M Kolkata 700054 West Bengal",
           "district": "<b>District 329</b>",
@@ -1821,7 +1821,7 @@
       "profileHeading": "ASSOCIATION COUNCIL MEMBERS 2024-25",
       "imageInfos": [
         {
-          "imageSource": "/images/innerwheel/RR.png",
+          "imageSource": "images/innerwheel/RR.png",
           "profileTitle": "<b> Mrs. Sreedevi</b>",
           "address": "No43,SriRamNagar,KondurPost, NearJyothiNagarGround,Cuddalore-607006",
           "district": "<b>IWC Hubbali MT</b>",
@@ -1833,7 +1833,7 @@
           "imageHeight": "70px"
         },
         {
-          "imageSource": "/images/innerwheel/urvashi.png",
+          "imageSource": "images/innerwheel/urvashi.png",
           "profileTitle": "<b> Mrs. Urvashi</b>",
           "address": "9A,MapleAvenu harivilla,dlfchattarpurfarms ndelhi 110074",
           "district": "<b>IWC Hubbali MT</b>",
@@ -1845,7 +1845,7 @@
           "imageHeight": "70px"
         },
         {
-          "imageSource": "/images/innerwheel/sreedevi.png",
+          "imageSource": "images/innerwheel/sreedevi.png",
           "profileTitle": "<b> Mrs. G. Sreedevi</b>",
           "address": "Bardoli emschool Bank colony Bhimavaram Andhrapradesh 534201",
           "district": "<b>IWC Hubbali MT</b>",
@@ -1857,7 +1857,7 @@
           "imageHeight": "70px"
         },
         {
-          "imageSource": "/images/innerwheel/sheel.png",
+          "imageSource": "images/innerwheel/sheel.png",
           "profileTitle": "<b> Mrs. Sheela Deshmukh</b>",
           "address": " 80, hanumnagar, nagpur 440009 ",
           "district": "<b>IWC Hubbali MT</b>",
@@ -1869,7 +1869,7 @@
           "imageHeight": "70px"
         },
         {
-          "imageSource": "/images/innerwheel/been.png",
+          "imageSource": "images/innerwheel/been.png",
           "profileTitle": "<b> Mrs. Beena Shah</b>",
           "address": "nearsaify market, 63, bombaybazar, khandwa 450001",
           "district": "<b>IWC Hubbali MT</b>",
@@ -1881,7 +1881,7 @@
           "imageHeight": "70px"
         },
         {
-          "imageSource": "/images/innerwheel/nish.png",
+          "imageSource": "images/innerwheel/nish.png",
           "profileTitle": "<b> Mrs. Nisha Khandpur </b>",
           "address": "189, vivekvihar, newsagenarroad, sodala, jaipur, rajasthan, 302019",
           "district": "<b>IWC Hubbali MT</b>",
@@ -1893,7 +1893,7 @@
           "imageHeight": "70px"
         },
         {
-          "imageSource": "/images/innerwheel/tej.png",
+          "imageSource": "images/innerwheel/tej.png",
           "profileTitle": "<b> Mrs. Dr Tejal Desai</b>",
           "address": "Dr Tejal Desai 606/NityanandApartment,Luncikui,Navsari 396445 ",
           "district": "<b>IWC Hubbali MT</b>",
@@ -1905,7 +1905,7 @@
           "imageHeight": "70px"
         },
         {
-          "imageSource": "/images/innerwheel/rita.png",
+          "imageSource": "images/innerwheel/rita.png",
           "profileTitle": "<b> Mrs. Rita Sharma</b>",
           "address": "20DRaniKaBagh Amritsar 143001 Punjab",
           "district": "<b>IWC Hubbali MT</b>",
@@ -1917,7 +1917,7 @@
           "imageHeight": "70px"
         },
         {
-          "imageSource": "/images/innerwheel/seema.png",
+          "imageSource": "images/innerwheel/seema.png",
           "profileTitle": "<b> Mrs. Semma Kapoor</b>",
           "address": "37,Louis Philipp TheMall,Shimla-171001 HimachalPradesh ",
           "district": "<b>IWC Hubbali MT</b>",
@@ -1938,7 +1938,7 @@
       "profileHeading": "ASSOCIATION COUNCIL MEMBERS 2024-25",
       "imageInfos": [
         {
-          "imageSource": "/images/innerwheel/suri.png",
+          "imageSource": "images/innerwheel/suri.png",
           "profileTitle": "<b> Mrs.SURINDERKAURMONGA </b>",
           "address": "#2825, Street no 1, VISHALNAGAR BATHINDA 151001,PUNJAB",
           "district": "<b>IWC Hubbali MT</b>",
@@ -1950,7 +1950,7 @@
           "imageHeight": "70px"
         },
         {
-          "imageSource": "/images/innerwheel/ani.png",
+          "imageSource": "images/innerwheel/ani.png",
           "profileTitle": "<b> Mrs. ANITA SINGH</b>",
           "address": "Mr Mukesh Pal Singh D - 136 Shivaji Park , Meerut UP Pincode 250004",
           "district": "<b>IWC Hubbali MT</b>",
@@ -1962,7 +1962,7 @@
           "imageHeight": "70px"
         },
         {
-          "imageSource": "/images/innerwheel/sand.png",
+          "imageSource": "images/innerwheel/sand.png",
           "profileTitle": "<b> Mrs.: SANDHYA GUPT  </b>",
           "address": " Gomtikun 7/196A,SwaroopNagar Opp offline cafe 2.0 Kanpur - 208002",
           "district": "<b>IWC Hubbali MT</b>",
@@ -1974,7 +1974,7 @@
           "imageHeight": "70px"
         },
         {
-          "imageSource": "/images/innerwheel/sush.png",
+          "imageSource": "images/innerwheel/sush.png",
           "profileTitle": "<b> Mrs.SUSHMA AGRAWAL  </b>",
           "address": "12/26AlkapuriColony,CircuitHouse Allahabad 211001. ",
           "district": "<b>IWC Hubbali MT</b>",
@@ -1986,7 +1986,7 @@
           "imageHeight": "70px"
         },
         {
-          "imageSource": "/images/innerwheel/rachanam.png",
+          "imageSource": "images/innerwheel/rachanam.png",
           "profileTitle": "<b> Mrs.RACHANA MALPANI</b>",
           "address": "MalpaniHouse, Sangamner 422605 District Ahmeadnagar Maharashtra",
           "district": "<b>IWC Hubbali MT</b>",
@@ -1998,7 +1998,7 @@
           "imageHeight": "70px"
         },
         {
-          "imageSource": "/images/innerwheel/pallavi.png",
+          "imageSource": "images/innerwheel/pallavi.png",
           "profileTitle": "<b> Mrs. Pallavi Vikram Choksi   </b>",
           "address": "Shubh Manga 20 Presidency Society, Mumbai400049.",
           "district": "<b>IWC Hubbali MT</b>",
@@ -2010,7 +2010,7 @@
           "imageHeight": "70px"
         },
         {
-          "imageSource": "/images/innerwheel/vijayak.png",
+          "imageSource": "images/innerwheel/vijayak.png",
           "profileTitle": "<b> Mrs.K.VIJAYALAKSHMI </b>",
           "address": " 9-466,CRNagar 1stline, Chilakaluripet-522616 Palnadu District,Andhrapradesh.",
           "district": "<b>IWC Hubbali MT</b>",
@@ -2022,7 +2022,7 @@
           "imageHeight": "70px"
         },
         {
-          "imageSource": "/images/innerwheel/sug.png",
+          "imageSource": "images/innerwheel/sug.png",
           "profileTitle": "<b> Mrs. G.SUMITRA RAJESH</b>",
           "address": "G.SUMITRARAJESH NO7-7-2-4, DHONE,NANDYAL(DT)A.P,PIN-518222",
           "district": "<b>IWC Hubbali MT</b>",
@@ -2034,7 +2034,7 @@
           "imageHeight": "70px"
         },
         {
-          "imageSource": "/images/innerwheel/Baishali.jpg",
+          "imageSource": "images/innerwheel/Baishali.jpg",
           "profileTitle": "<b> Mrs. Vaishali Lokhande</b>",
           "address": "8/1620/1, Shiv-Satya Niketan, Ichalkaranji - 416115 Dist:Kolhapur",
           "district": "<b>IWC Hubbali MT</b>",
@@ -2055,7 +2055,7 @@
       "profileHeading": "ASSOCIATION COUNCIL MEMBERS 2024-25",
       "imageInfos": [
         {
-          "imageSource": "/images/innerwheel/poo.png",
+          "imageSource": "images/innerwheel/poo.png",
           "profileTitle": "<b> Mrs.POORNIMA RAVI </b>",
           "address": "Ishaana, Madikeri- 571 201 Kodagu District Karnataka",
           "district": "<b>IWC Hubbali MT</b>",
@@ -2067,7 +2067,7 @@
           "imageHeight": "70px"
         },
         {
-          "imageSource": "/images/innerwheel/rek.png",
+          "imageSource": "images/innerwheel/rek.png",
           "profileTitle": "<b> Mrs. REKHA SRIDHAR</b>",
           "address": "#12, 29th Main BTM 2nd Stage Bangalore-560076",
           "district": "<b>IWC Hubbali MT</b>",
@@ -2079,7 +2079,7 @@
           "imageHeight": "70px"
         },
         {
-          "imageSource": "/images/innerwheel/annn.png",
+          "imageSource": "images/innerwheel/annn.png",
           "profileTitle": "<b> Mrs. ANITHA NANJAIAH </b>",
           "address": " 10F-2C, L.S.Puram, Mettupalayam- 641301 Coimbatore District",
           "district": "<b>IWC Hubbali MT</b>",
@@ -2091,7 +2091,7 @@
           "imageHeight": "70px"
         },
         {
-          "imageSource": "/images/innerwheel/nata.png",
+          "imageSource": "images/innerwheel/nata.png",
           "profileTitle": "<b> Mrs. ANITHAS NATARAJAN</b>",
           "address": "515/A, Nagercoil-629003,Tamilnadu  ",
           "district": "<b>IWC Hubbali MT</b>",
@@ -2103,7 +2103,7 @@
           "imageHeight": "70px"
         },
         {
-          "imageSource": "/images/innerwheel/arat.png",
+          "imageSource": "images/innerwheel/arat.png",
           "profileTitle": "<b> Mrs.ARATHI NARAYANAN </b>",
           "address": "85/14 Sri Rangam Avenue, Egmore, Chennai 600008 ",
           "district": "<b>IWC Hubbali MT</b>",
@@ -2115,7 +2115,7 @@
           "imageHeight": "70px"
         },
         {
-          "imageSource": "/images/innerwheel/geettt.png",
+          "imageSource": "images/innerwheel/geettt.png",
           "profileTitle": "<b> Mrs. GEETA SARIN</b>",
           "address": "House no 036,Greenhouse ,Nongrimhill,SHILLONG793003 ",
           "district": "<b>IWC Hubbali MT</b>",
@@ -2127,7 +2127,7 @@
           "imageHeight": "70px"
         },
         {
-          "imageSource": "/images/innerwheel/ragini.png",
+          "imageSource": "images/innerwheel/ragini.png",
           "profileTitle": "<b> Mrs. RAGINI RANI </b>",
           "address": " ShriVilla, Maripur Muzaffarpur 842003",
           "district": "<b>IWC Hubbali MT</b>",
@@ -2139,7 +2139,7 @@
           "imageHeight": "70px"
         },
         {
-          "imageSource": "/images/innerwheel/rasi.png",
+          "imageSource": "images/innerwheel/rasi.png",
           "profileTitle": "<b> Mrs. RASIKA BAHADUR</b>",
           "address": " 4/18 Bhilai District Durg Chattisgarh 490020",
           "district": "<b>IWC Hubbali MT</b>",
@@ -2151,7 +2151,7 @@
           "imageHeight": "70px"
         },
         {
-          "imageSource": "/images/innerwheel/dipan.png",
+          "imageSource": "images/innerwheel/dipan.png",
           "profileTitle": "<b> Mrs. DIPANNI TAGOOPTU</b>",
           "address": "6/1C,MiddletonStreet Kolkata 700071",
           "district": "<b>IWC Hubbali MT</b>",
@@ -2375,7 +2375,7 @@
     "data": {
       "pageTitle": "CHECK LIST FOR CLUBS FOR DISTRICT",
       "pageSubTitle": "CHAIRMAN'S VISIT",
-      "imageSource": "/images/innerwheel/checkmark.png",
+      "imageSource": "images/innerwheel/checkmark.png",
       "textwithpoints": [
         "Collar and Pins (President, Secretary, Treasurer and ISO) Gong and Gavel.",
         "IIW Constitution and Association Byelaws Book.",
@@ -3849,7 +3849,7 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "Map of IW District 317 ",
-      "pageText": "<img src='/images/innerwheel/map.png' alt='A' style='display: block;height: 350px;width: 400px;  margin-left:-25px; background:gray;'/><p>District 317 comprises of Northern part of Karnataka,Southern part of Maharashtra and entire State of Goa with members from 62 clubs</p>"
+      "pageText": "<img src='images/innerwheel/map.png' alt='A' style='display: block;height: 350px;width: 400px;  margin-left:-25px; background:gray;'/><p>District 317 comprises of Northern part of Karnataka,Southern part of Maharashtra and entire State of Goa with members from 62 clubs</p>"
     }
   },
   {
@@ -3857,14 +3857,14 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "INNER WHEEL DISTRICT 317-STATE WISE REVENUE DISTRICT WISE CLUBS ",
-      "pageText": "<img src='/images/innerwheel/table1.png' alt='A' style='display: block;height: 400px;width: 400px;  margin-left:-25px; background:gray;/'>"
+      "pageText": "<img src='images/innerwheel/table1.png' alt='A' style='display: block;height: 400px;width: 400px;  margin-left:-25px; background:gray;/'>"
     }
   },
   {
     "pageNumber": "113",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<img src='/images/innerwheel/table2.png' alt='A' style='display: block;height: 450px;width: 400px;  margin-left:-25px; background:gray;/'>"
+      "pageText": "<img src='images/innerwheel/table2.png' alt='A' style='display: block;height: 450px;width: 400px;  margin-left:-25px; background:gray;/'>"
     }
   },
 
@@ -3880,8 +3880,8 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "WHAT IS INNER WHEEL?",
-      "imageSource": "/images/innerwheel/image1.jpg",
-      "pageText": "<img src='/images/innerwheel/innerwheel.png' alt='innerwheel' style='display: block; margin: 0 auto; margin-bottom:30px;'  /><p>Inner Wheel is the Largest women's voluntary service organization. It is a recognized voluntary non-governmental organization to help and serve the needy and underprivileged sections of the society. In recognition of its social service, it has got representation in the united nations economic and social council for matters on women and child welfare.</p><p>The Inner Wheel concentrates upon FRIENDSHIP AND PERSONAL SERVICE. Each club selects its own charities and channels of service. One of the greatest features of Inner Wheel is the opportunity given to its members the world over to get to know one another, thus contributing to International Friendship and Understanding. The Inner Wheel Logo has Friendship & Service which are its two basic doctrines.</p>"
+      "imageSource": "images/innerwheel/image1.jpg",
+      "pageText": "<img src='images/innerwheel/innerwheel.png' alt='innerwheel' style='display: block; margin: 0 auto; margin-bottom:30px;'  /><p>Inner Wheel is the Largest women's voluntary service organization. It is a recognized voluntary non-governmental organization to help and serve the needy and underprivileged sections of the society. In recognition of its social service, it has got representation in the united nations economic and social council for matters on women and child welfare.</p><p>The Inner Wheel concentrates upon FRIENDSHIP AND PERSONAL SERVICE. Each club selects its own charities and channels of service. One of the greatest features of Inner Wheel is the opportunity given to its members the world over to get to know one another, thus contributing to International Friendship and Understanding. The Inner Wheel Logo has Friendship & Service which are its two basic doctrines.</p>"
     }
   },
   {
@@ -3914,7 +3914,7 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "SIGNIFICANCE OF THE INNER WHEEL EMBLEM",
-      "pageText": "<h5 style='margin-left:60px;'>FRIENDSHIP AND SERVICE</h5><img src='/images/innerwheel/innerwheel.png' alt='innerwheel' style='display: block; margin: 0 auto; margin-bottom:10px ' /><p>The official Inner Wheel emblem consists of 2gear wheels, one inside the other, with 6 spokes radiating out ward from the center hub. there are 24teeth (cogs) on both the wheels. The word INNER appears at the top and the word WHEEL appears at the bottom of the rim.</p><p>It also has <h8 style='color:#215FAB;'> official Colors.</h8> The emblem must be <h7 class='fw-bold fs-5' style='color:gold; '> golden</h7> in color and the inner and the outer wheels must be <h8 style='color:#215FAB;'>royal blue</h8> in color.The words <h7 class='fw-bold fs-5' style='color:gold;'>INNER WHEEL</h7> should be golden in color.</p>"
+      "pageText": "<h5 style='margin-left:60px;'>FRIENDSHIP AND SERVICE</h5><img src='images/innerwheel/innerwheel.png' alt='innerwheel' style='display: block; margin: 0 auto; margin-bottom:10px ' /><p>The official Inner Wheel emblem consists of 2gear wheels, one inside the other, with 6 spokes radiating out ward from the center hub. there are 24teeth (cogs) on both the wheels. The word INNER appears at the top and the word WHEEL appears at the bottom of the rim.</p><p>It also has <h8 style='color:#215FAB;'> official Colors.</h8> The emblem must be <h7 class='fw-bold fs-5' style='color:gold; '> golden</h7> in color and the inner and the outer wheels must be <h8 style='color:#215FAB;'>royal blue</h8> in color.The words <h7 class='fw-bold fs-5' style='color:gold;'>INNER WHEEL</h7> should be golden in color.</p>"
     }
   },
   {
@@ -4020,7 +4020,7 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
-      "pageText": "<p>1.Our District has also worked at the Association level. PDC Mrs. Smita Shirgaonkar from IWC Miraj, PDC Mrs.Maneck Kapadia from IWC Belgaum and PDC Mrs. Vidyut Shah from IWC Kolhapur have served as Association Treasurer. PDC Mrs. Ratna Behere will be elected as Association Secretary for the year 2022-23.</p> <p>2.PAT Mrs. Smita Shirgaonkar from IWC Miraj, the first lady from Dsitrict 317 who received the prestigious Margarette Golding award for the year 2019-20 for her commendable service to the community.</p><p>3. IPDC Mrs. Ratna Behere served as Association Secretary for the year 2022-23.</p> <style> .clubofficial-card::before, .clubofficial-card::after {  top: 50% !important;  }</style> <p class='clubofficial-card d-flex justify-content-center flex-column px-5' style='height:150px;width:100%;top:50%;background-color:gray;text-align:center;position:relative;overflow:hidden; text:center; margin-top:50px;'><span class='fs-4 fw-bold'><q  class='text-white' style=''>Teamwork means that you are willing to compromise when it is best for the team to advance to reach their goals.</q></span><br>Byron Pulsifer <div><img src='/images/innerwheel/pen_icon.png' alt='pen_icon image' style='padding-left:300px; position:relative; top:-200px;'/></div></p>"
+      "pageText": "<p>1.Our District has also worked at the Association level. PDC Mrs. Smita Shirgaonkar from IWC Miraj, PDC Mrs.Maneck Kapadia from IWC Belgaum and PDC Mrs. Vidyut Shah from IWC Kolhapur have served as Association Treasurer. PDC Mrs. Ratna Behere will be elected as Association Secretary for the year 2022-23.</p> <p>2.PAT Mrs. Smita Shirgaonkar from IWC Miraj, the first lady from Dsitrict 317 who received the prestigious Margarette Golding award for the year 2019-20 for her commendable service to the community.</p><p>3. IPDC Mrs. Ratna Behere served as Association Secretary for the year 2022-23.</p> <style> .clubofficial-card::before, .clubofficial-card::after {  top: 50% !important;  }</style> <p class='clubofficial-card d-flex justify-content-center flex-column px-5' style='height:150px;width:100%;top:50%;background-color:gray;text-align:center;position:relative;overflow:hidden; text:center; margin-top:50px;'><span class='fs-4 fw-bold'><q  class='text-white' style=''>Teamwork means that you are willing to compromise when it is best for the team to advance to reach their goals.</q></span><br>Byron Pulsifer <div><img src='images/innerwheel/pen_icon.png' alt='pen_icon image' style='padding-left:300px; position:relative; top:-200px;'/></div></p>"
     }
   },
 
@@ -4037,7 +4037,7 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "KNOW YOUR HIERARCHY IN INNER WHEEL ",
-      "pageText": "<p>The hierarchy of Inner Wheel shows that at the apex is the International Inner Wheel under which is the association consisting of various Districts and at the end are the clubs with its members providing selfless service. Every level ofInner Wheel has its Governing Body to help smooth functioning of Inner Wheel.</p><img src='/images/innerwheel/InnerWheelFlow1.png' alt='InnerWheelFlow1 Image' style='height:350px;width:400px;'/>"
+      "pageText": "<p>The hierarchy of Inner Wheel shows that at the apex is the International Inner Wheel under which is the association consisting of various Districts and at the end are the clubs with its members providing selfless service. Every level ofInner Wheel has its Governing Body to help smooth functioning of Inner Wheel.</p><img src='images/innerwheel/InnerWheelFlow1.png' alt='InnerWheelFlow1 Image' style='height:350px;width:400px;'/>"
     }
   },
   {
@@ -4045,7 +4045,7 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "KNOW YOUR HIERARCHY IN INNER WHEEL",
-      "pageText": "<img src='/images/innerwheel/InnerWheelFlow2.png' alt='InnerWheelFlow2 Image' style='height:250px;width:400px;'/><img src='/images/innerwheel/InnerWheelFlow3.png' alt='InnerWheelFlow2 Image' style='height:200px;width:450px;'/>"
+      "pageText": "<img src='images/innerwheel/InnerWheelFlow2.png' alt='InnerWheelFlow2 Image' style='height:250px;width:400px;'/><img src='images/innerwheel/InnerWheelFlow3.png' alt='InnerWheelFlow2 Image' style='height:200px;width:450px;'/>"
     }
   },
   {
@@ -4091,7 +4091,7 @@
     "pageNumber": "141",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<h5 class='text-secondary'><b>District Level</b></h5><p>This is to be followed at the District Meetings such as District Assembly/ Conference.</p><h5 class='text-secondary' style='text-align: left;'><b> DISTRICT CONFERENCE/ASSEMBLY – DC MEETING & BUSINESS SESSION</b></h5><table border='1' style='text-align: center; width: 100%;'><tr style='height: 50px;'><th>DIST. ISO</th><th>DIST. TREA</th><th>AC MEM</th><th>ASSN. PRES</th><th>DIST. CHMN</th><th>DIST. VC</th><th>DIST. SEC</th><th>DIST. ESO</th><th>DIST. EDIT</th></tr></table><ul><li> If Association President is not present then the seating arrangements remain the same except that Association President’s Chair is not kept.</li><li> All other Inner Wheel Dignitaries Past District Chairmen Past and Present Association Officers to be seated in the front row.</li><li>Rotary Governor is also to be seated in the front row.</li></ul></p><h5 Class='text-secondary' style='text-align: left;'><b>FOR CONFERANCE INAUGURAL SESSION/CHAIRMAN'S INSTALLATION CEREMONY</b></h5> <img src='/images/innerwheel/conferenceinaugural.png' alt='Chief Guest Image' style='width: 400px; height: 60px;'/>"
+      "pageText": "<h5 class='text-secondary'><b>District Level</b></h5><p>This is to be followed at the District Meetings such as District Assembly/ Conference.</p><h5 class='text-secondary' style='text-align: left;'><b> DISTRICT CONFERENCE/ASSEMBLY – DC MEETING & BUSINESS SESSION</b></h5><table border='1' style='text-align: center; width: 100%;'><tr style='height: 50px;'><th>DIST. ISO</th><th>DIST. TREA</th><th>AC MEM</th><th>ASSN. PRES</th><th>DIST. CHMN</th><th>DIST. VC</th><th>DIST. SEC</th><th>DIST. ESO</th><th>DIST. EDIT</th></tr></table><ul><li> If Association President is not present then the seating arrangements remain the same except that Association President’s Chair is not kept.</li><li> All other Inner Wheel Dignitaries Past District Chairmen Past and Present Association Officers to be seated in the front row.</li><li>Rotary Governor is also to be seated in the front row.</li></ul></p><h5 Class='text-secondary' style='text-align: left;'><b>FOR CONFERANCE INAUGURAL SESSION/CHAIRMAN'S INSTALLATION CEREMONY</b></h5> <img src='images/innerwheel/conferenceinaugural.png' alt='Chief Guest Image' style='width: 400px; height: 60px;'/>"
     }
   },
 
@@ -4158,7 +4158,7 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "SAMPLE FOR THE CLUB BANNER",
-      "pageText": "<img src='/images/innerwheel/banner.jpeg' alt='flipbookagenda1 Image' style='height:50%; width:100%'><h5 style='margin-left:60px; margin-top:10px;'>SAMPLE FOR THE CLUB FLAG</h5><img src='/images/innerwheel/sampleagenda2.png' alt='innerwheelagenda1' style='height:10%; width:50%; margin-left:90px;'>"
+      "pageText": "<img src='images/innerwheel/banner.jpeg' alt='flipbookagenda1 Image' style='height:50%; width:100%'><h5 style='margin-left:60px; margin-top:10px;'>SAMPLE FOR THE CLUB FLAG</h5><img src='images/innerwheel/sampleagenda2.png' alt='innerwheelagenda1' style='height:10%; width:50%; margin-left:90px;'>"
     }
   },
   {
@@ -4166,7 +4166,7 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "Sample of Club Letter Head Format for 2024-25",
-      "pageText": "<img src='/images/innerwheel/letterhead.jpeg' alt=sampleagenda3 Image' style='height:400px; width:100%'>"
+      "pageText": "<img src='images/innerwheel/letterhead.jpeg' alt=sampleagenda3 Image' style='height:400px; width:100%'>"
     }
   },
 
@@ -4175,7 +4175,7 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "INNER WHEEL CLUB ENVELOPE",
-      "pageText": "<img src='/images/innerwheel/sampleagenda4.png' alt='sampleagenda4 Image' style='height:50%; width:50%;margin-left:90px;'>"
+      "pageText": "<img src='images/innerwheel/sampleagenda4.png' alt='sampleagenda4 Image' style='height:50%; width:50%;margin-left:90px;'>"
     }
   },
   {
@@ -4183,7 +4183,7 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "FORMAT OF THE INVITATION FOR CLUB INSTALLATION",
-      "pageText": "<img src='/images/innerwheel/clubinstallation.jpeg' alt='sampleagenda5' style='height:90%; width:75%;margin-left:45px;'>"
+      "pageText": "<img src='images/innerwheel/clubinstallation.jpeg' alt='sampleagenda5' style='height:90%; width:75%;margin-left:45px;'>"
     }
   },
   {
@@ -4191,7 +4191,7 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "Format Of The Invitation For District Chairman's Official Visit Public function",
-      "pageText": "<img src='/images/innerwheel/dcofficialvisit.jpeg' alt='sampleagenda6' style='height:90%; width:75%;margin-left:45px;'>"
+      "pageText": "<img src='images/innerwheel/dcofficialvisit.jpeg' alt='sampleagenda6' style='height:90%; width:75%;margin-left:45px;'>"
     }
   },
   {
@@ -4216,7 +4216,7 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "SAMPLE AGENDA FOR MEETINGS",
-      "pageText": "<img src='/images/innerwheel/sampleagenda8.png' alt='sampleagenda8' style='height:400px; width:160%; margin-left:10px;'>"
+      "pageText": "<img src='images/innerwheel/sampleagenda8.png' alt='sampleagenda8' style='height:400px; width:160%; margin-left:10px;'>"
     }
   },
   {
@@ -4224,7 +4224,7 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "SAMPLE AGENDA FOR MEETINGS",
-      "pageText": "<img src='/images/innerwheel/sampleagenda10.png' alt='sampleagenda10' style='height:100%; width:90%; margin-left:35px;'>"
+      "pageText": "<img src='images/innerwheel/sampleagenda10.png' alt='sampleagenda10' style='height:100%; width:90%; margin-left:35px;'>"
     }
   },
   {

@@ -25,7 +25,7 @@ const Profilecard = ({
     <Card className="profile-card mx-auto border-0" style={cardStyle}>
       <Card.Img
         variant="top"
-        src={process.env.PUBLIC_URL + imageSource}
+        src={imageSource}
         style={imageStyle}
         className="profile-pic bg-primary"
       />

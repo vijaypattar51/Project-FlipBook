@@ -7,7 +7,7 @@ const MapAndCard = () => {
     <div className="map-container">
       <h5 className="text-center my-3">INNER WHEEL DISTRICTS IN INDIA</h5>
       <div className="d-flex justify-content-center mb-3">
-        <img src="/images/innerwheel/map2.png" alt="A" className="img-fluid" />
+        <img src="images/innerwheel/map2.png" alt="A" className="img-fluid" />
       </div>
 
       <div>
