@@ -21,31 +21,31 @@
       ],
       "presidents": [
         {
-          "role": "",
+          "role": "President",
+          "name": "Mrs.Dr.Sudha Ganiger",
+          "email": "sudhacganiger@gmail.com",
+          "phone": "9731326962"
+        },
+        {
+          "role": "Secretary",
+          "name": "Mrs.Smt.Roopali Mopagar",
+          "email": "rupamopagar948@gmail,com",
+          "phone": "9019079803"
+        },
+        {
+          "role": "Treasurer",
           "name": "",
           "email": "",
           "phone": ""
         },
         {
-          "role": "",
-          "name": "",
-          "email": "",
-          "phone": ""
+          "role": "ISO",
+          "name": "Mrs.Trupti Kulkarni",
+          "email": "truptideshpande@gmail.com",
+          "phone": "9379696156"
         },
         {
-          "role": "",
-          "name": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
+          "role": "Editor",
           "name": "",
           "email": "",
           "phone": ""
@@ -77,7 +77,7 @@
           "role": "Secretary",
           "name": "Mrs. Sumangala.C.Hadli",
           "email": "sumangalahadli6@gmail.com",
-          "phone": "8550837776"
+          "phone": "8550837776/7892750859"
         },
         {
           "role": "Treasurer",
@@ -116,13 +116,13 @@
       "presidents": [
         {
           "role": "President",
-          "name": "Priyanka Miskin",
+          "name": "Mrs.Priyanka Miskin",
           "email": "miskinpriyanka0705@gmail.com",
           "phone": "9019805193"
         },
         {
           "role": "Secretary",
-          "name": "Shobha Shankanur",
+          "name": "Mrs.Shobha Shankanur",
           "email": "shosankanur@gmail.com",
           "phone": "8884940448"
         },
@@ -134,7 +134,7 @@
         },
         {
           "role": "ISO",
-          "name": "Shruti Karnool",
+          "name": "Mrs.Shruti Karnool",
           "email": "shrutiyank87@gmail.com",
           "phone": "7899565168"
         },
@@ -210,25 +210,25 @@
       "presidents": [
         {
           "role": "President",
-          "name": "Medha Shah",
+          "name": "Mrs. Medha Shah",
           "email": "medhaiwc22@gmail.com",
           "phone": "9845257007 "
         },
         {
           "role": "Secretary",
-          "name": "Mamta Jain",
+          "name": "Mrs. Mamta Jain",
           "email": "innerwheelclubbelgaum@gmail.com",
           "phone": "9742554640 "
         },
         {
           "role": "Treasurer",
-          "name": "Sandhya Sherigar",
+          "name": "Mrs. Sandhya Sherigar",
           "email": "sandhyakarunakar@gmail.com",
           "phone": "9845562527"
         },
         {
           "role": "ISO",
-          "name": "Tejaswini Hajare",
+          "name": "Mrs.Tejaswini Hajare",
           "email": "tejaswini.hajare@gmail.com",
           "phone": "9449046888"
         },
@@ -245,7 +245,7 @@
     "pageNumber": "218",
     "component": "Clubofficial",
     "data": {
-      "name": "IWC BELGAUM NEW GEN",
+      "name": "IWC BELGAUM NEW GEN SHEROES",
       "tableData": [
         { "label": "Charter Number", "value": "" },
         { "label": "Date of formation", "value": " " },
@@ -256,31 +256,31 @@
       ],
       "presidents": [
         {
-          "role": "",
+          "role": "President",
+          "name": " Mrs. Ria Shah",
+          "email": "riashahbgm@gmail.com",
+          "phone": "9108520025"
+        },
+        {
+          "role": "Secretary",
           "name": "",
           "email": "",
           "phone": ""
         },
         {
-          "role": "",
+          "role": "Treasurer",
           "name": "",
           "email": "",
           "phone": ""
         },
         {
-          "role": "",
+          "role": "ISO",
           "name": "",
           "email": "",
           "phone": ""
         },
         {
-          "role": "",
-          "name": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
+          "role": "Editor",
           "name": "",
           "email": "",
           "phone": ""
@@ -351,13 +351,13 @@
       "presidents": [
         {
           "role": "President",
-          "name": "Nirmala Dodamani",
+          "name": "Mrs. Nirmala Dodamani",
           "email": "nirmalasonwalkar@gmail.com",
           "phone": "9449829380"
         },
         {
           "role": "Secretary",
-          "name": "Geeta patil",
+          "name": "Mrs. Geeta patil",
           "email": "geetacsac@gmail.com",
           "phone": "8152838883"
         },
@@ -398,31 +398,31 @@
       "presidents": [
         {
           "role": "President",
-          "name": "Kalpana S Shabadi",
+          "name": "Mrs. Kalpana S Shabadi",
           "email": "ks.shabadi123@gmail.com",
           "phone": "9845316953"
         },
         {
           "role": "Secretary",
-          "name": "Vijayalaxmi Mukartal ",
+          "name": "Mrs. Vijayalaxmi Mukartal ",
           "email": "mukartalvs@gmail.com",
           "phone": "7892599194"
         },
         {
           "role": "Treasurer",
-          "name": "Dr Savita kallur",
+          "name": "Mrs. Dr Savita kallur",
           "email": "savitakallur@yahoo.co.in",
           "phone": "+91 98809 24618"
         },
         {
           "role": "ISO",
-          "name": "Suvarna V Teli",
+          "name": "Mrs. Suvarna V Teli",
           "email": "suvarnateli@gmail.com",
           "phone": "9008703652"
         },
         {
           "role": "Editor",
-          "name": "Dr Nandini Muchchandi",
+          "name": "Mrs. Dr Nandini Muchchandi",
           "email": "bionan10@gmail.com",
           "phone": "8971784085"
         }
@@ -445,31 +445,31 @@
       "presidents": [
         {
           "role": "President",
-          "name": "Dr Renuka M Patil  ",
+          "name": "Mrs. Dr Renuka M Patil  ",
           "email": "drrenukapatil@gmail.com",
           "phone": "9448441708"
         },
         {
           "role": "Secretary",
-          "name": "Dr Ashwini Hiremath  ",
-          "email": "ashwinihiremath2013@gmaul.com",
+          "name": "Mrs. Dr Ashwini Hiremath  ",
+          "email": "ashwinihiremath2013@gmail.com",
           "phone": "8850172077"
         },
         {
           "role": "Treasure",
-          "name": "Dr Shakuntala Halli  ",
+          "name": "Mrs. Dr Shakuntala Halli  ",
           "email": "shakuntalahalli@gmail.com ",
           "phone": "9148099042"
         },
         {
           "role": "ISO",
-          "name": "Dr Meenakshi Sonnad",
+          "name": "Mrs. Dr Meenakshi Sonnad",
           "email": "meenakshi@gmail.com ",
           "phone": "7975555193 "
         },
         {
           "role": "Editor",
-          "name": "Dr Gamini Charki  ",
+          "name": "Mrs. Dr Gamini Charki  ",
           "email": "gaminigowda1918@gmail.com ",
           "phone": "7204885685"
         }
@@ -492,25 +492,25 @@
       "presidents": [
         {
           "role": "President",
-          "name": "Shilpa Patil",
+          "name": "Mrs. Shilpa Patil",
           "email": "shilpapatil152421@gmail.com",
           "phone": "7259282861"
         },
         {
           "role": "Secretary",
-          "name": "Parvati Chatter ",
+          "name": "Mrs. Parvati Chatter ",
           "email": "drparvatichatter@gmail.com",
           "phone": "9611635528"
         },
         {
           "role": "Treasurer",
-          "name": "Shivaganga Patil",
+          "name": "Mrs. Shivaganga Patil",
           "email": "patilshivaganga2@gmail.com",
           "phone": "9632421546"
         },
         {
           "role": "ISO",
-          "name": "Gouramma Biradar ",
+          "name": "Mrs. Gouramma Biradar ",
           "email": "biradarb4@gmail.com",
           "phone": "9480341608"
         },
@@ -539,25 +539,25 @@
       "presidents": [
         {
           "role": "President",
-          "name": "Archana Sushant Pangam ",
+          "name": " Mrs. Archana Sushant Pangam ",
           "email": "archanapangam72@gmail.com",
           "phone": "9763281331"
         },
         {
           "role": "Secretary",
-          "name": "Avanti Avinash Pandit ",
+          "name": "Mrs. Avanti Avinash Pandit ",
           "email": "avantipandit1234@gmail.com",
           "phone": "9284577795"
         },
         {
           "role": "Treasurer",
-          "name": "Shweta Satish Yadav ",
+          "name": "Mrs. Shweta Satish Yadav ",
           "email": "shwetayedve13@gmail.com ",
           "phone": "8625841066"
         },
         {
           "role": "ISO",
-          "name": "Ninata Sarvesh Govekar ",
+          "name": "Mrs. Ninata Sarvesh Govekar ",
           "email": "ninatabhisegovekar@gmail.com ",
           "phone": "9075148884"
         },
@@ -633,31 +633,31 @@
       "presidents": [
         {
           "role": "President",
-          "name": "Bhagyashree Toggie ",
+          "name": "Mrs. Bhagyashree Toggi",
           "email": "toggibhagyashree@gmail.com",
           "phone": "9448627771"
         },
         {
           "role": "Secretary",
-          "name": "Suvarna Babaleshwar",
+          "name": "Mrs. Suvarna Babaleshwar",
           "email": "skbabaleshwar1985@gmail.com",
           "phone": "9740830184"
         },
         {
           "role": "Treasurer",
-          "name": "Sujata patil",
+          "name": "Mrs. Sujata patil",
           "email": "sujatapatil1976@gmail.com",
           "phone": "994559005"
         },
         {
           "role": "ISO",
-          "name": "Suvarna Hampannavar",
+          "name": "Mrs. Suvarna Hampannavar",
           "email": "suvarnahampannavar999@gmail.com",
-          "phone": "8105057188"
+          "phone": "9449142103"
         },
         {
           "role": "Editor",
-          "name": "Pratima Mahajan",
+          "name": "Mrs. Pratima Mahajan",
           "email": "pratimamahajan19@gmail.com",
           "phone": "9880827339"
         }
@@ -668,7 +668,7 @@
     "pageNumber": "227",
     "component": "Clubofficial",
     "data": {
-      "name": "IWC CURCHOREM-SANVRODEM",
+      "name": "IWC CURCHOREM-SANVORDEM",
       "tableData": [
         { "label": "Charter Number", "value": "" },
         { "label": "Date of formation", "value": " " },
@@ -679,31 +679,31 @@
       ],
       "presidents": [
         {
-          "role": "",
+          "role": "President",
+          "name": "Mrs. Soniya Prabhudesai",
+          "email": "prabhudesaisonia@gmail.com",
+          "phone": "9822425949"
+        },
+        {
+          "role": "Secretary",
+          "name": "Mrs. Rati Yogendra Naik Karmali",
+          "email": "innerwheelrati@gmail.com",
+          "phone": "9850468941"
+        },
+        {
+          "role": "Treasurer",
           "name": "",
           "email": "",
           "phone": ""
         },
         {
-          "role": "",
-          "name": "",
-          "email": "",
-          "phone": ""
+          "role": "ISO",
+          "name": "Mrs. Ramaa Sinai Kakodkar",
+          "email": "ramaa.kakodkar2689@gmail.com",
+          "phone": "8550912297"
         },
         {
-          "role": "",
-          "name": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
+          "role": "Editor",
           "name": "",
           "email": "",
           "phone": ""
@@ -728,7 +728,7 @@
         {
           "role": "President",
           "name": "Mrs. Snehal Khambadkone ",
-          "email": " snehalkhambadkone@gmail.com ",
+          "email": "snehalkhambadkone@gmail.com ",
           "phone": "9741493959"
         },
         {
@@ -781,7 +781,7 @@
         {
           "role": "Secretary",
           "name": "Mrs. Yashoda Angadi",
-          "email": "o2@gmail.com",
+          "email": "angadi.yashoda.02@gmail.com",
           "phone": "7892196128"
         },
         {
@@ -821,7 +821,7 @@
       "presidents": [
         {
           "role": "President",
-          "name": "Mrs. Nagratna I Maranbasari",
+          "name": "Mrs. Nagaratna I Maranbasari",
           "email": "nagratna.i.m@gmail.com",
           "phone": "9482709841"
         },
@@ -840,7 +840,7 @@
         {
           "role": "ISO",
           "name": "Mrs. Pushpa R Bhandari",
-          "email": "pushpaRamesh21@gmail.com",
+          "email": "pushparamesh21@gmail.com",
           "phone": "9535509764"
         },
         {
@@ -868,31 +868,31 @@
       "presidents": [
         {
           "role": "President",
-          "name": " Mrs.Preeti. V. Shivappanmath ",
+          "name": " Mrs.Preeti.V.Shivappanmath ",
           "email": "preetivishwa7855@gmail.com ",
-          "phone": "9180000000"
+          "phone": "9480370455/7760757819"
         },
         {
           "role": "Secretary",
-          "name": "Mrs. Er. Rani Chandavari ",
+          "name": "Mrs.Rani Chandavari ",
           "email": "chandavarirani@gmail.com ",
           "phone": "9900172601"
         },
         {
           "role": "Treasurer",
-          "name": "Mangala.R. Nalatwadamath.",
+          "name": "Mrs.Mangala.R. Nalatwadamath.",
           "email": "mangalarn36@gmail.com",
           "phone": "739222263"
         },
         {
           "role": "ISO",
-          "name": "Geeta.S.Bhikshavtimath.",
+          "name": "Mrs.Geeta.S.Bhikshavtimath.",
           "email": "ggeetasb59@gmail.com ",
           "phone": "7760201419"
         },
         {
           "role": "Editor",
-          "name": "Arati.Jeerankali",
+          "name": "Mrs.Arati.Jeerankali",
           "email": "abjeerankali@yahoo.com",
           "phone": "9845733654"
         }
@@ -916,7 +916,7 @@
         {
           "role": "President",
           "name": "Mrs. Jaya Siddappa Kamat",
-          "email": "jaya.kamat1962@gmail.com",
+          "email": "jaya.kamat62@gmail.com",
           "phone": "7829311871"
         },
         {
@@ -933,7 +933,7 @@
         },
         {
           "role": "ISO",
-          "name": "Mrs. Anush Tarun Shah",
+          "name": "Mrs. Anusha Tarun Shah",
           "email": "anooshakadkoo@gmail.com ",
           "phone": "9986909192"
         },
@@ -1009,25 +1009,25 @@
       "presidents": [
         {
           "role": "President",
-          "name": "Pratibha Havanur",
+          "name": "Mrs.Pratibha Havanur",
           "email": "pratibhaah11@gmail.com",
           "phone": "7019451212"
         },
         {
           "role": "Secretary",
-          "name": "Tejashree Suralihalli",
+          "name": "Mrs.Tejashree Suralihalli",
           "email": "tejashreesuralihalli@gmail.com ",
           "phone": "9449370442"
         },
         {
           "role": "Treasurer",
-          "name": "Shilpa P  Churchihal",
+          "name": "Mrs.Shilpa P  Churchihal",
           "email": "shilpachurchihal1985@gmail.com ",
           "phone": "9535199014"
         },
         {
           "role": "ISO",
-          "name": "Shobha.N. Tandur ",
+          "name": "Mrs.Shobha.N.Tandur ",
           "email": "sntandur@gmail.com",
           "phone": "9741807629"
         },
@@ -1056,31 +1056,31 @@
       "presidents": [
         {
           "role": "President",
-          "name": "Krishnaveni V",
+          "name": "Mrs.Krishnaveni V",
           "email": "knadaf1987@gmail.com",
           "phone": "8884282793"
         },
         {
           "role": "Secretary",
-          "name": "Dr Rashmi v",
+          "name": "Mrs.Dr Rashmi V",
           "email": "chiniwar.rashmi@gmail.com",
-          "phone": "7022800613 /9113684611"
+          "phone": "7022800613/9113684611"
         },
         {
           "role": "Treasurer",
-          "name": "Shalini Vijayakumar Yalavatti",
+          "name": "Mrs.Shalini Vijayakumar Yalavatti",
           "email": "shalinivijaykumar7@gmail.com",
           "phone": "9380456808"
         },
         {
           "role": "ISO",
-          "name": "Soumya Moktali",
+          "name": "Mrs.Soumya Moktali",
           "email": "soumya.ayi@gmail.com",
           "phone": "8105620061"
         },
         {
           "role": "Editor",
-          "name": "Kirthi Prabhu Yalavatti",
+          "name": "Mrs.Kirthi Prabhu Yalavatti",
           "email": "pkirthi19@gmail.com",
           "phone": "9741511588"
         }
@@ -1103,31 +1103,31 @@
       "presidents": [
         {
           "role": "President",
-          "name": "Priyadarshini Kotturshettar",
+          "name": "Mrs.Priyadarshini Kotturshettar",
           "email": "mkprini@gmail.com ",
           "phone": "9916457597"
         },
         {
           "role": "Secretary",
-          "name": "Sushama Hiremath ",
+          "name": "Mrs.Sushama Hiremath ",
           "email": "sushamahiremath02@gmail.com",
           "phone": "9845540471          "
         },
         {
           "role": "Treasurer",
-          "name": " Deepa S Pimpale ",
+          "name": "Mrs. Deepa S Pimpale ",
           "email": "smilerose1979@gmail.com",
           "phone": "9481450693 "
         },
         {
           "role": "ISO",
-          "name": "Premlatha Patil ",
+          "name": "Mrs.Premlatha Patil ",
           "email": "premalathapatil2@gmail.com  ",
           "phone": "9844744577 "
         },
         {
           "role": "Editor",
-          "name": "Rekha Odugoudar ",
+          "name": "Mrs.Rekha Odugoudar ",
           "email": "odugoudarrekha@gmail.com ",
           "phone": "953817552 "
         }
@@ -1168,9 +1168,9 @@
         },
         {
           "role": "ISO",
-          "name": "Kalpana B Soppimath",
-          "email": "kalpanabsoppimath@gmail.com",
-          "phone": "9449571064"
+          "name": "Jyotsna Patil",
+          "email": "mihikajoy1970@gmail.com",
+          "phone": "8055903063"
         },
         {
           "role": "Editor",
@@ -1204,7 +1204,7 @@
         {
           "role": "Secretary",
           "name": "Shailaja Sriram Bagade",
-          "email": "bagadeshailaja@gmail.com",
+          "email": "bagadeshaila@gmail.com",
           "phone": "9880284142 "
         },
         {
@@ -1232,7 +1232,7 @@
     "pageNumber": "239",
     "component": "Clubofficial",
     "data": {
-      "name": "IWC MT SUPER NEW GEN",
+      "name": "IWC SUPER NEW GEN HUBLI MID TOWN",
       "tableData": [
         { "label": "Charter Number", "value": "6933" },
         { "label": "Date of formation", "value": "20th October 2020" },
@@ -1280,7 +1280,7 @@
     "pageNumber": "240",
     "component": "Clubofficial",
     "data": {
-      "name": "IWC BLING DE HUBLI MIDTOWN",
+      "name": "IWC HUBLI BLING  DE MIDTOWN",
       "tableData": [
         { "label": "Charter Number", "": "3804" },
         { "label": "Date of formation", "value": "9th March 2009" },
@@ -1385,31 +1385,31 @@
       ],
       "presidents": [
         {
-          "role": "",
+          "role": "President",
+          "name": "Bhavina Jain",
+          "email": "jainbhavinacoach@gmail.com",
+          "phone": "9844035660"
+        },
+        {
+          "role": "Secretary",
+          "name": "Ruchita Jain",
+          "email": "jainruchitha54@gmail.com",
+          "phone": "7715997044"
+        },
+        {
+          "role": "Treasurer",
           "name": "",
           "email": "",
           "phone": ""
         },
         {
-          "role": "",
-          "name": "",
+          "role": "ISO",
+          "name": "Shamhavi Salimath",
           "email": "",
-          "phone": ""
+          "phone": "8088416100"
         },
         {
-          "role": "",
-          "name": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
+          "role": "Editor",
           "name": "",
           "email": "",
           "phone": ""
@@ -1433,31 +1433,31 @@
       "presidents": [
         {
           "role": "President",
-          "name": "Dr. Shivaleela Dhotrad",
+          "name": "Mrs.Dr.Shivaleela Dhotrad",
           "email": "dr.dhotrad@gmail.com ",
           "phone": "9343109693 "
         },
         {
           "role": "Secretary",
-          "name": "Jayashree Hiremath",
+          "name": "Mrs.Jayashree Hiremath",
           "email": "hiremath.jayashree@gmail.com",
-          "phone": "9449717645 "
+          "phone": "9449717645"
         },
         {
           "role": "Treasurer",
-          "name": "Sarvamangala Surkod",
+          "name": "Mrs.Sarvamangala Surkod",
           "email": "savinaya@gmail.com",
           "phone": "9482058174"
         },
         {
           "role": "ISO",
-          "name": "Jyoti Desai",
+          "name": "Mrs.Jyoti Desai",
           "email": "jyotidesai21@gmail.com ",
           "phone": "9448103458 "
         },
         {
           "role": "Editor",
-          "name": "Anita Hiremath",
+          "name": "Mrs.Anita Hiremath",
           "email": "anitahiremath61@gmail.com",
           "phone": "9686842953"
         }
@@ -1480,14 +1480,14 @@
       "presidents": [
         {
           "role": "President",
-          "name": "Shruthi Bhoosanurmath ",
+          "name": "Mrs.Shruthi Bhoosanurmath ",
           "email": "shruthibhoosanurmath@gmail.com",
-          "phone": "9632963279 "
+          "phone": "9632963279"
         },
         {
           "role": "Secretary",
-          "name": "Roopa S",
-          "email": "roopars1978@gmail.com ",
+          "name": " Mrs.Roopa S",
+          "email": "roopas1978@gmail.com ",
           "phone": "9686578561"
         },
         {
@@ -1498,9 +1498,9 @@
         },
         {
           "role": "ISO",
-          "name": "Geeta Kerur ",
+          "name": "Mrs.Geeta Kerur ",
           "email": "gmkhubli@gmail.com",
-          "phone": "9945747035 "
+          "phone": "9945747035"
         },
         {
           "role": "Editor",
@@ -1527,7 +1527,7 @@
       "presidents": [
         {
           "role": "President",
-          "name": " Chanda Rajendra Kothari ",
+          "name": "Mrs.Chanda Rajendra Kothari ",
           "email": "crkothari14@gmail.com ",
           "phone": "9423340725"
         },
@@ -1545,7 +1545,7 @@
         },
         {
           "role": "ISO",
-          "name": "Rakhi Anil Bangad",
+          "name": "Mrs.Rakhi Anil Bangad",
           "email": "bangadrakhi.rb@gmail.com",
           "phone": "9422364019"
         },
@@ -1574,13 +1574,13 @@
       "presidents": [
         {
           "role": "President",
-          "name": "Vaishali Ajit Bhosale",
+          "name": "Mrs.Vaishali Ajit Bhosale",
           "email": "vaishalibhosale49@gmail.com",
           "phone": "9561963936"
         },
         {
           "role": "Secretary",
-          "name": "Yogita Vikramsinh Patil ",
+          "name": "Mrs.Yogita Vikramsinh Patil ",
           "email": "yogitapatil2228@gmail.com",
           "phone": "7775068080"
         },
@@ -1592,7 +1592,7 @@
         },
         {
           "role": "ISO",
-          "name": "Hemangi Santosh Jangam",
+          "name": "Mrs.Hemangi Santosh Jangam",
           "email": "hemangijangam8737@gmail.com",
           "phone": "7588628607"
         },
@@ -1621,31 +1621,31 @@
       "presidents": [
         {
           "role": "President",
-          "name": "Mrs Alka Malagi",
+          "name": "Mrs. Alka Malagi",
           "email": "alkamalagi1@gmail.com",
           "phone": "9886923377"
         },
         {
           "role": "Secretary",
-          "name": "Mrs Girja Maitri",
+          "name": "Mrs. Girja Maitri",
           "email": "maitrigirja@gmail.com",
           "phone": "9481083665"
         },
         {
           "role": "Treasure",
-          "name": "Mrs Megha Mahabalshetti",
+          "name": "Mrs. Megha Mahabalshetti",
           "email": "meghamahabalshetti06@gmail.com",
           "phone": "9019724394, 9480385098"
         },
         {
           "role": "ISO",
-          "name": "Mrs Rashmi V Desai",
+          "name": "Mrs. Rashmi V Desai",
           "email": "rashmivineetdesai@gmail.com",
           "phone": "9972565333"
         },
         {
           "role": "Editor",
-          "name": "Mrs Shilpa M Patil",
+          "name": "Mrs. Shilpa M Patil",
           "email": "patilmtc24@gmail.com",
           "phone": "9886757510"
         }
@@ -1668,25 +1668,25 @@
       "presidents": [
         {
           "role": "President",
-          "name": "Ashwini Sumit Patil",
+          "name": "Mrs.Ashwini Sumit Patil",
           "email": "asumisumit@gmail.com",
           "phone": "7588490284"
         },
         {
           "role": "Secretary",
-          "name": "Neelam Ajit Kumar",
-          "email": "neelambirnale@gmail.com",
-          "phone": "9422518266"
+          "name": "Mrs.Madhavi Piyush Kothawade",
+          "email": "madhaviraddewadgi@gmail.com",
+          "phone": "7709799270"
         },
         {
           "role": "Treasurer",
-          "name": "Savita Rahul Magdum",
+          "name": "Mrs.Savita Rahul Magdum",
           "email": "savitamagdum04@gmail.com",
           "phone": "9422874904"
         },
         {
           "role": "ISO",
-          "name": "Trupti Santosh Khamkar",
+          "name": "Mrs.Trupti Santosh Khamkar",
           "email": "khamkartrupti80@gmail.com",
           "phone": "9922114454"
         },
@@ -1700,7 +1700,7 @@
     }
   },
   {
-    "pageNumber": "38",
+    "pageNumber": "249",
     "component": "Clubofficial",
     "data": {
       "name": "IWC JAYSINGPUR HERITAGE",
@@ -1715,31 +1715,31 @@
       "presidents": [
         {
           "role": "President",
-          "name": "Dr Urmila Milind Bhide ",
+          "name": "Mrs.Dr Urmila Milind Bhide ",
           "email": "iwcjaysingpurheritage@gmail.com",
           "phone": "9850550213"
         },
         {
           "role": "Secretary",
-          "name": "Swati Vidyasagar bastawade ",
+          "name": "Mrs.Swati Vidyasagar bastawade ",
           "email": "iwcjaysingpurheritage@gmail.com",
           "phone": "9822754407"
         },
         {
           "role": "Treasurer",
-          "name": "Ashwini Swapnil Patil ",
+          "name": "Mrs.Ashwini Swapnil Patil ",
           "email": "iwcjaysingpurheritage@gmail.com",
           "phone": "7798631179"
         },
         {
           "role": "ISO",
-          "name": "Dr Sarika Pranam Patil",
+          "name": "Mrs.Dr Sarika Pranam Patil",
           "email": "iwcjaysingpurheritage@gmail.com",
           "phone": "9518512342"
         },
         {
           "role": "Editor",
-          "name": "Vinayashri Akash Patil ",
+          "name": "Mrs.Vinayashri Akash Patil ",
           "email": "iwcjaysingpurheritage@gmail.com",
           "phone": "9822299962"
         }
@@ -1747,7 +1747,7 @@
     }
   },
   {
-    "pageNumber": "39",
+    "pageNumber": "250",
     "component": "Clubofficial",
     "data": {
       "name": "IWC OF KARWAR",
@@ -1762,25 +1762,25 @@
       "presidents": [
         {
           "role": "President",
-          "name": "Seema Govekar",
+          "name": "Mrs.Seema Govekar",
           "email": "seemagovekar106@gmail.com",
           "phone": "7353864044"
         },
         {
           "role": "Secretary",
-          "name": "Chetana naik",
+          "name": "Mrs.Chetana naik",
           "email": "pradeepnaikchetana@gmail.com",
           "phone": "8722025063"
         },
         {
           "role": "Treasurer",
-          "name": "Deepa Naik",
+          "name": "Mrs.Deepa Naik",
           "email": "deepan985@gmail.com",
           "phone": "9731698056"
         },
         {
           "role": "ISO",
-          "name": "Sujata N Aigal",
+          "name": "Mrs.Sujata N Aigal",
           "email": "aigalsujata1969@gmail.com",
           "phone": "9480495346"
         },
@@ -1794,7 +1794,7 @@
     }
   },
   {
-    "pageNumber": "249",
+    "pageNumber": "251",
     "component": "Clubofficial",
     "data": {
       "name": "IWC KHANAPUR",
@@ -1809,25 +1809,25 @@
       "presidents": [
         {
           "role": "President",
-          "name": "Sharayu Kadam/Patil",
+          "name": "Mrs.Sharayu Kadam/Patil",
           "email": "isharayu17@gmail.com",
           "phone": "9483445835"
         },
         {
           "role": "Secretary",
-          "name": "Samrudhi Sulkar",
-          "email": "priyasulkar@ gmail.com",
+          "name": "Mrs.Samrudhi Sulkar",
+          "email": "priyasulkar@gmail.com",
           "phone": "9743871540"
         },
         {
           "role": "Treasurer",
-          "name": "Ashwini Pawar",
+          "name": "Mrs.Ashwini Pawar",
           "email": "ashnarvekar16@gmail.com",
           "phone": "8747057470"
         },
         {
           "role": "ISO",
-          "name": "Deepti Badadali",
+          "name": "Mrs.Deepti Badadali",
           "email": "writetodub@gmail.com",
           "phone": "9379383629"
         },
@@ -1841,7 +1841,7 @@
     }
   },
   {
-    "pageNumber": "250",
+    "pageNumber": "252",
     "component": "Clubofficial",
     "data": {
       "name": "IWC KOLHAPUR",
@@ -1888,7 +1888,7 @@
     }
   },
   {
-    "pageNumber": "42",
+    "pageNumber": "253",
     "component": "Clubofficial",
     "data": {
       "name": "IWC of KOLHAPUR MILLENIALS",
@@ -1903,25 +1903,25 @@
       "presidents": [
         {
           "role": "President",
-          "name": "Mrinall Shinde",
+          "name": "Mrs.Mrinall Shinde",
           "email": "mrunalshinde2727@gmail.com",
           "phone": "8390369999"
         },
         {
           "role": "Secretary",
-          "name": "Mayuri Pranil Mahagaonkar",
+          "name": "Mrs.Mayuri Pranil Mahagaonkar",
           "email": "mayurimahagaonkar16@gmail.com",
           "phone": "9511670023"
         },
         {
           "role": "Treasurer",
-          "name": "Tanvi Parth Shah",
+          "name": "Mrs.Tanvi Parth Shah",
           "email": "architect.tanvi@gmail.com",
           "phone": "8888800860"
         },
         {
           "role": "ISO",
-          "name": "Shraddha Rathod",
+          "name": "Mrs.Shraddha Rathod",
           "email": "shraddharathod29@gmail.com",
           "phone": "9823900290"
         },
@@ -1935,7 +1935,7 @@
     }
   },
   {
-    "pageNumber": "43",
+    "pageNumber": "254",
     "component": "Clubofficial",
     "data": {
       "name": "IWC KOLHAPUR HERITAGE",
@@ -1950,25 +1950,25 @@
       "presidents": [
         {
           "role": "President",
-          "name": "GEETA SWAROOP KADAM",
+          "name": "Mrs.GEETA SWAROOP KADAM",
           "email": "geetakadam54@gmail.com",
           "phone": "9922551113"
         },
         {
           "role": "Secretary",
-          "name": "ARCHANA GANESH CHOUGALE",
+          "name": "Mrs.ARCHANA GANESH CHOUGALE",
           "email": "archanachougale3011@gmail.com",
           "phone": "8552904477"
         },
         {
           "role": "Treasurer",
-          "name": "SUVARNA SANJAY GANDHI",
+          "name": "Mrs.SUVARNA SANJAY GANDHI",
           "email": "suvarnagandhi670.sg@gmail.com",
           "phone": "9890019670"
         },
         {
           "role": "ISO",
-          "name": "SOWMYA VIJAY KADAM",
+          "name": "Mrs.SOWMYA VIJAY KADAM",
           "email": "sowmyavijay5.sv@gmail.com",
           "phone": "9595428333"
         },
@@ -1982,7 +1982,7 @@
     }
   },
   {
-    "pageNumber": "44",
+    "pageNumber": "255",
     "component": "Clubofficial",
     "data": {
       "name": "IWC KOLHPUR SUNRISE ",
@@ -1997,13 +1997,13 @@
       "presidents": [
         {
           "role": "President",
-          "name": "Smita Sawant Mandare",
+          "name": "Mrs.Smita Sawant Mandare",
           "email": "sawantsharad44@gmail.com",
           "phone": "9890938383"
         },
         {
           "role": "Secretary",
-          "name": " Nandinee Vijay Patil",
+          "name": "Mrs.Nandinee Vijay Patil",
           "email": "nandineepatil152030@gmail.com",
           "phone": "9422519880"
         },
@@ -2029,7 +2029,7 @@
     }
   },
   {
-    "pageNumber": "45",
+    "pageNumber": "256",
     "component": "Clubofficial",
     "data": {
       "name": " IWC KUDAL",
@@ -2044,25 +2044,25 @@
       "presidents": [
         {
           "role": "President",
-          "name": "Sanjana Kanekar ",
+          "name": "Mrs.Sanjana Kanekar ",
           "email": "sanjanakanekar3@gmail.com",
           "phone": "8421440075"
         },
         {
           "role": "Secretary",
-          "name": "Vaishali Padte",
+          "name": "Mrs.Vaishali Padte",
           "email": "padte592@gmail.com",
           "phone": "8087664209"
         },
         {
           "role": "Treasure",
-          "name": "Anagha Kesarkar",
+          "name": "Mrs.Anagha Kesarkar",
           "email": "admin@inpharmakudal.com",
           "phone": "9422964043"
         },
         {
           "role": "ISO",
-          "name": "Apurva Vengurlekar",
+          "name": "Mrs.Apurva Vengurlekar",
           "email": "apurva.vengurlekar999@gmail.com",
           "phone": "9421260967"
         },
@@ -2076,7 +2076,7 @@
     }
   },
   {
-    "pageNumber": "46",
+    "pageNumber": "257",
     "component": "Clubofficial",
     "data": {
       "name": "IWC LAXMESHWER",
@@ -2092,38 +2092,38 @@
         {
           "role": "President",
           "name": "Mrs. Rekha S Vadakannvar ",
-          "email": "rekhasv6176@gimil.com",
+          "email": "rekhasv6176@gmail.com",
           "phone": "7676135409"
         },
         {
           "role": "Secretary",
-          "name": "Miss. Mala A Dhandaragi ",
+          "name": "Mrs. Mala A Dhandaragi ",
           "email": "dhandargimala@gmail.com",
           "phone": "8546985720"
         },
         {
           "role": "Treasurer",
-          "name": "Miss. Manjula S Odunavar ",
+          "name": "Mrs. Manjula S Odunavar ",
           "email": "manjulaodunavar@gmail.com",
           "phone": "8762722759"
         },
         {
           "role": "ISO",
-          "name": "Miss. Nirmala G Arali",
-          "email": "gangdhararali73@gmil.com",
+          "name": "Mrs. Nirmala G Arali",
+          "email": "gangdhararali73@gmail.com",
           "phone": "9071095859"
         },
         {
           "role": "Editor",
-          "name": "Miss. Sulochana B Javai ",
-          "email": "sulochanajavai@gmil.com",
+          "name": "Mrs. Sulochana B Javai ",
+          "email": "sulochanajavai@gmail.com",
           "phone": "7338083017"
         }
       ]
     }
   },
   {
-    "pageNumber": "47",
+    "pageNumber": "258",
     "component": "Clubofficial",
     "data": {
       "name": "IWC LOTE",
@@ -2138,31 +2138,31 @@
       "presidents": [
         {
           "role": "President",
-          "name": "Alka Shirish Chaudhari",
+          "name": "Mrs.Alka Shirish Chaudhari",
           "email": "chaudharialka29@gmail.com",
           "phone": "9175171548"
         },
         {
           "role": "Secretary",
-          "name": "Pranali Shashank Redij",
+          "name": "Mrs.Pranali Shashank Redij",
           "email": "pranaliredij2511@gmail.com",
           "phone": "8237187918"
         },
         {
           "role": "Treasurer",
-          "name": "Amruta Dilip Bedekar",
+          "name": "Mrs.Amruta Dilip Bedekar",
           "email": "bedekaramaruta12@gmail.com",
           "phone": "8600473278"
         },
         {
           "role": "ISO",
-          "name": "Sonali subhash Rahate",
+          "name": "Mrs.Sonali subhash Rahate",
           "email": "sonalirahate279@gmail.com",
           "phone": "9860012004"
         },
         {
           "role": "Editor",
-          "name": "Poonam Anand Kolwankar",
+          "name": "Mrs.Poonam Anand Kolwankar",
           "email": "poonamkolwankar@gmail.com",
           "phone": "9146520245"
         }
@@ -2170,7 +2170,7 @@
     }
   },
   {
-    "pageNumber": "48",
+    "pageNumber": "259",
     "component": "Clubofficial",
     "data": {
       "name": "IWC MAPUCA",
@@ -2185,31 +2185,31 @@
       "presidents": [
         {
           "role": "President",
-          "name": "Smita Gawandalkar ",
+          "name": "Mrs.Smita Gawandalkar ",
           "email": "smitagawandalkar@gmail.com",
           "phone": "9921207436  "
         },
         {
           "role": "Secretary",
-          "name": "Vijayashree Morajkar ",
+          "name": "Mrs.Vijayashree Morajkar ",
           "email": "vishree@gmail.com ",
           "phone": "9823597271"
         },
         {
           "role": "Treasurer",
-          "name": "Sunayna Thaly  ",
+          "name": "Mrs.Sunayna Thaly  ",
           "email": "sthaly@yahoo.com ",
           "phone": "9823198121"
         },
         {
           "role": "ISO",
-          "name": "Supriya M. Tar",
+          "name": "Mrs.Supriya M. Tar",
           "email": "supriyatar@gmail.com",
-          "phone": "  9822639989,What's App 9359466214"
+          "phone": " 9822639988/9359466214"
         },
         {
           "role": "Editor",
-          "name": "Dr.Kajal paresh Rivankar",
+          "name": "Mrs.Dr.Kajal paresh Rivankar",
           "email": "kajalk1786@gmail.com  ",
           "phone": "942068697"
         }
@@ -2217,7 +2217,7 @@
     }
   },
   {
-    "pageNumber": "49",
+    "pageNumber": "260",
     "component": "Clubofficial",
     "data": {
       "name": "IWC MARGAO",
@@ -2232,31 +2232,31 @@
       "presidents": [
         {
           "role": "President",
-          "name": "Mrs Rakhi  Karapurkar",
+          "name": "Mrs.Rakhi  Karapurkar",
           "email": "karapurkarrakhi26@gmail.com",
           "phone": "9822159469"
         },
         {
           "role": "Secretary",
-          "name": "Mrs Sonal Kakodakar",
+          "name": "Mrs.Sonal Kakodakar",
           "email": "creativegoa@gmail.com",
           "phone": "9420685276"
         },
         {
           "role": "Treasurer",
-          "name": "Mrs Amrita Lotlikar",
+          "name": "Mrs. Amrita Lotlikar",
           "email": "amritalotlikar474@gmail.com",
           "phone": "9850840174 "
         },
         {
           "role": "ISO",
-          "name": "Mrs Mitalee Verlekar",
+          "name": "Mrs. Mitalee Verlekar",
           "email": "mituverlekar1@gmail.com",
           "phone": "9822681658"
         },
         {
           "role": "Editor",
-          "name": "Mrs Radhika Naik ",
+          "name": "Mrs. Radhika Naik ",
           "email": "naikradhika2604@gmail.com",
           "phone": "9922922111 "
         }
@@ -2264,7 +2264,7 @@
     }
   },
   {
-    "pageNumber": "50",
+    "pageNumber": "261",
     "component": "Clubofficial",
     "data": {
       "name": "IWC MHAPSA ELITE",
@@ -2281,12 +2281,12 @@
           "role": "President",
           "name": "Mrs. Vaneeta Sachin Falari",
           "email": "vanitafalari16@gmail.com",
-          "phone": "9545550412"
+          "phone": "9545550412/7499161717"
         },
         {
           "role": "Secretary",
           "name": "Mrs. Priya P Parab",
-          "email": "parab1964@gmail.com",
+          "email": "priya.parab1964@gmail.com",
           "phone": "9823653872"
         },
         {
@@ -2311,7 +2311,7 @@
     }
   },
   {
-    "pageNumber": "51",
+    "pageNumber": "262",
     "component": "Clubofficial",
     "data": {
       "name": "IWC MIRAJ",
@@ -2326,31 +2326,31 @@
       "presidents": [
         {
           "role": "President",
-          "name": "Dr Pooja Bhomaj",
+          "name": "Mrs.Dr Pooja Bhomaj",
           "email": "pbhomaj@gmail.com",
           "phone": "9890644489"
         },
         {
           "role": "Secretary",
-          "name": "Madhura Joshi ",
-          "email": " rmadhura24@gmail.com",
+          "name": "Mrs.Madhura Joshi ",
+          "email": "rmadhura24@gmail.com",
           "phone": "9604758494"
         },
         {
           "role": "Treasurer",
-          "name": "Mrs Kirti Mahajan ",
+          "name": "Mrs. Kirti Mahajan ",
           "email": "mahajank79@gmail.com",
           "phone": "8390571111"
         },
         {
           "role": "ISO",
-          "name": "Dr Nisha Karanje ",
+          "name": "Mrs.Dr Nisha Karanje ",
           "email": "nishakaranje@gmail.com",
           "phone": "9561415284"
         },
         {
           "role": "Editor",
-          "name": "Kavita sulyan ",
+          "name": "Mrs. Kavita sulyan ",
           "email": "sulyhanka@gmail.com",
           "phone": "9325470939"
         }
@@ -2358,7 +2358,7 @@
     }
   },
   {
-    "pageNumber": "52",
+    "pageNumber": "263",
     "component": "Clubofficial",
     "data": {
       "name": "IWC MUDDEBIHAL",
@@ -2373,32 +2373,32 @@
       "presidents": [
         {
           "role": "President",
-          "name": " Vidya  R Tadasad ",
+          "name": "Mrs. Vidya  R Tadasad ",
           "address": "Maruti Nagar ",
           "email": "vidyaTadasad555@gmail.com",
           "phone": "9.19E+11"
         },
         {
           "role": "Secretary",
-          "name": "Prabha Chinivar",
+          "name": "Mrs.Prabha Chinivar",
           "email": "prabhaschiniwar@gmail.com",
           "phone": "8951618138"
         },
         {
           "role": "Treasure",
-          "name": "Pinky Satish Oswal  ",
+          "name": "Mrs.Pinky Satish Oswal  ",
           "email": "pinky6062@gmail.com",
           "phone": "9449610999 "
         },
         {
           "role": "ISO",
-          "name": "Gouri Birader ",
+          "name": "Mrs.Gouri Birader ",
           "email": "gourib@73gmail.com ",
           "phone": "9741977290 "
         },
         {
           "role": "Editor",
-          "name": "Jaya Salimath ",
+          "name": "Mrs.Jaya Salimath ",
           "email": "www.jayasalimath02@gmail.com ",
           "phone": " "
         }
@@ -2406,7 +2406,7 @@
     }
   },
   {
-    "pageNumber": "53",
+    "pageNumber": "264",
     "component": "Clubofficial",
     "data": {
       "name": "IWC MUDHOL",
@@ -2428,12 +2428,12 @@
         {
           "role": "Secretary",
           "name": "Mrs. Sujata Vastrad ",
-          "email": " sujatavastrad619@gmail.com",
+          "email": "sujatavastrad169@gmail.com",
           "phone": "9886590707"
         },
         {
           "role": "Treasurer",
-          "name": "Dr. Manish Nagwekar",
+          "name": "Mrs.Dr. Manish Nagwekar",
           "email": "manisha.nagwekar@gmail.com",
           "phone": "8746838098"
         },
@@ -2454,7 +2454,7 @@
   },
 
   {
-    "pageNumber": "54",
+    "pageNumber": "265",
     "component": "Clubofficial",
     "data": {
       "name": "IWC MUNAVALLI",
@@ -2469,31 +2469,31 @@
       "presidents": [
         {
           "role": "President",
-          "name": "Sujata S Kori",
+          "name": "Mrs.Sujata S Kori",
           "email": "sujatakori72@gmail.com ",
           "phone": "9900149415"
         },
         {
           "role": "Secretary",
-          "name": "Sharada P Dyamanagoudar ",
+          "name": "Mrs.Sharada P Dyamanagoudar ",
           "email": "sharada8876@gmail.com",
-          "phone": "9945968344 "
+          "phone": "9945968344"
         },
         {
           "role": "Treasure",
-          "name": "Mukta. P Pashupati  ",
+          "name": "Mrs.Mukta. P Pashupati  ",
           "email": "muktapashupati3123@gmail.com ",
           "phone": "7892341125 "
         },
         {
           "role": "ISO",
-          "name": "Sushama M Gomadi  ",
+          "name": "Mrs.Sushama M Gomadi  ",
           "email": "gomadisushma@gmail.com ",
           "phone": "8050286011"
         },
         {
           "role": "Editor",
-          "name": "Vijaylaxmi Mormaker",
+          "name": "Mrs.Vijaylaxmi Mormaker",
           "email": "vijayalaxmikadam@gmail.com",
           "phone": "7619280635 "
         }
@@ -2501,7 +2501,7 @@
     }
   },
   {
-    "pageNumber": "55",
+    "pageNumber": "266",
     "component": "Clubofficial",
     "data": {
       "name": "IWC MUNDGOD",
@@ -2548,7 +2548,7 @@
     }
   },
   {
-    "pageNumber": "56",
+    "pageNumber": "267",
     "component": "Clubofficial",
     "data": {
       "name": "IWC 317 NARGUND",
@@ -2563,31 +2563,31 @@
       "presidents": [
         {
           "role": "President",
-          "name": "Sujata P Hasbi",
+          "name": "Mrs.Sujata P Hasbi",
           "email": "sujataphasbi210@gmail.com",
           "phone": "9591403699"
         },
         {
           "role": "Secretary",
-          "name": "V I Patil",
+          "name": "Mrs.V I Patil",
           "email": "vipatil1234@gmail.com",
           "phone": "9986167650"
         },
         {
           "role": "Treasurer",
-          "name": "Renuka C Asuti",
+          "name": "Mrs.Renuka C Asuti",
           "email": "renukak123pr@gmail.com",
           "phone": "9480323698"
         },
         {
           "role": "ISO",
-          "name": "Pratima M Anegundi",
+          "name": "Mrs.Pratima M Anegundi",
           "email": "prathimaanegundi@gmail.com",
           "phone": "9742537109"
         },
         {
           "role": "Editor",
-          "name": "Soubhagya S Kustagi",
+          "name": "Mrs.Soubhagya S Kustagi",
           "email": "soubhagya123321@gmail.com",
           "phone": "8722028609"
         }
@@ -2595,7 +2595,7 @@
     }
   },
   {
-    "pageNumber": "57",
+    "pageNumber": "268",
     "component": "Clubofficial",
     "data": {
       "name": "IWC NIPPANI",
@@ -2610,31 +2610,31 @@
       "presidents": [
         {
           "role": "President",
-          "name": "Archana Vaijanath Burji ",
+          "name": "Mrs.Archana Vaijanath Burji ",
           "email": "arrchanaburji1@gmail.com",
           "phone": "9742322646"
         },
         {
           "role": "Secretary",
-          "name": "Snehal Suhas Paramane ",
+          "name": "Mrs.Snehal Suhas Paramane ",
           "email": "snehalparamane@gmail.com",
           "phone": "9880605353"
         },
         {
           "role": "Treasurer",
-          "name": "Seema Praveen Bagewadi",
+          "name": "Mrs.Seema Praveen Bagewadi",
           "email": "seemabagewadi05@gmail.com",
           "phone": "8618590696"
         },
         {
           "role": "ISO",
-          "name": "Smruti Somanath Paramane",
+          "name": "Mrs.Smruti Somanath Paramane",
           "email": "smrutiparamane18@gmail.com",
           "phone": "9739352825"
         },
         {
           "role": "Editor",
-          "name": "Smita Nilesh Kurbetti",
+          "name": "Mrs.Smita Nilesh Kurbetti",
           "email": "smitakurbetti5@gmail.com",
           "phone": "8904502081"
         }
@@ -2642,7 +2642,7 @@
     }
   },
   {
-    "pageNumber": "58",
+    "pageNumber": "269",
     "component": "Clubofficial",
     "data": {
       "name": "IWC NIPPANI NEW GEN GLORY ",
@@ -2656,16 +2656,16 @@
       ],
       "presidents": [
         {
-          "role": "",
-          "name": "",
-          "email": "",
-          "phone": ""
+          "role": "President",
+          "name": "Mrs. Kavita Kurbetti",
+          "email": "kavitakurbetti474@gmail.com",
+          "phone": "9845630200"
         },
         {
-          "role": "",
-          "name": "",
-          "email": "",
-          "phone": ""
+          "role": " Secretary",
+          "name": "Kavita Kurbetti",
+          "email": "kavitakurbetti474@gmail.com",
+          "phone": "9845630200"
         },
         {
           "role": "",
@@ -2689,7 +2689,7 @@
     }
   },
   {
-    "pageNumber": "59",
+    "pageNumber": "270",
     "component": "Clubofficial",
     "data": {
       "name": "IWC PANJIM",
@@ -2704,28 +2704,28 @@
       "presidents": [
         {
           "role": "President",
-          "name": "Dr. Mrs.Ashadevi P Netravalkar",
+          "name": " Mrs.Dr.Ashadevi P Netravalkar",
           "email": "drashanetravalkar@gmail.com",
-          "phone": "9822125224"
+          "phone": "9822125524"
         },
         {
           "role": "Secretary",
-          "name": "Mrs.Ameeta D.Sardesai",
+          "name": "Mrs.Ameeta D Sardesai",
           "email": "ameetasard@gmail.com",
           "phone": "9130088254"
         },
         {
           "role": "Treasurer",
-          "name": "Mrs.Sunita R. Salkar",
+          "name": "Mrs.Sunita R Salkar",
           "email": "salkarsunita@gmail.com",
           "phone": "9822216761"
         },
 
         {
           "role": "ISO",
-          "name": "Mrs. Pooja R. Kunde ",
+          "name": "Mrs. Pooja R Kunde",
           "email": "poojarkunde@gmail.com",
-          "phone": "7387373435 "
+          "phone": "7387373435"
         },
         {
           "role": "Editor",
@@ -2737,7 +2737,7 @@
     }
   },
   {
-    "pageNumber": "60",
+    "pageNumber": "271",
     "component": "Clubofficial",
     "data": {
       "name": "IWC PONDA",
@@ -2758,25 +2758,25 @@
         },
         {
           "role": "Secretary",
-          "name": "Mrs.Shweta Rohish Shenvi Sangaonkar",
+          "name": "Mrs.Shweta Rohish Shenvisangaonkar",
           "email": "shwetasangaonkar21@gmail.com",
           "phone": "9168812100"
         },
         {
           "role": "Treasurer",
-          "name": "Dr Smita R Usgaocar",
+          "name": "Mrs.Dr Smita R Usgaocar",
           "email": "smita.Usgaocar@gmail.com",
           "phone": "9850481473"
         },
         {
           "role": "ISO",
-          "name": "Bharati Gajanan Sawant",
+          "name": "Mrs.Bharati Gajanan Sawant",
           "email": "bharatigajanansawant@gmail.com",
-          "phone": "9423886370 / 7020772500"
+          "phone": "9423886370/7020772500"
         },
         {
           "role": "Editor",
-          "name": "Dr Vaishali kerkar",
+          "name": "Mrs.Dr Vaishali kerkar",
           "email": "drvaishalivk@gmail.com",
           "phone": "9637091464"
         }
@@ -2784,7 +2784,7 @@
     }
   },
   {
-    "pageNumber": "61",
+    "pageNumber": "272",
     "component": "Clubofficial",
     "data": {
       "name": "IWC PONDA HILL TOWN ",
@@ -2831,7 +2831,7 @@
     }
   },
   {
-    "pageNumber": "62",
+    "pageNumber": "273",
     "component": "Clubofficial",
     "data": {
       "name": "IWC RABAKAVI",
@@ -2846,7 +2846,7 @@
       "presidents": [
         {
           "role": "President",
-          "name": "Dr. Deepali Dangi",
+          "name": "Mrs.Dr. Deepali Dangi",
           "email": "drdeepali17@gmail.com",
           "phone": "9449650205"
         },
@@ -2858,7 +2858,7 @@
         },
         {
           "role": "Treasurer",
-          "name": "Dr. Vijaylaxmi Sonar",
+          "name": "Mrs.Dr. Vijaylaxmi Sonar",
           "email": "vijusonar04@gmail.com",
           "phone": "9686477747"
         },
@@ -2878,7 +2878,7 @@
     }
   },
   {
-    "pageNumber": "63",
+    "pageNumber": "274",
     "component": "Clubofficial",
     "data": {
       "name": "IWC RAMDURG",
@@ -2893,31 +2893,31 @@
       "presidents": [
         {
           "role": "President",
-          "name": "Dr Nirmala Hanji",
+          "name": "Mrs.Dr Nirmala Hanji",
           "email": "hanjinirmala@yahoo.com",
           "phone": "9880413749"
         },
         {
           "role": "Secretary",
-          "name": "Tanuja Halyal",
+          "name": "Mrs.Tanuja Halyal",
           "email": "tanujahalyal@gmail.com",
           "phone": "8310251279"
         },
         {
           "role": "Treasurer",
-          "name": "Hemlata Kalyani",
+          "name": "Mrs.Hemlata Kalyani",
           "email": "hemalata@gmail.com",
           "phone": "9591295252"
         },
         {
           "role": "ISO",
-          "name": "Pankaja Konnuar",
+          "name": "Mrs.Pankaja Kannur",
           "email": "pankajakannur@gmail.com",
           "phone": "8050350137"
         },
         {
           "role": "Editor",
-          "name": "Uma Jinaga",
+          "name": "Mrs.Uma Jinaga",
           "email": "umasjinaga344@gmail.com",
           "phone": "7259308242"
         }
@@ -2925,7 +2925,7 @@
     }
   },
   {
-    "pageNumber": "64",
+    "pageNumber": "275",
     "component": "Clubofficial",
     "data": {
       "name": "IWC RANEBENNUR",
@@ -2939,31 +2939,31 @@
       ],
       "presidents": [
         {
-          "role": "",
+          "role": "President",
+          "name": "Mrs.Sanjana Kuruvatti",
+          "email": "vidyackuruvatti21@gmail.com",
+          "phone": "9449839237"
+        },
+        {
+          "role": "Secretary",
+          "name": "Mrs.Pramila Ravindra Jambagi",
+          "email": "pramilajambigi@gmail.com",
+          "phone": "9480394065"
+        },
+        {
+          "role": "Treasurer",
           "name": "",
           "email": "",
           "phone": ""
         },
         {
-          "role": "",
-          "name": "",
-          "email": "",
-          "phone": ""
+          "role": "ISO",
+          "name": "Mrs.Pushpa Malagi",
+          "email": "pushpa_malagi17@gmail.com",
+          "phone": "9008776239"
         },
         {
-          "role": "",
-          "name": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
-          "name": "",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "role": "",
+          "role": "Editor",
           "name": "",
           "email": "",
           "phone": ""
@@ -2972,7 +2972,7 @@
     }
   },
   {
-    "pageNumber": "65",
+    "pageNumber": "276",
     "component": "Clubofficial",
     "data": {
       "name": "IWC RATNAGIRI",
@@ -3019,7 +3019,7 @@
     }
   },
   {
-    "pageNumber": "66",
+    "pageNumber": "277",
     "component": "Clubofficial",
     "data": {
       "name": "IWC SALCETTE-GOA",
@@ -3037,31 +3037,31 @@
       "presidents": [
         {
           "role": "President",
-          "name": "Joann Conception Fernandes",
+          "name": "Mrs.Joann Conception Fernandes",
           "email": "joanncfernandes@gmail.com",
           "phone": "9922854404"
         },
         {
           "role": "Secretary",
-          "name": "Anisha Rodrigues ",
+          "name": "Mrs.Anisha Rodrigues ",
           "email": "anuiwc21.22@gmail.com",
           "phone": "9730614086"
         },
         {
           "role": "Treasurer",
-          "name": "Glyda Rodrigues",
+          "name": "Mrs.Glyda Rodrigues",
           "email": "glydar@yahoo.com",
           "phone": "9890716181"
         },
         {
           "role": "ISO",
-          "name": "Yasmin Anna Paula Renzo Faria ",
-          "email": "yasmin_renzo@hotmail.com",
+          "name": "Mrs.Yasmin Anna Paula Renzo Faria ",
+          "email": "yasminrenzo@hotmail.com",
           "phone": "9811071529"
         },
         {
           "role": "Editor",
-          "name": "Daksha parab",
+          "name": "Mrs.Daksha parab",
           "email": "parabtupperware@gmail.com",
           "phone": "9922656054"
         }
@@ -3069,7 +3069,7 @@
     }
   },
   {
-    "pageNumber": "67",
+    "pageNumber": "278",
     "component": "Clubofficial",
     "data": {
       "name": "IWC SANGLI 317",
@@ -3086,7 +3086,7 @@
           "role": "President",
           "name": "Mrs. Asha Arvind Tapase ",
           "email": "ashatapase7@gmail.com",
-          "phone": "9594671906"
+          "phone": "9594671906/9021175577"
         },
         {
           "role": "Secretary",
@@ -3116,10 +3116,10 @@
     }
   },
   {
-    "pageNumber": "68",
+    "pageNumber": "279",
     "component": "Clubofficial",
     "data": {
-      "name": "IWC SANGALI MID TOWN",
+      "name": "IWC SANGALI MIDTOWN",
       "tableData": [
         { "label": "Charter Number", "value": "" },
         { "label": "Date of formation", "value": " " },
@@ -3163,10 +3163,10 @@
     }
   },
   {
-    "pageNumber": "69",
+    "pageNumber": "280",
     "component": "Clubofficial",
     "data": {
-      "name": "IWC SANGLI MT SUNRISE",
+      "name": "IWC SANGLI MIDTOWN SUNRISE",
       "tableData": [
         { "label": "Charter Number", "value": "5501" },
         { "label": "Date of formation", "value": "30th August 2007" },
@@ -3190,7 +3190,7 @@
         },
         {
           "role": "Treasurer",
-          "name": "Dr. Archana Walvekar",
+          "name": "Mrs.Dr. Archana Walvekar",
           "email": "walvekar.archana2@gmail.com",
           "phone": "8055726884"
         },
@@ -3210,7 +3210,7 @@
     }
   },
   {
-    "pageNumber": "70",
+    "pageNumber": "281",
     "component": "Clubofficial",
     "data": {
       "name": "IWC SANKESHWAR PRIDE",
@@ -3225,13 +3225,13 @@
       "presidents": [
         {
           "role": "President",
-          "name": "Dr.Revati.D.Ambli",
+          "name": "Mrs.Dr Revati D Ambli",
           "email": "revatiambli@gmail.com ",
           "phone": "7259574527"
         },
         {
           "role": "Secretary",
-          "name": "Mrs.Aarati.M.Jadhav",
+          "name": "Mrs.Aarati M Jadhav",
           "email": "aratimahadevjadhav@gmail.com ",
           "phone": "9922888161"
         },
@@ -3243,13 +3243,13 @@
         },
         {
           "role": "ISO",
-          "name": "Dr.Priyanka Baalikai",
+          "name": " Mrs.Dr Priyanka Baalikai",
           "email": "priyankaainapure04@gmail.com ",
           "phone": "9986754105"
         },
         {
           "role": "Editor",
-          "name": "Dr.Deepti Patil",
+          "name": "Mrs.Dr.Deepti Patil",
           "email": "deepawale9@gmail.com ",
           "phone": "9604781129"
         }
@@ -3257,7 +3257,7 @@
     }
   },
   {
-    "pageNumber": "71",
+    "pageNumber": "282",
     "component": "Clubofficial",
     "data": {
       "name": "IWC SAWANTWADI",
@@ -3279,7 +3279,7 @@
         {
           "role": "Secretary",
           "name": "Mrs. Vaibhavi Pradeep Shevde",
-          "email": " vaibhavishevade02@gmail.com",
+          "email": "vaibhavishevade02@gmail.com",
           "phone": "9422436568"
         },
         {
@@ -3304,7 +3304,7 @@
     }
   },
   {
-    "pageNumber": "72",
+    "pageNumber": "282",
     "component": "Clubofficial",
     "data": {
       "name": "IWC SIRSI HERITAGE ",
@@ -3319,31 +3319,31 @@
       "presidents": [
         {
           "role": "President",
-          "name": "Rekha Ananth ",
+          "name": "Mrs. Rekha Ananth ",
           "email": "rekhaananth13772@gmail.com",
-          "phone": "9481049291 "
+          "phone": "9481049291"
         },
         {
           "role": "Secretary",
-          "name": "Poornima Arvind",
+          "name": "Mrs.Poornima Arvind",
           "email": "poornimarvind@gmail.com  ",
-          "phone": "9449359036 "
+          "phone": "9449359036"
         },
         {
           "role": "Treasurer",
-          "name": "Deepti Ravichandra Udasi",
+          "name": "Mrs.Deepti Ravichandra Udasi",
           "email": "deeptiudasi@gmail.com",
           "phone": "9986843882 "
         },
         {
           "role": "ISO",
-          "name": "Sahana Joshi ",
+          "name": "Mrs.Sahana Joshi ",
           "email": "sahanavj29@gmail.com",
           "phone": "9482163259"
         },
         {
           "role": "Editor",
-          "name": "Poornima Hegde ",
+          "name": "Mrs.Poornima Hegde ",
           "email": "h.purnima@yahoo.com ",
           "phone": "8105656416 "
         }
@@ -3351,7 +3351,7 @@
     }
   },
   {
-    "pageNumber": "73",
+    "pageNumber": "284",
     "component": "Clubofficial",
     "data": {
       "name": "IWC TASGAON",
@@ -3366,31 +3366,31 @@
       "presidents": [
         {
           "role": "President",
-          "name": "Sunanda Tanajirav Patil.",
+          "name": "Mrs.Sunanda Tanajirao Patil.",
           "email": "pushthelimits165@gmail.com",
           "phone": "8055499666"
         },
         {
           "role": "Secretary",
-          "name": "Laxmi Sampat Patil",
+          "name": "Mrs.Laxmi Sampat Patil",
           "email": "saraswatifurniture14@gmail.com",
           "phone": "8668622451"
         },
         {
           "role": "Treasurer",
-          "name": "Sharmila Ravi Salunkhe",
+          "name": "Mrs.Sharmila Ravi Salunkhe",
           "email": "sharmilasalunkhe6068@gmail.com",
           "phone": "9834006900"
         },
         {
           "role": "ISO",
-          "name": "Sunita Kiran Patil",
+          "name": "Mrs.Sunita Kiran Patil",
           "email": "8600621562s@gmail.com",
           "phone": "8600621562"
         },
         {
           "role": "Editor",
-          "name": "Sneha Rahul Teli",
+          "name": "Mrs.Sneha Rahul Teli",
           "email": "sneharteli@gmail.com",
           "phone": "9421655510"
         }
@@ -3398,7 +3398,7 @@
     }
   },
   {
-    "pageNumber": "74",
+    "pageNumber": "285",
     "component": "Clubofficial",
     "data": {
       "name": "IWC VASCO DA GAMA GOA",
@@ -3413,31 +3413,31 @@
       "presidents": [
         {
           "role": "President",
-          "name": "Shubhangi Gawali",
+          "name": "Mrs.Shubhangi Gawali",
           "email": "iwcvascopresident@gmail.com",
           "phone": "9689576980"
         },
         {
           "role": "Secretary",
-          "name": "Varsha Naik",
-          "email": " vsn2874@gmail.com",
+          "name": "Mrs.Varsha Naik",
+          "email": "vsn9997@gmail.com",
           "phone": "8830943797"
         },
         {
           "role": "Treasurer",
-          "name": "Anita Singh",
+          "name": "Mrs.Anita Singh",
           "email": "aps22675@gmail.com",
           "phone": "9822123631"
         },
         {
           "role": "ISO",
-          "name": "Chetna Tomar",
+          "name": "Mrs.Chetna Tomar",
           "email": "chetnasingh1211@outlook.com",
           "phone": "9764534555"
         },
         {
           "role": "Editor",
-          "name": "Sheriann Durado",
+          "name": "Mrs.Sheriann Durado",
           "email": "sherianndurado@live.com",
           "phone": "9822127969"
         }
@@ -3445,7 +3445,7 @@
     }
   },
   {
-    "pageNumber": "73",
+    "pageNumber": "286",
     "component": "Clubofficial",
     "data": {
       "name": "IWC VENGURLA",
@@ -3460,31 +3460,31 @@
       "presidents": [
         {
           "role": "President",
-          "name": "Manjusha Mahesh Arolkar ",
+          "name": "Mrs.Manjusha Mahesh Arolkar ",
           "email": "manjusharolkar15@gmail.com",
-          "phone": "9420742248 "
+          "phone": "9420742248"
         },
         {
           "role": "Secretary",
-          "name": "Jyoti Prassana Desai",
+          "name": "Mrs.Jyoti Prassana Desai",
           "email": "jyotid255@gmail.com",
           "phone": "9420258777"
         },
         {
           "role": "Treasure",
-          "name": "Shreeya Manish Parab",
+          "name": "Mrs.Shreeya Manish Parab",
           "email": "parabshriya@gmail.com",
           "phone": "9420265450"
         },
         {
           "role": "ISO",
-          "name": "Dr Pooja Karoe",
+          "name": "Mrs.Dr Pooja Karoe",
           "email": "dr.poojakarpe@gmail.com",
           "phone": "9422374235"
         },
         {
           "role": "Editor",
-          "name": "Smita Damle",
+          "name": "Mrs.Smita Damle",
           "email": "smitadamle20@gmail.com ",
           "phone": "9405758785"
         }
