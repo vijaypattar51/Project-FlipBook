@@ -96,7 +96,7 @@
             },
             {
               "subtitle": "Founder of Inner Wheel-Mrs. Margarette Oliver Golding",
-              "pageNo": 6
+              "pageNo": 7
             }
           ]
         },
@@ -104,7 +104,11 @@
           "title": "CONTACTS",
           "subtitles": [
             {
-              "subtitle": "ITW Executive Committee 2024-25",
+              "subtitle": "IIW Executive Committee 2024-25",
+              "pageNo": 10
+            },
+            {
+              "subtitle": "International Governing Body",
               "pageNo": 10
             },
             {
@@ -116,7 +120,7 @@
               "pageNo": 15
             },
             {
-              "subtitle": "District CCCC Committee.",
+              "subtitle": "District Constitutional & Credential Committee.",
               "pageNo": 18
             }
           ]
@@ -125,31 +129,39 @@
           "title": "PROFILES & MESSAGES",
           "subtitles": [
             {
-              "subtitle": "Profile of IIW President",
+              "subtitle": "Profile of IIW President-Mrs Mamta Gupta",
               "pageNo": 20
             },
             {
-              "subtitle": "Message by IIW President",
+              "subtitle": "Message For District Chairman-Mrs Mamta Gupta",
               "pageNo": 24
             },
             {
-              "subtitle": "Profile of Association President",
+              "subtitle": "Message For The Directory-Mrs Mamta Gupta",
               "pageNo": 30
             },
             {
-              "subtitle": "Message by Association President",
+              "subtitle": "Profile of Association President-Mrs Sunita Jain",
               "pageNo": 32
             },
             {
-              "subtitle": "Profile of District Chairman",
+              "subtitle": "Message For The Directory-Mrs Sunita Jain",
+              "pageNo": 32
+            },
+            {
+              "subtitle": "Association President's Message By Souvenir-Mrs Sunita Jain",
               "pageNo": 34
             },
             {
-              "subtitle": "Message by District Chairman",
+              "subtitle": "District Chairman Profile-Mrs Jyothikiran Mohan Das",
               "pageNo": 36
             },
             {
-              "subtitle": "Message by Rotary District Governor.",
+              "subtitle": "District Chairman Message-Mrs Jyothikiran Mohan Das",
+              "pageNo": 36
+            },
+            {
+              "subtitle": "District Governor Message-Rtn. Sharad Pai",
               "pageNo": 39
             }
           ]
@@ -180,15 +192,6 @@
               "pageNo": 58
             }
           ]
-        },
-        {
-          "title": "NATIONAL EVENTS 2024-25",
-          "subtitles": [
-            {
-              "subtitle": "National Events 2024-25",
-              "pageNo": 68
-            }
-          ]
         }
       ]
     }
@@ -201,15 +204,33 @@
       "basepath": "/innerwheel",
       "tableofcontent": [
         {
+          "title": "NATIONAL EVENTS 2024-25",
+          "subtitles": [
+            {
+              "subtitle": "National Events 2024-25",
+              "pageNo": 68
+            }
+          ]
+        },
+        {
           "title": "DISTRICT EVENTS 2024-25",
           "subtitles": [
             {
-              "subtitle": "District Events And Key Persons Of 2024-25",
+              "subtitle": "District Events Of 2024-25",
               "pageNo": 74
             },
             {
-              "subtitle": "District Chairman 2024-25",
+              "subtitle": "District Rally Con Of 2024-25",
               "pageNo": 79
+            }
+          ]
+        },
+        {
+          "title": "DISTRICT CHAIRMAN 2024-25",
+          "subtitles": [
+            {
+              "subtitle": "DISTRICT CHAIRMAN 2024-25",
+              "pageNo": 74
             },
             {
               "subtitle": "Association Council Members 2024-25",
@@ -221,7 +242,7 @@
           "title": "DISTRICT CHAIRMAN'S CLUB OFFICIAL VISIT",
           "subtitles": [
             {
-              "subtitle": "District Chairman's Visit With Your Clubs ",
+              "subtitle": "District Chairman's Official Visits To Clubs ",
               "pageNo": 87
             },
             {
@@ -234,7 +255,7 @@
           "title": "INNER WHEEL AT GLANCE",
           "subtitles": [
             {
-              "subtitle": "Past IIW Presidents And Themes",
+              "subtitle": "IIW Past Presidents And Themes",
               "pageNo": 92
             },
             {
@@ -242,7 +263,7 @@
               "pageNo": 96
             },
             {
-              "subtitle": "The Architects Of IIW District-317",
+              "subtitle": "Past District Chairman's Of District-317",
               "pageNo": 98
             },
             {
@@ -250,7 +271,7 @@
               "pageNo": 105
             },
             {
-              "subtitle": "Triennial Conferences ",
+              "subtitle": "Triennial Conferences Held ",
               "pageNo": 106
             },
             {
@@ -258,7 +279,11 @@
               "pageNo": 107
             },
             {
-              "subtitle": "Membership Statistics",
+              "subtitle": "Inner Wheel District's In India",
+              "pageNo": 109
+            },
+            {
+              "subtitle": "Inner Wheel District-317-State Wise Revenue District-Wise Clubs",
               "pageNo": 109
             }
           ]
@@ -281,26 +306,6 @@
             {
               "subtitle": "Significance Of Inner Wheel Emblem ",
               "pageNo": 118
-            },
-            {
-              "subtitle": "Flashback",
-              "pageNo": 120
-            },
-            {
-              "subtitle": "Glimpses Of Inner Wheel History",
-              "pageNo": 122
-            },
-            {
-              "subtitle": "Journey In Inner Wheel",
-              "pageNo": 127
-            },
-            {
-              "subtitle": "Journey In Inner Wheel District-317 ",
-              "pageNo": 130
-            },
-            {
-              "subtitle": "Inner Whhel Abbreviations ",
-              "pageNo": 132
             }
           ]
         }
@@ -318,7 +323,27 @@
           "title": "",
           "subtitles": [
             {
-              "subtitle": "Hierarchy Of Inner Wheel",
+              "subtitle": "Flashback",
+              "pageNo": 120
+            },
+            {
+              "subtitle": "Glimpses Of Inner Wheel History",
+              "pageNo": 122
+            },
+            {
+              "subtitle": "Journey Of Inner Wheel",
+              "pageNo": 127
+            },
+            {
+              "subtitle": "Journey Of IW District-317 ",
+              "pageNo": 130
+            },
+            {
+              "subtitle": "Inner Wheel Abbreviations ",
+              "pageNo": 132
+            },
+            {
+              "subtitle": " Know Your Hierarchy In Inner Wheel",
               "pageNo": 133
             },
             {
@@ -335,7 +360,7 @@
               "pageNo": 138
             },
             {
-              "subtitle": "Seating Arrangements At Various Meeting",
+              "subtitle": "Seating Arrangements At Various Meetings Club Level",
               "pageNo": 139
             },
             {
@@ -343,20 +368,16 @@
               "pageNo": 141
             },
             {
-              "subtitle": "Protocol During Meetings",
+              "subtitle": "Meetings Club Level & District Level",
               "pageNo": 143
             },
             {
-              "subtitle": "Certain Facts For Your Attention",
+              "subtitle": "Certain Facts For Your Attention Please",
               "pageNo": 145
             },
 
             {
-              "subtitle": "Welcome Oath TO New Member",
-              "pageNo": 147
-            },
-            {
-              "subtitle": "Membership Form",
+              "subtitle": " Induction Of New Members And Welcome Oath",
               "pageNo": 147
             }
           ]
@@ -365,55 +386,48 @@
           "title": "SAMPLE FORMATS AND AGENDAS",
           "subtitles": [
             {
-              "subtitle": "Club Banner And Club Flag ",
+              "subtitle": " Sample For The Club Banner And Club Flag ",
               "pageNo": 149
             },
             {
-              "subtitle": "Club Letter Head",
+              "subtitle": " Sample Of Club Letter Head Format For 2024-25",
               "pageNo": 150
             },
             {
-              "subtitle": "Club Envelope",
+              "subtitle": " Inner Wheel Club Envelope",
               "pageNo": 151
             },
             {
-              "subtitle": "Invitation For Installation",
+              "subtitle": "Format Of The Invitation For Installation",
               "pageNo": 152
             },
             {
-              "subtitle": "Invitation For Chairman's Official Visit",
+              "subtitle": " Format Of The Invitation For Chairman's Official Visit Public Function",
               "pageNo": 153
+            },
+            {
+              "subtitle": "Agenda Of Annual General Metting",
+              "pageNo": 156
             },
 
             {
-              "subtitle": "Agenda's For Installation Ceremony",
+              "subtitle": "Sample Agenda For Mettings",
               "pageNo": 156
             },
             {
-              "subtitle": "Agenda's For Club Executive Committee Meeting ",
-              "pageNo": 157
-            },
-            {
-              "subtitle": "Agenda's For General Body Meeting",
+              "subtitle": "General Body Meeting",
               "pageNo": 158
             },
             {
-              "subtitle": "Agenda's For District Chairman's Visit ",
+              "subtitle": "Agenda-District Chairman's Visit ",
               "pageNo": 159
-            },
-            {
-              "subtitle": "Agenda's For Charter Presentation Function (New Club)",
-              "pageNo": 160
-            },
-            {
-              "subtitle": "Election Importance And Procedure",
-              "pageNo": 162
             }
           ]
         }
       ]
     }
   },
+
   {
     "pageNumber": "4",
     "component": "Indexpage",
@@ -422,39 +436,45 @@
       "basepath": "/innerwheel",
       "tableofcontent": [
         {
-          "title": "GUIDELICES,ROLES AND RESPONSIBILITIES OF CLUB OFFICIALS",
+          "title": "",
           "subtitles": [
             {
-              "subtitle": "Club President",
+              "subtitle": "Charter Presentation Function Agenda",
+              "pageNo": 160
+            }
+          ]
+        },
+        {
+          "title": "ELECTIONS IN INNER WHEEL",
+          "subtitles": [
+            {
+              "subtitle": "Elections In Inner Wheel",
+              "pageNo": 133
+            }
+          ]
+        },
+        {
+          "title": "GUIDELICES,ROLES & RESPONSIBILITIES OF CLUB OFFICIALS",
+          "subtitles": [
+            {
+              "subtitle": "Guidelines For Club President",
               "pageNo": 171
             },
             {
-              "subtitle": "Club Vice President/IIP",
+              "subtitle": "Guidelines For Club Vice President & Club Secretary",
               "pageNo": 173
-            },
-            {
-              "subtitle": "Club Secretary",
-              "pageNo": 173
-            },
-            {
-              "subtitle": "Reporting Format",
-              "pageNo": 174
-            },
-            {
-              "subtitle": "Club Treasurer",
-              "pageNo": 175
             },
 
             {
-              "subtitle": "Format For Dues",
-              "pageNo": 179
+              "subtitle": "Guidelines For Club Treasurer",
+              "pageNo": 175
             },
             {
-              "subtitle": "Format For Bank Resolutions ",
+              "subtitle": "Format Of Resolution For Opening Bank Account Of The Club ",
               "pageNo": 180
             },
             {
-              "subtitle": "Club ISO ",
+              "subtitle": "Guidelines For Club ISO ",
               "pageNo": 181
             },
             {
