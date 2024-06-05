@@ -1,6 +1,13 @@
 .pagetitlespacing {
   margin-top: 20px;
 }
+.li-spacing {
+  margin-top: 10px;
+}
+
+.pagetitlespacing {
+  margin-top: 30px;
+}
 @media (max-width: 767px) {
   .li-spacing {
     margin-top: 10px;

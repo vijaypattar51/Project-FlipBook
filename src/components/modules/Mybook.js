@@ -117,6 +117,9 @@ function MyBook(props) {
       .catch((error) => {
         console.error("Failed to load the configuration:", error);
       });
+    if (window.screen.width <= 767) {
+      setZoomLevel(0.8);
+    }
   }, []);
 
   const scrollToPageFromHash = () => {

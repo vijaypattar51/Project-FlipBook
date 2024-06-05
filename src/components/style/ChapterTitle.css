@@ -10,6 +10,7 @@
 .outercard {
   height: 400px;
   width: 400px;
+  margin-top: 30px;
   clip-path: inset(0 0 0 0);
   background-color: blanchedalmond;
 }
@@ -55,4 +56,9 @@
   left: 279px;
   top: 140px;
   z-index: 100;
+}
+@media (max-width: 767px) {
+  .outercard {
+    margin-left: 10px;
+  }
 }

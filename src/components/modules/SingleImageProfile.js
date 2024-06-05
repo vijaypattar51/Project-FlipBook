@@ -30,7 +30,11 @@ const SingleImageProfile = ({
       </Row>
       {/* Second row */}
       <Row className="no-gutters">
-        <Col md={6} className="profile-text-container p-0">
+        <Col
+          md={6}
+          className="profile-text-container p-0"
+          style={{ marginLeft: "10px" }}
+        >
           <div
             className="profile-text"
             dangerouslySetInnerHTML={{ __html: profileText }}
