@@ -27,6 +27,7 @@
 @media (max-width: 767px) {
   .twoby1data-row {
     margin-bottom: 50px;
+    margin-left: 10px;
   }
 
   .singleprofile-pageheader {

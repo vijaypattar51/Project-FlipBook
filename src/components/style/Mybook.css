@@ -100,17 +100,6 @@
   align-items: center;
   justify-content: center;
 }
-.sample {
-  height: 150px;
-  width: 185px;
-  background-size: cover;
-  background-repeat: no-repeat;
-  background-position: center;
-  position: fixed;
-  margin-top: 200px;
-  z-index: 1;
-  background-image: url("/public/images/innerwheel/sample.png");
-}
 
 .profile-text p {
   margin-bottom: 0;
@@ -120,7 +109,7 @@
 }
 
 .profile-text p + p {
-  margin-top: 5px; /* adjust this value to control the gap between paragraphs */
+  margin-top: 5px;
 }
 
 .zoom-buttons {
@@ -147,15 +136,14 @@
 
 @media (max-width: 790px) {
   .album-web {
-    width: 425px; /* Adjust the width for mobile view */
+    width: 425px;
     height: 90%;
-    margin: 100px auto;
-    background-image: url("/public/images/innerwheel/websitebg.png"); /* Adjust mobile background image */
+    margin: -30px auto;
   }
 
   .page-content {
-    background-size: 780px auto; /* Adjust height for mobile view */
-    padding: 10px; /* Increase padding for mobile view */
+    background-size: 780px auto;
+    padding: 10px;
   }
 
   .page-main-content {

@@ -6,12 +6,7 @@ function ChapterTitle({ profileTitle }) {
   return (
     <>
       <Container>
-        <div
-          className="outercard bg-warning"
-          style={{
-            marginTop: "30px",
-          }}
-        >
+        <div className="outercard bg-warning">
           <div className="ver-line1"></div>
           <div className="ver-line2"></div>
           <div className="circle-design1"></div>
