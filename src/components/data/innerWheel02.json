@@ -22,21 +22,21 @@
       "presidents": [
         {
           "role": "President",
-          "name": "Lalita D Mekanamaradi",
-          "email": "lalitamekanamardi@gmail.com",
-          "phone": "9731570622"
+          "name": "Mrs Dr Sudha Ganiger",
+          "email": "sudhacganiger@gmail.com",
+          "phone": "9731326962"
         },
         {
           "role": "Secretary",
-          "name": "Vaishali Ashok Matapati",
-          "email": "vaishali@gmail.com",
-          "phone": "8095068192"
+          "name": "Sunita Sachin Desai",
+          "email": "sunita12345desai@gmail.com",
+          "phone": "7899089281"
         },
         {
           "role": "Treasurer",
-          "name": "Sudha ganager",
-          "email": "ganagersudha@gmail.com",
-          "phone": "9731326962"
+          "name": "Mrs Smt.Roopali Mopagar",
+          "email": "rupamopagar@gmail.com",
+          "phone": "9019079803"
         },
         {
           "role": "ISO",
@@ -46,9 +46,9 @@
         },
         {
           "role": "Editor",
-          "name": "Suvarna Patil",
-          "email": "Psuvarna607@gmail.com",
-          "phone": "7676932801"
+          "name": "Trupti Kulkarni",
+          "email": "truptideshpande@gmail.com",
+          "phone": "937969156"
         }
       ]
     }
