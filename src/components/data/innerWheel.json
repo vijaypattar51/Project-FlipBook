@@ -2239,9 +2239,10 @@
           "column4": "SALCETTE-GOA"
         },
         {
-          "column1": "SEPTEMBER 2ND",
+          "column1": "AUGUST 12TH",
           "column2": "BICHOLIM",
-          "column3": "BAILHONGAL"
+          "column3": "PONDA",
+          "column4": "BAILHONGAL"
         },
         {
           "column1": "SEPTEMBER 5TH",
@@ -2274,9 +2275,9 @@
         },
         {
           "column1": "SEPTEMBER 12TH",
-          "column2": "GOKAK",
-          "column3": "RAMDURG",
-          "column4": "MUNAVALLI"
+          "column2": "RATNAGIRI",
+          "column3": "",
+          "column4": ""
         },
         {
           "column1": "SEPTEMBER 17TH",
@@ -2378,12 +2379,12 @@
           "column1": "OCTOBER 19TH",
           "column2": "KUDAL",
           "column3": "BANDA",
-          "column4": "RETURN TO SAWANTWADI"
+          "column4": ""
         },
         {
           "column1": "OCTOBER 20TH",
-          "column2": "2ND EC MEETING",
-          "column3": "SAWANTWADI"
+          "column2": "SAWANTWADI",
+          "column3": ""
         },
         {
           "column1": "OCTOBER  21ST",
@@ -2404,11 +2405,19 @@
           "column1": "OCTOBER 27TH",
           "column2": "BILAGI",
           "column3": "BAGALKOT",
-          "column4": "YUVIKA NEW GEN"
+          "column4": ""
         },
         {
           "column1": "OCTOBER 28TH",
-          "column2": "GULEDGUDD"
+          "column2": "GULEDGUDD",
+          "column3": "YUVIKA NEW GEN",
+          "column4": ""
+        },
+        {
+          "column1": "OCTOBER 29TH",
+          "column2": "GOKAK",
+          "column3": "GOKAK",
+          "column4": "MUNOLI"
         }
       ]
     }
@@ -2637,17 +2646,7 @@
           "column2": "Mrs. Barbara Bennett (G.B.&l.)",
           "column3": "94-95",
           "column4": "Widen your horizons"
-        }
-      ]
-    }
-  },
-  {
-    "pageNumber": "95",
-    "component": "FourColumnTable",
-    "data": {
-      "profileTitle": "IIW PAST PRESIDENT'S & THEMES",
-      "tableHeader": ["SLNO", "Address", "District", "Place"],
-      "tableRows": [
+        },
         {
           "column1": 28,
           "column2": "Mrs. Ida Dubbeldam-de-Kierk",
@@ -2665,7 +2664,17 @@
           "column2": "Mrs. Elizabeth Jones (G.B.&l.)",
           "column3": "97-98",
           "column4": "Together we are stronger"
-        },
+        }
+      ]
+    }
+  },
+  {
+    "pageNumber": "95",
+    "component": "FourColumnTable",
+    "data": {
+      "profileTitle": "IIW PAST PRESIDENT'S & THEMES",
+      "tableHeader": ["SLNO", "Address", "District", "Place"],
+      "tableRows": [
         {
           "column1": 31,
           "column2": "Mrs. Louise Richardson (Australia)",
