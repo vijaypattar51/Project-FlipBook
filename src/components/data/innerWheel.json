@@ -216,7 +216,7 @@
           "title": "DISTRICT EVENTS 2024-25",
           "subtitles": [
             {
-              "subtitle": "District Events Of 2024-25",
+              "subtitle": "Key Persons of District 317",
               "pageNo": 74
             },
             {
@@ -263,7 +263,7 @@
               "pageNo": 96
             },
             {
-              "subtitle": "Past District Chairman's Of District-317",
+              "subtitle": "Architects of District 317 - Past District Chairmen",
               "pageNo": 98
             },
             {
@@ -368,7 +368,7 @@
               "pageNo": 141
             },
             {
-              "subtitle": "Meetings Club Level & District Level",
+              "subtitle": "Protocol during meetings at Club Level & District Level",
               "pageNo": 143
             },
             {
@@ -379,6 +379,10 @@
             {
               "subtitle": " Induction Of New Members And Welcome Oath",
               "pageNo": 147
+            },
+            {
+              "subtitle": "Membership Form",
+              "pageNo": 148
             }
           ]
         },
@@ -714,21 +718,6 @@
     }
   },
   {
-    "pageNumber": "18",
-    "component": "FourBy1Data",
-    "data": {
-      "pageTitle": "District Executive Committee 2024-25",
-      "fourby1data": [
-        {
-          "imagesrc": "images/innerwheel/jyothi.png",
-          "line1": "District CCCC",
-          "line2": "Mrs. PDC Jyothi Madiman (District 317)",
-          "line3": "Near Canara Bank, Deshpande Nagar Neeligin Road, Hubballi, Karnataka-580029 9986160566 madimanjyoti@gmail.com"
-        }
-      ]
-    }
-  },
-  {
     "pageNumber": "19",
     "component": "OnebyFourProfile",
     "data": {
@@ -744,14 +733,15 @@
       "cardHeight": "255px",
       "profileData": [
         {
-          "imageSource": "images/innerwheel/radhikag.jpeg",
-          "profileTitle": "<div style='font-size: 9px;'>PDC Mrs. Radhika Gokhale</div>",
-          "profileSubTitle": "<p  class='text-light' style='font-size: 7px; margin:2px;'>IWC Hubbali Midtown</p><p class='text-light' style='font-size: 7px; margin:2px;'>9448053337</p>",
+          "imageSource": "images/innerwheel/latak.jpeg",
+          "profileTitle": "<div style='font-size: 10px;'>PDC Lata Kittur</div>",
+          "profileSubTitle": "<p  class='text-light' style='font-size: 8px; margin:1px;'>IWC Belgahhuum</p><p  class='text-light' style='font-size: 8px; margin:1px;'>9449505836</p>",
           "cardWidth": "6rem",
           "cardHeight": "180px",
           "imageWidth": "80px",
-          "imageHeight": "77px"
+          "imageHeight": "80px"
         },
+
         {
           "imageSource": "images/innerwheel/sayalip1.jpeg",
           "profileTitle": "<div style='font-size: 10px;'>PDC Dr. Sayali Prabhu</div>",
@@ -763,7 +753,7 @@
         },
         {
           "imageSource": "images/innerwheel/vanitat.jpeg",
-          "profileTitle": "<div style='font-size: 9px;'>IWC Dr. Vanita Talaulikar</div>",
+          "profileTitle": "<div style='font-size: 9px;'>PDC Dr. Vanita Talaulikar</div>",
           "profileSubTitle": "<p  class='text-light' style='font-size: 8px; margin:1px;'>IWC Ponda Hillitown</p><p  class='text-light' style='font-size: 7px; margin:1px;'>9422593623</p>",
           "cardWidth": "6rem",
           "cardHeight": "180px",
@@ -771,13 +761,13 @@
           "imageHeight": "80px"
         },
         {
-          "imageSource": "images/innerwheel/latak.jpeg",
-          "profileTitle": "<div style='font-size: 10px;'>PDC Lata Kittur</div>",
-          "profileSubTitle": "<p  class='text-light' style='font-size: 8px; margin:1px;'>IWC Belgahhuum</p><p  class='text-light' style='font-size: 8px; margin:1px;'>9449505836</p>",
+          "imageSource": "images/innerwheel/radhikag.jpeg",
+          "profileTitle": "<div style='font-size: 9px;'>PDC Mrs. Radhika Gokhale</div>",
+          "profileSubTitle": "<p  class='text-light' style='font-size: 7px; margin:2px;'>IWC Hubbali Midtown</p><p class='text-light' style='font-size: 7px; margin:2px;'>9448053337</p>",
           "cardWidth": "6rem",
           "cardHeight": "180px",
           "imageWidth": "80px",
-          "imageHeight": "80px"
+          "imageHeight": "77px"
         }
       ]
     }
@@ -1072,7 +1062,7 @@
     "pageNumber": "47",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageTitle": "Reach And Inspire a For Better World",
+      "pageTitle": "SOCIAL PROJECTS 2024-27",
       "pageText": "<img src='images/innerwheel/reachlogo.png'  style='height: 200px;width: 400px; '/><h6>Key Areas:</h6> <p><h8 class='fw-bold' style='color:#1e90ff'>✓Community:</h8> Inspire communities to bridge differences and reach common goals.</p> <p><h8 class='fw-bold' style='color:#ff6347'>✓Relationships:</h8> Reach out to others to foster relationships, develop understanding or resolve conflict, and strengthen communities.</p> <p><h8 class='fw-bold' style='color:purple'>✓Health & Wellness:</h8> Create initiatives to improve mental health, emotional well-being and physical wellness.</p> <p><h8 class='fw-bold' style='color:#4682b4'>✓Cultural:</h8> Promote cultural exchange to bridge community gaps and encourage compassion, empathy, tolerance, and harmony.</p>"
     }
   },
@@ -2447,7 +2437,7 @@
         "Collar and Pins (President, Secretary, Treasurer and ISO) Gong and Gavel.",
         "IIW Constitution and Association Byelaws Book.",
         "Association Guidelines Book.",
-        "District Directory (With new addition and Corrections)",
+        "District Directory (Soft Copy)",
         "Original Club Charter (Framed) and 1 or 2 photo copies.",
         "Attendance Register and Minutes Book for Executive Committee Meeting.",
         "Attendance Register and Minutes Book for General Body Meeting.",
@@ -3916,7 +3906,7 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "Map of IW District 317 ",
-      "pageText": "<img src='images/innerwheel/map.png' alt='A' style='display: block;height: 350px;width: 400px;  margin-left:-25px; background:gray;'/><p>District 317 comprises of Northern part of Karnataka,Southern part of Maharashtra and entire State of Goa with members from 62 clubs</p>"
+      "pageText": "<img src='images/innerwheel/map.png' alt='A' style='display: block;height: 350px;width: 400px;  margin-left:-25px; background:gray;'/><p>District 317 comprises of Northern part of Karnataka,Southern part of Maharashtra and entire State of Goa with members from 74 clubs</p>"
     }
   },
   {
