@@ -31,20 +31,21 @@ const MapAndCard = () => {
                     <li className="text-start">New Clubs: 62</li>
                     <li className="text-start">Total Members: 56,902</li>
                     <li className="text-start">Total Clubs: 1724</li>
+                    <li className="text-start">Districts: 27</li>
                   </ul>
                 </Col>
                 <Col className="col-4 p-0 m-0">
                   <ul>
-                    <li className="text-start">Countries: 103</li>
-                    <li className="text-start">Districts: </li>
+                    <li className="text-start">Countries: 100</li>
+                    <li className="text-start">Districts: 182</li>
                     <li className="text-start">Clubs: 4000</li>
-                    <li className="text-start">Members: 1,55,000</li>
+                    <li className="text-start">Members: 1,20,000</li>
                   </ul>
                 </Col>
                 <Col className="col-4 p-0 m-0">
                   <ul>
                     <li className="text-start">Number of Clubs: 74</li>
-                    <li className="text-start">Number of Members: 3250</li>
+                    <li className="text-start">Number of Members: 3264</li>
                   </ul>
                 </Col>
               </Row>
