@@ -7,6 +7,7 @@ import Zoom from "./Zoom";
 import "@fortawesome/fontawesome-free/css/all.css";
 import SocialMedia from "./SocialMedia";
 import GoogleAds from "./GoogleAds";
+import Seo from "../global/Seo";
 
 const PageCover = React.forwardRef(({ imageSource, children }, ref) => {
   return (
