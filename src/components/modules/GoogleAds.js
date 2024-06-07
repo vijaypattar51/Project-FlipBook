@@ -5,7 +5,7 @@ const GoogleAds = () => {
   const [showAds, setShowAds] = useState(false);
 
   useEffect(() => {
-    fetch("config.json")
+    fetch("/assets/config.json")
       .then((response) => response.json())
       .then((config) => {
         setShowAds(config.showAds);

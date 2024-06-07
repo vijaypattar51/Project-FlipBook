@@ -3,12 +3,12 @@ import ReactGA from "react-ga4";
 // Multiple products (previously known as trackers)
 ReactGA.initialize([
   {
-    trackingId: "G-CZ86KXQJQ9",
+    trackingId: "G-G-B9Z8MLDQKB",
     gaOptions: {}, // optional
     gtagOptions: {}, // optional
   },
   {
-    trackingId: "G-CZ86KXQJQ9",
+    trackingId: "G-G-B9Z8MLDQKB",
   },
 ]);
 

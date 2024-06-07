@@ -26,8 +26,8 @@
           "imagesrc": "images/innerwheel/felicitationtoMrsMamta.jpg"
         },
         {
-          "profileTitle": "My Sweet Family",
-          "imagesrc": "images/innerwheel/withfamily.jpg"
+          "profileTitle": "With Batchmates at ICI",
+          "imagesrc": "images/innerwheel/icibatchmates.jpg"
         }
       ]
     }
@@ -74,8 +74,8 @@
           "imagesrc": "images/innerwheel/ecmembers.jpg"
         },
         {
-          "profileTitle": "With Batchmates at ICI",
-          "imagesrc": "images/innerwheel/icibatchmates.jpg"
+          "profileTitle": "My Sweet Family",
+          "imagesrc": "images/innerwheel/withfamily.jpg"
         }
       ]
     }
@@ -216,7 +216,7 @@
           "title": "DISTRICT EVENTS 2024-25",
           "subtitles": [
             {
-              "subtitle": "District Events Of 2024-25",
+              "subtitle": "Key Persons of District 317",
               "pageNo": 74
             },
             {
@@ -263,7 +263,7 @@
               "pageNo": 96
             },
             {
-              "subtitle": "Past District Chairman's Of District-317",
+              "subtitle": "Architects of District 317 - Past District Chairmen",
               "pageNo": 98
             },
             {
@@ -368,7 +368,7 @@
               "pageNo": 141
             },
             {
-              "subtitle": "Meetings Club Level & District Level",
+              "subtitle": "Protocol during meetings at Club Level & District Level",
               "pageNo": 143
             },
             {
@@ -379,6 +379,10 @@
             {
               "subtitle": " Induction Of New Members And Welcome Oath",
               "pageNo": 147
+            },
+            {
+              "subtitle": "Membership Form",
+              "pageNo": 148
             }
           ]
         },
@@ -656,25 +660,25 @@
         {
           "imagesrc": "images/innerwheel/img1.png",
           "line1": "Dristrict Chairman",
-          "line2": " Mrs. JyothiKiran Das (District 317) ",
+          "line2": " Mrs. JyothiKiran Das  ",
           "line3": "Hotel Aradhana Delux Near Bus Stand And Railway Station, Bagalkot-587101, Karnataka 9945519932 jkmdas@gmail.com"
         },
         {
           "imagesrc": "images/innerwheel/utkarsha.png",
           "line1": "Dristrict Vice Chairman",
-          "line2": "Mrs. Utkarsha Patil (District 317)",
+          "line2": "Mrs. Utkarsha Patil ",
           "line3": "Krutarth Bunglow, Plot No. 140, A2, Nursingh Sarswati Nagar, Nearby Shivaji University, Green Park Society, Kolhapur-416004 Maharastra 9822323396 innerwheelutkarsha29@yahoo"
         },
         {
           "imagesrc": "images/innerwheel/vaishu.png",
           "line1": "AC Member",
-          "line2": "Mrs. Vaishali Lokhande (District 317)",
+          "line2": "Mrs. Vaishali Lokhande ",
           "line3": "8/1620/1, Shiv Satya Niketan, Oppo. Parijat Housing Society, Sangali Road, Ichalkarnji-416115 09822272525 vaishali.lokhande10@gmail.com"
         },
         {
           "imagesrc": "images/innerwheel/viirr.png",
           "line1": "District Secretary",
-          "line2": "Mrs. Viraj Kotak (District 317)",
+          "line2": "Mrs. Viraj Kotak ",
           "line3": "Ashwini Nagar, 3rd Cross Near Geleyar Balaga School, Haveri-5861110, Karanatak 9108295925 virajkotak23@gmail.com"
         }
       ]
@@ -689,41 +693,26 @@
         {
           "imagesrc": "images/innerwheel/harr.png",
           "line1": "District Treasurer",
-          "line2": "Mrs. Harshada Marathe (District 317)",
+          "line2": "Mrs. Harshada Marathe ",
           "line3": "C/o Sutanju Sizera Pvt. Ltd. 79, Station Road, Ichalkaranji-416115, Maharastra 9822770250 harshadamarathe6665@gmail.com"
         },
         {
           "imagesrc": "images/innerwheel/vashu.png",
           "line1": "District  ESO",
-          "line2": "Mrs. Vasundhara Kole (District 317)",
+          "line2": "Mrs. Vasundhara Kole ",
           "line3": "C.S. No. 237, Nandini Road, Shahu Nagar, Jaysingpur-416101 Dist. Kolhapur Maharastra 8888914403 vasundharaiwd317@gmail.com"
         },
         {
           "imagesrc": "images/innerwheel/sahan.png",
           "line1": "District ISO",
-          "line2": "Mrs. Sahana Paikoti (District 317)",
+          "line2": "Mrs. Sahana Paikoti ",
           "line3": "#34, Shri Kamakshi, Mukund Nagar, R.N.Shetty RoadGokul road Hubbali 580032 9591568432 svpaikoti@gmail.com"
         },
         {
           "imagesrc": "images/innerwheel/shaliniC.png",
           "line1": "District Editor",
-          "line2": "Mrs. Shalini Chaugule (District 317)",
+          "line2": "Mrs. Shalini Chaugule ",
           "line3": "Ansh bunglow plot no. 214. Rani channamma nagar 1st stage. Belgaum- karnataka 590006 9449479944 shaliniiwd@gmail.com"
-        }
-      ]
-    }
-  },
-  {
-    "pageNumber": "18",
-    "component": "FourBy1Data",
-    "data": {
-      "pageTitle": "District Executive Committee 2024-25",
-      "fourby1data": [
-        {
-          "imagesrc": "images/innerwheel/jyothi.png",
-          "line1": "District CCCC",
-          "line2": "Mrs. PDC Jyothi Madiman (District 317)",
-          "line3": "Near Canara Bank, Deshpande Nagar Neeligin Road, Hubballi, Karnataka-580029 9986160566 madimanjyoti@gmail.com"
         }
       ]
     }
@@ -744,14 +733,15 @@
       "cardHeight": "255px",
       "profileData": [
         {
-          "imageSource": "images/innerwheel/radhikag.jpeg",
-          "profileTitle": "<div style='font-size: 9px;'>PDC Mrs. Radhika Gokhale</div>",
-          "profileSubTitle": "<p  class='text-light' style='font-size: 7px; margin:2px;'>IWC Hubbali Midtown</p><p class='text-light' style='font-size: 7px; margin:2px;'>9448053337</p>",
+          "imageSource": "images/innerwheel/latak.jpeg",
+          "profileTitle": "<div style='font-size: 10px;'>PDC Lata Kittur</div>",
+          "profileSubTitle": "<p  class='text-light' style='font-size: 8px; margin:1px;'>IWC Belgahhuum</p><p  class='text-light' style='font-size: 8px; margin:1px;'>9449505836</p>",
           "cardWidth": "6rem",
           "cardHeight": "180px",
           "imageWidth": "80px",
-          "imageHeight": "77px"
+          "imageHeight": "80px"
         },
+
         {
           "imageSource": "images/innerwheel/sayalip1.jpeg",
           "profileTitle": "<div style='font-size: 10px;'>PDC Dr. Sayali Prabhu</div>",
@@ -763,7 +753,7 @@
         },
         {
           "imageSource": "images/innerwheel/vanitat.jpeg",
-          "profileTitle": "<div style='font-size: 9px;'>IWC Dr. Vanita Talaulikar</div>",
+          "profileTitle": "<div style='font-size: 9px;'>PDC Dr. Vanita Talaulikar</div>",
           "profileSubTitle": "<p  class='text-light' style='font-size: 8px; margin:1px;'>IWC Ponda Hillitown</p><p  class='text-light' style='font-size: 7px; margin:1px;'>9422593623</p>",
           "cardWidth": "6rem",
           "cardHeight": "180px",
@@ -771,13 +761,13 @@
           "imageHeight": "80px"
         },
         {
-          "imageSource": "images/innerwheel/latak.jpeg",
-          "profileTitle": "<div style='font-size: 10px;'>PDC Lata Kittur</div>",
-          "profileSubTitle": "<p  class='text-light' style='font-size: 8px; margin:1px;'>IWC Belgahhuum</p><p  class='text-light' style='font-size: 8px; margin:1px;'>9449505836</p>",
+          "imageSource": "images/innerwheel/radhikag.jpeg",
+          "profileTitle": "<div style='font-size: 9px;'>PDC Mrs. Radhika Gokhale</div>",
+          "profileSubTitle": "<p  class='text-light' style='font-size: 7px; margin:2px;'>IWC Hubbali Midtown</p><p class='text-light' style='font-size: 7px; margin:2px;'>9448053337</p>",
           "cardWidth": "6rem",
           "cardHeight": "180px",
           "imageWidth": "80px",
-          "imageHeight": "80px"
+          "imageHeight": "77px"
         }
       ]
     }
@@ -814,17 +804,10 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
-      "pageText": "<p>Her influence transcended borders, as evidenced by her instrumental role in establishing a new club in Uganda - East Africa, with 43 members, sponsored by her home club, further cementing her legacy as a visionary leader with a global perspective.</p> <p>She has Vice<h8 class='fw-bold'> participated </h8> in -- 4 IIW conventions held in Copenhagen, Melbourne, India, and Manchester as a voting delegate; 4 South Asia Rallies in India, Sri Lanka, Malaysia, Bangladesh; 7 Triennial Conferences, serving as a steward, chief steward, and voting delegate; 60th Anniversary Celebration of IW Clubs in India; 9 Incoming Chairman’s Institutes as faculty.</p><p><h8 class='fw-bold'> Milestones</h8>-- She has conceptualized and designed the Special postal covers (Envelopes) with the Inner Wheel logo & theme: 2014-15 -- first of its kind in the Inner Wheel history, to commemorate the 75th memorial anniversary of Mrs. Margarete Oliver Golding, the Founder of Inner Wheel; In 2o12, she took part in a painting Competition held at the 15th IIW Convention in Istanbul, Turkey. Her painting won the highest vote and was auctioned during the Gala Dinner to raise the fund for construction of a Primary School in the earthquake-affected area in Eastern Turkey.</p> <p>Throughout her illustrious 23-year journey with Inner Wheel, Mamta has epitomized resilience, innovation, unwavering dedication, and remarkable service and achievements.</p>"
+      "pageText": "<p>Her influence transcended borders, as evidenced by her instrumental role in establishing a new club in Uganda - East Africa, with 43 members, sponsored by her home club, further cementing her legacy as a visionary leader with a global perspective.</p> <p>She has Vice<h8 class='fw-bold'> participated </h8> in -- 4 IIW conventions held in Copenhagen, Melbourne, India, and Manchester as a voting delegate; 4 South Asia Rallies in India, Sri Lanka, Malaysia, Bangladesh; 7 Triennial Conferences, serving as a steward, chief steward, and voting delegate; 60th Anniversary Celebration of IW Clubs in India; 9 Incoming Chairman’s Institutes as faculty.</p><p><h8 class='fw-bold'> Milestones</h8>-- She has conceptualized and designed the Special postal covers (Envelopes) with the Inner Wheel logo & theme: 2014-15 -- first of its kind in the Inner Wheel history, to commemorate the 75th memorial anniversary of Mrs. Margarete Oliver Golding, the Founder of Inner Wheel; In 2o12, she took part in a painting Competition held at the 15th IIW Convention in Istanbul, Turkey. Her painting won the highest vote and was auctioned during the Gala Dinner to raise the fund for construction of a Primary School in the earthquake-affected area in Eastern Turkey.</p> <p>Throughout her illustrious 23-year journey with Inner Wheel, Mamta has epitomized resilience, innovation, unwavering dedication, and remarkable service and achievements.</p><p> With her belief in ‘Change, Challenge and Opportunity’, she rallies Inner Wheel members worldwide to unite in transforming challenges into opportunities for positive changes, with her mantra of reading<h8 class='fw-bold'> IMPOSSIBLE as I M POSSIBLE.</h8></p>"
     }
   },
-  {
-    "pageNumber": "24",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageTitle": "",
-      "pageText": "<p> With her belief in ‘Change, Challenge and Opportunity’, she rallies Inner Wheel members worldwide to unite in transforming challenges into opportunities for positive changes, with her mantra of reading<h8 class='fw-bold'> IMPOSSIBLE as I M POSSIBLE.</h8></p><p><b>Mamta Gupta </b></p><p>President </p><p>International Inner Wheel </p>"
-    }
-  },
+
   {
     "pageNumber": "25",
     "component": "SingleImageProfile",
@@ -877,7 +860,7 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
-      "pageText": "<p>I would like to thank you all in advance for your sincere efforts, dedication towards the goals of the Inner Wheel Year 2024-25. I am sure your club members would become heartbeat of a large section of society.</p><p>With warm regards</p><p><b>Mamta Gupta </b></br>President</br>International Inner Wheel</p>"
+      "pageText": "<p>I would like to thank you all in advance for your sincere efforts, dedication towards the goals of the Inner Wheel Year 2024-25. I am sure your club members would become heartbeat of a large section of society.</p><p>With warm regards</p><p><p class='fw-bold'>Mamta Gupta</p><p>President</p><p>International Inner Wheel</p>"
     }
   },
   {
@@ -934,7 +917,7 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
-      "pageText": "<p>I hope and pray that the success story of your District touches every heart all over the country and spread the message of affection, friendship and compassion. May god help you to achieve great heights in all your ventures. <p><p>With Warm Greetings and much Affection!!</p> <p>Sunita Jain</p> <p>Association President &</p> <p>National Representative 2024-25</p>"
+      "pageText": "<p>I hope and pray that the success story of your District touches every heart all over the country and spread the message of affection, friendship and compassion. May god help you to achieve great heights in all your ventures. <p><p>With Warm Greetings and much Affection!!</p> <p class='fw-bold'>Sunita Jain</p> <p>Association President &</p> <p>National Representative 2024-25</p>"
     }
   },
   {
@@ -953,7 +936,7 @@
     "pageNumber": "34",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<p>Lets eschew the “I” and truly serve together as a team to build better future for our Clubs, Districts and our organizations. </p> <p>Get set to embark on a journey of a lifetime, an opportunity not to be missed and display your leadership with humility and simplicity. </p><p>Combined with Inner Wheel’s core values of friendship, Personal service and International understanding I believe integrity, diversity and leadership to be the Inner Wheel masterplan for the future. </p> <p>I look forward to us working together Celebrating Life, Celebrating Inner Wheel to ensure the continued success for our great organization. </p> <p>I am sure you will enjoy and take pride in being at the helm of your prestigious District. God bless you. </p> <p>Wish you a happening Inner Wheel year ahead !!!!!</p> <p>With Warm greetings</p> <p>Sunita Jain</p>"
+      "pageText": "<p>Lets eschew the “I” and truly serve together as a team to build better future for our Clubs, Districts and our organizations. </p> <p>Get set to embark on a journey of a lifetime, an opportunity not to be missed and display your leadership with humility and simplicity. </p><p>Combined with Inner Wheel’s core values of friendship, Personal service and International understanding I believe integrity, diversity and leadership to be the Inner Wheel masterplan for the future. </p> <p>I look forward to us working together Celebrating Life, Celebrating Inner Wheel to ensure the continued success for our great organization. </p> <p>I am sure you will enjoy and take pride in being at the helm of your prestigious District. God bless you. </p> <p>Wish you a happening Inner Wheel year ahead !!!!!</p> <p>With Warm greetings</p> <p class='fw-bold'>Sunita Jain</p>"
     }
   },
   {
@@ -993,7 +976,7 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
-      "pageText": "<p>Let us approach our service with a deep sense of compassion, understanding that even the smallest gesture can have a profound effect on those in need. Remember Little drops of Water Makes a Mighty Ocean!!Every single step forward is the pathway to Success!!</p> <meaningful>In the immortal words of Mahatma Gandhi, we are reminded that true self-discovery can be found through selfless service to others. By dedicating ourselves to the betterment of our community, we not only uplift those around us, but also find fulfillment and purpose in our own lives. Let us remember this as we continue our noble work and strive to make a meaningful difference in the world.</p> <p>As we face the challenges and obstacles that may come our way, let us draw inspiration from the words of Martin Luther who emphasized the importance of doing what is right at all times. In a world that is often plagued by injustice and inequality, it is up to us to stand for the values of justice, equality, and kindness in all that we do. Let us remain steadfast in our commitment to these ideals, knowing that our efforts will leave a lasting legacy in the world around us. </p> <p>To every IW member I want to take a moment to remind you of the incredible potential that lies within each of you. It is important to lead by example stay committed to our vision, and never lose sight of the ultimate goal.</p> <p> Together, we can create a ripple effect of positivity and change that will resonate far beyond our community. Let's work together to promote a spirit of teamwork, Encourage open communication, collaboration, camaraderie and mutual respect among our team members to strengthen the bonds within our organization. It is crucial that we stay focused on our long-term goals and work tirelessly to achieve them. </p>"
+      "pageText": "<p>Let us approach our service with a deep sense of compassion, understanding that even the smallest gesture can have a profound effect on those in need. Remember Little drops of Water Makes a Mighty Ocean!!Every single step forward is the pathway to Success!!</p> <p>In the immortal words of Mahatma Gandhi, we are reminded that true self-discovery can be found through selfless service to others. By dedicating ourselves to the betterment of our community, we not only uplift those around us, but also find fulfillment and purpose in our own lives. Let us remember this as we continue our noble work and strive to make a meaningful difference in the world.</p> <p>As we face the challenges and obstacles that may come our way, let us draw inspiration from the words of Martin Luther who emphasized the importance of doing what is right at all times. In a world that is often plagued by injustice and inequality, it is up to us to stand for the values of justice, equality, and kindness in all that we do. Let us remain steadfast in our commitment to these ideals, knowing that our efforts will leave a lasting legacy in the world around us. </p> <p>To every IW member I want to take a moment to remind you of the incredible potential that lies within each of you. It is important to lead by example stay committed to our vision, and never lose sight of the ultimate goal.</p> <p> Together, we can create a ripple effect of positivity and change that will resonate far beyond our community. Let's work together to promote a spirit of teamwork, Encourage open communication, collaboration, camaraderie and mutual respect among our team members to strengthen the bonds within our organization.</p>"
     }
   },
   {
@@ -1001,7 +984,15 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
-      "pageText": "<p>\"Believe in the power of your dreams, for they hold the key to unlocking your true potential\". With dedication, hard work, and unwavering determination, anything is possible. Success is not given, it is earned through perseverance and a relentless pursuit of greatness. Remember, success is not achieved overnight. So dream big and chase those dreams with all your heart. You have the power within you to achieve anything you set your mind to. \"Believe in yourself, and the world will be yours for the taking\".</p> <p>This Year IIW Theme “ Heartbeat of Hunanity” is a great inspiration to touch the hearts of needy!! Implant in your minds, Put it in your blood and Execute in your words and actions!! I am sure it will be a Lifetime Satisfaction!!</p>"
+      "pageText": "<p> It is crucial that we stay focused on our long-term goals and work tirelessly to achieve them. </p><p>\"Believe in the power of your dreams, for they hold the key to unlocking your true potential\". With dedication, hard work, and unwavering determination, anything is possible. Success is not given, it is earned through perseverance and a relentless pursuit of greatness. Remember, success is not achieved overnight. So dream big and chase those dreams with all your heart. You have the power within you to achieve anything you set your mind to. \"Believe in yourself, and the world will be yours for the taking\".</p> <p>This Year IIW Theme “ Heartbeat of Hunanity” is a great inspiration to touch the hearts of needy!! Implant in your minds, Put it in your blood and Execute in your words and actions!! I am sure it will be a Lifetime Satisfaction!!</p><p>More importantly The Association Theme “CELEBRATE”  is A New Beacon of Light for all of Us!!!! Celebrate , Celebrate Life, Celebrate Inner Wheel….. with the golden deeds of kindness and sympathy to needy and under privileged! The consequences of a selfless service makes you a true Angel in the Human Form!! Little drops of water makes mighty ocean. Each step forward is the pathway to success. In Inner Wheel , this year marks the beginning of New Century!!! A new Era of Hope and Positivity!!! Horizon of New dreams and Aspirations!!! Welcome The new Opportunities and Challenges!!! Friends, Birds of the same feather flock together! Assembly Udaan as the name suggests is  flight to success.</p>"
+    }
+  },
+  {
+    "pageNumber": "39",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "",
+      "pageText": "<p> You have 365 days and 8760 Golden hours at hand. Chalo, Aasman chulo…. Give wings to your Dreams!!!!!!!!!! Sky is the not the limit!!!!With wings of Success and as a team with common goal let us soar high and serve the underprivileged!! Unchi Udaan hi Lakshya he!!!!!</p><p>One  should live  the attitude of a River to conquer greater Achievements. A river joining the ocean is not about disappearing but becoming the ocean itself!!!A simple Lesson I have learnt by a sugarcane… “cut, bend, twist, squeeze, crush… the sweetness remains”.</p> <p>Friends my mantra of Life  is “with a smile on your face you can walk an extra mile.” So Wear it always on your face and try to bring it on others Too!!!</p> <p>I am confident that with collective expertise, passion, and dedication, we will continue to make a positive impact and create meaningful change. Thank you once again for this incredible opportunity. Let's work together to make a difference and leave a lasting legacy for future generations.</p> <p>YOUR'S IN FRIENDSHIP</p> <p class='fw-bold'>JYOTHIKIRAN MOHAN DAS</p><p> DISTRICT CHAIRMAN 2024-25</p><p> DISTRICT 317</p>"
     }
   },
   {
@@ -1013,7 +1004,7 @@
       "imageSource": "images/innerwheel/DGPhoto.jpg",
       "profileTitle": "<h8 class=text-light ><b>Rtn. Sharad Pai</b></h8>",
       "profileSubTitle": "<p class='text-light' style='margin: 1px;'>District Governor 2024-25</p>",
-      "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p>Dear Ms. Jyoti Kiran Das,</p><p> I am sure that this message finds you in good spirits. Allow me to take a moment to extend my heartfelt congratulations on your ascent as the District Chairman 2024-25 of IWD 317. Your dedication and leadership within our Inner Wheel District have been truly inspiring, and I have every confidence that you will excel in this new role. Your passion for service and commitment to our community are invaluable assets that will undoubtedly guide us to new heights of success and impact. As you embark on this journey, please be assured that you have my unwavering support besides the entire Inner Wheel community. We are here to assist you in any way possible and to work together to achieve our shared goals. Wishing you all the best as you assume this important responsibility. May your tenure be marked by meaningful accomplishments, fulfilling experiences, and lasting friendships. With Warmest Regards, <p>Rtn. Sharad Pai</p> <p>District Governor 2024-25</p></p>"
+      "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p>Dear Ms. Jyoti Kiran Das,</p><p> I am sure that this message finds you in good spirits. Allow me to take a moment to extend my heartfelt congratulations on your ascent as the District Chairman 2024-25 of IWD 317. Your dedication and leadership within our Inner Wheel District have been truly inspiring, and I have every confidence that you will excel in this new role. Your passion for service and commitment to our community are invaluable assets that will undoubtedly guide us to new heights of success and impact. As you embark on this journey, please be assured that you have my unwavering support besides the entire Inner Wheel community. We are here to assist you in any way possible and to work together to achieve our shared goals. Wishing you all the best as you assume this important responsibility. May your tenure be marked by meaningful accomplishments, fulfilling experiences, and lasting friendships.</p><p> With Warmest Regards, <p class='fw-bold'>Rtn. Sharad Pai</p> <p>District Governor 2024-25</p></p>"
     }
   },
   {
@@ -1060,6 +1051,38 @@
       "pageText": "<p>In the last century, our leaders gave us meaningful themes and under their guidance, when we undertook projects and launched several programs for the welfare of society, we shined a light to brighten our future and felt that our heart beats for humanity.</p><p>Friends, I am sure whenever we have been privileged to serve our communities, each one of us has felt it—the quickening of our pulse, the stirring of our soul. It's that unique feeling, that heartbeat of connection that propels us forward.</p><p>IN the century gone by, a large section of society across borders benefitted from the benevolence and generosity of our members. Through our actions, we help the blind to see, the deaf to hear, feed the hungry, heal the sick, and impart education. We bring hope, we bring peace, and we do God's work on earth.</p><p>It is a privilege and an honour to be able to serve humanity in such meaningful ways, and we must seize this opportunity with gratitude and humility. Together, we are unstoppable. Together, we are the heartbeat of humanity. With every beat of our hearts, we have the opportunity to make a difference. Every act of kindness, no matter how small, has the power to ripple outward and touch the lives of others.</p><p><b>Heartbeat of Humanity--</b> As we embrace this theme, we are reaffirming our commitment to be a powerful force for good in the world. Lets’ take a pledge to remain the <b>Humanity’s Heartbeat forever.</b></p>"
     }
   },
+  {
+    "pageNumber": "47",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "SOCIAL PROJECTS 2024-27",
+      "pageText": "<img src='images/innerwheel/reachlogo.png'  style='height: 200px;width: 400px; '/><h6>Key Areas:</h6> <p><h8 class='fw-bold' style='color:#1e90ff'>✓Community:</h8> Inspire communities to bridge differences and reach common goals.</p> <p><h8 class='fw-bold' style='color:#ff6347'>✓Relationships:</h8> Reach out to others to foster relationships, develop understanding or resolve conflict, and strengthen communities.</p> <p><h8 class='fw-bold' style='color:purple'>✓Health & Wellness:</h8> Create initiatives to improve mental health, emotional well-being and physical wellness.</p> <p><h8 class='fw-bold' style='color:#4682b4'>✓Cultural:</h8> Promote cultural exchange to bridge community gaps and encourage compassion, empathy, tolerance, and harmony.</p>"
+    }
+  },
+  {
+    "pageNumber": "48",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "",
+      "pageText": "<p><h8 class='fw-bold' style='color:#ffd700'>✓Empowerment:</h8> Motivate individuals to realise their potential through continuous learning, self-improvement, and empowerment strategies.</p><p><h8 class='fw-bold' style='color:#32cd32'>✓Environment:</h8> Support solutions of the Sustainable Development Goals of the UN.</p> <h6>Join the Movement:</h6> <p><h8 class='fw-bold' style='color:royalblue;'>\"Reach & Inspire for a Better World\"</h8> is a commitment to a future of positive impact for the world.</p> <p>To reach others is to extend a hand of understanding, empathy, and support. It is about connecting with people from all walks of life, bridging gaps, and fostering a sense of unity.</p> <p>Inspiring others is a profound act that can spark motivation, ignite passion, and drive change. We plant seeds of hope, courage, and resilience when we inspire those around us. Our words and actions have the potential to uplift spirits, encourage growth, and empower others.<p> <p>Together, when we strive to<h8 class='fw-bold' style='color:royalblue;'> Reach & Inspire,</h8> we create a ripple effect of kindness, compassion, and progress. Let us embrace our power to make a difference, one connection, one inspiration at a time <h8 class='fw-bold' style='color:royalblue;'>for a better world.</h8></p>"
+    }
+  },
+  {
+    "pageNumber": "49",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "",
+      "pageText": "<img src='images/innerwheel/reachlogo2.png' style='height: 168px;width: 420px; '/><h6>Action Ideas:</h6> <p><h8 class='fw-bold'>Sharing Cross-cultural programs –</h8> Encouraging understanding, bridging gaps and creating connections.</p> <p><h8 class='fw-bold'>Mentorship, workshops or training –</h8> Offering opportunities to develop new skills and competencies to empower people.</p> <p><h8 class='fw-bold'>Network events –</h8> Organising meetings or gatherings where people connect and build relationships.</p> <p><h8 class='fw-bold'>Educational material –</h8> Helping people access resources to bridge gaps in knowledge and inspire possibilities.</p> <p><h8 class='fw-bold'>Volunteering -</h8> Offering your time and support to organisations and community service projects that support, educate, empower and inspire others.</p><p><h8 class='fw-bold'> Celebrating –</h8> Promoting and sharing experiences.</p>"
+    }
+  },
+  {
+    "pageNumber": "50",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<h6>The Key Area Colours:</h6> <p><h8 class='fw-bold' style='color:#1e90ff'>✓Community: Teal or Turquoise.</h8> Symbolising balance and growth, communication and clarity, renewal and refreshment and inclusivity. Using teal in community development initiatives can inspire feelings of unity, collective growth, and open dialogue—all of which are vital for successful outcomes in this area.</p><p><h8 class='fw-bold' style='color:#ff6347'>✓Relationships: Coral.</h8> Symbolising warmth and sociability, balance and harmony, nurturing, optimism and positivity. Using coral can help to create a friendly, inviting atmosphere that promotes the growth and maintenance of interpersonal relationships.</p> <p><h8 class='fw-bold' style='color:purple'>✓Health & Wellness: Purple.</h8> Purple is used in various awareness campaigns related to mental health, such as World Mental Health Day. It symbolises the importance and dignity of those with mental health conditions, promoting awareness and reducing stigma.</p><p><h8 class='fw-bold' style='color:#4682b4'>✓Cultural: Blue.</h8> Signifying communication and calm, trust and dependability, global universality and inclusivity. Using blue can subconsciously convey these values and set a constructive tone for intercultural dialogues and initiatives.</p> <p><h8 class='fw-bold' style='color:#ffd700'>✓Empowerment: Yellow.</h8> Signifying optimism and positivity, mental clarity and intellect, inspiration and creativity, courage and confidence, yellow can help to create an energised and dynamic atmosphere to promote growth.</p><p><h8 class='fw-bold' style='color:#32cd32'>✓Environment: Deep Green.</h8> Suggesting the vitality of nature and being symbolic of environmental sustainability and protection. </p>"
+    }
+  },
+
   {
     "pageNumber": "47",
     "component": "ChapterTitle",
@@ -2330,16 +2353,17 @@
           "column3": "HUBLI MAIN"
         },
         {
+          "column1": "OCTOBER 6TH",
+          "column3": "HUBLI BLINGDE MT",
+          "column4": "HUBLI NEW GEN ANGELS"
+        },
+        {
           "column1": "OCTOBER 15TH",
           "column2": "VASCO DA GAMA",
           "column3": "PONDA HT",
           "column4": "VENGURLA"
         },
-        {
-          "column1": "OCTOBER 6TH",
-          "column3": "HUBLI BLINGDE MT",
-          "column4": "HUBLI NEW GEN ANGELS"
-        },
+
         {
           "column1": "OCTOBER 16TH",
           "column2": "MAPUCA",
@@ -2400,7 +2424,7 @@
         "Collar and Pins (President, Secretary, Treasurer and ISO) Gong and Gavel.",
         "IIW Constitution and Association Byelaws Book.",
         "Association Guidelines Book.",
-        "District Directory (With new addition and Corrections)",
+        "District Directory (Soft Copy)",
         "Original Club Charter (Framed) and 1 or 2 photo copies.",
         "Attendance Register and Minutes Book for Executive Committee Meeting.",
         "Attendance Register and Minutes Book for General Body Meeting.",
@@ -3239,17 +3263,7 @@
           "column3": "Miro",
           "column4": "82-83",
           "column5": "5th April"
-        }
-      ]
-    }
-  },
-  {
-    "pageNumber": "100",
-    "component": "FiveColumnTable",
-    "data": {
-      "profileTitle": "PAST DISTRICT CHAIRMAN OF DISTRICT 317",
-      "tableHeader": ["SLNO", "NAME", "Club", "Year", "B'day"],
-      "tableRows": [
+        },
         {
           "column1": 10,
           "column2": "Late PDC Mangala Paikoti",
@@ -3284,7 +3298,17 @@
           "column3": "Belgaum",
           "column4": "87-88",
           "column5": "29th Jan"
-        },
+        }
+      ]
+    }
+  },
+  {
+    "pageNumber": "100",
+    "component": "FiveColumnTable",
+    "data": {
+      "profileTitle": "PAST DISTRICT CHAIRMAN OF DISTRICT 317",
+      "tableHeader": ["SLNO", "NAME", "Club", "Year", "B'day"],
+      "tableRows": [
         {
           "column1": 15,
           "column2": "Late PDC Maria Alice Shirsat",
@@ -3312,17 +3336,7 @@
           "column3": "Miraj",
           "column4": "91-92",
           "column5": ""
-        }
-      ]
-    }
-  },
-  {
-    "pageNumber": "101",
-    "component": "FiveColumnTable",
-    "data": {
-      "profileTitle": "PAST DISTRICT CHAIRMAN OF DISTRICT 317",
-      "tableHeader": ["SLNO", "NAME", "Club", "Year", "B'day"],
-      "tableRows": [
+        },
         {
           "column1": 19,
           "column2": "PDC Manik Jadhav Mahalaxmi Residency, E-1, Circuit Rd, Tarabai Park, Kolhapur-416003 Cell: 7798333678",
@@ -3364,17 +3378,7 @@
           "column3": "Dharwad",
           "column4": "97-98",
           "column5": "20th Nov."
-        }
-      ]
-    }
-  },
-  {
-    "pageNumber": "102",
-    "component": "FiveColumnTable",
-    "data": {
-      "profileTitle": "PAST DISTRICT CHAIRMAN OF DISTRICT 317",
-      "tableHeader": ["SLNO", "NAME", "Club", "Year", "B'day"],
-      "tableRows": [
+        },
         {
           "column1": 25,
           "column2": "PDC Radhika Shirgaonkar The Ugar Sugar works Ltd.Ugar Kurd-591316 Cell:9822452408",
@@ -3395,7 +3399,18 @@
           "column3": "Hubli",
           "column4": "00-01",
           "column5": "27 March"
-        },
+        }
+      ]
+    }
+  },
+
+  {
+    "pageNumber": "102",
+    "component": "FiveColumnTable",
+    "data": {
+      "profileTitle": "PAST DISTRICT CHAIRMAN OF DISTRICT 317",
+      "tableHeader": ["SLNO", "NAME", "Club", "Year", "B'day"],
+      "tableRows": [
         {
           "column1": 28,
           "column2": "Late PDC Mrs.Shanta Nimbannavar",
@@ -3423,17 +3438,7 @@
           "column3": "Kudal",
           "column4": "04-05",
           "column5": "19th June"
-        }
-      ]
-    }
-  },
-  {
-    "pageNumber": "103",
-    "component": "FiveColumnTable",
-    "data": {
-      "profileTitle": "PAST DISTRICT CHAIRMAN OF DISTRICT 317",
-      "tableHeader": ["S.No", "Name", "Club", "Year", "B'day"],
-      "tableRows": [
+        },
         {
           "column1": 32,
           "column2": "Late PDC Pallavi Yeri",
@@ -3492,6 +3497,7 @@
       ]
     }
   },
+
   {
     "pageNumber": "104",
     "component": "FiveColumnTable",
@@ -3536,24 +3542,14 @@
         },
         {
           "column1": 45,
-          "column2": "PDC Dr. Vanita Talaulikar Apt. No. C-101, Ook Bldg, CD Scenic Acres, Fatrodo, Madagaon-403602 Cell:8422593623 |,7507546622,    Mail ID:vtaloukar48@gmail.com",
+          "column2": "PDC Dr. Vanita Talaulikar Apt. No. C-101, Ook Bldg, Madagaon-403602 Cell:8422593623 |,7507546622,    Mail ID:vtaloukar48@gmail.com",
           "column3": "Pondo      Hiltown",
           "column4": "18-19",
           "column5": "18th July"
-        }
-      ]
-    }
-  },
-  {
-    "pageNumber": "105",
-    "component": "FiveColumnTable",
-    "data": {
-      "profileTitle": "PAST DISTRICT CHAIRMAN OF DISTRICT 317",
-      "tableHeader": ["S.No", "Name", "Club", "Year", "B'day"],
-      "tableRows": [
+        },
         {
           "column1": 46,
-          "column2": " PDC Nanda Zadbuke Vishwanath Nvas, Near Dadge Nivas.North Shivaji Nagar,Sangli-418416     Cell: 9325148545,8763840615. Mail Id:nandazadouke@gmail.com",
+          "column2": " PDC Nanda Zadbuke Vishwanath Nvas, North Shivaji Nagar,Sangli-418416     Cell: 9325148545,8763840615. Mail Id:nandazadouke@gmail.com",
           "column3": "Sangi MTSR",
           "column4": "2019-20",
           "column5": "1st Sep"
@@ -3567,17 +3563,17 @@
         },
         {
           "column1": 48,
-          "column2": "PDC Ratna Behere Tuthor, 83/5, Shriram Colony, 4th Cross, Adarsha Nagar, Vadgaon Road, Belgaum-590005, Karnataka   Mail ID: ratnabehere@yahoo.in",
+          "column2": "PDC Ratna Behere Tuthor, 83/5, Shriram Colony, 4th Cross, Vadgaon Road, Belgaum-590005, Karnataka   Mail ID: ratnabehere@yahoo.in",
           "column3": "Belgaum",
           "column4": "2020-21",
           "column5": "7th Aug"
         },
         {
           "column1": 49,
-          "column2": "PDC:Mrs Mahananda Chandargi",
+          "column2": "PDC:Mrs Mahananda Chandargi,Chandargi Hospital , Athani Solapur Ring Road,Vijayapur -586108,Karnataka,Mobile - 7760208383",
           "column3": "Bijapur",
           "column4": "22-23",
-          "column5": ""
+          "column5": "26th March"
         }
       ]
     }
@@ -3869,7 +3865,7 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "Map of IW District 317 ",
-      "pageText": "<img src='images/innerwheel/map.png' alt='A' style='display: block;height: 350px;width: 400px;  margin-left:-25px; background:gray;'/><p>District 317 comprises of Northern part of Karnataka,Southern part of Maharashtra and entire State of Goa with members from 62 clubs</p>"
+      "pageText": "<img src='images/innerwheel/map.png' alt='A' style='display: block;height: 350px;width: 400px;  margin-left:-25px; background:gray;'/><p>District 317 comprises of Northern part of Karnataka,Southern part of Maharashtra and entire State of Goa with members from 74 clubs</p>"
     }
   },
   {
@@ -4178,7 +4174,7 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "SAMPLE FOR THE CLUB BANNER",
-      "pageText": "<img src='images/innerwheel/banner.jpeg' alt='flipbookagenda1 Image' style='height:50%; width:100%'><h5 style='margin-left:60px; margin-top:10px;'>SAMPLE FOR THE CLUB FLAG</h5><img src='images/innerwheel/sampleagenda2.png' alt='innerwheelagenda1' style='height:10%; width:50%; margin-left:90px;'>"
+      "pageText": "<img src='images/innerwheel/samplebanner.jpg' alt='flipbookagenda1 Image' style='height:50%; width:100%'><h5 style='margin-left:60px; margin-top:10px;'>SAMPLE FOR THE CLUB FLAG</h5><img src='images/innerwheel/sampleagenda2.png' alt='innerwheelagenda1' style='height:10%; width:50%; margin-left:90px;'>"
     }
   },
   {
@@ -4186,7 +4182,7 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "Sample of Club Letter Head Format for 2024-25",
-      "pageText": "<img src='images/innerwheel/letterhead.jpeg' alt=sampleagenda3 Image' style='height:400px; width:100%'>"
+      "pageText": "<img src='images/innerwheel/sampleletterhead.jpg' alt=sampleagenda3 Image' style='height:400px; width:100%'>"
     }
   },
 
@@ -4203,7 +4199,7 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "FORMAT OF THE INVITATION FOR CLUB INSTALLATION",
-      "pageText": "<img src='images/innerwheel/clubinstallation.jpeg' alt='sampleagenda5' style='height:90%; width:75%;margin-left:45px;'>"
+      "pageText": "<img src='images/innerwheel/sampleinstallation.jpg' alt='sampleagenda5' style='height:90%; width:75%;margin-left:45px;'>"
     }
   },
   {
@@ -4211,7 +4207,7 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "Format Of The Invitation For District Chairman's Official Visit Public function",
-      "pageText": "<img src='images/innerwheel/dcofficialvisit.jpeg' alt='sampleagenda6' style='height:90%; width:75%;margin-left:45px;'>"
+      "pageText": "<img src='images/innerwheel/sampleinvitation.jpg' alt='sampleagenda6' style='height:90%; width:75%;margin-left:45px;'>"
     }
   },
   {
@@ -4553,7 +4549,7 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "MONTH WISE PROJECT DIARY ",
-      "pageText": "<h6 style='text-align:center;'>PROJECTS FOR THE YEAR 2024-25  </h6> <h6 style='background-color:blue; text-align:center;'> IIW THEME-SHINE A LIGHT ASSOCIATION GOAL-TRAIL BLAZER</h6> <p><b>Dear Presidents,</b> </p> <p> You can select the project from the Month wise project diary Carry out the project according to the need in addition to your continuity projects.</p> <p> <b> Note: </b>Plan for joint projects with nearby clubs in large scale. For branding of inner Wheel, always put Inner Wheel logo and banner in projects. </p><h5> APRIL TO JUNE:</h5> <p><ol><li>Get old material from outgoing President to get some idea regarding work as President. <li>Plan budget for the year with the help of outgoing President and outgoing and incoming Treasurer.</li> <li>Attend the E-COTI program, and District Assembly.</p>  "
+      "pageText": "<h6 style='text-align:center;'>PROJECTS FOR THE YEAR 2024-25  </h6> <h6 style='background-color:blue; text-align:center;'> IIW THEME- HEARTBEAT OF HUMANITY ASSOCIATION GOAL-CELEBRATE</h6> <p><b>Dear Presidents,</b> </p> <p> You can select the project from the Month wise project diary Carry out the project according to the need in addition to your continuity projects.</p> <p> <b> Note: </b>Plan for joint projects with nearby clubs in large scale. For branding of inner Wheel, always put Inner Wheel logo and banner in projects. </p><h5> APRIL TO JUNE:</h5> <p><ol><li>Get old material from outgoing President to get some idea regarding work as President. <li>Plan budget for the year with the help of outgoing President and outgoing and incoming Treasurer.</li> <li>Attend the E-COTI program, and District Assembly.</p>  "
     }
   },
   {
@@ -4561,7 +4557,7 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": " ",
-      "pageText": " <h5> JULY-EARTH CARE MONTH </h5> Installation ceremony of new team and induct new members. Strive towards increasing membership. Send installation report in brief along with one photo in the given format only by mail to District Secretary (Do not send hard copies of report or photos)</p>  <p><b>Keep our Forests Green, Keep our Oceans Blue, Make our Planet a better place to Live In'. </b></p> <p><ul> <li>Slogan of this month is 'plant a Tree and Plant a Hope for Future' </li> <li> Project Brighten lives'- A centenary project to celebrate 100 years of inner Wheel. An environmental project to fit with the resources of clubs or districts - 'Shine a light' on improving public areas for community enjoyment.</li><li> Planting trees will help our environment as climate is changing rapidly- from   unseasonal heatwaves and rain to extreme floods,storms,wildfires and prolonged droughts.</li>  <li> cultivate the students to form mini forests in the premises of schools and colleges with help of forest department.</li><li>Workshops on kitchen gardens, water harvesting system and gorbage to garden-orgcnic own sapling. from seeds to grow their own sapling. </li></ul></p> "
+      "pageText": " <h5> JULY-EARTH CARE MONTH </h5> Installation ceremony of new team and induct new members. Strive towards increasing membership. Send installation report in brief along with one photo in the given format only by mail to District Secretary (Do not send hard copies of report or photos)</p> <p><b>Keep our Forests Green, Keep our Oceans Blue, Make our Planet a better place to Live In'. </b></p> <p><ul> <li>Slogan of this month is 'plant a Tree and Plant a Hope for Future' </li> <li> Project Brighten lives'- A centenary project to celebrate 100 years of inner Wheel. An environmental project to fit with the resources of clubs or districts - 'Heartbeat Of Humanity' on improving public areas for community enjoyment.</li><li> Planting trees will help our environment as climate is changing rapidly- from   unseasonal heatwaves and rain to extreme floods,storms,wildfires and prolonged droughts.</li>  <li> cultivate the students to form mini forests in the premises of schools and colleges with help of forest department.</li><li>Workshops on kitchen gardens, water harvesting system and gorbage to garden-orgcnic own sapling. from seeds to grow their own sapling. </li></ul></p> "
     }
   },
   {
