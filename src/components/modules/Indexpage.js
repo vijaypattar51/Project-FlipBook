@@ -8,7 +8,9 @@ function IndexPage({ imagesrc, tableofcontent, basepath }) {
 
     return (
       <div>
-        <a href={dynamicUrl}>{linkText}</a>
+        <a class="text-dark" href={dynamicUrl}>
+          {linkText}
+        </a>
       </div>
     );
   };
@@ -23,7 +25,7 @@ function IndexPage({ imagesrc, tableofcontent, basepath }) {
 
           {tableofcontent.map((item, index) => (
             <div key={index} className="m-0">
-              <strong>{item.title}</strong>
+              <strong className="text-secondary">{item.title}</strong>
               <table>
                 {item.subtitles.map((ele, i) => {
                   return (
