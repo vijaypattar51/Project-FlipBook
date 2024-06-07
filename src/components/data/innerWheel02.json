@@ -12,43 +12,43 @@
     "data": {
       "name": "IWC ATHANI",
       "tableData": [
-        { "label": "Charter Number", "value": "" },
-        { "label": "Date of formation", "value": " " },
-        { "label": "Date of registration", "value": "" },
-        { "label": "District chairman", "value": "" },
-        { "label": "Charter president", "value": "" },
-        { "label": "Members as on 30-4-24", "value": "" }
+        { "label": "Charter Number", "value": "4971" },
+        { "label": "Date of formation", "value": "15th July 2000" },
+        { "label": "Date of registration", "value": "16th October 2000" },
+        { "label": "District chairman", "value": "Dr. Usha Khobare" },
+        { "label": "Charter president", "value": "MRS. Poornima Pangi" },
+        { "label": "Members as on 30-4-24", "value": "20" }
       ],
       "presidents": [
         {
           "role": "President",
-          "name": "Mrs.Dr.Sudha Ganiger",
+          "name": "Mrs Dr Sudha Ganiger",
           "email": "sudhacganiger@gmail.com",
           "phone": "9731326962"
         },
         {
           "role": "Secretary",
-          "name": "Mrs.Smt.Roopali Mopagar",
-          "email": "rupamopagar948@gmail,com",
-          "phone": "9019079803"
+          "name": "Sunita Sachin Desai",
+          "email": "sunita12345desai@gmail.com",
+          "phone": "7899089281"
         },
         {
           "role": "Treasurer",
-          "name": "",
-          "email": "",
-          "phone": ""
+          "name": "Mrs Smt.Roopali Mopagar",
+          "email": "rupamopagar@gmail.com",
+          "phone": "9019079803"
         },
         {
           "role": "ISO",
-          "name": "Mrs.Trupti Kulkarni",
-          "email": "truptideshpande@gmail.com",
-          "phone": "9379696156"
+          "name": "Dr.Vandana Suhas Kulkarni",
+          "email": "drsuhasgkulkarni@gmail.com",
+          "phone": "9480017899"
         },
         {
           "role": "Editor",
-          "name": "",
-          "email": "",
-          "phone": ""
+          "name": "Trupti Kulkarni",
+          "email": "truptideshpande@gmail.com",
+          "phone": "937969156"
         }
       ]
     }
@@ -247,11 +247,11 @@
     "data": {
       "name": "IWC BELGAUM NEW GEN SHEROES",
       "tableData": [
-        { "label": "Charter Number", "value": "" },
-        { "label": "Date of formation", "value": " " },
-        { "label": "Date of registration", "value": "" },
-        { "label": "District chairman", "value": "" },
-        { "label": "Charter president", "value": "" },
+        { "label": "Charter Number", "value": "8044" },
+        { "label": "Date of formation", "value": "1/07/2021" },
+        { "label": "Date of registration", "value": "15/09/2021" },
+        { "label": "District chairman", "value": "Ratna Behere" },
+        { "label": "Charter president", "value": "Tanvi Behere" },
         { "label": "Members as on 30-4-24", "value": "" }
       ],
       "presidents": [
@@ -263,27 +263,27 @@
         },
         {
           "role": "Secretary",
-          "name": "",
-          "email": "",
-          "phone": ""
+          "name": "Sanika Omkar Wagle",
+          "email": "parulekarsanika56@gmail.com",
+          "phone": "9503341234"
         },
         {
           "role": "Treasurer",
-          "name": "",
-          "email": "",
-          "phone": ""
+          "name": "Shreesha Sarvesh Potdar",
+          "email": "shreeshapotdar22@gmail.com",
+          "phone": "9096312347"
         },
         {
           "role": "ISO",
-          "name": "",
+          "name": "Vaibhavi Ashish Sabnis",
           "email": "",
-          "phone": ""
+          "phone": "9902907906"
         },
         {
           "role": "Editor",
-          "name": "",
-          "email": "",
-          "phone": ""
+          "name": "Falguni Ganesh Nitturkar",
+          "email": "falguninitturkar01@gmail.com",
+          "phone": "8867251930"
         }
       ]
     }
@@ -529,11 +529,14 @@
     "data": {
       "name": "IWC BANDA",
       "tableData": [
-        { "label": "Charter Number", "value": "" },
-        { "label": "Date of formation", "value": "" },
-        { "label": "Date of registration", "value": "" },
+        { "label": "Charter Number", "value": "8385" },
+        { "label": "Date of formation", "value": "25-08-2023" },
+        { "label": "Date of registration", "value": "26-09-2023" },
         { "label": "District chairman", "value": "" },
-        { "label": "Charter president", "value": "" },
+        {
+          "label": "Charter president",
+          "value": "Mrs. Archana Sushant Pangam"
+        },
         { "label": "Members as on 30-4-24", "value": "" }
       ],
       "presidents": [
@@ -670,12 +673,12 @@
     "data": {
       "name": "IWC CURCHOREM-SANVORDEM",
       "tableData": [
-        { "label": "Charter Number", "value": "" },
-        { "label": "Date of formation", "value": " " },
-        { "label": "Date of registration", "value": "" },
-        { "label": "District chairman", "value": "" },
-        { "label": "Charter president", "value": "" },
-        { "label": "Members as on 30-4-24", "value": "" }
+        { "label": "Charter Number", "value": "4324" },
+        { "label": "Date of formation", "value": "23rd October 1993" },
+        { "label": "Date of registration", "value": "26th January 1994" },
+        { "label": "District chairman", "value": "Mrs. Beena Bagadiya" },
+        { "label": "Charter president", "value": "Mrs. Soniya Prabhudesai" },
+        { "label": "Members as on 30-4-24", "value": "25" }
       ],
       "presidents": [
         {
@@ -692,9 +695,9 @@
         },
         {
           "role": "Treasurer",
-          "name": "",
-          "email": "",
-          "phone": ""
+          "name": "Mrs.Sandhya S. Kudchadkar ",
+          "email": "sandhyak1510@gmail.com ",
+          "phone": "9420720715"
         },
         {
           "role": "ISO",
@@ -704,9 +707,9 @@
         },
         {
           "role": "Editor",
-          "name": "",
-          "email": "",
-          "phone": ""
+          "name": "Mrs. Harsha H Pednekar",
+          "email": "harsha.ped1709@gmail.com",
+          "phone": "9823679845"
         }
       ]
     }
@@ -952,43 +955,43 @@
     "data": {
       "name": "IWC GULEDGUD",
       "tableData": [
-        { "label": "Charter Number", "value": "" },
-        { "label": "Date of formation", "value": " " },
-        { "label": "Date of registration", "value": "" },
-        { "label": "District chairman", "value": "" },
-        { "label": "Charter president", "value": "" },
+        { "label": "Charter Number", "value": "8460" },
+        { "label": "Date of formation", "value": "14-03-2024" },
+        { "label": "Date of registration", "value": "09-04-2024" },
+        { "label": "District chairman", "value": "Vaishali Lokhande" },
+        { "label": "Charter president", "value": "Megha P Rathi" },
         { "label": "Members as on 30-4-24", "value": "" }
       ],
       "presidents": [
         {
-          "role": "",
-          "name": "",
-          "email": "",
-          "phone": ""
+          "role": "President",
+          "name": "Megha P Rathi",
+          "email": "megpuru74@gmail.com",
+          "phone": "9731320111"
         },
         {
-          "role": "",
-          "name": "",
-          "email": "",
-          "phone": ""
+          "role": "Secretary",
+          "name": "Anupama Dharwad",
+          "email": "anupadharwad@gmail.com",
+          "phone": "9343247222"
         },
         {
-          "role": "",
-          "name": "",
-          "email": "",
-          "phone": ""
+          "role": "Treasurer",
+          "name": "Suhasini Hadagalu",
+          "email": "drlaxmidh@gmail.com",
+          "phone": "6360466319"
         },
         {
-          "role": "",
-          "name": "",
-          "email": "",
-          "phone": ""
+          "role": "ISO",
+          "name": "Harsha Varma",
+          "email": "hv18051993@gmail.com",
+          "phone": "8123294511"
         },
         {
-          "role": "",
-          "name": "",
-          "email": "",
-          "phone": ""
+          "role": "Editor",
+          "name": "Dr Arathi Bantanoor",
+          "email": "arathishivapuji@gmail.com",
+          "phone": "94804 16469"
         }
       ]
     }
@@ -1386,9 +1389,9 @@
       "presidents": [
         {
           "role": "President",
-          "name": "Mrs. Bhavina Jain",
-          "email": "jainbhavinacoach@gmail.com",
-          "phone": "9844035660"
+          "name": "Disha Panchal",
+          "email": "dishapanchal1299@gmail.com",
+          "phone": "9591574444"
         },
         {
           "role": "Secretary",
@@ -1564,11 +1567,11 @@
     "data": {
       "name": "IWC OF ISLAMPUR",
       "tableData": [
-        { "label": "Charter Number", "value": "" },
-        { "label": "Date of formation", "value": "" },
-        { "label": "Date of registration", "value": "" },
+        { "label": "Charter Number", "value": "8374" },
+        { "label": "Date of formation", "value": "26-06-2023" },
+        { "label": "Date of registration", "value": "19-09-2023" },
         { "label": "District chairman", "value": "" },
-        { "label": "Charter president", "value": "" },
+        { "label": "Charter president", "value": "Mrs.Vaishali Ajit Bhosale" },
         { "label": "Members as on 30-4-24", "value": "" }
       ],
       "presidents": [
@@ -2647,12 +2650,12 @@
     "data": {
       "name": "IWC NIPPANI NEW GEN GLORY ",
       "tableData": [
-        { "label": "Charter Number", "value": "" },
-        { "label": "Date of formation", "value": " " },
-        { "label": "Date of registration", "value": "" },
-        { "label": "District chairman", "value": "" },
-        { "label": "Charter president", "value": "" },
-        { "label": "Members as on 30-4-24", "value": "" }
+        { "label": "Charter Number", "value": "8107" },
+        { "label": "Date of formation", "value": "19th November 2021" },
+        { "label": "Date of registration", "value": "11th January 2022" },
+        { "label": "District chairman", "value": "Mrs. Ratna Behre" },
+        { "label": "Charter president", "value": "Jevi Gudagannavar" },
+        { "label": "Members as on 30-4-24", "value": "16" }
       ],
       "presidents": [
         {
@@ -2663,27 +2666,27 @@
         },
         {
           "role": " Secretary",
-          "name": "Mrs.Kavita Kurbetti",
-          "email": "kavitakurbetti474@gmail.com",
-          "phone": "9845630200"
+          "name": "Nikita Patil",
+          "email": "shrutipatil491@gmail.com",
+          "phone": "8660735978"
         },
         {
-          "role": "",
-          "name": "",
-          "email": "",
-          "phone": ""
+          "role": "Treasurer",
+          "name": "Sneha Sankpal",
+          "email": "sneha.s.sankpal@gmail.com",
+          "phone": "7020439937"
         },
         {
-          "role": "",
-          "name": "",
-          "email": "",
-          "phone": ""
+          "role": "ISO",
+          "name": "Sujata Narake",
+          "email": "sujatam85@gmail.com",
+          "phone": "9731152241"
         },
         {
-          "role": "",
-          "name": "",
-          "email": "",
-          "phone": ""
+          "role": "Editor",
+          "name": "Jevi Gudaganavar",
+          "email": "iwcjevi@gmail.com",
+          "phone": "8277128792"
         }
       ]
     }
@@ -2930,12 +2933,12 @@
     "data": {
       "name": "IWC RANEBENNUR",
       "tableData": [
-        { "label": "Charter Number", "value": "" },
-        { "label": "Date of formation", "value": " " },
-        { "label": "Date of registration", "value": "" },
-        { "label": "District chairman", "value": "" },
-        { "label": "Charter president", "value": "" },
-        { "label": "Members as on 30-4-24", "value": "" }
+        { "label": "Charter Number", "value": "2268" },
+        { "label": "Date of formation", "value": "23rd November 1978" },
+        { "label": "Date of registration", "value": "1st February 1979" },
+        { "label": "District chairman", "value": "Uma Ullal" },
+        { "label": "Charter president", "value": "Mrs.Sanjana Kuruvatti" },
+        { "label": "Members as on 30-4-24", "value": "41" }
       ],
       "presidents": [
         {
@@ -2952,9 +2955,9 @@
         },
         {
           "role": "Treasurer",
-          "name": "",
-          "email": "",
-          "phone": ""
+          "name": "Smt Saroja R.Jambigi",
+          "email": "sarojarjambigi@gmail.com",
+          "phone": "9164426242"
         },
         {
           "role": "ISO",
@@ -2964,9 +2967,9 @@
         },
         {
           "role": "Editor",
-          "name": "",
-          "email": "",
-          "phone": ""
+          "name": "Smt Suma G.Hottigoudar",
+          "email": "sumagh@gmail.com",
+          "phone": " 8147602468"
         }
       ]
     }
@@ -2975,45 +2978,45 @@
     "pageNumber": "276",
     "component": "Clubofficial",
     "data": {
-      "name": "IWC RATNAGIRI",
+      "name": "IWC RATNAGIRI MID-TOWN",
       "tableData": [
-        { "label": "Charter Number", "value": "" },
-        { "label": "Date of formation", "value": " " },
-        { "label": "Date of registration", "value": "" },
-        { "label": "District chairman", "value": "" },
-        { "label": "Charter president", "value": "" },
+        { "label": "Charter Number", "value": "8467" },
+        { "label": "Date of formation", "value": "17-04-2024" },
+        { "label": "Date of registration", "value": "08-05-2024" },
+        { "label": "District chairman", "value": "Vaishali Lokhande" },
+        { "label": "Charter president", "value": "Rtn Dr Swapna Sandeep Kare" },
         { "label": "Members as on 30-4-24", "value": "" }
       ],
       "presidents": [
         {
-          "role": "",
-          "name": "",
-          "email": "",
-          "phone": ""
+          "role": "President",
+          "name": "Rtn Dr Swapna Sandeep Kare",
+          "email": "kare.swapna@gmail.com",
+          "phone": "8888685577"
         },
         {
-          "role": "",
-          "name": "",
-          "email": "",
-          "phone": ""
+          "role": "Secretary",
+          "name": "Ann Rucha Bipinchandra Gandhi",
+          "email": "ruchagandhi50@gmail.com",
+          "phone": "9422382751"
         },
         {
-          "role": "",
-          "name": "",
-          "email": "",
-          "phone": ""
+          "role": "Treasurer",
+          "name": "Ann Suvarna Ketankumar Chaudhari",
+          "email": "omruchaudhari@gmail.com",
+          "phone": "9422965830"
         },
         {
-          "role": "",
-          "name": "",
-          "email": "",
-          "phone": ""
+          "role": "ISO",
+          "name": "Mrs Tanvi Tushar Salunkhe",
+          "email": "tanvitusharasmi06@gmail.com",
+          "phone": "9146674328"
         },
         {
-          "role": "",
-          "name": "",
-          "email": "",
-          "phone": ""
+          "role": "Editor",
+          "name": "Mrs Dr Priyanka Mayur Kamble",
+          "email": "priyankakamble0365@gmail.com",
+          "phone": "9049433326"
         }
       ]
     }
@@ -3072,7 +3075,7 @@
     "pageNumber": "278",
     "component": "Clubofficial",
     "data": {
-      "name": "IWC SANGLI 317",
+      "name": "IWC SANGLI",
       "tableData": [
         { "label": "Charter Number", "value": "1278" },
         { "label": "Date of formation", "value": "30th May 1967" },
@@ -3119,14 +3122,14 @@
     "pageNumber": "279",
     "component": "Clubofficial",
     "data": {
-      "name": "IWC SANGALI MIDTOWN",
+      "name": "IWC SANGLI MIDTOWN",
       "tableData": [
-        { "label": "Charter Number", "value": "" },
-        { "label": "Date of formation", "value": " " },
-        { "label": "Date of registration", "value": "" },
-        { "label": "District chairman", "value": "" },
-        { "label": "Charter president", "value": "" },
-        { "label": "Members as on 30-4-24", "value": "" }
+        { "label": "Charter Number", "value": "2978" },
+        { "label": "Date of formation", "value": "8th September 1984" },
+        { "label": "Date of registration", "value": "12th November 1984" },
+        { "label": "District chairman", "value": "Mrs. Maneck Kapadia" },
+        { "label": "Charter president", "value": "Mrs. Kalpana Avinash Patil" },
+        { "label": "Members as on 30-4-24", "value": "34" }
       ],
       "presidents": [
         {

@@ -36,7 +36,11 @@ const Page = React.forwardRef((props, ref) => {
     <div className="page" ref={ref} style={pageStyle}>
       <div className="page-content">
         <div className="logo-container">
-          <img className="logo" src="images/innerwheel/logo.png" alt="Logo" />
+          <img
+            className="logo"
+            src="images/innerwheel/heartbeatlogo.png"
+            alt="Logo"
+          />
         </div>
         <div
           className={`${
