@@ -877,7 +877,7 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
-      "pageText": "<p>I would like to thank you all in advance for your sincere efforts, dedication towards the goals of the Inner Wheel Year 2024-25. I am sure your club members would become heartbeat of a large section of society.</p><p>With warm regards</p><p><b>Mamta Gupta </b></br>President</br>International Inner Wheel</p>"
+      "pageText": "<p>I would like to thank you all in advance for your sincere efforts, dedication towards the goals of the Inner Wheel Year 2024-25. I am sure your club members would become heartbeat of a large section of society.</p><p>With warm regards</p><p><p class='fw-bold'>Mamta Gupta</p><p>President</p><p>International Inner Wheel</p>"
     }
   },
   {
@@ -934,7 +934,7 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
-      "pageText": "<p>I hope and pray that the success story of your District touches every heart all over the country and spread the message of affection, friendship and compassion. May god help you to achieve great heights in all your ventures. <p><p>With Warm Greetings and much Affection!!</p> <p>Sunita Jain</p> <p>Association President &</p> <p>National Representative 2024-25</p>"
+      "pageText": "<p>I hope and pray that the success story of your District touches every heart all over the country and spread the message of affection, friendship and compassion. May god help you to achieve great heights in all your ventures. <p><p>With Warm Greetings and much Affection!!</p> <p class='fw-bold'>Sunita Jain</p> <p>Association President &</p> <p>National Representative 2024-25</p>"
     }
   },
   {
@@ -953,7 +953,7 @@
     "pageNumber": "34",
     "component": "EmptyHTMLPage",
     "data": {
-      "pageText": "<p>Lets eschew the “I” and truly serve together as a team to build better future for our Clubs, Districts and our organizations. </p> <p>Get set to embark on a journey of a lifetime, an opportunity not to be missed and display your leadership with humility and simplicity. </p><p>Combined with Inner Wheel’s core values of friendship, Personal service and International understanding I believe integrity, diversity and leadership to be the Inner Wheel masterplan for the future. </p> <p>I look forward to us working together Celebrating Life, Celebrating Inner Wheel to ensure the continued success for our great organization. </p> <p>I am sure you will enjoy and take pride in being at the helm of your prestigious District. God bless you. </p> <p>Wish you a happening Inner Wheel year ahead !!!!!</p> <p>With Warm greetings</p> <p>Sunita Jain</p>"
+      "pageText": "<p>Lets eschew the “I” and truly serve together as a team to build better future for our Clubs, Districts and our organizations. </p> <p>Get set to embark on a journey of a lifetime, an opportunity not to be missed and display your leadership with humility and simplicity. </p><p>Combined with Inner Wheel’s core values of friendship, Personal service and International understanding I believe integrity, diversity and leadership to be the Inner Wheel masterplan for the future. </p> <p>I look forward to us working together Celebrating Life, Celebrating Inner Wheel to ensure the continued success for our great organization. </p> <p>I am sure you will enjoy and take pride in being at the helm of your prestigious District. God bless you. </p> <p>Wish you a happening Inner Wheel year ahead !!!!!</p> <p>With Warm greetings</p> <p class='fw-bold'>Sunita Jain</p>"
     }
   },
   {
@@ -1001,7 +1001,15 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
-      "pageText": "<p>\"Believe in the power of your dreams, for they hold the key to unlocking your true potential\". With dedication, hard work, and unwavering determination, anything is possible. Success is not given, it is earned through perseverance and a relentless pursuit of greatness. Remember, success is not achieved overnight. So dream big and chase those dreams with all your heart. You have the power within you to achieve anything you set your mind to. \"Believe in yourself, and the world will be yours for the taking\".</p> <p>This Year IIW Theme “ Heartbeat of Hunanity” is a great inspiration to touch the hearts of needy!! Implant in your minds, Put it in your blood and Execute in your words and actions!! I am sure it will be a Lifetime Satisfaction!!</p>"
+      "pageText": "<p>\"Believe in the power of your dreams, for they hold the key to unlocking your true potential\". With dedication, hard work, and unwavering determination, anything is possible. Success is not given, it is earned through perseverance and a relentless pursuit of greatness. Remember, success is not achieved overnight. So dream big and chase those dreams with all your heart. You have the power within you to achieve anything you set your mind to. \"Believe in yourself, and the world will be yours for the taking\".</p> <p>This Year IIW Theme “ Heartbeat of Hunanity” is a great inspiration to touch the hearts of needy!! Implant in your minds, Put it in your blood and Execute in your words and actions!! I am sure it will be a Lifetime Satisfaction!!</p><p>More importantly The Association Theme “CELEBRATE”  is A New Beacon of Light for all of Us!!!! Celebrate , Celebrate Life, Celebrate Inner Wheel….. with the golden deeds of kindness and sympathy to needy and under privileged! The consequences of a selfless service makes you a true Angel in the Human Form!! Little drops of water makes mighty ocean. Each step forward is the pathway to success. In Inner Wheel , this year marks the beginning of New Century!!! A new Era of Hope and Positivity!!! Horizon of New dreams and Aspirations!!! Welcome The new Opportunities and Challenges!!! Friends, Birds of the same feather flock together! Assembly Udaan as the name suggests is  flight to success. You have 365 days and 8760 Golden hours at hand. Chalo, Aasman chulo…. Give wings to your Dreams!!!!!!!!!! Sky is the not the limit!!!!With wings of Success and as a team with common goal let us soar high and serve the underprivileged!! Unchi Udaan hi Lakshya he!!!!!</p>"
+    }
+  },
+  {
+    "pageNumber": "39",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "",
+      "pageText": "<p>One  should live  the attitude of a River to conquer greater Achievements. A river joining the ocean is not about disappearing but becoming the ocean itself!!!A simple Lesson I have learnt by a sugarcane… “cut, bend, twist, squeeze, crush… the sweetness remains”.</p> <p>Friends my mantra of Life  is “with a smile on your face you can walk an extra mile.” So Wear it always on your face and try to bring it on others Too!!!</p> <p>I am confident that with collective expertise, passion, and dedication, we will continue to make a positive impact and create meaningful change. Thank you once again for this incredible opportunity. Let's work together to make a difference and leave a lasting legacy for future generations.</p> <p>YOUR'S IN FRIENDSHIP</p> <p class='fw-bold'>JYOTHIKIRAN MOHAN DAS</p><p> DISTRICT CHAIRMAN 2024-25</p><p> DISTRICT 317</p>"
     }
   },
   {
@@ -1013,7 +1021,7 @@
       "imageSource": "images/innerwheel/DGPhoto.jpg",
       "profileTitle": "<h8 class=text-light ><b>Rtn. Sharad Pai</b></h8>",
       "profileSubTitle": "<p class='text-light' style='margin: 1px;'>District Governor 2024-25</p>",
-      "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p>Dear Ms. Jyoti Kiran Das,</p><p> I am sure that this message finds you in good spirits. Allow me to take a moment to extend my heartfelt congratulations on your ascent as the District Chairman 2024-25 of IWD 317. Your dedication and leadership within our Inner Wheel District have been truly inspiring, and I have every confidence that you will excel in this new role. Your passion for service and commitment to our community are invaluable assets that will undoubtedly guide us to new heights of success and impact. As you embark on this journey, please be assured that you have my unwavering support besides the entire Inner Wheel community. We are here to assist you in any way possible and to work together to achieve our shared goals. Wishing you all the best as you assume this important responsibility. May your tenure be marked by meaningful accomplishments, fulfilling experiences, and lasting friendships. With Warmest Regards, <p>Rtn. Sharad Pai</p> <p>District Governor 2024-25</p></p>"
+      "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p>Dear Ms. Jyoti Kiran Das,</p><p> I am sure that this message finds you in good spirits. Allow me to take a moment to extend my heartfelt congratulations on your ascent as the District Chairman 2024-25 of IWD 317. Your dedication and leadership within our Inner Wheel District have been truly inspiring, and I have every confidence that you will excel in this new role. Your passion for service and commitment to our community are invaluable assets that will undoubtedly guide us to new heights of success and impact. As you embark on this journey, please be assured that you have my unwavering support besides the entire Inner Wheel community. We are here to assist you in any way possible and to work together to achieve our shared goals. Wishing you all the best as you assume this important responsibility. May your tenure be marked by meaningful accomplishments, fulfilling experiences, and lasting friendships. With Warmest Regards, <p class='fw-bold'>Rtn. Sharad Pai</p> <p>District Governor 2024-25</p></p>"
     }
   },
   {
