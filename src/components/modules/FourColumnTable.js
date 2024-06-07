@@ -5,7 +5,7 @@ function FourColumnTable({ profileTitle, index, tableRows, tableHeader }) {
     <>
       <h5 style={{ marginTop: "20px" }}>{profileTitle}</h5>
 
-      <table key={index}>
+      <table style={{ height: "400px" }} key={index}>
         <thead>
           <tr>
             {tableHeader.map((item, rowIndex) => (
