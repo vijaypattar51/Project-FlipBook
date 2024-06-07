@@ -1062,6 +1062,45 @@
   },
   {
     "pageNumber": "47",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "Reach And Inspire a For Better World",
+      "pageText": "<img src='images/innerwheel/reachlogo.png'  style='height: 200px;width: 400px; '/><h6>Key Areas:</h6> <p><h8 class='fw-bold' style='color:#1e90ff'>✓Community:</h8> Inspire communities to bridge differences and reach common goals.</p> <p><h8 class='fw-bold' style='color:#ff6347'>✓Relationships:</h8> Reach out to others to foster relationships, develop understanding or resolve conflict, and strengthen communities.</p> <p><h8 class='fw-bold' style='color:purple'>✓Health & Wellness:</h8> Create initiatives to improve mental health, emotional well-being and physical wellness.</p> <p><h8 class='fw-bold' style='color:#4682b4'>✓Cultural:</h8> Promote cultural exchange to bridge community gaps and encourage compassion, empathy, tolerance, and harmony.</p>"
+    }
+  },
+  {
+    "pageNumber": "48",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "",
+      "pageText": "<p><h8 class='fw-bold' style='color:#ffd700'>✓Empowerment:</h8> Motivate individuals to realise their potential through continuous learning, self-improvement, and empowerment strategies.</p><p><h8 class='fw-bold' style='color:#32cd32'>✓Environment:</h8> Support solutions of the Sustainable Development Goals of the UN.</p> <h6>Join the Movement:</h6> <p><h8 class='fw-bold' style='color:royalblue;'>\"Reach & Inspire for a Better World\"</h8> is a commitment to a future of positive impact for the world.</p> <p>To reach others is to extend a hand of understanding, empathy, and support. It is about connecting with people from all walks of life, bridging gaps, and fostering a sense of unity.</p> <p>Inspiring others is a profound act that can spark motivation, ignite passion, and drive change. We plant seeds of hope, courage, and resilience when we inspire those around us. Our words and actions have the potential to uplift spirits, encourage growth, and empower others.<p> <p>Together, when we strive to<h8 class='fw-bold' style='color:royalblue;'> Reach & Inspire,</h8> we create a ripple effect of kindness, compassion, and progress. Let us embrace our power to make a difference, one connection, one inspiration at a time <h8 class='fw-bold' style='color:royalblue;'>for a better world.</h8></p>"
+    }
+  },
+  {
+    "pageNumber": "49",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "",
+      "pageText": "<img src='images/innerwheel/reachlogo2.png' style='height: 180px;width: 420px; '/><h6>Action Ideas:</h6> <p><h8 class='fw-bold'>Sharing Cross-cultural programs –</h8> Encouraging understanding, bridging gaps and creating connections.</p> <p><h8 class='fw-bold'>Mentorship, workshops or training –</h8> Offering opportunities to develop new skills and competencies to empower people.</p> <p><h8 class='fw-bold'>Network events –</h8> Organising meetings or gatherings where people connect and build relationships.</p> <p><h8 class='fw-bold'>Educational material –</h8> Helping people access resources to bridge gaps in knowledge and inspire possibilities.</p> <p><h8 class='fw-bold'>Volunteering -</h8> Offering your time and support to organisations and community service projects that support, educate, empower and inspire others.</p><p><h8 class='fw-bold'> Celebrating –</h8> Promoting and sharing experiences.</p>"
+    }
+  },
+  {
+    "pageNumber": "50",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageText": "<h6>The Key Area Colours:</h6> <p><h8 class='fw-bold' style='color:#1e90ff'>✓Community: Teal or Turquoise.</h8> Symbolising balance and growth, communication and clarity, renewal and refreshment and inclusivity. Using teal in community development initiatives can inspire feelings of unity, collective growth, and open dialogue—all of which are vital for successful outcomes in this area.</p><p><h8 class='fw-bold' style='color:#ff6347'>✓Relationships: Coral.</h8> Symbolising warmth and sociability, balance and harmony, nurturing, optimism and positivity. Using coral can help to create a friendly, inviting atmosphere that promotes the growth and maintenance of interpersonal relationships.</p> <p><h8 class='fw-bold' style='color:purple'>✓Health & Wellness: Purple.</h8> Purple is used in various awareness campaigns related to mental health, such as World Mental Health Day. It symbolises the importance and dignity of those with mental health conditions, promoting awareness and reducing stigma.</p><p><h8 class='fw-bold' style='color:#4682b4'>✓Cultural: Blue.</h8> Signifying communication and calm, trust and dependability, global universality and inclusivity. Using blue can subconsciously convey these values and set a constructive tone for intercultural dialogues and initiatives.</p> <p><h8 class='fw-bold' style='color:#ffd700'>✓Empowerment: Yellow.</h8> Signifying optimism and positivity, mental clarity and intellect, inspiration and creativity, courage and confidence, yellow can help to create an energised and dynamic atmosphere to promote growth.</p> <p><h8 style='color:#32cd32>Environment: Deep Green.</h8> Suggesting the vitality of nature and being symbolic of environmental sustainability and protection.</p>"
+    }
+  },
+  {
+    "pageNumber": "51",
+    "component": "EmptyHTMLPage",
+    "data": {
+      "pageTitle": "",
+      "pageText": "<p><h8 class='fw-bold' style='color:#32cd32'>✓Environment: Deep Green.</h8> Suggesting the vitality of nature and being symbolic of environmental sustainability and protection. </p>"
+    }
+  },
+  {
+    "pageNumber": "47",
     "component": "ChapterTitle",
     "data": {
       "profileTitle": "ASSOCIATION THEME AND GOALS"
