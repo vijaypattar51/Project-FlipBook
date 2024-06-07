@@ -56,8 +56,8 @@
 
 /* Define static state after animation */
 .president-card.stable {
-  animation: none; /* Remove animation */
-  transform: rotate(0deg); /* Set the card to the stable position */
+  animation: none;
+  transform: rotate(0deg);
 }
 
 .president-card-row {
