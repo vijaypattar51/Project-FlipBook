@@ -56,8 +56,8 @@
 
 /* Define static state after animation */
 .president-card.stable {
-  animation: none;
-  transform: rotate(0deg);
+  animation: none; /* Remove animation */
+  transform: rotate(0deg); /* Set the card to the stable position */
 }
 
 .president-card-row {
@@ -77,7 +77,8 @@
   display: flex;
   justify-content: center;
   margin-left: -50px;
-  position: fixed;
+  position: relative;
+  transform: none;
 }
 
 /* Left semi-circle for fifth card */
@@ -104,7 +105,7 @@
 }
 
 .president-hanging {
-  position: fixed;
+  position: absolute;
   top: -14px;
   left: 85px;
 }
@@ -139,6 +140,7 @@
   .fifth-card {
     margin-left: auto;
     margin-right: auto;
+    position: relative;
   }
 
   .clubofficial-card {
@@ -152,9 +154,10 @@
   .president-table {
     font-size: 8px;
   }
+
   .president-card.stable {
-    animation: none; /* Remove animation */
-    transform: rotate(0deg); /* Set the card to the stable position */
+    animation: none;
+    transform: rotate(0deg);
   }
 
   .president-card-row {
@@ -173,7 +176,7 @@
   .fifth-card {
     display: flex;
     justify-content: center;
-    position: fixed;
+    position: relative; /* Ensure position is relative */
   }
 
   /* Left semi-circle for fifth card */
@@ -200,7 +203,7 @@
   }
 
   .president-hanging {
-    position: fixed;
+    position: absolute; /* Change from fixed to absolute */
     top: -14px;
     left: 85px;
   }
