@@ -774,6 +774,87 @@
   },
   {
     "pageNumber": "20",
+    "component": "Profile3By3",
+    "data": {
+      "profileHeading": "District Constitutional & Credential Committee",
+      "imageInfos": [
+        {
+          "imageSource": "images/innerwheel/ratna.JPG",
+          "profileTitle": "<b>Mrs. PAS Ratna Behere</b>",
+          "address": "Triennial Coordinator",
+          "district": "<b>IWC Belgaum</b>",
+          "contactNo": "",
+          "emailId": "ratnabehere@yahoo.in",
+          "cardWidth": "8rem",
+          "cardHeight": "170px",
+          "imageWidth": "80px",
+          "imageHeight": "80px"
+        },
+        {
+          "imageSource": "images/innerwheel/mahananda.jpg",
+          "profileTitle": "<b>PDC Mahananda Chandargi</b>",
+          "address": "",
+          "district": "<b>IWC Bijapur</b>",
+          "contactNo": "7760208383",
+          "emailId": "",
+          "cardWidth": "8rem",
+          "cardHeight": "170px",
+          "imageWidth": "80px",
+          "imageHeight": "80px"
+        },
+        {
+          "imageSource": "images/innerwheel/img1.png",
+          "profileTitle": "<b>Mrs Jyothikiran Das</b>",
+          "address": "District Chairman ",
+          "district": "<b>IWC BAGALKOT</b>",
+          "contactNo": "9945519932",
+          "emailId": "jkmdas@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "170px",
+          "imageWidth": "80px",
+          "imageHeight": "80px"
+        },
+        {
+          "imageSource": "images/innerwheel/Baishali.jpg",
+          "profileTitle": "<b>Mrs Vaishali Lokhande</b>",
+          "address": "AC Member",
+          "district": "<b>IWC  Ichalkaranji</b>",
+          "contactNo": "09822272525",
+          "emailId": "vaishali.lokhande10@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "170px",
+          "imageWidth": "80px",
+          "imageHeight": "80px"
+        },
+        {
+          "imageSource": "images/innerwheel/utkarsha1.png",
+          "profileTitle": "<b>Mrs Utkarsha Patil</b>",
+          "address": "District vice Chairman",
+          "district": "<b>IWC Kolhapur</b>",
+          "contactNo": "9822323396",
+          "emailId": "innerwheelutkarsha29@yahoo",
+          "cardWidth": "8rem",
+          "cardHeight": "170px",
+          "imageWidth": "80px",
+          "imageHeight": "80px"
+        },
+        {
+          "imageSource": "images/innerwheel/viirr.png",
+          "profileTitle": "<b>Mrs Viraj Kotak</b>",
+          "address": "District Secretary",
+          "district": "<b>IWC Haveri</b>",
+          "contactNo": "9108295925",
+          "emailId": "virajkotak23@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "170px",
+          "imageWidth": "80px",
+          "imageHeight": "80px"
+        }
+      ]
+    }
+  },
+  {
+    "pageNumber": "20",
     "component": "ChapterTitle",
     "data": {
       "profileTitle": "PROFILES AND MESSAGES"
