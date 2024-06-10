@@ -2,10 +2,7 @@
   padding-top: 52px;
   color: white;
   text-align: center;
-  text-shadow: 0 1px #808d93, -1px 0 #cdd2d5, -1px 2px #808d93, -2px 1px #cdd2d5,
-    -2px 3px #808d93, -3px 2px #cdd2d5, -3px 4px #808d93, -4px 3px #cdd2d5,
-    -4px 5px #808d93, -5px 4px #cdd2d5, -5px 6px #808d93, -6px 5px #cdd2d5,
-    -6px 7px #808d93, -7px 6px #cdd2d5, -7px 8px #808d93, -8px 7px #cdd2d5;
+  text-shadow: 3px 3px #ff0000;
 }
 .outercard {
   height: 400px;
@@ -24,7 +21,7 @@
   position: absolute;
   background-color: rgb(217, 217, 217);
   height: 75px;
-  width: 5px;
+  width: 8px;
   left: 35%;
   z-index: 100;
 }
@@ -32,7 +29,7 @@
   position: absolute;
   background-color: rgb(217, 217, 217);
   height: 75px;
-  width: 5px;
+  width: 8px;
   left: 65%;
   right: 40px;
   z-index: 100;
@@ -41,20 +38,20 @@
   position: absolute;
   background-color: rgb(217, 217, 217);
   height: 30px;
-  width: 30px;
+  width: 32px;
   clip-path: circle(40%);
   left: 145px;
-  top: 140px;
+  top: 155px;
   z-index: 100;
 }
 .circle-design2 {
   position: absolute;
   background-color: rgb(217, 217, 217);
   height: 30px;
-  width: 30px;
+  width: 35px;
   clip-path: circle(40%);
   left: 279px;
-  top: 140px;
+  top: 155px;
   z-index: 100;
 }
 @media (max-width: 767px) {
