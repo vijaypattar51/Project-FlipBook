@@ -8,8 +8,10 @@
   pointer-events: none;
 }
 
-body {
-  background-image: url("/public/images/innerwheel/websitebg.png");
+@media (max-width: 767px) {
+  body {
+    background-color: rgba(217, 237, 246, 1);
+  }
 }
 
 @media (prefers-reduced-motion: no-preference) {
