@@ -10,7 +10,7 @@ const TwoBy1Data = ({ twoby1data, profileTitle, item }) => {
     <>
       <Container>
         {/* Loop through data -> fourby1data */}
-        <h5 style={{ marginTop: "-10px" }}>{profileTitle}</h5>
+        <h5 style={{ marginTop: "-5px" }}>{profileTitle}</h5>
         {twoby1data.map((item, index) => {
           return (
             <Row
