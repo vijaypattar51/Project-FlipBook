@@ -413,10 +413,6 @@
             {
               "subtitle": "General Body Meeting",
               "pageNo": 158
-            },
-            {
-              "subtitle": "Agenda-District Chairman's Visit ",
-              "pageNo": 159
             }
           ]
         }
@@ -434,6 +430,10 @@
         {
           "title": "",
           "subtitles": [
+            {
+              "subtitle": "Agenda-District Chairman's Visit ",
+              "pageNo": 159
+            },
             {
               "subtitle": "Charter Presentation Function Agenda",
               "pageNo": 160
