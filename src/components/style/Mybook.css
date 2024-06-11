@@ -163,15 +163,5 @@
   .logo {
     width: 40px;
     height: 40px;
-    margin-top: 0;
-    margin-right: 0;
-  }
-
-  .page-footer {
-    font-size: 20px;
-  }
-
-  .page-number {
-    bottom: -10px;
   }
 }
