@@ -5,14 +5,15 @@ const SocialMedia = () => {
 
   const shareViaEmail = () => {
     const url = window.location.href;
-    window.location.href = `mailto:?subject=Check%20out%20this%20flipbook&body=${encodeURIComponent(
-      url
-    )}`;
+    const subject = encodeURIComponent("Check out this flipbook");
+    const body = encodeURIComponent(`Check out this flipbook: ${url}`);
+    window.location.href = `mailto:?subject=${subject}&body=${body}`;
   };
 
   const shareOnWhatsApp = () => {
     const url = window.location.href;
-    window.open(`whatsapp://send?text=${encodeURIComponent(url)}`);
+    const message = encodeURIComponent(`Check out this flipbook: ${url}`);
+    window.open(`whatsapp://send?text=${message}`);
   };
 
   const copyLinkToClipboard = () => {
