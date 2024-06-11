@@ -149,7 +149,7 @@
               "pageNo": 32
             },
             {
-              "subtitle": "Association President's Message By Souvenir-Mrs Sunita Jain",
+              "subtitle": "Association President's Message to Souvenir",
               "pageNo": 34
             },
             {
@@ -216,22 +216,14 @@
           "title": "DISTRICT EVENTS 2024-25",
           "subtitles": [
             {
-              "subtitle": "Key Persons of District 317",
+              "subtitle": "Key Persons of District Events",
               "pageNo": 74
-            },
-            {
-              "subtitle": "District Rally Con Of 2024-25",
-              "pageNo": 79
             }
           ]
         },
         {
           "title": "DISTRICT CHAIRMAN 2024-25",
           "subtitles": [
-            {
-              "subtitle": "DISTRICT CHAIRMAN 2024-25",
-              "pageNo": 74
-            },
             {
               "subtitle": "Association Council Members 2024-25",
               "pageNo": 83
@@ -377,7 +369,7 @@
             },
 
             {
-              "subtitle": " Induction Of New Members And Welcome Oath",
+              "subtitle": "Induction Of New Members And Welcome Oath",
               "pageNo": 147
             },
             {
@@ -406,16 +398,16 @@
               "pageNo": 152
             },
             {
-              "subtitle": " Format Of The Invitation For Chairman's Official Visit Public Function",
+              "subtitle": "Format Of The Invitation For Chairman's Official Visit - Public Function",
               "pageNo": 153
             },
             {
-              "subtitle": "Agenda Of Annual General Metting",
+              "subtitle": "Agenda Of Annual General Meeting",
               "pageNo": 156
             },
 
             {
-              "subtitle": "Sample Agenda For Mettings",
+              "subtitle": "Sample Agenda For Meetings",
               "pageNo": 156
             },
             {
@@ -458,7 +450,7 @@
           ]
         },
         {
-          "title": "GUIDELICES,ROLES & RESPONSIBILITIES OF CLUB OFFICIALS",
+          "title": "GUIDELINES,ROLES & RESPONSIBILITIES OF CLUB OFFICIALS",
           "subtitles": [
             {
               "subtitle": "Guidelines For Club President",
@@ -506,7 +498,7 @@
           ]
         },
         {
-          "title": "CLUB LEADERS IN THE DISTRICT-317 2024-25 ",
+          "title": "CLUB LEADERS Of 2024-25 ",
           "subtitles": [
             {
               "subtitle": "Club-Wise Officials",
@@ -549,7 +541,7 @@
       "pageHeader": "<q class=highlight ><b>The Candle that lit the flame of Inner Wheel</b></q>",
       "imageSource": "images/innerwheel/golding.jpg",
       "profileTitle": "<h8 class=text-light><b>Mrs. Margarette Oliver Golding</b></h8>",
-      "profileSubTitle": "<p class='text-light' style='margin: 1px;'>(Founder Of Inner Wheel, Manchester U.K)</p>",
+      "profileSubTitle": "<p class='text-light' style='margin: 1px;'>(Founder Of IIW, Manchester U.K)</p>",
       "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p>Mrs. Margarette Oliver Golding took the first step to form Inner Wheel in 1932, which today is considered as one of the largest organisations of women in the world to promote true friendship, to encourage the ideals of personal service, to foster International Understanding.</p> <p>Mrs. Margarette Oliver Golding - The candle that lit the flame of Inner Wheel, was born in the town of Hay-on-Wye and was of Welsh origin. She was a trained nurse and served as such during the first World War.</p> <p>Paul Harris formed the first Rotary Club in Chicago in the year 1905.</p> <p>Mrs. Margarette Oliver Golding called for a meeting for the purpose of setting up a Club on the Rotary lines on 15th November 1923 at Harriots Turkish Baths in Deansgate, Manchester. Jay French writes - \"It was a curious first meeting place, held in the cooling room of the baths. \"On being asked much later why such an extra-ordinary \"choice of venue\" had been made. Mrs. Golding admitted bravely that it had been the only room that she could get for nothing. This thriftiness has always been guiding factor of Inner Wheel.</p>"
     }
   },
@@ -735,7 +727,7 @@
         {
           "imageSource": "images/innerwheel/latak.jpeg",
           "profileTitle": "<div style='font-size: 10px;'>PDC Lata Kittur</div>",
-          "profileSubTitle": "<p  class='text-light' style='font-size: 8px; margin:1px;'>IWC Belgahhuum</p><p  class='text-light' style='font-size: 8px; margin:1px;'>9449505836</p>",
+          "profileSubTitle": "<p  class='text-light' style='font-size: 8px; margin:1px;'>IWC Belgaum</p><p  class='text-light' style='font-size: 8px; margin:1px;'>9449505836</p>",
           "cardWidth": "6rem",
           "cardHeight": "180px",
           "imageWidth": "80px",
@@ -774,34 +766,10 @@
   },
   {
     "pageNumber": "20",
-    "component": "Profile3By3",
+    "component": "Profile2By3",
     "data": {
-      "profileHeading": "District Constitutional & Credential Committee",
+      "profileHeading": "Constitutional & Credential Committee Members",
       "imageInfos": [
-        {
-          "imageSource": "images/innerwheel/ratna.JPG",
-          "profileTitle": "<b>Mrs. PAS Ratna Behere</b>",
-          "address": "Triennial Coordinator",
-          "district": "<b>IWC Belgaum</b>",
-          "contactNo": "",
-          "emailId": "ratnabehere@yahoo.in",
-          "cardWidth": "8rem",
-          "cardHeight": "170px",
-          "imageWidth": "80px",
-          "imageHeight": "80px"
-        },
-        {
-          "imageSource": "images/innerwheel/mahananda.jpg",
-          "profileTitle": "<b>PDC Mahananda Chandargi</b>",
-          "address": "",
-          "district": "<b>IWC Bijapur</b>",
-          "contactNo": "7760208383",
-          "emailId": "",
-          "cardWidth": "8rem",
-          "cardHeight": "170px",
-          "imageWidth": "80px",
-          "imageHeight": "80px"
-        },
         {
           "imageSource": "images/innerwheel/img1.png",
           "profileTitle": "<b>Mrs Jyothikiran Das</b>",
@@ -810,21 +778,9 @@
           "contactNo": "9945519932",
           "emailId": "jkmdas@gmail.com",
           "cardWidth": "8rem",
-          "cardHeight": "170px",
-          "imageWidth": "80px",
-          "imageHeight": "80px"
-        },
-        {
-          "imageSource": "images/innerwheel/Baishali.jpg",
-          "profileTitle": "<b>Mrs Vaishali Lokhande</b>",
-          "address": "AC Member",
-          "district": "<b>IWC  Ichalkaranji</b>",
-          "contactNo": "09822272525",
-          "emailId": "vaishali.lokhande10@gmail.com",
-          "cardWidth": "8rem",
-          "cardHeight": "170px",
-          "imageWidth": "80px",
-          "imageHeight": "80px"
+          "cardHeight": "215px",
+          "imageWidth": "85px",
+          "imageHeight": "85px"
         },
         {
           "imageSource": "images/innerwheel/utkarsha1.png",
@@ -834,9 +790,21 @@
           "contactNo": "9822323396",
           "emailId": "innerwheelutkarsha29@yahoo",
           "cardWidth": "8rem",
-          "cardHeight": "170px",
-          "imageWidth": "80px",
-          "imageHeight": "80px"
+          "cardHeight": "215px",
+          "imageWidth": "85px",
+          "imageHeight": "85px"
+        },
+        {
+          "imageSource": "images/innerwheel/Baishali.jpg",
+          "profileTitle": "<b>Mrs Vaishali Lokhande</b>",
+          "address": "AC Member",
+          "district": "<b>IWC  Ichalkaranji</b>",
+          "contactNo": "09822272525",
+          "emailId": "vaishali.lokhande10@gmail.com",
+          "cardWidth": "8rem",
+          "cardHeight": "215px",
+          "imageWidth": "85px",
+          "imageHeight": "85px"
         },
         {
           "imageSource": "images/innerwheel/viirr.png",
@@ -846,9 +814,33 @@
           "contactNo": "9108295925",
           "emailId": "virajkotak23@gmail.com",
           "cardWidth": "8rem",
-          "cardHeight": "170px",
-          "imageWidth": "80px",
-          "imageHeight": "80px"
+          "cardHeight": "215px",
+          "imageWidth": "85px",
+          "imageHeight": "85px"
+        },
+        {
+          "imageSource": "images/innerwheel/ratna.JPG",
+          "profileTitle": "<b>Mrs. PAS Ratna Behere</b>",
+          "address": "Triennial Coordinator",
+          "district": "<b>IWC Belgaum</b>",
+          "contactNo": "",
+          "emailId": "ratnabehere@yahoo.in",
+          "cardWidth": "8rem",
+          "cardHeight": "215px",
+          "imageWidth": "85px",
+          "imageHeight": "85px"
+        },
+        {
+          "imageSource": "images/innerwheel/mahananda.jpg",
+          "profileTitle": "<b>PDC Mahananda Chandargi</b>",
+          "address": "",
+          "district": "<b>IWC Bijapur</b>",
+          "contactNo": "7760208383",
+          "emailId": "",
+          "cardWidth": "8rem",
+          "cardHeight": "215px",
+          "imageWidth": "85px",
+          "imageHeight": "85px"
         }
       ]
     }
@@ -897,7 +889,7 @@
       "pageHeader": "<b>MESSAGE FOR DISTRICT CHAIRMAN</b>",
       "imageSource": "images/innerwheel/mamta.png",
       "profileTitle": "<h8 class=text-light ><b>Mrs Mamta Gupta</b></h8>",
-      "profileSubTitle": "<p class='text-light' style='margin: 1px;'> President International Inner Wheel</p>",
+      "profileSubTitle": "<p class='text-light' style='margin: 1px;'> President, International Inner Wheel</p>",
       "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p> <b>Dear Esteemed District Chairman, </b></p> <p>I extend my warmest welcome and heartfelt congratulations to you for taking over as DC of your District in the first year of our second century of IW. As District Chairmen, you hold a significant role in facilitating communication, fostering a sense of belonging, and guiding your teams towards excellence. Remember that your leadership is not just about the present; it is about nurturing the leaders of tomorrow who will carry forward our vision. I encourage you to keep pushing the boundaries, embracing innovation, and promoting inclusivity. Let us work together to empower our members, strengthen our communities, and create a lasting legacy that will inspire generations to come. </p> <p><b> The theme of the year is 'Heartbeat of Humanity.'</b><i> Every Beat Counts, Every Action Matters.</i> Everything we do with the essence of our shared humanity is to honour our uniqueness, embracing whatever comes on way. What matters to all of us is inclusion, kindness, honouring our past and building a present that serves the greater good.</p>  "
     }
   },
@@ -924,7 +916,7 @@
       "pageHeader": "<b>MESSAGE FOR THE DIRECTORY</b>",
       "imageSource": "images/innerwheel/mamta.png",
       "profileTitle": "<h8 class=text-light ><b>Mrs Mamta Gupta</b></h8>",
-      "profileSubTitle": "<p class='text-light' style='margin: 1px;'>President International Inner Wheel</p>",
+      "profileSubTitle": "<p class='text-light' style='margin: 1px;'>President, International Inner Wheel</p>",
       "profileText": "<style> .profile-text p { margin: 0 0 5px; } </style><p><b>Dear Club President,</b></p> <p>I extend my warmest congratulations to you on assuming the esteemed role of Club President and welcome all your members in this first year of our second century. You have the most important position in our organisation, since the Club and its members undertake various projects under your leadership and guidance. When a positive spirit comes alive in our clubs, we inspire our communities and when our communities are inspired by our service and presence, we inspire new members. It’s a powerful cycle.</p> <p>We embark on our second century of service, with the theme for the year 2024-25 - <b>Heartbeat of Humanity-Every Beat Counts, Every Action Matters.</b> We shall continue to breathe life into this commitment through a series of goals that align with the heartbeat of humanity, e.g.</p><p><ul><li>CERVICAL CANCER PREVENTION: SAFE FUTURE -- Together, let us collaborate to raise awareness and vaccinate young girls. Target is 10 million girls 9-14 years.</li>"
     }
   },
@@ -998,7 +990,7 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "",
-      "pageText": "<p>I hope and pray that the success story of your District touches every heart all over the country and spread the message of affection, friendship and compassion. May god help you to achieve great heights in all your ventures. <p><p>With Warm Greetings and much Affection!!</p> <p class='fw-bold'>Sunita Jain</p> <p>Association President &</p> <p style='padding-bottom:45px;'>National Representative 2024-25</p><style> .clubofficial-card::before, .clubofficial-card::after {  top: 50% !important;  }</style> <p class='clubofficial-card d-flex justify-content-center flex-column px-5 bg-secondary' style='height:150px;width:100%;top:50%;background-color:pink;text-align:center;position:relative;overflow:hidden; text:center; margin-top:-10px;margin-left: -2px;'><span class='fs-4 fw-bold'><q  class='text-white' style='fw-bold'>The best way to find yourself is to lose yourself in the service of others.</q></span><span class='text-white' style='padding-top:20px;'>- Mahatma Gandhi</span> - <div class='pendesign'><img src='images/innerwheel/pen_icon.png' alt='pen_icon image' style='padding-left:300px; position:relative; top:-200px;'/></div></p>"
+      "pageText": "<p>I hope and pray that the success story of your District touches every heart all over the country and spread the message of affection, friendship and compassion. May god help you to achieve great heights in all your ventures. <p><p>With Warm Greetings and much Affection!!</p> <p class='fw-bold'>Sunita Jain</p> <p>Association President & National Representative 2024-25</p><style> .clubofficial-card::before, .clubofficial-card::after {  top: 50% !important;  }</style> <p class='clubofficial-card d-flex justify-content-center flex-column px-5 bg-secondary' style='height:150px;width:100%;top:50%;background-color:pink;text-align:center;position:relative;overflow:hidden; text:center; margin-top:50px;margin-left: -2px;'><span class='fs-4 fw-bold'><q  class='text-white' style='fw-bold'>The best way to find yourself is to lose yourself in the service of others.</q></span><span class='text-white' style='padding-top:20px;'>- Mahatma Gandhi</span> - <div class='pendesign'><img src='images/innerwheel/pen_icon.png' alt='pen_icon image' style='padding-left:300px; position:relative; top:-200px;'/></div></p>"
     }
   },
   {
@@ -1430,7 +1422,7 @@
         {
           "imageSource": "images/innerwheel/Baishali.jpg",
           "profileTitle": "ACM Mrs Vaishali Lokhande",
-          "profileSubTitle": "Editors Trainer AC member",
+          "profileSubTitle": "Editor Trainer",
           "cardWidth": "10rem",
           "cardHeight": "190px",
           "imageWidth": "90px",
