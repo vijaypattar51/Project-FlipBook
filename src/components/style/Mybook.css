@@ -32,6 +32,7 @@
   height: 100%;
   width: 100%;
   background-image: url("/public/images/innerwheel/pagebg.png");
+  background-size: cover;
 }
 
 .page-number {
@@ -45,8 +46,8 @@
 
 .logo-container {
   display: flex;
-  justify-content: end;
-  align-items: end;
+  justify-content: flex-end;
+  align-items: flex-end;
   margin-top: 6px;
 }
 
@@ -134,34 +135,43 @@
 
 @media (max-width: 790px) {
   .album-web {
-    width: 425px;
-    height: 90%;
-    margin: -30px auto;
+    width: 100%;
+    height: auto;
+    margin: 0 auto;
+    margin-top: 0;
   }
 
   .page-content {
-    background-size: 780px auto;
+    background-size: cover;
     padding: 10px;
   }
 
   .page-main-content {
     flex-grow: 1;
-    padding: 5px 0px;
+    padding: 5px 10px;
     overflow: hidden;
-    height: 500px;
+    height: auto;
   }
 
   .logo-container {
     display: flex;
-    justify-content: end;
-    align-items: end;
-    margin-top: -1px;
+    justify-content: flex-end;
+    align-items: flex-end;
+    margin-top: 0;
   }
 
   .logo {
-    width: 52px;
-    height: 52px;
-    margin-top: 2px;
-    margin-right: -4px;
+    width: 40px;
+    height: 40px;
+    margin-top: 0;
+    margin-right: 0;
+  }
+
+  .page-footer {
+    font-size: 20px;
+  }
+
+  .page-number {
+    bottom: -10px;
   }
 }
