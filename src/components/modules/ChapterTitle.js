@@ -13,7 +13,7 @@ function ChapterTitle({ profileTitle }) {
           <div className="circle-design2"></div>
 
           <div
-            className="innercard bg-success d-flex align-items-center"
+            className="innercard bg-success d-flex align-items-center justify-content-center"
             style={{
               height: "300px",
               width: "300px",
