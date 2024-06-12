@@ -113,7 +113,7 @@ function MyBook(props) {
 
   useEffect(() => {
     // Fetch showAds from config.json
-    fetch("/config.json")
+    fetch("/assets/config.json")
       .then((response) => response.json())
       .then((config) => {
         setShowAds(config.showAds);
