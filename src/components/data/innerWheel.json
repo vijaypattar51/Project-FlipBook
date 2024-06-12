@@ -4273,7 +4273,7 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "SAMPLE FOR THE CLUB BANNER",
-      "pageText": "<img src='images/innerwheel/samplebanner.jpg' alt='flipbookagenda1 Image' style='height:50%; width:100%'><h5 style='margin-left:60px; margin-top:10px;'>SAMPLE FOR THE CLUB FLAG</h5><img src='images/innerwheel/sampleagenda2.png' alt='innerwheelagenda1' style='height:10%; width:50%; margin-left:90px;'>"
+      "pageText": "<img src='images/innerwheel/clubbanner.jpg' alt='flipbookagenda1 Image' style='height:50%; width:100%'><h5 style='margin-left:60px; margin-top:10px;'>SAMPLE FOR THE CLUB FLAG</h5><img src='images/innerwheel/sampleagenda2.png' alt='innerwheelagenda1' style='height:10%; width:50%; margin-left:90px;'>"
     }
   },
   {
@@ -4298,7 +4298,7 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "FORMAT OF THE INVITATION FOR CLUB INSTALLATION",
-      "pageText": "<img src='images/innerwheel/sampleinstallation.jpg' alt='sampleagenda5' style='height:90%; width:75%;margin-left:45px;'>"
+      "pageText": "<img src='images/innerwheel/clubinstallation.jpg' alt='sampleagenda5' style='height:90%; width:75%;margin-left:45px;'>"
     }
   },
   {
@@ -4306,7 +4306,7 @@
     "component": "EmptyHTMLPage",
     "data": {
       "pageTitle": "Format Of The Invitation For District Chairman's Official Visit Public function",
-      "pageText": "<img src='images/innerwheel/sampleinvitation.jpg' alt='sampleagenda6' style='height:90%; width:75%;margin-left:45px;'>"
+      "pageText": "<img src='images/innerwheel/clubinvitation.jpg' alt='sampleagenda6' style='height:90%; width:75%;margin-left:45px;'>"
     }
   },
   {
