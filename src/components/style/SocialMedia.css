@@ -1,54 +1,67 @@
 .social-media-share {
   position: fixed;
   right: 20px;
-  top: 50%;
+  top: 85%;
   transform: translateY(-50%);
   z-index: 1000;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
 }
 
 .social-media-share .share-button {
-  margin-bottom: 10px;
   border: none;
   background: none;
   cursor: pointer;
+  font-size: 24px;
+  color: #000;
 }
 
 .social-media-share .share-options {
-  display: flex;
-  flex-direction: column; /* Display icons in a column */
+  position: absolute;
+  bottom: calc(100% + 10px);
+  right: 0;
+  display: none;
+  flex-direction: column;
   align-items: center;
-  gap: 10px; /* Space between buttons */
+  gap: 10px;
+}
+
+.social-media-share .share-options.show {
+  display: flex;
 }
 
 .social-media-share .share-options button {
   border: none;
   background: none;
   cursor: pointer;
-  font-size: 24px;
-  color: #000; /* Default color */
-}
-
-.social-media-share .share-option.email {
-  color: #d44638; /* Original color for email (Gmail) */
-}
-
-.social-media-share .share-option.facebook {
-  color: #3b5998; /* Original color for Facebook */
-}
-
-.social-media-share .share-option.whatsapp {
-  color: #25d366; /* Original color for WhatsApp */
-}
-
-.social-media-share .share-option.copy {
-  color: #000; /* Original color for copy */
+  font-size: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #f0f0f0;
+  transition: background-color 0.3s, transform 0.3s;
 }
 
 .social-media-share .share-options button:hover {
-  filter: brightness(0.8);
+  background-color: #e0e0e0; /* Slightly darker gray on hover */
+  transform: scale(1.1); /* Slight zoom effect on hover */
+}
+
+.social-media-share .share-option.email {
+  color: #d44638;
+}
+
+.social-media-share .share-option.facebook {
+  color: #3b5998;
+}
+
+.social-media-share .share-option.whatsapp {
+  color: #25d366;
+}
+
+.social-media-share .share-option.copy {
+  color: #000;
 }
 
 @media (max-width: 767px) {
@@ -58,22 +71,13 @@
     top: auto;
     right: auto;
     transform: none;
-    flex-direction: column;
-    align-items: flex-start; /* Align items to the start to position icons to the right of the share button */
-  }
-
-  .social-media-share .share-button {
-    margin-bottom: 10px;
-    margin-right: 0;
   }
 
   .social-media-share .share-options {
-    display: none;
-    flex-direction: column; /* Display icons in a column for mobile layout */
+    top: 0;
+    left: calc(100% + 10px);
+    flex-direction: row;
+    align-items: center;
     gap: 10px;
-  }
-
-  .social-media-share.show .share-options {
-    display: flex; /* Show icons when .show class is added */
   }
 }
