@@ -1,18 +1,29 @@
 import React, { useState } from "react";
-
+import {
+  FaEnvelope,
+  FaFacebookF,
+  FaWhatsapp,
+  FaCopy,
+  FaShareAlt,
+} from "react-icons/fa";
+import "../style/SocialMedia.css";
 const SocialMedia = () => {
   const [showShareOptions, setShowShareOptions] = useState(false);
 
   const shareViaEmail = () => {
     const url = window.location.href;
     const subject = encodeURIComponent("Check out this flipbook");
-    const body = encodeURIComponent(`Check out this flipbook: ${url}`);
+    const body = encodeURIComponent(
+      `Experience the joy of discovery with InnerWheel, brought to you by HappyNapu. Explore the wonder within every page, and share the magic with friends! ${url}`
+    );
     window.location.href = `mailto:?subject=${subject}&body=${body}`;
   };
 
   const shareOnWhatsApp = () => {
     const url = window.location.href;
-    const message = encodeURIComponent(`Check out this flipbook: ${url}`);
+    const message = encodeURIComponent(
+      `Experience the joy of discovery with InnerWheel, brought to you by HappyNapu. Explore the wonder within every page, and share the magic with friends! ${url}`
+    );
     window.open(`whatsapp://send?text=${message}`);
   };
 
@@ -41,26 +52,23 @@ const SocialMedia = () => {
   };
 
   return (
-    <div className="social-media-share" style={{ alignContent: "left" }}>
-      <button
-        className="share-button rounded-circle"
-        onClick={toggleShareOptions}
-      >
-        <i className="fas fa-share"></i>
+    <div className={`social-media-share ${showShareOptions ? "show" : ""}`}>
+      <button className="share-button" onClick={toggleShareOptions}>
+        <FaShareAlt size={24} />
       </button>
       {showShareOptions && (
         <div className="share-options">
-          <button onClick={shareViaEmail}>
-            <i className="fas fa-envelope"></i>
+          <button className="share-option email" onClick={shareViaEmail}>
+            <FaEnvelope size={24} />
           </button>
-          <button onClick={shareOnFacebook}>
-            <i className="fab fa-facebook"></i>
+          <button className="share-option facebook" onClick={shareOnFacebook}>
+            <FaFacebookF size={24} />
           </button>
-          <button onClick={shareOnWhatsApp}>
-            <i className="fab fa-whatsapp"></i>
+          <button className="share-option whatsapp" onClick={shareOnWhatsApp}>
+            <FaWhatsapp size={24} />
           </button>
-          <button onClick={copyLinkToClipboard}>
-            <i className="fas fa-copy"></i>
+          <button className="share-option copy" onClick={copyLinkToClipboard}>
+            <FaCopy size={24} />
           </button>
         </div>
       )}
