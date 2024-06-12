@@ -13,7 +13,7 @@ function ChapterTitle({ profileTitle }) {
           <div className="circle-design2"></div>
 
           <div
-            className="innercard bg-success"
+            className="innercard bg-success d-flex align-items-center"
             style={{
               height: "300px",
               width: "300px",
@@ -22,11 +22,7 @@ function ChapterTitle({ profileTitle }) {
             }}
           >
             <div>
-              <h1
-                className="cardesign"
-                style={{ textAlign: "center" }}
-                dangerouslySetInnerHTML={{ __html: profileTitle }}
-              ></h1>
+              <h1 className="carddesign">{profileTitle}</h1>
             </div>
           </div>
         </div>
