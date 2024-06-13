@@ -1,64 +1,75 @@
 [
   {
-    "pageNumber": " ",
-    "component": "TwoBy1Data",
-    "data": {
-      "twoby1data": [
-        {
-          "profileTitle": "title",
-          "imagesrc": "images/amoghrmc/rmc1.jpeg"
-        },
-        {
-          "profileTitle": "title",
-          "imagesrc": "images/amoghrmc/rmc2.jpg"
+    "sitename": "innerwheel",
+    "path": "/assets/config.json",
+    "coverimage": "images/innerwheel/cover.png",
+    "logo": "images/innerwheel/heartbeatlogo.png",
+    "happylogo": "images/happynenapulogo.png",
+    "coverimgback": "images/innerwheel/lastcover.png",
+    "pagebg": "images/innerwheel/pagebg.png",
+    "data": [
+      {
+        "pageNumber": " ",
+        "component": "TwoBy1Data",
+        "data": {
+          "twoby1data": [
+            {
+              "profileTitle": "title",
+              "imagesrc": "images/amoghrmc/rmc1.jpeg"
+            },
+            {
+              "profileTitle": "title",
+              "imagesrc": "images/amoghrmc/rmc2.jpg"
+            }
+          ]
         }
-      ]
-    }
-  },
-  {
-    "pageNumber": " ",
-    "component": "TwoBy1Data",
-    "data": {
-      "twoby1data": [
-        {
-          "profileTitle": "title",
-          "imagesrc": "images/amoghrmc/rmc3.jpg"
-        },
-        {
-          "profileTitle": "title",
-          "imagesrc": "images/amoghrmc/rmc4.jpg"
+      },
+      {
+        "pageNumber": " ",
+        "component": "TwoBy1Data",
+        "data": {
+          "twoby1data": [
+            {
+              "profileTitle": "title",
+              "imagesrc": "images/amoghrmc/rmc3.jpg"
+            },
+            {
+              "profileTitle": "title",
+              "imagesrc": "images/amoghrmc/rmc4.jpg"
+            }
+          ]
         }
-      ]
-    }
-  },
-  {
-    "pageNumber": " ",
-    "component": "TwoBy1Data",
-    "data": {
-      "twoby1data": [
-        {
-          "profileTitle": "title",
-          "imagesrc": "images/amoghrmc/rmc5.jpeg"
-        },
-        {
-          "profileTitle": "title",
-          "imagesrc": "images/amoghrmc/rmc6.jpg"
+      },
+      {
+        "pageNumber": " ",
+        "component": "TwoBy1Data",
+        "data": {
+          "twoby1data": [
+            {
+              "profileTitle": "title",
+              "imagesrc": "images/amoghrmc/rmc5.jpeg"
+            },
+            {
+              "profileTitle": "title",
+              "imagesrc": "images/amoghrmc/rmc6.jpg"
+            }
+          ]
         }
-      ]
-    }
-  },
-  {
-    "pageNumber": "1",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageText": "<img src='images/amoghrmc/rmc.jpg'alt='t'style='height:250px;width:400px;'/><ul><style=text-align;centre><h2> About us</h2> Amogh RMC, Bagalkot is a leading provider of concrete solutions, dedicated to delivering the highest quality products and services to our valued customers, including local community businesses. We understand the importance of supporting and empowering our local community, and we are proud to serve businesses in the area. With a strong commitment to customer satisfaction, we strive to exceed expectations through excellent service and continuous improvements, catering to the unique needs of local enterprises.</ul>"
-    }
-  },
-  {
-    "pageNumber": "2",
-    "component": "EmptyHTMLPage",
-    "data": {
-      "pageText": "<ul><h4>VISION</h4></li> To be most trusted provider of concrete solutions.<li><h4>MISSION</h4></li><td>Provide highest quality control and to exceed our customers expectation through excellent service and continuous imrovemnets.<li><h4>VALUES</h4+></li><li>Customer orientaion</li><li>Wealth creation</li><li>Employee empowerment</li><li> Systems and proceses</li><li>Teamwork and cooperation</li><li>Pro-activeness and innovation</li>"
-    }
+      },
+      {
+        "pageNumber": "1",
+        "component": "EmptyHTMLPage",
+        "data": {
+          "pageText": "<img src='images/amoghrmc/rmc.jpg'alt='t'style='height:250px;width:400px;'/><ul><style=text-align;centre><h2> About us</h2> Amogh RMC, Bagalkot is a leading provider of concrete solutions, dedicated to delivering the highest quality products and services to our valued customers, including local community businesses. We understand the importance of supporting and empowering our local community, and we are proud to serve businesses in the area. With a strong commitment to customer satisfaction, we strive to exceed expectations through excellent service and continuous improvements, catering to the unique needs of local enterprises.</ul>"
+        }
+      },
+      {
+        "pageNumber": "2",
+        "component": "EmptyHTMLPage",
+        "data": {
+          "pageText": "<ul><h4>VISION</h4></li> To be most trusted provider of concrete solutions.<li><h4>MISSION</h4></li><td>Provide highest quality control and to exceed our customers expectation through excellent service and continuous imrovemnets.<li><h4>VALUES</h4+></li><li>Customer orientaion</li><li>Wealth creation</li><li>Employee empowerment</li><li> Systems and proceses</li><li>Teamwork and cooperation</li><li>Pro-activeness and innovation</li>"
+        }
+      }
+    ]
   }
 ]
