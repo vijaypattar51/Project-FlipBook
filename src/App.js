@@ -1,57 +1,54 @@
 import React, { useEffect, useState } from "react";
 import "./App.css";
-import MyBook from "./components/modules/Mybook"; // ensure the import path is correct
-import flipbookData from "../src/components/data/innerWheel.json"; // move JSON files to src/data
-import flipbookData01 from "../src/components/data/innerWheel01.json";
-import flipbookData02 from "../src/components/data/innerWheel02.json";
-import amoghrmc from "../src/components/data/amoghrmc.json";
+import MyBook from "./components/modules/Mybook";
 import Seo from "./components/global/Seo";
-
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
-// import GoogleAds from "./components/modules/GoogleAds";
+import Siteconfig from "../src/components/data/Siteconfig.json";
+
+// Mock GoogleAds component for demonstration
+const GoogleAds = () => <div>Google Ads</div>;
 
 const App = () => {
-  const fullflipbookData = flipbookData.concat(flipbookData01, flipbookData02);
-  const objSeo = {
-    title: "HappyNenapu - Inner wheel district 317",
-    keywords:
-      "digital flipbook, happy nenapu, digital diary, memories, Inner wheel district 317",
-    pathSlug: "/innerWheel",
-    description:
-      "The Inner Wheel is the World's Second Largest women's organization and comprises of the women folk of Rotarians.",
-  };
-  const objamoghrmc = {
-    title: " HappyNenapu-Amogh RMC - Ready Mix Concrete",
-    keywords:
-      "RCC pipes, Solid blocks, Hollow Blocks, RMC, Construction ,digital flipbook, happy nenapu, digital diary, memories",
-    pathSlug: "/amoghrmc",
-    description:
-      "Provide highest quality concrete and to exceed our customers expectation through excellent service and continuous improvements.Located in Bagalkot area",
-  };
+  const [siteData, setSiteData] = useState([]);
+
+  useEffect(() => {
+    const fetchSiteData = async () => {
+      const sitesWithData = await Promise.all(
+        Siteconfig.sites.map(async (site) => {
+          const jsonData = await Promise.all(
+            site.jsonData.map(async (path) => {
+              const data = await import(
+                /* webpackChunkName: "[request]" */ `${path}`
+              );
+              return data.default;
+            })
+          );
+          return { ...site, jsonData: jsonData.flat() };
+        })
+      );
+      setSiteData(sitesWithData);
+    };
+
+    fetchSiteData();
+  }, []);
 
   return (
     <div className="app">
-      {/* <GoogleAds /> */}
       <Router>
         <Routes>
-          <Route
-            path="/assets/innerWheel"
-            element={
-              <>
-                <Seo data={objSeo} />
-                <MyBook pages={fullflipbookData} />
-              </>
-            }
-          />
-          <Route
-            path="/amoghrmc"
-            element={
-              <>
-                <Seo data={objamoghrmc} />
-                <MyBook pages={amoghrmc} />{" "}
-              </>
-            }
-          />
+          {siteData.map((site, index) => (
+            <Route
+              key={index}
+              path={site.routePath}
+              element={
+                <>
+                  <Seo data={site.objSeo} />
+                  {site.showAds && <GoogleAds />}
+                  <MyBook pages={site.jsonData} />
+                </>
+              }
+            />
+          ))}
         </Routes>
       </Router>
     </div>

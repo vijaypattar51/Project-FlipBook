@@ -7,6 +7,7 @@ import "@fortawesome/fontawesome-free/css/all.css";
 import SocialMedia from "./SocialMedia";
 import GoogleAds from "./GoogleAds";
 import Seo from "../global/Seo";
+import Siteconfig from "../data/Siteconfig.json";
 
 const PageCover = React.forwardRef(({ imageSource, children }, ref) => {
   return (
@@ -112,19 +113,22 @@ function MyBook(props) {
   }, [props.pages]);
 
   useEffect(() => {
-    // Fetch showAds from config.json
-    fetch("/assets/config.json")
-      .then((response) => response.json())
-      .then((config) => {
-        setShowAds(config.showAds);
-      })
-      .catch((error) => {
-        console.error("Failed to load the configuration:", error);
-      });
+    // Fetch showAds from Siteconfig
+    const currentSiteConfig = Siteconfig.sites.find(
+      (site) => site.routePath === props.routePath
+    ); // Assuming routePath is passed as a prop
+    if (currentSiteConfig) {
+      setShowAds(currentSiteConfig.showAds);
+    } else {
+      console.error(
+        `Site configuration not found for routePath: ${props.routePath}`
+      );
+    }
+
     if (window.screen.width <= 767) {
       setZoomLevel(0.8);
     }
-  }, []);
+  }, [props.routePath]);
 
   const scrollToPageFromHash = () => {
     const hash = window.location.hash;
