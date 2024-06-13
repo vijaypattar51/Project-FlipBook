@@ -3,7 +3,6 @@ import HTMLFlipBook from "react-pageflip";
 import "../modules/Analytics.js";
 import "../style/Mybook.css";
 import Zoom from "./Zoom";
-// import DownloadPdf from "./DownloadPdf";
 import "@fortawesome/fontawesome-free/css/all.css";
 import SocialMedia from "./SocialMedia";
 import GoogleAds from "./GoogleAds";
@@ -215,7 +214,6 @@ function MyBook(props) {
           <PageCover imageSource="images/innerwheel/lastcover.png"></PageCover>
         </HTMLFlipBook>
         <div className="sidebar">
-          {/* <DownloadPdf pages={pages} /> */}
           <SocialMedia />
         </div>
       </div>
