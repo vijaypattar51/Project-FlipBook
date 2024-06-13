@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useRef } from "react";
+import React, { useState, useEffect, useRef, path } from "react";
 import HTMLFlipBook from "react-pageflip";
 import "../modules/Analytics.js";
 import "../style/Mybook.css";
@@ -25,22 +25,21 @@ const PageCover = React.forwardRef(({ imageSource, children }, ref) => {
 });
 
 const Page = React.forwardRef((props, ref) => {
-  const { backgroundImage } = props;
+  const { backgroundImage, pagebg } = props;
   const pageStyle = {
     backgroundImage: backgroundImage ? `url(${backgroundImage})` : "none",
     width: "100%",
     height: "100%",
   };
-
+  console.log(props);
   return (
     <div className="page" ref={ref} style={pageStyle}>
-      <div className="page-content">
+      <div
+        className="page-content"
+        style={{ backgroundImage: `url(${pagebg})` }}
+      >
         <div className="logo-container">
-          <img
-            className="logo"
-            src="images/innerwheel/heartbeatlogo.png"
-            alt="Logo"
-          />
+          <img className="logo" src={props.logo} alt="logo" />
         </div>
         <div
           className={`${
@@ -170,7 +169,7 @@ function MyBook(props) {
         >
           <img
             className="happy-logo"
-            src="images/innerwheel/happynenapulogo.png"
+            src="images/happynenapulogo.png"
             alt="Happy-Logo"
           />
         </a>
@@ -197,8 +196,8 @@ function MyBook(props) {
           ref={pageFlipRef}
           onFlip={handleFlip}
         >
-          <PageCover imageSource="images/innerwheel/cover.png"></PageCover>
-          {props.pages.map((page, index) => {
+          <PageCover imageSource={props.pages[0].coverimage}></PageCover>
+          {props.pages[0].data.map((page, index) => {
             const Component = React.lazy(() => import(`./${page.component}`));
             return (
               <Page
@@ -206,6 +205,8 @@ function MyBook(props) {
                 subbgimg={page.subbgimg}
                 backgroundImage={page.backgroundImage}
                 key={index}
+                logo={props.pages[0].logo}
+                pagebg={props.pages[0].pagebg}
               >
                 <div id={`page-${index}`}>
                   <React.Suspense fallback={<div>Loading...</div>}>
@@ -215,7 +216,7 @@ function MyBook(props) {
               </Page>
             );
           })}
-          <PageCover imageSource="images/innerwheel/lastcover.png"></PageCover>
+          <PageCover imageSource={props.pages[0].coverimgback}></PageCover>
         </HTMLFlipBook>
         <div className="sidebar">
           <SocialMedia />
