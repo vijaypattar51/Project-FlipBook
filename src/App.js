@@ -44,7 +44,7 @@ const App = () => {
             }
           />
           <Route
-            path="/amoghrmc"
+            path="/assets/amoghrmc"
             element={
               <>
                 <Seo data={objamoghrmc} />
