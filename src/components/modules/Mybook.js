@@ -193,7 +193,7 @@ function MyBook(props) {
           ref={pageFlipRef}
           onFlip={handleFlip}
         >
-          <PageCover imageSource="images/innerwheel/cover1.png"></PageCover>
+          <PageCover imageSource="images/innerwheel/cover2.png"></PageCover>
           {props.pages.map((page, index) => {
             const Component = React.lazy(() => import(`./${page.component}`));
             return (
