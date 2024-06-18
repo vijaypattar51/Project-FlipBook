@@ -1,13 +1,11 @@
-import React, { useState, useEffect, useRef, path } from "react";
+import React, { useState, useEffect, useRef } from "react";
 import HTMLFlipBook from "react-pageflip";
 import "../modules/Analytics.js";
 import "../style/Mybook.css";
 import Zoom from "./Zoom";
 import "@fortawesome/fontawesome-free/css/all.css";
 import SocialMedia from "./SocialMedia";
-import GoogleAds from "./GoogleAds";
 import Seo from "../global/Seo";
-import Siteconfig from "../data/Siteconfig.json";
 
 const PageCover = React.forwardRef(({ imageSource, children }, ref) => {
   return (
@@ -31,7 +29,6 @@ const Page = React.forwardRef((props, ref) => {
     width: "100%",
     height: "100%",
   };
-  console.log(props);
   return (
     <div className="page" ref={ref} style={pageStyle}>
       <div
@@ -66,7 +63,6 @@ function MyBook(props) {
   const [pages, setPages] = useState([]);
   const pageFlipRef = useRef(null);
   const [zoomLevel, setZoomLevel] = useState(1);
-  const [showAds, setShowAds] = useState(false); // Define showAds state
 
   useEffect(() => {
     setPages(props.pages);
@@ -112,22 +108,10 @@ function MyBook(props) {
   }, [props.pages]);
 
   useEffect(() => {
-    // Fetch showAds from Siteconfig
-    const currentSiteConfig = Siteconfig.sites.find(
-      (site) => site.routePath === props.routePath
-    ); // Assuming routePath is passed as a prop
-    if (currentSiteConfig) {
-      setShowAds(currentSiteConfig.showAds);
-    } else {
-      console.error(
-        `Site configuration not found for routePath: ${props.routePath}`
-      );
-    }
-
     if (window.screen.width <= 767) {
       setZoomLevel(0.8);
     }
-  }, [props.routePath]);
+  }, []);
 
   const scrollToPageFromHash = () => {
     const hash = window.location.hash;
@@ -196,8 +180,8 @@ function MyBook(props) {
           ref={pageFlipRef}
           onFlip={handleFlip}
         >
-          <PageCover imageSource={props.pages[0].coverimage}></PageCover>
-          {props.pages[0].data.map((page, index) => {
+          <PageCover imageSource={props.pages.coverimage}></PageCover>
+          {props.pages.data.map((page, index) => {
             const Component = React.lazy(() => import(`./${page.component}`));
             return (
               <Page
@@ -205,8 +189,8 @@ function MyBook(props) {
                 subbgimg={page.subbgimg}
                 backgroundImage={page.backgroundImage}
                 key={index}
-                logo={props.pages[0].logo}
-                pagebg={props.pages[0].pagebg}
+                logo={props.pages.logo}
+                pagebg={props.pages.pagebg}
               >
                 <div id={`page-${index}`}>
                   <React.Suspense fallback={<div>Loading...</div>}>
@@ -216,17 +200,12 @@ function MyBook(props) {
               </Page>
             );
           })}
-          <PageCover imageSource={props.pages[0].coverimgback}></PageCover>
+          <PageCover imageSource={props.pages.coverimgback}></PageCover>
         </HTMLFlipBook>
         <div className="sidebar">
           <SocialMedia />
         </div>
       </div>
-      {showAds && (
-        <div className="ads-container">
-          <GoogleAds />
-        </div>
-      )}
     </div>
   );
 }

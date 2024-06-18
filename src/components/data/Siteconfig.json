@@ -11,8 +11,7 @@
       },
       "jsonData": [
         "./components/data/innerWheel.json",
-        "./components/data/innerWheel01.json",
-        "./components/data/innerWheel02.json"
+        "./components/data/innerWheel01.json"
       ],
       "showAds": false
     },

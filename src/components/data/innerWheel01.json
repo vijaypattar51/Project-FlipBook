@@ -1,10 +1,10 @@
 [
   {
     "sitename": "innerwheel",
-    "path": "",
-    "coverimage": "",
+    "coverimage": "images/innerwheel/cover.png",
     "logo": "images/innerwheel/heartbeatlogo.png",
-    "pagebg": "",
+    "coverimgback": "images/innerwheel/lastcover.png",
+    "pagebg": "images/innerwheel/pagebg.png",
     "data": [
       {
         "pageNumber": "214",

@@ -3,7 +3,7 @@ import "./App.css";
 import MyBook from "./components/modules/Mybook";
 import Seo from "./components/global/Seo";
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
-import Siteconfig from "../src/components/data/Siteconfig.json";
+import Siteconfig from "./components/data/Siteconfig.json";
 
 // Mock GoogleAds component for demonstration
 const GoogleAds = () => <div>Google Ads</div>;
@@ -26,7 +26,21 @@ const App = () => {
           return { ...site, jsonData: jsonData.flat() };
         })
       );
-      setSiteData(sitesWithData);
+      let newArray = sitesWithData.map((ele) => {
+        let data = [];
+        let obj = {};
+        ele.jsonData.forEach((jd, i) => {
+          data.push(...jd.data);
+          if (i === ele.jsonData.length - 1) {
+            obj = { ...jd, data: [...data] };
+          }
+        });
+        return { ...ele, jsonData: obj };
+      });
+      console.log(newArray);
+      //  setSiteData([...newArray]);
+      // console.log(sitesWithData);
+      setSiteData(newArray);
     };
 
     fetchSiteData();
@@ -43,8 +57,14 @@ const App = () => {
               element={
                 <>
                   <Seo data={site.objSeo} />
-                  {site.showAds && <GoogleAds />}
-                  <MyBook pages={site.jsonData} />
+                  <div className="content-wrapper">
+                    <MyBook pages={site.jsonData} />
+                    {site.showAds && (
+                      <div className="ads-container">
+                        <GoogleAds />
+                      </div>
+                    )}
+                  </div>
                 </>
               }
             />
