@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from "react";
+import React, { useState } from "react";
 import {
   FaEnvelope,
   FaFacebookF,
@@ -8,29 +8,15 @@ import {
   FaArrowCircleLeft,
 } from "react-icons/fa";
 import "../style/SocialMedia.css";
-import Siteconfig from "../data/Siteconfig.json"; // Adjust the path as necessary
 
-const SocialMedia = () => {
+const SocialMedia = ({ site }) => {
   const [showShareOptions, setShowShareOptions] = useState(false);
-  const [pageTitle, setPageTitle] = useState("this page");
-  const [currentSite, setCurrentSite] = useState(null);
-
-  useEffect(() => {
-    const pathname = window.location.pathname;
-    const matchedSite = Siteconfig.sites.find((site) =>
-      pathname.includes(site.routePath)
-    );
-    if (matchedSite) {
-      setCurrentSite(matchedSite);
-      setPageTitle(matchedSite.siteName);
-    }
-  }, []);
 
   const shareViaEmail = () => {
-    if (!currentSite || !currentSite.emailContent) return;
+    if (!site || !site.emailContent) return;
     const url = window.location.href;
-    const subject = encodeURIComponent(currentSite.emailContent.subject);
-    const body = encodeURIComponent(`${currentSite.emailContent.body} ${url}`);
+    const subject = encodeURIComponent(site.emailContent.subject);
+    const body = encodeURIComponent(`${site.emailContent.body} ${url}`);
 
     console.log("Email Subject:", subject);
     console.log("Email Body:", body);
@@ -41,14 +27,14 @@ const SocialMedia = () => {
   const shareOnWhatsApp = () => {
     console.log("Attempting to share on WhatsApp...");
 
-    if (!currentSite) {
+    if (!site) {
       console.log("Current site not set.");
       return;
     }
 
     const url = window.location.href;
     const message = encodeURIComponent(
-      `Experience the joy of discovery with ${pageTitle}, brought to you by HappyNapu. Explore the wonder within every page, and share the magic with friends! ${url}`
+      `Experience the joy of discovery with ${site.siteName}, brought to you by Happy Nenapu . Explore the wonder within every page, and share the magic with friends! ${url}`
     );
 
     console.log("WhatsApp Message:", message);
@@ -84,26 +70,20 @@ const SocialMedia = () => {
   };
 
   const backToIndex = () => {
-    if (currentSite && currentSite.backToIndexLink) {
-      console.log("Back to Index Link:", currentSite.backToIndexLink);
-      window.location.href = currentSite.backToIndexLink;
+    if (site && site.backToIndexLink) {
+      console.log("Back to Index Link:", site.backToIndexLink);
+      window.location.href = site.backToIndexLink;
     }
   };
+
   return (
     <div className="social-media-share">
-      <button
-        className="back-to-index"
-        onClick={backToIndex}
-        title={`Go Back to ${pageTitle} Index`}
-      >
-        <FaArrowCircleLeft size={24} />
-      </button>
       <button
         className="share-button"
         onClick={toggleShareOptions}
         title="Share Link"
       >
-        <FaShareAlt size={24} />
+        <FaShareAlt size={20} />
       </button>
       <div className={`share-options ${showShareOptions ? "show" : ""}`}>
         <button
@@ -111,30 +91,37 @@ const SocialMedia = () => {
           onClick={shareViaEmail}
           title="Share via Email"
         >
-          <FaEnvelope size={24} />
+          <FaEnvelope size={20} />
         </button>
         <button
           className="share-option facebook"
           onClick={shareOnFacebook}
           title="Share on Facebook"
         >
-          <FaFacebookF size={24} />
+          <FaFacebookF size={20} />
         </button>
         <button
           className="share-option whatsapp"
           onClick={shareOnWhatsApp}
           title="Share on WhatsApp"
         >
-          <FaWhatsapp size={24} />
+          <FaWhatsapp size={20} />
         </button>
         <button
           className="share-option copy"
           onClick={copyLinkToClipboard}
           title="Copy Link"
         >
-          <FaCopy size={24} />
+          <FaCopy size={20} />
         </button>
       </div>
+      <button
+        className="back-to-index rounded-icon "
+        onClick={backToIndex}
+        title="Go Back to Index"
+      >
+        <FaArrowCircleLeft size={20} />
+      </button>
     </div>
   );
 };

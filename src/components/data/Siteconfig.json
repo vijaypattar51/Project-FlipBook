@@ -2,7 +2,7 @@
   "sites": [
     {
       "siteName": "Inner Wheel District 317",
-      "routePath": "/assets/innerWheel",
+      "routePath": "/assets/innerwheeldistrict317",
       "objSeo": {
         "title": "HappyNenapu - Inner wheel district 317",
         "keywords": "digital flipbook, happy nenapu, digital diary, memories, Inner wheel district 317",
@@ -18,7 +18,7 @@
         "subject": "Check out this Inner Wheel District 317",
         "body": "Experience the joy of discovery with Inner Wheel District 317, brought to you by HappyNapu. Explore the wonder within every page, and share the magic with friends!"
       },
-      "backToIndexLink": "https://happynenapu.com/assets/innerwheel#page-5"
+      "backToIndexLink": "/assets/innerwheel#page-6"
     },
     {
       "siteName": "Amogh RMC",
@@ -35,7 +35,7 @@
         "subject": "Check out this Amogh RMC",
         "body": "Experience the joy of discovery with Amogh RMC, brought to you by HappyNapu. Explore the wonder within every page, and share the magic with friends!"
       },
-      "backToIndexLink": "https://happynenapu.com/assets/amoghrmc#page-5"
+      "backToIndexLink": "/assets/amoghrmc#page-1"
     }
   ]
 }
