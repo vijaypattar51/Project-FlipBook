@@ -1,4 +1,6 @@
 .social-media-share {
+  display: flex;
+  flex-direction: column;
   position: fixed;
   right: 20px;
   top: 85%;
@@ -36,8 +38,8 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  width: 40px;
-  height: 40px;
+  width: 30px;
+  height: 30px;
   border-radius: 50%;
   color: #fff;
   transition: background-color 0.3s, transform 0.3s;
@@ -63,8 +65,32 @@
   background-color: #000;
 }
 
+.back-to-index {
+  position: relative;
+  z-index: 1;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  margin-bottom: 10px;
+}
+
+.rounded-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  top: 5px;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: #0a0a0a;
+  color: #fff; /* Makes the button round */
+}
+
 @media (max-width: 767px) {
   .social-media-share {
+    display: flex;
+    flex-direction: row-reverse;
     left: 10px;
     bottom: 20px;
     top: auto;

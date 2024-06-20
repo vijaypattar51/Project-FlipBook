@@ -4,7 +4,6 @@ import "../modules/Analytics.js";
 import "../style/Mybook.css";
 import Zoom from "./Zoom";
 import "@fortawesome/fontawesome-free/css/all.css";
-import SocialMedia from "./SocialMedia";
 import Seo from "../global/Seo";
 
 const PageCover = React.forwardRef(({ imageSource, children }, ref) => {
@@ -202,9 +201,6 @@ function MyBook(props) {
           })}
           <PageCover imageSource={props.pages.coverimgback}></PageCover>
         </HTMLFlipBook>
-        <div className="sidebar">
-          <SocialMedia />
-        </div>
       </div>
     </div>
   );

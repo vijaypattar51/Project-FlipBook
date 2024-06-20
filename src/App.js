@@ -2,6 +2,7 @@ import React, { useEffect, useState } from "react";
 import "./App.css";
 import MyBook from "./components/modules/Mybook";
 import Seo from "./components/global/Seo";
+import SocialMedia from "./components/modules/SocialMedia";
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import Siteconfig from "./components/data/Siteconfig.json";
 
@@ -38,8 +39,6 @@ const App = () => {
         return { ...ele, jsonData: obj };
       });
       console.log(newArray);
-      //  setSiteData([...newArray]);
-      // console.log(sitesWithData);
       setSiteData(newArray);
     };
 
@@ -64,6 +63,7 @@ const App = () => {
                         <GoogleAds />
                       </div>
                     )}
+                    <SocialMedia site={site} /> {/* Pass site data as prop */}
                   </div>
                 </>
               }
