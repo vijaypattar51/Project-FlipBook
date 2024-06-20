@@ -63,7 +63,7 @@ const App = () => {
                         <GoogleAds />
                       </div>
                     )}
-                    <SocialMedia site={site} /> {/* Pass site data as prop */}
+                    <SocialMedia site={site} />
                   </div>
                 </>
               }

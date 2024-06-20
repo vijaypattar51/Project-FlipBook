@@ -84,7 +84,7 @@
   height: 30px;
   border-radius: 50%;
   background-color: #0a0a0a;
-  color: #fff; /* Makes the button round */
+  color: #fff;
 }
 
 @media (max-width: 767px) {
