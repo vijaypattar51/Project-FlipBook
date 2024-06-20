@@ -5,7 +5,7 @@
     "logo": "images/innerwheel/heartbeatlogo.png",
     "coverimgback": "images/innerwheel/lastcover.png",
     "pagebg": "images/innerwheel/pagebg.png",
-    "data": [
+    "data":  [
       {
         "pageNumber": "226",
         "component": "ChapterTitle",
@@ -35,15 +35,15 @@
             },
             {
               "role": "Secretary",
-              "name": "Sunita Sachin Desai",
-              "email": "sunita12345desai@gmail.com",
-              "phone": "7899089281"
+              "name": "Vaishali Mathapati",
+              "email": "vaishalimathapatimathapati@gmail.com",
+              "phone": "8095068192"
             },
             {
               "role": "Treasurer",
-              "name": "Mrs Smt.Roopali Mopagar",
-              "email": "rupamopagar@gmail.com",
-              "phone": "9019079803"
+              "name": "Mrs. Sunita Sachin Desai",
+              "email": "sunita12345desai@gmail.com",
+              "phone": "7899089281"
             },
             {
               "role": "ISO",
@@ -163,10 +163,7 @@
             { "label": "Charter Number", "value": "5432" },
             { "label": "Date of formation", "value": "8th September 2006" },
             { "label": "Date of registration", "value": "10th January 2007" },
-            {
-              "label": "District chairman",
-              "value": "Mrs. Sheelavati Venkatesh"
-            },
+            { "label": "District chairman", "value": "Mrs. Sheelavati Venkatesh" },
             { "label": "Charter president", "value": "Mrs. Shobha Kulkarni" },
             { "label": "Members as on 30-4-24", "value": "25" }
           ],
@@ -593,10 +590,7 @@
             { "label": "Date of formation", "value": "11th November 2021" },
             { "label": "Date of registration", "value": "11th January 2022" },
             { "label": "District chairman", "value": "Mrs. Ratna Behre" },
-            {
-              "label": "Charter president",
-              "value": "Mrs. Sandhyarani Deshpande"
-            },
+            { "label": "Charter president", "value": "Mrs. Sandhyarani Deshpande" },
             { "label": "Members as on 30-4-24", "value": "20" }
           ],
           "presidents": [
@@ -924,14 +918,8 @@
             { "label": "Charter Number", "value": "5438" },
             { "label": "Date of formation", "value": "26th October 2006" },
             { "label": "Date of registration", "value": "26th January 2007" },
-            {
-              "label": "District chairman",
-              "value": "Mrs. Sheelavati Venkatesh"
-            },
-            {
-              "label": "Charter president",
-              "value": "Mrs. Sarala Kappalaguddi"
-            },
+            { "label": "District chairman", "value": "Mrs. Sheelavati Venkatesh" },
+            { "label": "Charter president", "value": "Mrs. Sarala Kappalaguddi" },
             { "label": "Members as on 30-4-24", "value": "43" }
           ],
           "presidents": [
@@ -1120,7 +1108,7 @@
             { "label": "Date of registration", "value": "1st march" },
             { "label": "District chairman", "value": "-" },
             { "label": "Charter president", "value": " Kamala Lyengar" },
-            { "label": "Members as on 30-4-24", "value": "114" }
+            { "label": "Members as on 30-4-24", "value": "119" }
           ],
           "presidents": [
             {
@@ -1151,7 +1139,7 @@
               "role": "Editor",
               "name": "Mrs.Rekha Odugoudar ",
               "email": "odugoudarrekha@gmail.com ",
-              "phone": "953817552 "
+              "phone": "9538175552"
             }
           ]
         }
@@ -1190,9 +1178,9 @@
             },
             {
               "role": "ISO",
-              "name": "Mrs.Jyotsna Patil",
-              "email": "mihikajoy1970@gmail.com",
-              "phone": "8055903063"
+              "name": "Mrs.Kalpana B Soppimath",
+              "email": "kalpanabsoppimath@gmail.com",
+              "phone": "9449571064"
             },
             {
               "role": "Editor",
@@ -1297,7 +1285,7 @@
           ]
         }
       },
-
+    
       {
         "pageNumber": "254",
         "component": "Clubofficial",
@@ -1308,10 +1296,7 @@
             { "label": "Date of formation", "value": "9th March 2009" },
             { "label": "Date of registration", "value": "31st March 2009" },
             { "label": "District chairman", "value": "Mrs. Radika Gokhale" },
-            {
-              "label": "Charter president",
-              "value": "Mrs. Sindhuja Venkatesh"
-            },
+            { "label": "Charter president", "value": "Mrs. Sindhuja Venkatesh" },
             { "label": "Members as on 30-4-24", "value": "95" }
           ],
           "presidents": [
@@ -1458,9 +1443,9 @@
           "presidents": [
             {
               "role": "President",
-              "name": "Mrs.Dr.Shivaleela Dhotrad",
-              "email": "dr.dhotrad@gmail.com ",
-              "phone": "9343109693 "
+              "name": "Mrs.Dr. Ujwala Patil",
+              "email": "ujwalapatil@kletech.ac.in",
+              "phone": "8971193624"
             },
             {
               "role": "Secretary",
@@ -1470,15 +1455,15 @@
             },
             {
               "role": "Treasurer",
-              "name": "Mrs.Sarvamangala Surkod",
-              "email": "savinaya@gmail.com",
-              "phone": "9482058174"
+              "name": "Mrs.Sarvamangala Surakod",
+              "email": "savinaya68@gmail.com",
+              "phone": "8217425876"
             },
             {
               "role": "ISO",
-              "name": "Mrs.Jyoti Desai",
-              "email": "jyotidesai21@gmail.com ",
-              "phone": "9448103458 "
+              "name": "Mrs.Jyothi K Desai",
+              "email": "jyothidesai21@gmail.com",
+              "phone": "9448103458"
             },
             {
               "role": "Editor",
@@ -1593,10 +1578,7 @@
             { "label": "Date of formation", "value": "26-06-2023" },
             { "label": "Date of registration", "value": "19-09-2023" },
             { "label": "District chairman", "value": "" },
-            {
-              "label": "Charter president",
-              "value": "Mrs.Vaishali Ajit Bhosale"
-            },
+            { "label": "Charter president", "value": "Mrs.Vaishali Ajit Bhosale" },
             { "label": "Members as on 30-4-24", "value": "19" }
           ],
           "presidents": [
@@ -1734,8 +1716,8 @@
           "name": "IWC JAYSINGPUR HERITAGE",
           "tableData": [
             { "label": "Charter Number", "value": "6258" },
-            { "label": "Date of formation", "value": "28TH May 2015" },
-            { "label": "Date of registration", "value": "1st August 2015" },
+            { "label": "Date of formation", "value": "23TH Feb 2015" },
+            { "label": "Date of registration", "value": "28TH May 2015" },
             { "label": "District chairman", "value": "Mrs.Prema Gulgoudar" },
             { "label": "Charter president", "value": "Yogita Sanikop" },
             { "label": "Members as on 30-4-24", "value": "34" }
@@ -1755,7 +1737,7 @@
             },
             {
               "role": "Treasurer",
-              "name": "Mrs.Ashwini Swapnil Patil ",
+              "name": "Mrs.Dr Ashwini Swapnil Patil ",
               "email": "iwcjaysingpurheritage@gmail.com",
               "phone": "7798631179"
             },
@@ -1803,7 +1785,7 @@
             {
               "role": "Treasurer",
               "name": "Mrs.Deepa Naik",
-              "email": "deepan985@gmail.com",
+              "email": "deepasn985@gmail.com",
               "phone": "9731698056"
             },
             {
@@ -1830,10 +1812,7 @@
             { "label": "Charter Number", "value": "8232" },
             { "label": "Date of formation", "value": "30th July 2022" },
             { "label": "Date of registration", "value": "15th September 2022" },
-            {
-              "label": "District chairman",
-              "value": "Mrs. Mahananda Chandargi"
-            },
+            { "label": "District chairman", "value": "Mrs. Mahananda Chandargi" },
             { "label": "Charter president", "value": "Mrs. Shilpa Adayantaya" },
             { "label": "Members as on 30-4-23", "value": "29" }
           ],
@@ -1887,7 +1866,7 @@
           "presidents": [
             {
               "role": "President",
-              "name": "Mrs. Manisha Jagadish Chavan",
+              "name": "Mrs. Manisha J Chavan",
               "email": "chavan.manisha4@gmail.com",
               "phone": "9822216610"
             },
@@ -1911,7 +1890,7 @@
             },
             {
               "role": "Editor",
-              "name": "Mrs. Jyoti Reddy",
+              "name": "Jyoti Reddy",
               "email": "jyoti.kuberi.cbe@gmail.com",
               "phone": "8600644588"
             }
@@ -2068,10 +2047,7 @@
             { "label": "Charter Number", "value": "5472" },
             { "label": "Date of formation", "value": "13th February 1996" },
             { "label": "Date of registration", "value": "17th April 1996" },
-            {
-              "label": "District chairman",
-              "value": "Mrs.Aparna Sahasrabhudh"
-            },
+            { "label": "District chairman", "value": "Mrs.Aparna Sahasrabhudh" },
             { "label": "Charter president", "value": "Dr.Sayail Prabhu" },
             { "label": "Members as on 30-4-24", "value": "34" }
           ],
@@ -2166,18 +2142,15 @@
             { "label": "Date of formation", "value": "10th October 2019" },
             { "label": "Date of registration", "value": "30th January 2020" },
             { "label": "District chairman", "value": "Mrs.Nanda Zadbuke" },
-            {
-              "label": "Charter president",
-              "value": "Mrs.Alka Shirish Chaudhari"
-            },
+            { "label": "Charter president", "value": "Mrs.Alka Shirish Chaudhari" },
             { "label": "Members as on 30-4-24", "value": "18" }
           ],
           "presidents": [
             {
               "role": "President",
-              "name": "Mrs.Alka Shirish Chaudhari",
-              "email": "chaudharialka29@gmail.com",
-              "phone": "9175171548"
+              "name": "Mrs.Sushmita v. Patil",
+              "email": "patilsushmita251079@gmail.com",
+              "phone": "7775972441"
             },
             {
               "role": "Secretary",
@@ -2240,15 +2213,15 @@
             },
             {
               "role": "ISO",
-              "name": "Mrs.Supriya M. Tar",
+              "name": "Mrs.Supriya Tar",
               "email": "supriyatar@gmail.com",
-              "phone": "9822639988/9359466214"
+              "phone": "9422639989"
             },
             {
               "role": "Editor",
-              "name": "Mrs.Dr.Kajal paresh Rivankar",
+              "name": "Mrs.Dr. Kajal Rivankar",
               "email": "kajalk1786@gmail.com  ",
-              "phone": "942068697"
+              "phone": "9420686397"
             }
           ]
         }
@@ -2276,7 +2249,7 @@
             {
               "role": "Secretary",
               "name": "Mrs.Sonal Kakodakar",
-              "email": "creativegoa@gmail.com",
+              "email": "sonalk16@gmail.com",
               "phone": "9420685276"
             },
             {
@@ -2306,7 +2279,7 @@
         "data": {
           "name": "IWC MHAPSA ELITE",
           "tableData": [
-            { "label": "Charter Number", "value": "4324" },
+            { "label": "Charter Number", "value": "6721" },
             { "label": "Date of formation", "value": "8th March 2019" },
             { "label": "Date of registration", "value": "14th March 2019" },
             { "label": "District chairman", "value": "Dr. Vanita Talaulikar" },
@@ -2489,7 +2462,7 @@
           ]
         }
       },
-
+    
       {
         "pageNumber": "279",
         "component": "Clubofficial",
@@ -2508,7 +2481,7 @@
               "role": "President",
               "name": "Mrs.Sujata S Kori",
               "email": "sujatakori72@gmail.com ",
-              "phone": "9900149415"
+              "phone": "9481216123"
             },
             {
               "role": "Secretary",
@@ -2641,7 +2614,7 @@
             { "label": "Date of formation", "value": "15th December 1974" },
             { "label": "Date of registration", "value": "27th February 1975" },
             { "label": "District chairman", "value": "Mrs.Kamala Iyengar" },
-            { "label": "Charter president", "value": "Mrs.Indu Mehta" },
+            { "label": "Charter president", "value": "Mrs.Indumati Mehta" },
             { "label": "Members as on 30-4-24", "value": "52" }
           ],
           "presidents": [
@@ -2757,7 +2730,7 @@
               "email": "salkarsunita@gmail.com",
               "phone": "9822216761"
             },
-
+    
             {
               "role": "ISO",
               "name": "Mrs. Pooja R Kunde",
@@ -2783,10 +2756,7 @@
             { "label": "Date of formation", "value": "6th July 1981" },
             { "label": "Date of registration", "value": "8th October 1981" },
             { "label": "District chairman", "value": "Yashomati Desai" },
-            {
-              "label": "Charter president",
-              "value": "Late Maria Alice Shirsat"
-            },
+            { "label": "Charter president", "value": "Late Maria Alice Shirsat" },
             { "label": "Members as on 30-4-23", "value": "33" }
           ],
           "presidents": [
@@ -2827,7 +2797,7 @@
         "pageNumber": "286",
         "component": "Clubofficial",
         "data": {
-          "name": "IWC PONDA HILL TOWN ",
+          "name": "IWC PONDA HILLTOWN ",
           "tableData": [
             { "label": "Charter Number", "value": "5000" },
             { "label": "Date of formation", "value": "21st August 2000" },
@@ -2840,7 +2810,7 @@
             {
               "role": "President",
               "name": "Mrs. Nandini Kanabur",
-              "email": "nandiniKannebur22@gmail.com",
+              "email": "nandinikanabur22@gmail.com",
               "phone": "9423060475"
             },
             {
@@ -2863,7 +2833,7 @@
             },
             {
               "role": "Editor",
-              "name": "Mrs. Neha Vinay Kamata",
+              "name": "Mrs. Neha Vinay Kamat",
               "email": "nehavinaykamat@gmail.com",
               "phone": "9850137870"
             }
@@ -2879,10 +2849,7 @@
             { "label": "Charter Number", "value": "8231" },
             { "label": "Date of formation", "value": "10th July 2022" },
             { "label": "Date of registration", "value": "15th September 2022" },
-            {
-              "label": "District chairman",
-              "value": "Mrs. Mahananda Chandargi"
-            },
+            { "label": "District chairman", "value": "Mrs. Mahananda Chandargi" },
             { "label": "Charter president", "value": "Mrs. Deepa Dangi" },
             { "label": "Members as on 30-4-24", "value": "17" }
           ],
@@ -2929,10 +2896,7 @@
             { "label": "Charter Number", "value": "5057" },
             { "label": "Date of formation", "value": "27th September 2001 " },
             { "label": "Date of registration", "value": "4th December 2001" },
-            {
-              "label": "District chairman",
-              "value": "Mrs. Shanta Nimbannavar"
-            },
+            { "label": "District chairman", "value": "Mrs. Shanta Nimbannavar" },
             { "label": "Charter president", "value": "Mrs. Manjula Hireraddi" },
             { "label": "Members as on 30-4-24", "value": "32" }
           ],
@@ -3027,10 +2991,7 @@
             { "label": "Date of formation", "value": "17-04-2024" },
             { "label": "Date of registration", "value": "08-05-2024" },
             { "label": "District chairman", "value": "Vaishali Lokhande" },
-            {
-              "label": "Charter president",
-              "value": "Rtn Dr Swapna Sandeep Kare"
-            },
+            { "label": "Charter president", "value": "Rtn Dr Swapna Sandeep Kare" },
             { "label": "Members as on 30-4-24", "value": "15" }
           ],
           "presidents": [
@@ -3174,10 +3135,7 @@
             { "label": "Date of formation", "value": "8th September 1984" },
             { "label": "Date of registration", "value": "12th November 1984" },
             { "label": "District chairman", "value": "Mrs. Maneck Kapadia" },
-            {
-              "label": "Charter president",
-              "value": "Mrs. Kalpana Avinash Patil"
-            },
+            { "label": "Charter president", "value": "Mrs. Kalpana Avinash Patil" },
             { "label": "Members as on 30-4-24", "value": "33" }
           ],
           "presidents": [
@@ -3318,10 +3276,7 @@
             { "label": "Date of formation", "value": "24th January 1980" },
             { "label": "Date of registration", "value": "9th May 1980" },
             { "label": "District chairman", "value": "Mrs. Padmalata Manvi" },
-            {
-              "label": "Charter president",
-              "value": "Mrs. Padmalata Kaulgekar"
-            },
+            { "label": "Charter president", "value": "Mrs. Padmalata Kaulgekar" },
             { "label": "Members as on 30-4-24", "value": "40" }
           ],
           "presidents": [
@@ -3461,10 +3416,7 @@
             { "label": "Charter Number", "value": "1956" },
             { "label": "Date of formation", "value": "18th August 1975" },
             { "label": "Date of registration", "value": "4th November 1975" },
-            {
-              "label": "District chairman",
-              "value": "Mrs. Anandvalli Somekhar"
-            },
+            { "label": "District chairman", "value": "Mrs. Anandvalli Somekhar" },
             { "label": "Charter president", "value": "Mrs. Rose Maria Peris" },
             { "label": "Members as on 30-4-24", "value": "28" }
           ],
@@ -3550,5 +3502,6 @@
         }
       }
     ]
+    
   }
 ]
