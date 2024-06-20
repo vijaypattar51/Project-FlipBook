@@ -28,9 +28,9 @@ const MapAndCard = () => {
               <Row>
                 <Col className="col-4 p-0 m-0">
                   <ul>
-                    <li className="text-start">New Clubs: 62</li>
-                    <li className="text-start">Total Members: 56,902</li>
-                    <li className="text-start">Total Clubs: 1724</li>
+                    <li className="text-start">New Clubs: 65</li>
+                    <li className="text-start">Total Members: 57,203</li>
+                    <li className="text-start">Total Clubs: 1727</li>
                     <li className="text-start">Districts: 27</li>
                   </ul>
                 </Col>
@@ -45,7 +45,7 @@ const MapAndCard = () => {
                 <Col className="col-4 p-0 m-0">
                   <ul>
                     <li className="text-start">Number of Clubs: 74</li>
-                    <li className="text-start">Number of Members: 3264</li>
+                    <li className="text-start">Number of Members: 5497</li>
                   </ul>
                 </Col>
               </Row>

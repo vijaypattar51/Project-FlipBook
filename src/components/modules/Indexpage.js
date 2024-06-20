@@ -33,7 +33,7 @@ function IndexPage({ imagesrc, tableofcontent, basepath }) {
                       <td style={{ width: "90%" }}>
                         <DynamicLink
                           url={basepath}
-                          pageNumber={ele.pageNo + 6}
+                          pageNumber={ele.pageNo}
                           linkText={ele.subtitle}
                         />
                       </td>
