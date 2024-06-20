@@ -87,13 +87,13 @@
         },
         {
           "role": "ISO",
-          "name": "Mrs. Veene.N.Wagh",
+          "name": "Mrs. Veena.N.Wagh",
           "email": "Veenawagh1234@gmail.com",
           "phone": "9880858570"
         },
         {
           "role": "Editor",
-          "name": "Mrs. Pornima .V.Akkimaradi",
+          "name": "Mrs. Poornima .V.Akkimaradi",
           "email": "poornimaakkimaradi@gmail.com",
           "phone": "8310385545"
         }
@@ -106,12 +106,12 @@
     "data": {
       "name": "BAGALKOT NEW GEN YUVIKA",
       "tableData": [
-        { "label": "Charter Number", "value": "5039" },
+        { "label": "Charter Number", "value": "6897" },
         { "label": "Date of formation", "value": "18th April 2001" },
         { "label": "Date of registration", "value": "18th June 2001" },
-        { "label": "District chairman", "value": "Dr.Shanta Nimbannavar" },
-        { "label": "Charter president", "value": "Mrs.Revati Huligal" },
-        { "label": "Members as on 30-4-24", "value": "15" }
+        { "label": "District chairman", "value": "Dr.Jyoti Patil" },
+        { "label": "Charter president", "value": "Miss. Komal Arabbi" },
+        { "label": "Members as on 30-4-24", "value": "20" }
       ],
       "presidents": [
         {
@@ -677,7 +677,7 @@
         { "label": "Date of formation", "value": "23rd October 1993" },
         { "label": "Date of registration", "value": "26th January 1994" },
         { "label": "District chairman", "value": "Mrs. Beena Bagadiya" },
-        { "label": "Charter president", "value": "Mrs. Soniya Prabhudesai" },
+        { "label": "Charter president", "value": "Mrs. Lata Kurchadkar" },
         { "label": "Members as on 30-4-24", "value": "25" }
       ],
       "presidents": [
@@ -877,7 +877,7 @@
         },
         {
           "role": "Secretary",
-          "name": "Mrs.Rani Chandavari ",
+          "name": "Mrs. Er Rani R Chandavari",
           "email": "chandavarirani@gmail.com ",
           "phone": "9900172601"
         },
@@ -885,7 +885,7 @@
           "role": "Treasurer",
           "name": "Mrs.Mangala.R. Nalatwadamath.",
           "email": "mangalarn36@gmail.com",
-          "phone": "739222263"
+          "phone": "9739222263"
         },
         {
           "role": "ISO",
@@ -953,7 +953,7 @@
     "pageNumber": "247",
     "component": "Clubofficial",
     "data": {
-      "name": "IWC GULEDGUD",
+      "name": "IWC GULEDGUDD",
       "tableData": [
         { "label": "Charter Number", "value": "8460" },
         { "label": "Date of formation", "value": "14-03-2024" },
@@ -1207,13 +1207,13 @@
         {
           "role": "Secretary",
           "name": "Mrs.Shailaja Sriram Bagade",
-          "email": "bagadeshaila@gmail.com",
+          "email": "bagadeshailaja@gmail.com",
           "phone": "9880284142 "
         },
         {
           "role": "Treasurer",
           "name": "Mrs.Archana Tiwari ",
-          "email": "archanatiwari23@gmail.com ",
+          "email": "archanartiwari23@gmail.com",
           "phone": "9886240500 "
         },
         {
@@ -1224,9 +1224,9 @@
         },
         {
           "role": "Editor",
-          "name": "Mrs.Jyoti N Nadakatti ",
+          "name": "Mrs.Jyothi N Nadakatti ",
           "email": "jyothin2016@gmail.com ",
-          "phone": "9449345350"
+          "phone": "9110686972"
         }
       ]
     }
@@ -1247,31 +1247,31 @@
       "presidents": [
         {
           "role": "President",
-          "name": "Mrs.Disha Panchal ",
+          "name": "Miss.Disha Panchal ",
           "email": "dishapanchal1299@gmail.com",
           "phone": "9591574444"
         },
         {
           "role": "Secretary",
-          "name": "Mrs.Sneha Kalburgi",
+          "name": "Miss.Sneha K",
           "email": "snehakalburgi321@gmail.com",
           "phone": "8296274934"
         },
         {
           "role": "Treasure",
-          "name": "Mrs.Varshitha Mehta",
+          "name": "Mrs. Varshitha",
           "email": "varshithasjain10@gmail.com",
           "phone": "9482423612"
         },
         {
           "role": "ISO",
-          "name": "Mrs.Shreya Bhurat",
+          "name": "Miss.Shreya Bhurat",
           "email": "shreyabhurat369@gmail.com",
           "phone": "7411548296"
         },
         {
           "role": "Editor",
-          "name": "Mrs. Roma Mudhol ",
+          "name": "Miss. Roma Mudhol ",
           "email": "hlfromamudhol@gmail.com",
           "phone": "9611981605"
         }
@@ -1677,9 +1677,9 @@
         },
         {
           "role": "Secretary",
-          "name": "Mrs.Madhavi Piyush Kothawade",
-          "email": "madhaviraddewadgi@gmail.com",
-          "phone": "7709799270"
+          "name": "Mrs.Neelam Ajit Kumar Birnale",
+          "email": "neelambirnale@gmail.com",
+          "phone": "9422518266"
         },
         {
           "role": "Treasurer",
@@ -1906,13 +1906,13 @@
       "presidents": [
         {
           "role": "President",
-          "name": "Mrs.Mrinall Shinde",
+          "name": "Miss. Mrinal Shinde",
           "email": "mrunalshinde2727@gmail.com",
           "phone": "8390369999"
         },
         {
           "role": "Secretary",
-          "name": "Mrs.Mayuri Pranil Mahagaonkar",
+          "name": "Mrs.Mayuri Shivtej Desai Mahagaonkar",
           "email": "mayurimahagaonkar16@gmail.com",
           "phone": "9611670023"
         },
