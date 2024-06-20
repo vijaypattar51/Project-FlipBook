@@ -5,7 +5,6 @@ import "../style/Mybook.css";
 import Zoom from "./Zoom";
 import "@fortawesome/fontawesome-free/css/all.css";
 import SocialMedia from "./SocialMedia";
-import GoogleAds from "./GoogleAds";
 import Seo from "../global/Seo";
 
 const PageCover = React.forwardRef(({ imageSource, children }, ref) => {
@@ -24,22 +23,20 @@ const PageCover = React.forwardRef(({ imageSource, children }, ref) => {
 });
 
 const Page = React.forwardRef((props, ref) => {
-  const { backgroundImage } = props;
+  const { backgroundImage, pagebg } = props;
   const pageStyle = {
     backgroundImage: backgroundImage ? `url(${backgroundImage})` : "none",
     width: "100%",
     height: "100%",
   };
-
   return (
     <div className="page" ref={ref} style={pageStyle}>
-      <div className="page-content">
+      <div
+        className="page-content"
+        style={{ backgroundImage: `url(${pagebg})` }}
+      >
         <div className="logo-container">
-          <img
-            className="logo"
-            src="images/innerwheel/heartbeatlogo.png"
-            alt="Logo"
-          />
+          <img className="logo" src={props.logo} alt="logo" />
         </div>
         <div
           className={`${
@@ -66,7 +63,6 @@ function MyBook(props) {
   const [pages, setPages] = useState([]);
   const pageFlipRef = useRef(null);
   const [zoomLevel, setZoomLevel] = useState(1);
-  const [showAds, setShowAds] = useState(false); // Define showAds state
 
   useEffect(() => {
     setPages(props.pages);
@@ -112,15 +108,6 @@ function MyBook(props) {
   }, [props.pages]);
 
   useEffect(() => {
-    // Fetch showAds from config.json
-    fetch("/assets/config.json")
-      .then((response) => response.json())
-      .then((config) => {
-        setShowAds(config.showAds);
-      })
-      .catch((error) => {
-        console.error("Failed to load the configuration:", error);
-      });
     if (window.screen.width <= 767) {
       setZoomLevel(0.8);
     }
@@ -166,7 +153,7 @@ function MyBook(props) {
         >
           <img
             className="happy-logo"
-            src="images/innerwheel/happynenapulogo.png"
+            src="images/happynenapulogo.png"
             alt="Happy-Logo"
           />
         </a>
@@ -193,8 +180,8 @@ function MyBook(props) {
           ref={pageFlipRef}
           onFlip={handleFlip}
         >
-          <PageCover imageSource="images/innerwheel/cover2.png"></PageCover>
-          {props.pages.map((page, index) => {
+          <PageCover imageSource={props.pages.coverimage}></PageCover>
+          {props.pages.data.map((page, index) => {
             const Component = React.lazy(() => import(`./${page.component}`));
             return (
               <Page
@@ -202,6 +189,8 @@ function MyBook(props) {
                 subbgimg={page.subbgimg}
                 backgroundImage={page.backgroundImage}
                 key={index}
+                logo={props.pages.logo}
+                pagebg={props.pages.pagebg}
               >
                 <div id={`page-${index}`}>
                   <React.Suspense fallback={<div>Loading...</div>}>
@@ -211,17 +200,12 @@ function MyBook(props) {
               </Page>
             );
           })}
-          <PageCover imageSource="images/innerwheel/lastcover.png"></PageCover>
+          <PageCover imageSource={props.pages.coverimgback}></PageCover>
         </HTMLFlipBook>
         <div className="sidebar">
           <SocialMedia />
         </div>
       </div>
-      {showAds && (
-        <div className="ads-container">
-          <GoogleAds />
-        </div>
-      )}
     </div>
   );
 }
