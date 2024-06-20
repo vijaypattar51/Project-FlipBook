@@ -11,10 +11,14 @@
       },
       "jsonData": [
         "./components/data/innerWheel.json",
-        "./components/data/innerWheel01.json",
-        "./components/data/innerWheel02.json"
+        "./components/data/innerWheel01.json"
       ],
-      "showAds": false
+      "showAds": false,
+      "emailContent": {
+        "subject": "Check out this Inner Wheel District 317",
+        "body": "Experience the joy of discovery with Inner Wheel District 317, brought to you by HappyNapu. Explore the wonder within every page, and share the magic with friends!"
+      },
+      "backToIndexLink": "https://happynenapu.com/assets/innerwheel#page-5"
     },
     {
       "siteName": "Amogh RMC",
@@ -26,7 +30,12 @@
         "description": "Provide highest quality concrete and to exceed our customers expectation through excellent service and continuous improvements.Located in Bagalkot area"
       },
       "jsonData": ["./components/data/amoghrmc.json"],
-      "showAds": false
+      "showAds": false,
+      "emailContent": {
+        "subject": "Check out this Amogh RMC",
+        "body": "Experience the joy of discovery with Amogh RMC, brought to you by HappyNapu. Explore the wonder within every page, and share the magic with friends!"
+      },
+      "backToIndexLink": "https://happynenapu.com/assets/amoghrmc#page-5"
     }
   ]
 }

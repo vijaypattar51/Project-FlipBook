@@ -39,15 +39,14 @@
   width: 40px;
   height: 40px;
   border-radius: 50%;
-  color: #fff; /* Icon symbol color */
+  color: #fff;
   transition: background-color 0.3s, transform 0.3s;
 }
 
 .social-media-share .share-options button:hover {
-  transform: scale(1.1); /* Slight zoom effect on hover */
+  transform: scale(1.1);
 }
 
-/* Specific styles for each share option */
 .social-media-share .share-option.email {
   background-color: #d44638;
 }
