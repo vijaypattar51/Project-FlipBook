@@ -1,7 +1,7 @@
 [
   {
     "sitename": "innerwheel",
-    "coverimage": "images/innerwheel/cover2.png",
+    "coverimage": "images/innerwheel/cover3.png",
     "logo": "images/innerwheel/heartbeatlogo.png",
     "coverimgback": "images/innerwheel/lastcover.png",
     "pagebg": "images/innerwheel/pagebg.png",
@@ -599,25 +599,25 @@
               "imagesrc": "images/innerwheel/sunitaa.png",
               "line1": "ASSOCIATION PRESIDENT & NATIONAL REPRESENTATIVE",
               "line2": "MRS. SUNITA JAIN (DISTRICT 305) ",
-              "line3": "T-1, T-3, Parikalp Home, A- 37/38, Harishankar Puram,  Gwalior - 474002 (MP), India,+91 9425115409, 9244984451, iwindiasunitajainap@gmail.com"
+              "line3": "T-1, T-3, Parikalp Home, A- 37/38, Harishankar Puram,  Gwalior - 474002 (MP), India, Mob: +91 9425115409, 9244984451, iwindiasunitajainap@gmail.com"
             },
             {
               "imagesrc": "images/innerwheel/jyothiM.png",
               "line1": "ASSOCIATION VICE PRESIDENT & DEPUTY NATIONAL REPRESENTATIVE",
               "line2": " MRS. JYOTI MAHIPAL (DISTRICT 329)",
-              "line3": "PS Astoria, 12 A, Rawdon Street, 8th Floor,  Kolkata - 700017, India , +91 9748414168,jvmahipal329@gmail.com"
+              "line3": "PS Astoria, 12 A, Rawdon Street, 8th Floor,  Kolkata - 700017, India ,Mob: +91 9748414168,jvmahipal329@gmail.com"
             },
             {
               "imagesrc": "images/innerwheel/preetiG.png",
               "line1": "IMMEDIATE PAST ASSOCIATION PRESIDENT",
               "line2": "MRS. PREETI GUGNANI (DISTRICT 301) ",
-              "line3": "399/19, Green Road, Rohtak - 124001, (Haryana), India, +91 9991260000, 7506200000 ,iwindiapreetigugnani@gmail.com, preetigugnani@gmail.com"
+              "line3": "399/19, Green Road, Rohtak - 124001, (Haryana), India,Mob: +91 9991260000, 7506200000 ,iwindiapreetigugnani@gmail.com, preetigugnani@gmail.com"
             },
             {
               "imagesrc": "images/innerwheel/urvashiM.png",
               "line1": "HONORARY ASSOCIATION SECRETARY",
               "line2": "DR. URVASHI MITTAL (DISTRICT 301)",
-              "line3": "Farm 8 - D, Hari Villa, North Drive, DLF Chhatarpur Farms, New Delhi - 110074, India, +91 9873574129, iwurvashi@gmail.com, iwindurvashi@gmail.com "
+              "line3": "Farm 8 - D, Hari Villa, North Drive, DLF Chhatarpur Farms, New Delhi - 110074, India,Mob: +91 9873574129, iwurvashi@gmail.com, iwindurvashi@gmail.com "
             }
           ]
         }
@@ -632,19 +632,19 @@
               "imagesrc": "images/innerwheel/rachan.png",
               "line1": "HONORARY ASSOCIATION TREASURER",
               "line2": "MRS. RACHANA M MALPANI (DISTRICT 313) ",
-              "line3": "Malpani House, IG Road, Sangamner - 422605, District Ahmeadnagar, Maharashtra,+91 9822322164,rachnamalpanidist313@gmail.com"
+              "line3": "Malpani House, IG Road, Sangamner - 422605, District Ahmeadnagar, Maharashtra,Mob: +91 9822322164,rachnamalpanidist313@gmail.com"
             },
             {
               "imagesrc": "images/innerwheel/azhag.png",
               "line1": "ASSOCIATION CCCC",
               "line2": "MRS. AZHAGU ANNAMALAI (DISTRICT 323) ",
-              "line3": "180, Kapaleshwarar Nagar Beach Main Road, Kapaleshwarar Nagar, Neelangarai, Chennai - 600115, India, +91 9381030963 / 9566054020, azhagu.annamalai@gmail.com"
+              "line3": "180, Kapaleshwarar Nagar Beach Main Road, Kapaleshwarar Nagar, Neelangarai, Chennai - 600115, India,Mob: +91 9381030963 / 9566054020, azhagu.annamalai@gmail.com"
             },
             {
               "imagesrc": "images/innerwheel/anita.png",
               "line1": "NATIONAL EDITOR",
               "line2": "MRS. ANITA JAIN (DISTRICT 301) ",
-              "line3": "1104, D-3, D Block, The Pranayam, Sector 82 - 85, Faridabad-121002, (Haryana), India, +91 99110086060,anitajain0308@gmail.com"
+              "line3": "1104, D-3, D Block, The Pranayam, Sector 82 - 85, Faridabad-121002, (Haryana), India,Mob: +91 99110086060,anitajain0308@gmail.com"
             }
           ]
         }
@@ -4353,7 +4353,7 @@
         "component": "EmptyHTMLPage",
         "data": {
           "pageTitle": "",
-          "pageText": "<h5 style='text-align:center;'>General Body Meeting</h5><table><tr><th>Item</th><th>Person Responsible</th></tr> <tr> <td>1. Meeting called to order </td> <td>By President</td> </tr> <tr> <td>2. Inner Wheel Prayer </td> <td>By Secretary</td> </tr> <tr> <td>3. Welcome</td> <td>By President</td> </tr> <tr> <td>4. Apologies/Messages/Condolences if any </td> <td>By Secretary</td> </tr> <tr> <td>5.Reading & Confirmation of the Minutes of the last GB Meeting Proposed by Seconded by Matters arising from the minutes Correspondence Received from Clubs/District </td> <td>By President</td> </tr> <td>6. Association IIW</td> <td>By President</td> </tr> <tr> <td>7.Reports of the club activities of Finance / Fund raising </td> <td>By Treasurer</td> </tr> <tr> <td>8. Correspondence Received By President Info regarding Project planning & execution etc.</td> <td> By President </td> </tr> <tr> <td>9. Any other matters with the permission of the chair Guest lecture/Demonstration etc. Felicitation of the Guest </td> <td></td> </tr> <tr> <td>10.Greetings: Birthday, Wedding Anniversary etc.</td> <td>By President</td> </tr> <tr> <td>11. Lucky Lady Draw</td> <td>By Secretary</td> </tr> <tr> <td>12. Vote of Thanks</td> <td>By Secretary</td> </tr> <tr> <td>13. Meeting adjourned</td> <td>By President</td> </tr> </table>"
+          "pageText": "<h5 style='text-align:center;'>General Body Meeting</h5> <table><tr><th>Item</th><th>Person Responsible</th></tr>                     <tr> <td>1. Meeting called to order </td>                     <td>By President</td> </tr> <tr> <td>2. Inner Wheel Prayer </td>                     <td>By Secretary</td> </tr> <tr> <td>3. Welcome</td> <td>By President</td> </tr>                    <tr> <td>4. Apologies/Messages/Condolences if any </td> <td>By Secretary</td> </tr>                    <tr> <td>5.Reading & Confirmation of the minutes of the last G.B. Meeting <br> Proposed by: <br>Seconded by: </td>                    <td>By Secretary</td> </tr>                     <tr><td>6. Matters arising from the minutes  </td><td>By President</td></tr>                   <tr> <td>7.Correspondence received from Clubs/District/Association/IIW</td> <td>By Secretary</td> </tr>                    <tr> <td>8.Reports of the Club activities of Finance / Fund raising </td> <td>By Treasurer</td> </tr>                     <tr> <td>9. Correspondence received </td> <td> By ISO/Editor </td> </tr>                    <tr> <td>10. Information regarding Project Planning & execution etc.</td> <td> By President </td> </tr>                    <tr> <td>11. Any other matters with the permission of the Chair/Guest lecture/Demonstration etc.  Introduction of Guest Speaker Speech/Demo, etc.Felicitation of the Guest</td> <td>By President </td></tr>                         <tr> <td>12.Greetings: Birthday, Wedding Anniversary etc.</td> <td>By President</td> </tr>                    <tr> <td>13. Lucky Lady Draw</td> <td>By Secretary</td> </tr>                     <tr> <td>14. Vote of Thanks</td> <td>By Secretary</td> </tr>                     <tr> <td>15. Meeting adjourned</td> <td>By President</td> </tr> </table>"
         }
       },
 
