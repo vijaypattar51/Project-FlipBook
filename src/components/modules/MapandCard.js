@@ -45,7 +45,7 @@ const MapAndCard = () => {
                 <Col className="col-4 p-0 m-0">
                   <ul>
                     <li className="text-start">Number of Clubs: 74</li>
-                    <li className="text-start">Number of Members: 5497</li>
+                    <li className="text-start">Number of Members: 3264</li>
                   </ul>
                 </Col>
               </Row>
