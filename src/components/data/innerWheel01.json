@@ -29,7 +29,7 @@
           "presidents": [
             {
               "role": "President",
-              "name": "Mrs Dr Sudha Ganiger",
+              "name": "Dr Sudha Ganiger",
               "email": "sudhacganiger@gmail.com",
               "phone": "9731326962"
             },
@@ -1577,7 +1577,7 @@
             { "label": "Charter Number", "value": "8374" },
             { "label": "Date of formation", "value": "26-06-2023" },
             { "label": "Date of registration", "value": "19-09-2023" },
-            { "label": "District chairman", "value": "" },
+            { "label": "District chairman", "value": "Mrs Vaishali Lokhande" },
             { "label": "Charter president", "value": "Mrs.Vaishali Ajit Bhosale" },
             { "label": "Members as on 30-4-24", "value": "19" }
           ],
@@ -3021,7 +3021,7 @@
             },
             {
               "role": "Editor",
-              "name": "Mrs Dr Priyanka Mayur Kamble",
+              "name": "Dr Priyanka Mayur Kamble",
               "email": "priyankakamble0365@gmail.com",
               "phone": "9049433326"
             }
@@ -3489,7 +3489,7 @@
             {
               "role": "ISO",
               "name": "Mrs.Dr Pooja Karoe",
-              "email": "dr.poojakarpe@gmail.com",
+              "email": "Dr.poojakarpe@gmail.com",
               "phone": "9422374235"
             },
             {
