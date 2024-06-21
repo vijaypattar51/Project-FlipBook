@@ -3,7 +3,12 @@ import "./App.css";
 import MyBook from "./components/modules/Mybook";
 import Seo from "./components/global/Seo";
 import SocialMedia from "./components/modules/SocialMedia";
-import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import {
+  BrowserRouter as Router,
+  Routes,
+  Route,
+  useLocation,
+} from "react-router-dom";
 import Siteconfig from "./components/data/Siteconfig.json";
 
 // Mock GoogleAds component for demonstration
@@ -16,29 +21,34 @@ const App = () => {
     const fetchSiteData = async () => {
       const sitesWithData = await Promise.all(
         Siteconfig.sites.map(async (site) => {
-          const jsonData = await Promise.all(
-            site.jsonData.map(async (path) => {
-              const data = await import(
-                /* webpackChunkName: "[request]" */ `${path}`
-              );
-              return data.default;
-            })
-          );
-          return { ...site, jsonData: jsonData.flat() };
+          if (window.location.pathname.includes(site.routePath)) {
+            const jsonData = await Promise.all(
+              site.jsonData.map(async (path) => {
+                const data = await import(
+                  /* webpackChunkName: "[request]" */ `${path}`
+                );
+                return data.default;
+              })
+            );
+            return { ...site, jsonData: jsonData.flat() };
+          }
         })
       );
-      let newArray = sitesWithData.map((ele) => {
-        let data = [];
-        let obj = {};
-        ele.jsonData.forEach((jd, i) => {
-          data.push(...jd.data);
-          if (i === ele.jsonData.length - 1) {
-            obj = { ...jd, data: [...data] };
-          }
-        });
-        return { ...ele, jsonData: obj };
+      let newArray = [];
+      sitesWithData.forEach((ele) => {
+        if (ele) {
+          let data = [];
+          let obj = {};
+          ele.jsonData.forEach((jd, i) => {
+            data.push(...jd.data);
+            if (i === ele.jsonData.length - 1) {
+              obj = { ...jd, data: [...data] };
+            }
+          });
+
+          newArray.push({ ...ele, jsonData: obj });
+        }
       });
-      console.log(newArray);
       setSiteData(newArray);
     };
 
