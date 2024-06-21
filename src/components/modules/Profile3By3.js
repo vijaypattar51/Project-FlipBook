@@ -20,8 +20,8 @@ const Profile3By3 = ({ profileHeading, imageInfos }) => {
                 district={`<div style="font-size: 6px;">${info.district}</div>`}
                 profileTitle={`<div style="font-size: 8px; margin-top: -10px"><b>${info.profileTitle}</b></div>`}
                 address={`<div style="font-size: 6px; margin-top: -2px">${info.address}</div>`}
-                contactNo={`<div style="font-size: 6px;">${info.contactNo}</div>`}
-                emailId={`<div style="font-size: 6px;">${info.emailId}</div>`}
+                contactNo={`<div style="font-size: 8px;"><b>${info.contactNo}</b></div>`}
+                emailId={`<div style="font-size: 8px;"><b>${info.emailId}</b></div>`}
                 cardWidth={info.cardWidth}
                 cardHeight={info.cardHeight}
                 imageWidth={info.imageWidth}
