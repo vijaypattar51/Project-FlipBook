@@ -529,7 +529,7 @@
         "component": "EmptyHTMLPage",
         "data": {
           "pageTitle": "Inner Wheel Prayer",
-          "pageText": " <div class='prayerpage-container fw-bold'><div> In still in us 'O' Lord, The true meaning of friendship </div> <div class='pb-0'> Never let us forget that, We are all Thy children </div> <div class='pb-0'> Notwithstanding the differences in our Cultures and creeds </div> <div class='pb-0'> Endow us with a desire to Serve our fellowmen </div> <div class='pb-0'>Remembering that we too often need help </div> <div class='pb-0'> Whenever or Wherever the Needs for service arises</div><div>Help us to be ready to serve </div> <div class='pb-0'> Endeavouring to make our Badge of Inner Wheel worthwhile </div> <div class='pb-0'> Ensuring that we have not </div> <div class='pb-0'>Lived in vaintt.</div> <div class='pb-0' style='margin-left:270px;'>-SILLA ARDESHIR</div> <h5 style=' textAlign: center; margin-top: 20px; margin-bottom: 20px;'> A LITTLE BACKGROUND ON HOW OUR INNER WHEEL PRAYER ORGANIZED </h5> <p class='pb-0'> Way back in 1970, Silla Ardeshir, a young member from India attended one of the meetings of a local club in Australia. At the beginning of the meeting, she heard the members recite a collect. She was impressed with that & felt why not one for her home club, Inner Wheel Club of Bombay. She brought back the collect with her and India being a diverse country, she made the changes in it to suit the country and presented it to her club. Soon the other clubs too adopted this & thus the Inner Wheel Prayer was brought to suit our Association. </p></div>"
+          "pageText": " <div class='prayerpage-container fw-bold'><div> In still in us 'O' Lord, The true meaning of friendship </div> <div class='pb-0'> Never let us forget that, We are all Thy children </div> <div class='pb-0'> Notwithstanding the differences in our Cultures and creeds </div> <div class='pb-0'> Endow us with a desire to Serve our fellowmen </div> <div class='pb-0'>Remembering that we too often need help </div> <div class='pb-0'> Whenever or Wherever the Needs for service arises</div><div>Help us to be ready to serve </div> <div class='pb-0'> Endeavouring to make our Badge of Inner Wheel worthwhile </div> <div class='pb-0'> Ensuring that we have not </div> <div class='pb-0'>Lived in vain.</div> <div class='pb-0' style='margin-left:270px;'>-SILLA ARDESHIR</div> <h5 style=' textAlign: center; margin-top: 20px; margin-bottom: 20px;'> A LITTLE BACKGROUND ON HOW OUR INNER WHEEL PRAYER ORGANIZED </h5> <p class='pb-0'> Way back in 1970, Silla Ardeshir, a young member from India attended one of the meetings of a local club in Australia. At the beginning of the meeting, she heard the members recite a collect. She was impressed with that & felt why not one for her home club, Inner Wheel Club of Bombay. She brought back the collect with her and India being a diverse country, she made the changes in it to suit the country and presented it to her club. Soon the other clubs too adopted this & thus the Inner Wheel Prayer was brought to suit our Association. </p></div>"
         }
       },
       {
@@ -660,13 +660,14 @@
               "imagesrc": "images/innerwheel/img1.png",
               "line1": "Dristrict Chairman",
               "line2": " Mrs. JyothiKiran Das  ",
-              "line3": "Hotel Aradhana Delux Near Bus Stand And Railway Station, Bagalkot-587101, Karnataka 9945519932 jkmdas@gmail.com"
+              "line3": "Hotel Aradhana Delux Near Bus Stand And Railway Station, Bagalkot-587101, Karnataka 📞 9945519932 jkmdas@gmail.com",
+              "line4": "test"
             },
             {
               "imagesrc": "images/innerwheel/utkarsha.png",
               "line1": "Dristrict Vice Chairman",
               "line2": "Mrs. Utkarsha Patil ",
-              "line3": "Krutarth Bunglow, Plot No. 140, A2, Nursingh Sarswati Nagar, Nearby Shivaji University, Green Park Society, Kolhapur-416004 Maharastra 9822323396 innerwheelutkarsha29@yahoo"
+              "line3": "Krutarth Bunglow, Plot No. 140, A2, Nursingh Sarswati Nagar, Nearby Shivaji University, Green Park Society, Kolhapur-416004 Maharashtra  Mob: 9822323396 innerwheelutkarsha29@yahoo"
             },
             {
               "imagesrc": "images/innerwheel/vaishu.png",
@@ -678,7 +679,7 @@
               "imagesrc": "images/innerwheel/viirr.png",
               "line1": "District Secretary",
               "line2": "Mrs. Viraj Kotak ",
-              "line3": "Ashwini Nagar, 3rd Cross Near Geleyar Balaga School, Haveri-5861110, Karanatak 9108295925 virajkotak23@gmail.com"
+              "line3": "Ashwini Nagar, 3rd Cross Near Geleyar Balaga School, Haveri-5861110, Karnataka 9108295925 virajkotak23@gmail.com"
             }
           ]
         }
@@ -693,25 +694,25 @@
               "imagesrc": "images/innerwheel/harr.png",
               "line1": "District Treasurer",
               "line2": "Mrs. Harshada Marathe ",
-              "line3": "C/o Sutanju Sizera Pvt. Ltd. 79, Station Road, Ichalkaranji-416115, Maharastra 9822770250 harshadamarathe6665@gmail.com"
+              "line3": "C/o Sutanju Sizera Pvt. Ltd. 79, Station Road, Ichalkaranji-416115, Maharashtra 9822770250 harshadamarathe6665@gmail.com"
             },
             {
               "imagesrc": "images/innerwheel/vashu.png",
               "line1": "District  ESO",
               "line2": "Mrs. Vasundhara Kole ",
-              "line3": "C.S. No. 237, Nandini Road, Shahu Nagar, Jaysingpur-416101 Dist. Kolhapur Maharastra 8888914403 vasundharaiwd317@gmail.com"
+              "line3": "C.S. No. 237, Nandini Road, Shahu Nagar, Jaysingpur-416101 Dist. Kolhapur Maharashtra 8888914403 vasundharaiwd317@gmail.com"
             },
             {
               "imagesrc": "images/innerwheel/sahan.png",
               "line1": "District ISO",
               "line2": "Mrs. Sahana Paikoti ",
-              "line3": "#34, Shri Kamakshi, Mukund Nagar, R.N.Shetty RoadGokul road Hubbali 580032 9591568432 svpaikoti@gmail.com"
+              "line3": "#34, Shri Kamakshi, Mukund Nagar, R.N.Shetty Road,Gokul road, Hubbali 580032 9591568432 svpaikoti@gmail.com"
             },
             {
               "imagesrc": "images/innerwheel/shaliniC.png",
               "line1": "District Editor",
               "line2": "Mrs. Shalini Chaugule ",
-              "line3": "Ansh bunglow plot no. 214. Rani channamma nagar 1st stage. Belgaum- karnataka 590006 9449479944 shaliniiwd@gmail.com"
+              "line3": "Ansh bunglow plot no. 214. Rani Channamma Nagar 1st stage. Belgaum- karnataka 590006 9449479944 shaliniiwd@gmail.com"
             }
           ]
         }
@@ -1491,7 +1492,7 @@
           "profileSubTitle2": "UPADESH",
           "profileSubTitle3": "Wings of Knowledge",
           "profileSub1": "July 28th 2024",
-          "profileSub2": "Host : IWC Jamkandhi"
+          "profileSub2": "Host : IWC Jamkandi"
         }
       },
       {
@@ -1528,7 +1529,7 @@
               "imageHeight": "90px"
             }
           ],
-          "profileTitle": "District Rally Con Of 2024-25",
+          "profileTitle": "District RALLYCON Of 2024-25",
           "profileSubTitle1": "DISTRICT RALLY",
           "profileSubTitle2": "UTSAV",
           "profileSubTitle3": "Wings of Evolution",
@@ -1569,8 +1570,8 @@
               "imageHeight": "90px"
             }
           ],
-          "profileTitle": "District Rally Con Of 2024-25",
-          "profileSubTitle1": "DISTRICT RALLY",
+          "profileTitle": "District RALLYCON Of 2024-25",
+          "profileSubTitle1": "DISTRICT CONFERENCE",
           "profileSubTitle2": "UNNATI",
           "profileSubTitle3": "Wings of Glory",
           "profileSub1": " Dec 8th 2024",
@@ -2292,14 +2293,14 @@
         "pageNumber": "100",
         "component": "ChapterTitle",
         "data": {
-          "profileTitle": "DISTRICT CHAIRMAN'S CLUB OFFICIAL VISIT"
+          "profileTitle": "DISTRICT CHAIRMAN OFFICIAL CLUB VISIT"
         }
       },
       {
         "pageNumber": "101",
         "component": "FourColumnTable",
         "data": {
-          "profileTitle": "DISTRICT CHAIRMAN'S OFFICIAL VISITS TO CLUBS",
+          "profileTitle": "DISTRICT CHAIRMAN OFFICIAL VISITS TO CLUBS",
           "tableHeader": [
             "DATE",
             "MORNING[10AM-1.30PM]",
@@ -2389,7 +2390,7 @@
         "pageNumber": "102",
         "component": "FourColumnTable",
         "data": {
-          "profileTitle": "DISTRICT CHAIRMAN'S OFFICIAL VISITS TO CLUBS",
+          "profileTitle": "DISTRICT CHAIRMAN OFFICIAL VISITS TO CLUBS",
           "tableHeader": [
             "DATE",
             "MORNING[10AM-1.30PM]",
@@ -2507,7 +2508,7 @@
         "component": "TextWithPoints",
         "data": {
           "pageTitle": "CHECK LIST FOR CLUBS FOR DISTRICT",
-          "pageSubTitle": "CHAIRMAN'S VISIT",
+          "pageSubTitle": "CHAIRMAN VISIT",
           "imageSource": "images/innerwheel/checkmark.png",
           "textwithpoints": [
             "Collar and Pins (President, Secretary, Treasurer and ISO) Gong and Gavel.",
@@ -2517,8 +2518,7 @@
             "Original Club Charter (Framed) and 1 or 2 photo copies.",
             "Attendance Register and Minutes Book for Executive Committee Meeting.",
             "Attendance Register and Minutes Book for General Body Meeting.",
-            "Correspondence Files: From Club, District, Association & IIW Maintained by:  ⭐President ⭐Secretary ⭐Treasurer ⭐ISO ",
-            "Attendance Register and Minutes Book for General Body Meeting."
+            "Correspondence Files: From Club, District, Association & IIW Maintained by:  ⭐President ⭐Secretary ⭐Treasurer ⭐ISO "
           ]
         }
       },
@@ -2527,7 +2527,7 @@
         "component": "TextWithPoints",
         "data": {
           "pageTitle": "CHECK LIST FOR CLUBS FOR DISTRICT",
-          "pageSubTitle": "CHAIRMAN'S VISIT",
+          "pageSubTitle": "CHAIRMAN VISIT",
 
           "textwithpoints": [
             "Club History",
@@ -2552,7 +2552,7 @@
         "pageNumber": "106",
         "component": "FourColumnTable",
         "data": {
-          "profileTitle": "IIW PAST PRESIDENT'S & THEMES",
+          "profileTitle": "IIW PAST PRESIDENTS & THEMES",
           "tableHeader": ["SLNO", "NAME", "YEAR", "THEME"],
           "tableRows": [
             {
@@ -2646,7 +2646,7 @@
         "pageNumber": "107",
         "component": "FourColumnTable",
         "data": {
-          "profileTitle": "IIW PAST PRESIDENT'S & THEMES",
+          "profileTitle": "IIW PAST PRESIDENTS & THEMES",
           "tableHeader": ["SLNO", "NAME", "YEAR", "THEME"],
           "tableRows": [
             {
@@ -2752,7 +2752,7 @@
         "pageNumber": "108",
         "component": "FourColumnTable",
         "data": {
-          "profileTitle": "IIW PAST PRESIDENT'S & THEMES",
+          "profileTitle": "IIW PAST PRESIDENTS & THEMES",
           "tableHeader": ["SLNO", "Address", "District", "Place"],
           "tableRows": [
             {
@@ -2846,7 +2846,7 @@
         "pageNumber": "109",
         "component": "FourColumnTable",
         "data": {
-          "profileTitle": "IIW PAST PRESIDENT'S & THEMES",
+          "profileTitle": "IIW PAST PRESIDENTS & THEMES",
           "tableHeader": ["SLNO", "NAME", "YEAR", "THEME"],
           "tableRows": [
             {
@@ -2929,7 +2929,7 @@
         "pageNumber": "110",
         "component": "FiveColumnTable",
         "data": {
-          "profileTitle": "PAST ASSOCIATION PRESIDENT'S OF INDIA",
+          "profileTitle": "PAST ASSOCIATION PRESIDENTS OF INDIA",
           "tableHeader": ["SLNO", "NAME", "District", "Place", "Year"],
           "tableRows": [
             {
@@ -3100,7 +3100,7 @@
         "pageNumber": "111",
         "component": "FiveColumnTable",
         "data": {
-          "profileTitle": "PAST ASSOCIATION PRESIDENT'S OF INDIA",
+          "profileTitle": "PAST ASSOCIATION PRESIDENTS OF INDIA",
           "tableHeader": ["SLNO", "NAME", "District", "Place", "Year"],
           "tableRows": [
             {
@@ -4134,7 +4134,7 @@
         "component": "EmptyHTMLPage",
         "data": {
           "pageTitle": "",
-          "pageText": "<p>1.Our District has also worked at the Association level. PDC Mrs. Smita Shirgaonkar from IWC Miraj, PDC Mrs.Maneck Kapadia from IWC Belgaum and PDC Mrs. Vidyut Shah from IWC Kolhapur have served as Association Treasurer. PDC Mrs. Ratna Behere will be elected as Association Secretary for the year 2022-23.</p> <p>2.PAT Mrs. Smita Shirgaonkar from IWC Miraj, the first lady from Dsitrict 317 who received the prestigious Margarette Golding award for the year 2019-20 for her commendable service to the community.</p><p>3. IPDC Mrs. Ratna Behere served as Association Secretary for the year 2022-23.</p> <style> .clubofficial-card::before, .clubofficial-card::after {  top: 50% !important;  }</style> <p class='clubofficial-card d-flex justify-content-center flex-column px-5 bg-secondary' style='height:150px;width:100%;top:50%;background-color:gray;text-align:center;position:relative;overflow:hidden; text:center; margin-top:50px;'><span class='fs-4 fw-bold'><q  class='text-white' style=''>Teamwork means that you are willing to compromise when it is best for the team to advance to reach their goals.</q></span><span class='text-white' style='padding-top:20px;'>-Byron Pulsifer-</span> <div class='pendesign'><img src='images/innerwheel/pen_icon.png' alt='pen_icon image' style='padding-left:300px; position:relative; top:-200px;'/></div></p>"
+          "pageText": "<p>1.Our District has also worked at the Association level. PDC Mrs. Smita Shirgaonkar from IWC Miraj, PDC Mrs.Maneck Kapadia from IWC Belgaum and PDC Mrs. Vidyut Shah from IWC Kolhapur have served as Association Treasurer. PDC Mrs. Ratna Behere will be elected as Association Secretary for the year 2022-23.</p> <p>2.PAT Mrs. Smita Shirgaonkar from IWC Miraj, the first lady from Dsitrict 317 who received the prestigious Margarette Golding award for the year 2019-20 for her commendable service to the community.</p><p>3. PAS Mrs. Ratna Behere served as Association Secretary for the year 2022-23.</p> <style> .clubofficial-card::before, .clubofficial-card::after {  top: 50% !important;  }</style> <p class='clubofficial-card d-flex justify-content-center flex-column px-5 bg-secondary' style='height:150px;width:100%;top:50%;background-color:gray;text-align:center;position:relative;overflow:hidden; text:center; margin-top:50px;'><span class='fs-4 fw-bold'><q  class='text-white' style=''>Teamwork means that you are willing to compromise when it is best for the team to advance to reach their goals.</q></span><span class='text-white' style='padding-top:20px;'>-Byron Pulsifer-</span> <div class='pendesign'><img src='images/innerwheel/pen_icon.png' alt='pen_icon image' style='padding-left:300px; position:relative; top:-200px;'/></div></p>"
         }
       },
 
@@ -4257,7 +4257,7 @@
         "pageNumber": "159",
         "component": "EmptyHTMLPage",
         "data": {
-          "pageText": "<h5><b>INDUCTION OF NEW MEMBERS & WELCOME OATH</b></h5> <p>At the General Body Meeting, the President/Past President or any other Inner Wheel dignitary present can induct the new Member. The person inducting shall read the objects of Inner Wheel and address each of the new Members by name and say,</p><p><b> \"You have been invited to become a Member of this Inner Wheel Club because we are sure you will welcome the responsibilities if friendship and service that membership brings with it. We believe that you will enjoy being a member of our truly international organization and take a full and active part in all that this club offers. We do hope that you will feel you are among friends and enjoy participating in all the aspects of Inner Wheel. The President will call upon all present to stand and addressing the new member say, (Say name of person) _ _ _ _ _ _ _ _ _ _ _ _ _ _  on behalf of the members of the Inner Wheel club of _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ I welcome you and (addressing the club) I introduce this new member to you and ask to extend your friendship to her\". <b></p>"
+          "pageText": "<h5><b>INDUCTION OF NEW MEMBERS & WELCOME OATH</b></h5> <p>At the General Body Meeting, the President/Past President or any other Inner Wheel dignitary present can induct the new Member. The person inducting shall read the objects of Inner Wheel and address each of the new Members by name and say,</p><p><b> \"You have been invited to become a Member of this Inner Wheel Club because we are sure you will welcome the responsibilities of friendship and service that membership brings with it. We believe that you will enjoy being a member of our International organization and take full and active part in all that this club offers. We do hope that you will feel you are among friends and enjoy participating in all the aspects of Inner Wheel.\" <br> The President will call upon all present to stand and addressing the new member say, (Say name of person) _ _ _ _ _ _ _ _ _ _ _ _ _ _  on behalf of the members of the Inner Wheel club of _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ I welcome you and (addressing the club) I introduce this new member to you and ask to extend your friendship to her. <b></p>"
         }
       },
       {
@@ -4354,7 +4354,7 @@
         "component": "EmptyHTMLPage",
         "data": {
           "pageTitle": "",
-          "pageText": "<h5 style='text-align:center;'>General Body Meeting</h5><table><tr><th>Item</th><th>Person Responsible</th></tr> <tr> <td>1. Meeting called to order </td> <td>By President</td> </tr> <tr> <td>2. Inner Wheel Prayer </td> <td>By Secretary</td> </tr> <tr> <td>3. Welcome</td> <td>By President</td> </tr> <tr> <td>4. Apologies/Messages/Condolences if any </td> <td>By Secretary</td> </tr> <tr> <td>5.Reading & Confirmation of the Minutes of the last GB Meeting Proposed by Seconded by Matters arising from the minutes Correspondence Received from Clubs/District </td> <td>By President</td> </tr> <td>6. Association/IW</td> <td>By Treasurer</td> </tr> <tr> <td>7.Reports of the club activities of Finance / Fund raising </td> <td>By President</td> </tr> <tr> <td>8. Correspondence ReceivedBy ISO Info regarding Project planning & execution etc.</td> <td> By President </td> </tr> <tr> <td>9. Any other matters with the permission of the chair Guest lecture/Demonstration etc. Felicitation of the Guest </td> <td></td> </tr> <tr> <td>10.Greetings: Birthday, Wedding Anniversary etc.</td> <td>By President</td> </tr> <tr> <td>11. Lucky Lady Draw</td> <td>By Secretary</td> </tr> <tr> <td>12. Vote of Thanks</td> <td>By Secretary</td> </tr> <tr> <td>13. Meeting adjourned</td> <td>By President</td> </tr> </table>"
+          "pageText": "<h5 style='text-align:center;'>General Body Meeting</h5><table><tr><th>Item</th><th>Person Responsible</th></tr> <tr> <td>1. Meeting called to order </td> <td>By President</td> </tr> <tr> <td>2. Inner Wheel Prayer </td> <td>By Secretary</td> </tr> <tr> <td>3. Welcome</td> <td>By President</td> </tr> <tr> <td>4. Apologies/Messages/Condolences if any </td> <td>By Secretary</td> </tr> <tr> <td>5.Reading & Confirmation of the Minutes of the last GB Meeting Proposed by Seconded by Matters arising from the minutes Correspondence Received from Clubs/District </td> <td>By President</td> </tr> <td>6. Association IIW</td> <td>By President</td> </tr> <tr> <td>7.Reports of the club activities of Finance / Fund raising </td> <td>By Treasurer</td> </tr> <tr> <td>8. Correspondence Received By President Info regarding Project planning & execution etc.</td> <td> By President </td> </tr> <tr> <td>9. Any other matters with the permission of the chair Guest lecture/Demonstration etc. Felicitation of the Guest </td> <td></td> </tr> <tr> <td>10.Greetings: Birthday, Wedding Anniversary etc.</td> <td>By President</td> </tr> <tr> <td>11. Lucky Lady Draw</td> <td>By Secretary</td> </tr> <tr> <td>12. Vote of Thanks</td> <td>By Secretary</td> </tr> <tr> <td>13. Meeting adjourned</td> <td>By President</td> </tr> </table>"
         }
       },
 
@@ -4362,8 +4362,8 @@
         "pageNumber": "172",
         "component": "EmptyHTMLPage",
         "data": {
-          "pageTitle": "Agenda-District Chairman's Visit",
-          "pageText": "<table><tr><th>Item</th><th>Person Responsible</th></tr><tr><td>1. Escorting the Dignitaries to the dais</td><td/></tr><tr><td>2. Adorning of Collar to the Club President</td><td>By Club Secretary</td></tr><tr><td>3. Adorning of Collar to the District Chairman and EC member if present</td><td>By Past President/ PDC</td></tr><tr><td>4. Meeting Called to Order</td><td>By Club President</td></tr><tr><td>5. Inner Wheel Prayer</td><td>By Club Secretary</td></tr><tr><td>6. Welcome Speech</td><td>By Club President</td></tr><tr><td>7. Floral Welcome</td><td>By Club President</td></tr><tr><td>8. Introduction of the Dist. Chairman</td><td>By Any Member</td></tr><tr><td>9. Club activity report</td><td>By Club Secretary</td></tr><tr><td>10. Felicitation and Awards</td><td/></tr><tr><td>11. Induction of New Members</td><td/></tr><tr><td>12. Release of Club Bulletin</td><td/></tr><tr><td>13. Speech by District Chairman</td><td/></tr><tr><td>14. Vote of Thanks</td><td>By Club Secretary</td></tr></table>"
+          "pageTitle": "Agenda-District Chairman Visit",
+          "pageText": "<table><tr><th>Item</th><th>Person Responsible</th></tr><tr><td>1. Escorting the Dignitaries to the dais</td><td/></tr><tr><td>2. Adorning of Collar to the Club President</td><td>By Club Secretary</td></tr><tr><td>3. Adorning of Collar to the District Chairman</td><td>By Past President/ PDC / EC member if present</td></tr><tr><td>4. Meeting Called to Order</td><td>By Club President</td></tr><tr><td>5. Inner Wheel Prayer</td><td>By Club Secretary</td></tr><tr><td>6. Welcome Speech</td><td>By Club President</td></tr><tr><td>7. Floral Welcome</td><td>By Club President</td></tr><tr><td>8. Introduction of the Dist. Chairman</td><td>By Any Member</td></tr><tr><td>9. Club activity report</td><td>By Club Secretary</td></tr><tr><td>10. Felicitation and Awards</td><td/></tr><tr><td>11. Induction of New Members</td><td/></tr><tr><td>12. Release of Club Bulletin</td><td/></tr><tr><td>13. Speech by District Chairman</td><td/></tr><tr><td>14. Vote of Thanks</td><td>By Club Secretary</td></tr></table>"
         }
       },
       {
@@ -4371,7 +4371,7 @@
         "component": "EmptyHTMLPage",
         "data": {
           "pageTitle": "CHARTER PRESENTATION FUNCTION AGENDA",
-          "pageText": "<p>(Formation of New Club)<br>Inner Wheel Club of......................................................................................<br> Inner Wheel District.........................................................................................<br> Theme:........................................................................................2024-25 <br> Date:.............................. Time:.........................Venue:........................</p><h6 style='text-align:center;'>Master of Ceremony</h6><p class='text-start'>1. Meeting Called to Order: District Chairman | Sponsoring Rotary | Inner Wheel President <br> 2. Inner Wheel Prayer:District ESO | Sponsoring Inner Wheel Club Secretary<br> 3. Lighting of the Lamp:Chief Guest and Other Dignitaries on the Dais.<br> 4. Floral Welcome: Sponsoring Rotary | Inner Wheel Club President | New Club President.<br> 5. Introduction of Charter President: District ESO or President of Sponsoring Inner Wheel Club.<br> 6. Charter Presentation(Also badge and Collar):District Chairman and District ESO.<br> 7. Speech by Charter President:Mrs...................<br> 8. Installation of Charter Team:District Chairman and District ESO.<br> 9. Induction of New Members,if any:District Chairman and District ESO. <br>10. Felicitations, if any: Chief Guest & District Chairman <br>11. Message of Association President :Charter Secretary <br>12. Introduction of Guest of Honor: New Club Member <br>13. Address by Guest of Honor: District ESO</p>"
+          "pageText": "<p>(Formation of New Club)<br>Inner Wheel Club of......................................................................................<br> Inner Wheel District.........................................................................................<br> Theme:........................................................................................2024-25 <br> Date:.............................. Time:.........................Venue:........................</p><h6 style='text-align:center;'>Master of Ceremony</h6><p class='text-start'>1. Meeting Called to Order: District Chairman | Sponsoring Rotary | Inner Wheel President <br> 2. Inner Wheel Prayer:District ESO | Sponsoring Inner Wheel Club Secretary<br> 3. Lighting of the Lamp:Chief Guest and Other Dignitaries on the Dais.<br> 4. Floral Welcome: Sponsoring Rotary | Inner Wheel Club President | New Club President.<br> 5. Introduction of Charter President: District ESO or President of Sponsoring Inner Wheel Club.<br> 6. Charter Presentation(Also badge and Collar):District Chairman and District ESO.<br> 7. Acceptance Speech by Charter President: Mrs...................<br> 8. Installation of Charter Team: District Chairman and District ESO.<br> 9. Induction of New Members,if any:District Chairman and District ESO. <br>10. Felicitations, if any: Chief Guest & District Chairman <br>11. Message of Association President : Charter Secretary <br>12. Introduction of Guest of Honor: New Club Member <br>13. Address by Guest of Honor: District ESO</p>"
         }
       },
       {
@@ -4393,8 +4393,8 @@
         "pageNumber": "176",
         "component": "EmptyHTMLPage",
         "data": {
-          "pageTitle": "ELECTIONS IN INNER WHEEL GENERAL RULES FOR ELIGIBILITY OF MEMBER TO VOTE IN ELECTION",
-          "pageText": "<p>1. She must have paid her dues fully.</p> <p>2. Her club has paid its dues fully.</p> <p>3. She is an active member I honoured active member</p><p style='text-align:center; color:royalblue'>GENERAL RULES FOR VALID NOMINATIONS OF CANDIDATES</p><p class='fw-bold'>1. Nominated Candidate fulfills eligibility to apply for elected posts as per IIW Constitution and Handbook and Association Bye-laws rules like</p><ul>* Must have paid her Inner Wheel Dues</ul> <ul>* The club to which she belongs must have paid</ul><ul>*Must be an active member or honoured active member.</ul><p style='color:royalblue;'>1) ELECTIONS AT CLUB LEVEL:</p> <p>The Elections take place for Executive Committee (other than for IPP which a President after her tenure automatically becomes) by Secret Ballot.</p>"
+          "pageTitle": "ELECTIONS IN INNER WHEEL - GENERAL RULES FOR ELIGIBILITY OF MEMBER TO VOTE IN ELECTION",
+          "pageText": "<p>1. She must have paid her dues fully.</p> <p>2. Her club has paid its dues fully.</p> <p>3. She is an active member I honoured active member</p><p style='text-align:center; color:royalblue'>GENERAL RULES FOR VALID NOMINATIONS OF CANDIDATES</p><p class='fw-bold'>1. Nominated Candidate fulfills eligibility to apply for elected posts as per IIW Constitution and Handbook and Association Bye-laws rules like</p><ul>* Must have paid her Inner Wheel Dues</ul> <ul>* The club to which she belongs must have paid dues</ul><ul>*Must be an active member or honoured active member.</ul><p style='color:royalblue;'>1) ELECTIONS AT CLUB LEVEL:</p> <p>The Elections take place for Executive Committee (other than for IPP which a President after her tenure automatically becomes) by Secret Ballot.</p>"
         }
       },
       {
@@ -4402,7 +4402,7 @@
         "component": "EmptyHTMLPage",
         "data": {
           "pageTitle": "",
-          "pageText": "<p style='color:royalblue;'>STEPS FOR ELECTIONS:</p> <ul>* Secretary take the Election Notice one month in advance (around mid-November) of the Election Meeting asking for proposals for different posts at club level.</ul> <ul>* Proposal saresentin writing duly proposed and seconded by club members along with consent letter of them ember proposed to take up the particular postto.</ul> <ul>* Secretary receives the proposals for various posts.</ul> <ul>* Secretary sends notice of Election Meeting (held in one of the General Body Meeting) which is to held preferably in December is to be circulated The notice of the election meeting should be specified as Election Meeting.</ul> <ul>* Note: Election should be completed before 31st December and lasted by 31st January to enable the new office bearers prepare well in advance of 6 months for the year and to enable flow of information regarding in coming office bearers upto International level.</ul>"
+          "pageText": "<p style='color:royalblue;'>STEPS FOR ELECTIONS:</p> <ul>* Secretary take the Election Notice one month in advance (around mid-November) of the Election Meeting asking for proposals for different posts at club level.</ul> <ul>* Proposals are sent in writing duly proposed and seconded by club members along with consent letter of the member proposed to take up the particular post.</ul> <ul>* Secretary receives the proposals for various posts.</ul> <ul>* Secretary sends notice of Election Meeting (held in one of the General Body Meeting) which is to held preferably in December is to be circulated The notice of the election meeting should be specified as Election Meeting.</ul> <ul>* Note: Election should be completed before 31st December and lasted by 31st January to enable the new office bearers prepare well in advance of 6 months for the year and to enable flow of information regarding in coming office bearers upto International level.</ul>"
         }
       },
       {
@@ -4410,7 +4410,7 @@
         "component": "EmptyHTMLPage",
         "data": {
           "pageTitle": "",
-          "pageText": "<ul>* In the Election Meeting the proposals received are readout and if no objection is raised one ligibility of the candidate, then the proposed members are duly In case proposal of more than 1 member for the same post's is received then elections take place through secret ballot. Each active member (including Honoured Active) has 1 vote and in case votes are equal then President has a casting vote. In case no proposal for a particular post's is received then election on floor too takes place for the particular post's.</ul><style> .clubofficial-card::before, .clubofficial-card::after {  top: 50% !important;  }</style> <p class='clubofficial-card d-flex justify-content-center flex-column px-5 bg-secondary' style='height:150px;width:100%;top:50%;text-align:center;position:relative;overflow:hidden; text-align:center; margin-top:50px;margin-left: -2px;'><span class='fs-4 fw-bold'><q  class='text-white fw-bold'>Serve the needy, for service to others is service to God.</q></span><span class='text-white' style='padding-top:20px;'>- Basavanna</span> - <div class='pendesign'><img src='images/innerwheel/pen_icon.png' alt='pen_icon image' style='padding-left:300px; position:relative; top:-200px;'/>"
+          "pageText": "<ul>* In the Election Meeting the proposals received are read out and if no objection is raised on ligibility of the candidate, then the proposed members are duly In case proposal of more than 1 member for the same post's is received then elections take place through secret ballot. Each active member (including Honoured Active) has 1 vote and in case votes are equal then President has a casting vote. In case no proposal for a particular post's is received then election on floor too takes place for the particular post's.</ul><style> .clubofficial-card::before, .clubofficial-card::after {  top: 50% !important;  }</style> <p class='clubofficial-card d-flex justify-content-center flex-column px-5 bg-secondary' style='height:150px;width:100%;top:50%;text-align:center;position:relative;overflow:hidden; text-align:center; margin-top:50px;margin-left: -2px;'><span class='fs-4 fw-bold'><q  class='text-white fw-bold'>Serve the needy, for service to others is service to God.</q></span><span class='text-white' style='padding-top:20px;'>- Basavanna</span> - <div class='pendesign'><img src='images/innerwheel/pen_icon.png' alt='pen_icon image' style='padding-left:300px; position:relative; top:-200px;'/>"
         }
       },
       {
@@ -4438,11 +4438,11 @@
         }
       },
       {
-        "pageNumber": "181",
+        "pageNumber": "182",
         "component": "EmptyHTMLPage",
         "data": {
           "pageTitle": "",
-          "pageText": "<p>5. Click on the Online Voting Menu and view the Candidates standing for each election. To cast your vote, click on the Red coloured Vote Button next to your Candidate's name.</p> <p>6. Please Note: you have to been logged in to, be able to cast your.</p> <p>7. Once you have Voted, you will receive a voting receipt on your email id.</p> <p>8. If you have any query or problem you will get guidance from your District Chairman.</p>"
+          "pageText": "<p>5. Click on the Online Voting Menu and view the Candidates standing for each election. To cast your vote, click on the Red coloured Vote Button next to your Candidate's name.</p> <p>6. Please Note: you have to be logged in to be able to cast your vote.</p> <p>7. Once you have Voted, you will receive a voting receipt on your email id.</p> <p>8. If you have any query or problem you will get guidance from your District Chairman.</p>"
         }
       },
       {
