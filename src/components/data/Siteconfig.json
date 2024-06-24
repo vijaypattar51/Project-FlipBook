@@ -30,7 +30,7 @@
         "description": "Provide highest quality concrete and to exceed our customers expectation through excellent service and continuous improvements.Located in Bagalkot area"
       },
       "jsonData": ["./components/data/amoghrmc.json"],
-      "showAds": false,
+      "showAds": true,
       "emailContent": {
         "subject": "Check out this Amogh RMC",
         "body": "Experience the joy of discovery with Amogh RMC, brought to you by HappyNapu. Explore the wonder within every page, and share the magic with friends!"
