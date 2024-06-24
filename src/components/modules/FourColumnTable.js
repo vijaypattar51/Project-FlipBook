@@ -1,11 +1,18 @@
 import "../style/ChapterTitle.css";
 
-function FourColumnTable({ profileTitle, index, tableRows, tableHeader }) {
+function FourColumnTable({
+  profileTitle,
+  index,
+  tableRows,
+  tableHeader,
+  description,
+  tableHeight = "400px",
+}) {
   return (
     <>
       <h5 style={{ marginTop: "20px" }}>{profileTitle}</h5>
-
-      <table style={{ height: "400px" }} key={index}>
+      {description && <p dangerouslySetInnerHTML={{ __html: description }} />}
+      <table style={{ height: tableHeight }} key={index}>
         <thead>
           <tr>
             {tableHeader.map((item, rowIndex) => (
