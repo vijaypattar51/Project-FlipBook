@@ -1500,6 +1500,56 @@
         "data": {
           "imageInfos": [
             {
+              "imageSource": "images/innerwheel/jyothikiran.jpg",
+              "profileTitle": "JyothiKiran Das",
+              "profileSubTitle": "District Chairman",
+              "cardWidth": "10rem",
+              "cardHeight": "190px",
+              "imageWidth": "90px",
+              "imageHeight": "90px"
+            },
+            {
+              "imageSource": "images/innerwheel/sayali.jpg",
+              "profileTitle": "PDC Dr Sayali Prabhu",
+              "profileSubTitle": "Convener",
+              "cardWidth": "10rem",
+              "cardHeight": "190px",
+              "imageWidth": "90px",
+              "imageHeight": "90px"
+            },
+            {
+              "imageSource": "images/innerwheel/nandaz.jpg",
+              "profileTitle": "PDC Nanda Zadbuke",
+              "profileSubTitle": "Co Convener",
+              "cardWidth": "10rem",
+              "cardHeight": "190px",
+              "imageWidth": "90px",
+              "imageHeight": "90px"
+            },
+            {
+              "imageSource": "images/innerwheel/mahananda.jpg",
+              "profileTitle": "PDC Mahananda Chandargi",
+              "profileSubTitle": "Secretary",
+              "cardWidth": "10rem",
+              "cardHeight": "190px",
+              "imageWidth": "90px",
+              "imageHeight": "90px"
+            }
+          ],
+          "profileTitle": " Zonal Event -2024-25",
+          "profileSubTitle1": "WEST ZONE MEET",
+          "profileSubTitle2": "GOONJ",
+          "profileSubTitle3": "Stree ke Swabhiman ki",
+          "profileSub1": "31st August and September 1st 2024",
+          "profileSub2": "Venue:Resort Rio, Goa"
+        }
+      },
+      {
+        "pageNumber": "91",
+        "component": "Profile2BY2",
+        "data": {
+          "imageInfos": [
+            {
               "imageSource": "images/innerwheel/Revati.jpg",
               "profileTitle": "PDC Dr Revati Huilgol",
               "profileSubTitle": "Convener",
