@@ -1577,6 +1577,14 @@
           "profileSub2": "Host : IWC BAGALKOT"
         }
       },
+      {
+        "pageNumber": "93",
+        "component": "EmptyHTMLPage",
+        "data": {
+          "pageTitle": "District Executive Committee Meeting",
+          "pageText": "<h6>First District Executive Meeting </h6><p>Date: July 28 th<br>Time : 3.30 pm<br>Venue: Hotel Grand Inn<br>Host :IWC Jamkandi<p/><h6>Second District Executive Committee Meeting </h6><P>Date:  5 th November<br> Time :4 pm<br>Venue: Sai Resedency<br>Host : IWC Haveri</p></p><h6>Third District Executive Committee Meeting</h6><p>Date 7 th December 2024<br>Time : 11 am<br>Venue:Hotel Haripriya<br>Host : IWC BAGALKOT</p>"
+        }
+      },
 
       {
         "pageNumber": "93",
@@ -2300,6 +2308,8 @@
         "component": "FourColumnTable",
         "data": {
           "profileTitle": "DISTRICT CHAIRMAN OFFICIAL VISITS TO CLUBS",
+          "description": "<div style='text-align: left;'>Dear Presidents,</div><div style='text-align: justify;'>It is very Memorable time to Greet and Meet You and your club members during my Official Visit. I kindly request you to arrange only Hi tea or Light Snacks. No Garlands and Gifts Please. Your love and affection is the best treasure which I would cherish as a lifetime memory. Seek your cooperation to make it Smooth and Sweet.</div>",
+          "tableHeight": "300px",
           "tableHeader": [
             "DATE",
             "MORNING[10AM-1.30PM]",
@@ -2929,6 +2939,8 @@
         "component": "FiveColumnTable",
         "data": {
           "profileTitle": "PAST ASSOCIATION PRESIDENTS OF INDIA",
+          "description": "",
+          "tableHeight": "",
           "tableHeader": ["SLNO", "NAME", "District", "Place", "Year"],
           "tableRows": [
             {
@@ -4345,15 +4357,16 @@
         "component": "EmptyHTMLPage",
         "data": {
           "pageTitle": "SAMPLE AGENDA FOR MEETINGS",
-          "pageText": "<img src='images/innerwheel/sampleagenda10.png' alt='sampleagenda10' style='height:100%; width:90%; margin-left:35px;'>"
+          "pageSubtitle": "AGENDA-CLUB EXECUTIVE COMMITTEE MEETING",
+          "pageText": "<table><thead><tr><th>Sl. No.</th><th>Item</th><th>Person Responsible</th></tr></thead><tbody><tr><td>1.</td><td>Meeting called to order</td><td>By President</td></tr><tr><td>2.</td><td>Inner Wheel Prayer</td><td>By Secretary</td></tr><tr><td>3.</td><td>welcome</td><td>By President</td></tr><tr><td>4.</td><td>Apologies, If any</td><td>By Secretary</td></tr><tr><td>5.</td><td>Reading and Confirmation of the minutes of the last <br>E.C. Meeting <br>Proposed by:<br>Seconded by:</td><td>By Secretary</td></tr><tr><td>6.</td><td>Matters arising from the minutes</td><td></td></tr><tr><td>7.</td><td style= 'text-align: left';>Correspondence received from the Clubs/District/Association/IIW</td><td>By President/<br>Secretary<br>By Treasurer/ISO</td></tr><tr><td>8.</td><td>Finance</td><td>By Treaurer</td></tr><tr><td>9.</td><td>Planning of the Club activites for the coming month.</td><td></td></tr><tr><td>10.</td><td>Any other matters with the permission of the Chair.</td><td></td></tr><tr><td>11.</td><td>Vote of Thanks</td><td>By Secretary</td></tr><tr><td>12.</td><td>Meeting adjourned</td><td>By President</td></tr></tbody></table><img src='images/innerwheel/sampleagenda.png' alt='sampleagenda8' style='height:100px; width:auto; margin-left:50px;'>"
         }
       },
       {
         "pageNumber": "171",
         "component": "EmptyHTMLPage",
         "data": {
-          "pageTitle": "",
-          "pageText": "<h5 style='text-align:center;'>General Body Meeting</h5> <table><tr><th>Item</th><th>Person Responsible</th></tr>                     <tr> <td>1. Meeting called to order </td>                     <td>By President</td> </tr> <tr> <td>2. Inner Wheel Prayer </td>                     <td>By Secretary</td> </tr> <tr> <td>3. Welcome</td> <td>By President</td> </tr>                    <tr> <td>4. Apologies/Messages/Condolences if any </td> <td>By Secretary</td> </tr>                    <tr> <td>5.Reading & Confirmation of the minutes of the last G.B. Meeting <br> Proposed by: <br>Seconded by: </td>                    <td>By Secretary</td> </tr>                     <tr><td>6. Matters arising from the minutes  </td><td>By President</td></tr>                   <tr> <td>7.Correspondence received from Clubs/District/Association/IIW</td> <td>By Secretary</td> </tr>                    <tr> <td>8.Reports of the Club activities of Finance / Fund raising </td> <td>By Treasurer</td> </tr>                     <tr> <td>9. Correspondence received </td> <td> By ISO/Editor </td> </tr>                    <tr> <td>10. Information regarding Project Planning & execution etc.</td> <td> By President </td> </tr>                    <tr> <td>11. Any other matters with the permission of the Chair/Guest lecture/Demonstration etc.  Introduction of Guest Speaker Speech/Demo, etc.Felicitation of the Guest</td> <td>By President </td></tr>                         <tr> <td>12.Greetings: Birthday, Wedding Anniversary etc.</td> <td>By President</td> </tr>                    <tr> <td>13. Lucky Lady Draw</td> <td>By Secretary</td> </tr>                     <tr> <td>14. Vote of Thanks</td> <td>By Secretary</td> </tr>                     <tr> <td>15. Meeting adjourned</td> <td>By President</td> </tr> </table>"
+          "pageTitle": "General Body Meeting",
+          "pageText": "<table><thead><tr><th>Sl. No.</th><th>Item</th><th>Person Responsible</th></tr></thead><tbody><tr><td>1.</td><td> Meeting called to order </td><td>By President</td> </tr> <tr> <td>2.</td><td> Inner Wheel Prayer </td><td>By Secretary</td> </tr> <tr> <td>3.</td><td> Welcome</td> <td>By President</td> </tr><tr> <td>4.</td><td> Apologies/Messages/Condolences if any </td> <td>By Secretary</td> </tr><tr> <td>5.</td><td>Reading & Confirmation of the minutes of the last G.B. Meeting <br> Proposed by: <br>Seconded by: </td><td>By Secretary</td> </tr><tr><td>6.</td><td> Matters arising from the minutes  </td><td>By President</td></tr><tr> <td>7.</td><td>Correspondence received from Clubs/District/Association/IIW</td> <td>By Secretary</td> </tr><tr> <td>8.</td><td>Reports of the Club activities of Finance / Fund raising </td> <td>By Treasurer</td> </tr><tr> <td>9.</td><td> Correspondence received </td> <td> By ISO/Editor </td></tr><tr> <td>10.</td><td> Information regarding Project Planning & execution etc.</td> <td> By President </td> </tr><tr><td>11.</td><td> Any other matters with the permission of the Chair/Guest lecture/Demonstration etc.  Introduction of Guest Speaker Speech/Demo, etc.Felicitation of the Guest</td> <td>By President </td></tr><tr><td>12.</td><td>Greetings: Birthday, Wedding Anniversary etc.</td> <td>By President</td> </tr><tr> <td>13.</td><td> Lucky Lady Draw</td> <td>By Secretary</td> </tr><tr> <td>14.</td><td> Vote of Thanks</td> <td>By Secretary</td> </tr><tr> <td>15.</td><td> Meeting adjourned</td> <td>By President</td> </tr> </tbody></table>"
         }
       },
 
@@ -4362,7 +4375,7 @@
         "component": "EmptyHTMLPage",
         "data": {
           "pageTitle": "Agenda-District Chairman Visit",
-          "pageText": "<table><tr><th>Item</th><th>Person Responsible</th></tr><tr><td>1. Escorting the Dignitaries to the dais</td><td/></tr><tr><td>2. Adorning of Collar to the Club President</td><td>By Club Secretary</td></tr><tr><td>3. Adorning of Collar to the District Chairman</td><td>By Past President/ PDC / EC member if present</td></tr><tr><td>4. Meeting Called to Order</td><td>By Club President</td></tr><tr><td>5. Inner Wheel Prayer</td><td>By Club Secretary</td></tr><tr><td>6. Welcome Speech</td><td>By Club President</td></tr><tr><td>7. Floral Welcome</td><td>By Club President</td></tr><tr><td>8. Introduction of the Dist. Chairman</td><td>By Any Member</td></tr><tr><td>9. Club activity report</td><td>By Club Secretary</td></tr><tr><td>10. Felicitation and Awards</td><td/></tr><tr><td>11. Induction of New Members</td><td/></tr><tr><td>12. Release of Club Bulletin</td><td/></tr><tr><td>13. Speech by District Chairman</td><td/></tr><tr><td>14. Vote of Thanks</td><td>By Club Secretary</td></tr></table>"
+          "pageText": "<table><thead<tr><th>Sl. No.</th><th>Item</th><th>Person Responsible</th></tr></thead><tbody><tr><td>1.</td><td> Escorting the Dignitaries to the dais</td><td/></tr><tr><td>2.</td><td> Adorning of Collar to the Club President</td><td>By Club Secretary</td></tr><tr><td>3.</td><td> Adorning of Collar to the District Chairman</td><td>By Past President/ PDC / EC member if present</td></tr><tr><td>4.</td><td> Meeting Called to Order</td><td>By Club President</td></tr><tr><td>5.</td><td> Inner Wheel Prayer</td><td>By Club Secretary</td></tr><tr><td>6.</td><td> Welcome Speech</td><td>By Club President</td></tr><tr><td>7.</td><td> Floral Welcome</td><td>By Club President</td></tr><tr><td>8.</td><td>Introduction of the Dist. Chairman</td><td>By Any Member</td></tr><tr><td>9.</td><td> Club activity report</td><td>By Club Secretary</td></tr><tr><td>10.</td><td> Felicitation and Awards</td><td/></tr><tr><td>11.</td><td> Induction of New Members</td><td/></tr><tr><td>12.</td><td> Release of Club Bulletin</td><td/></tr><tr><td>13.</td><td> Speech by District Chairman</td><td/></tr><tr><td>14.</td><td> Vote of Thanks</td><td>By Club Secretary</td></tr></tbody></table>"
         }
       },
       {
