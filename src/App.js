@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from "react";
 import "./App.css";
 import MyBook from "./components/modules/Mybook";
+import ListSites from "./components/modules/ListSites";
 import Seo from "./components/global/Seo";
 import SocialMedia from "./components/modules/SocialMedia";
 import {
@@ -59,6 +60,10 @@ const App = () => {
     <div className="app">
       <Router>
         <Routes>
+          <Route
+            path="/assets"
+            element={<ListSites siteList={Siteconfig.siteList} />}
+          />
           {siteData.map((site, index) => (
             <Route
               key={index}
