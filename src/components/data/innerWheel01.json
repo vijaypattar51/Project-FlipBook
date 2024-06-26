@@ -861,9 +861,9 @@
             },
             {
               "role": "Editor",
-              "name": "Mrs. Vidya Soodishetter",
-              "email": "vidya.soodishetter@gmail.com",
-              "phone": "9739436116"
+              "name": "Mrs. Pratibha Veeresh Bhadrshetty",
+              "email": "pratibhabhadrashetty@gmail.com",
+              "phone": "9480323778"
             }
           ]
         }
@@ -1495,11 +1495,14 @@
         "data": {
           "name": "IWC HUBLI WEST",
           "tableData": [
-            { "label": "Charter Number", "value": "7058" },
-            { "label": "Date of formation", "value": "14th May 2021" },
-            { "label": "Date of registration", "value": "19th May 2021" },
-            { "label": "District chairman", "value": "Dr.Jyothi Patil" },
-            { "label": "Charter president", "value": "Dr.Uma Dhatrod" },
+            { "label": "Charter Number", "value": "5444" },
+            { "label": "Date of formation", "value": "27th Feb 2007" },
+            { "label": "Date of registration", "value": "27th Feb 2007" },
+            {
+              "label": "District chairman",
+              "value": "Mrs Sheelavati Venkatesh"
+            },
+            { "label": "Charter president", "value": "Mrs Lata Shetti" },
             { "label": "Members as on 30-4-24", "value": "49" }
           ],
           "presidents": [
@@ -3103,7 +3106,7 @@
               "role": "ISO",
               "name": "Mrs.Renu Chopra E ",
               "email": "kinminchopra784@gmail.com",
-              "phone": "999999999"
+              "phone": ""
             },
             {
               "role": "Editor",

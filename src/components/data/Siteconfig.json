@@ -1,4 +1,10 @@
 {
+  "siteList": [
+    {
+      "title": "Click here for Inner wheel District 317",
+      "routePath": "innerwheeldistrict317"
+    }
+  ],
   "sites": [
     {
       "siteName": "Inner Wheel District 317",
