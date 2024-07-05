@@ -4,6 +4,7 @@ import MyBook from "./components/modules/Mybook";
 import ListSites from "./components/modules/ListSites";
 import Seo from "./components/global/Seo";
 import SocialMedia from "./components/modules/SocialMedia";
+import GoogleAds from "./components/modules/GoogleAds";
 import {
   BrowserRouter as Router,
   Routes,
@@ -13,7 +14,7 @@ import {
 import Siteconfig from "./components/data/Siteconfig.json";
 
 // Mock GoogleAds component for demonstration
-const GoogleAds = () => <div>Google Ads</div>;
+// const GoogleAds = () => <div>Google Ads</div>;
 
 const App = () => {
   const [siteData, setSiteData] = useState([]);
