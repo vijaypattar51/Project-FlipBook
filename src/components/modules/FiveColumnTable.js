@@ -1,10 +1,19 @@
 import "../style/ChapterTitle.css";
+import "../style/FiveColumnTable.css";
 
-function FiveColumnTable({ profileTitle, index, tableRows, tableHeader }) {
+function FiveColumnTable({
+  profileTitle,
+  index,
+  tableRows,
+  tableHeader,
+  description,
+  tableHeight = "400px",
+}) {
   return (
     <>
       <h5 style={{ marginTop: "20px" }}>{profileTitle}</h5>
-      <table style={{ height: "400px" }} key={index}>
+      {description && <p dangerouslySetInnerHTML={{ __html: description }} />}
+      <table style={{ height: tableHeight }} key={index}>
         <thead>
           <tr>
             {tableHeader.map((item, rowIndex) => (
@@ -15,11 +24,11 @@ function FiveColumnTable({ profileTitle, index, tableRows, tableHeader }) {
         <tbody style={{ textAlign: "start" }}>
           {tableRows.map((rowItem, rowIndex) => (
             <tr key={rowIndex}>
-              <td>{rowItem.column1}</td>
-              <td>{rowItem.column2}</td>
-              <td>{rowItem.column3}</td>
-              <td>{rowItem.column4}</td>
-              <td>{rowItem.column5}</td>
+              <td className="column1">{rowItem.column1}</td>
+              <td className="column2">{rowItem.column2}</td>
+              <td className="column3">{rowItem.column3}</td>
+              <td className="column4">{rowItem.column4}</td>
+              <td className="column5">{rowItem.column5}</td>
             </tr>
           ))}
         </tbody>
