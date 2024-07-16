@@ -2308,73 +2308,73 @@
           ],
           "tableRows": [
             {
-              "column1": "AUGUST 10TH",
+              "column1": "SEPTEMBER 2ND",
               "column2": "PANJIM",
-              "column3": "MARGAO"
+              "column3": ""
             },
             {
-              "column1": "AUGUST 11TH",
-              "column2": "MHAPSA ELITE",
-              "column3": "PONDA",
-              "column4": "SALCETTE-GOA"
-            },
-            {
-              "column1": "AUGUST 12TH",
-              "column2": "BICHOLIM",
-              "column3": "PONDA",
-              "column4": "BAILHONGAL"
+              "column1": "SEPTEMBER 4TH",
+              "column2": "HUBLI  NORTH",
+              "column3": "HUBLI   CITY",
+              "column4": ""
             },
             {
               "column1": "SEPTEMBER 5TH",
-              "column2": "HUBLI NAVANAGAR",
-              "column3": "HUBLI CITY"
+              "column2": "RANEBENNUR",
+              "column3": "HUBLI NAVNAGAR",
+              "column4": ""
             },
             {
-              "column1": "SEPTEMBER 6TH",
-              "column2": "HUBLI WEST",
-              "column3": "SUPER NEW GEN H MT",
-              "column4": "NARGUND"
+              "column1": "SEPTEMBER 13TH",
+              "column2": "KOLHAPUR HERITAGE",
+              "column3": "ISLAMPUR"
             },
             {
-              "column1": "SEPTEMBER 9TH",
+              "column1": "SEPTEMBER 14TH",
               "column2": "LOTE",
-              "column3": "SANGLI",
-              "column4": "ISLAMPUR"
+              "column3": "RATNAGIRI",
+              "column4": ""
             },
             {
-              "column1": "SEPTEMBER 10TH",
-              "column2": "JAYSINGPUR",
-              "column3": "KOLHAPUR MAIN",
-              "column4": "KOLHAPUR MILLIENIALS"
-            },
-            {
-              "column1": "SEPTEMBER 11TH",
-              "column2": "CHIKKODI",
-              "column3": "NIPANI",
-              "column4": "NIPANI NEW GEN GLORY"
-            },
-            {
-              "column1": "SEPTEMBER 12TH",
-              "column2": "RATNAGIRI",
+              "column1": "SEPTEMBER 15TH",
+              "column2": "KOLHAPUR SUNRISE",
               "column3": "",
               "column4": ""
             },
             {
+              "column1": "SEPTEMBER 16TH",
+              "column2": "JAYSINGPUR",
+              "column3": "KOLHAPUR MILLENEALS",
+              "column4": ""
+            },
+            {
               "column1": "SEPTEMBER 17TH",
-              "column2": "RANEBENNUR",
-              "column3": "HAVERI",
-              "column4": "HAVERI ADVITIYA NEW GEN"
+              "column2": "DANDELI",
+              "column3": "DHARWAD",
+              "column4": ""
             },
             {
               "column1": "SEPTEMBER 18TH",
-              "column2": "LAXMESHWAR",
-              "column3": "DANDELI",
-              "column4": "BYADGI"
+              "column2": "SIRSI HERITAGE",
+              "column3": "MUNDCOD",
+              "column4": ""
             },
             {
               "column1": "SEPTEMBER 19TH",
-              "column2": "DHARWAD",
-              "column3": "HUBLI MT"
+              "column2": "HUBLI  MIDTOWN",
+              "column3": "NARGUND",
+              "column4": ""
+            },
+            {
+              "column1": "SEPTEMBER 21ST",
+              "column2": "ATHANI",
+              "column3": "BIJAPUR NORTH",
+              "column4": "BIJ  WE CARE"
+            },
+            {
+              "column1": "SEPTEMBER 24TH",
+              "column2": "BAILHONGAL",
+              "column3": "SANGLI MT"
             },
             {
               "column1": "SEPTEMBER 21ST",
@@ -2389,7 +2389,7 @@
         "pageNumber": "102",
         "component": "FourColumnTable",
         "data": {
-          "profileTitle": "DISTRICT CHAIRMAN'S OFFICIAL VISITS TO CLUBS",
+          "profileTitle": "",
           "tableHeader": [
             "DATE",
             "MORNING[10AM-1.30PM]",
@@ -2399,105 +2399,113 @@
           "tableRows": [
             {
               "column1": "SEPTEMBER 24TH",
-              "column2": "KOLHAPUR SUNRISE",
-              "column3": "JAYSINGPUR HERITAGE"
+              "column2": "BAILHONGAL",
+              "column3": "SANGLI MT"
             },
             {
-              "column1": "SEPTEMBER 25TH",
-              "column2": "KOLHAPYR HERITAGE",
-              "column3": "MUDHOL"
+              "column1": "SEPTEMBER 25TH ",
+              "column2": "JAYSINGPUR HERITAGE",
+              "column3": "SANGLI "
             },
             {
               "column1": "SEPTEMBER 26TH",
-              "column2": "KHANAPUR",
-              "column3": "BELGAUM",
-              "column4": "BELGAUM SHEROES"
+              "column2": "MIRAJ",
+              "column3": "SANGLI MT SUNRISE",
+              "column4": ""
+            },
+            {
+              "column1": "SEPTEMBER 27TH",
+              "column2": "HUBLI BLING DE MT",
+              "column3": "LAXMESHWAR"
             },
             {
               "column1": "SEPTEMBER 30TH",
-              "column2": "MIRAJ",
-              "column3": "SANGLI MT SUNRISE"
+              "column2": "KHANAPUR",
+              "column3": "BELGAUM",
+              "column4": "BELG SHEROES"
             },
             {
               "column1": "OCTOBER 1ST",
-              "column2": "SANGLI MT",
-              "column3": "MUNAVALLI"
+              "column2": "MUNAVALLI",
+              "column3": "RABKAVI"
             },
             {
               "column1": "OCTOBER 4TH",
               "column2": "KARWAR",
-              "column3": "SIRSI HERITAGE"
+              "column3": "HUBLI MAIN",
+              "column4": "HUB NG ANGELS"
             },
             {
               "column1": "OCTOBER 5TH",
-              "column2": "MUNDGOD",
-              "column3": "HUBLI MAIN"
+              "column3": "GADAG BETAGERI",
+              "column4": "GADAG MIDTOWN"
             },
             {
               "column1": "OCTOBER 6TH",
-              "column3": "HUBLI BLINGDE MT",
-              "column4": "HUBLI NEW GEN ANGELS"
-            },
-            {
-              "column1": "OCTOBER 15TH",
-              "column2": "VASCO DA GAMA",
-              "column3": "PONDA HT",
-              "column4": "VENGURLA"
+              "column2": "HUBLI WEST",
+              "column3": "",
+              "column4": ""
             },
 
             {
-              "column1": "OCTOBER 16TH",
-              "column2": "MAPUCA",
-              "column3": "CURCHOREM"
-            },
-            {
-              "column1": "OCTOBER 17TH",
-              "column2": "RABKAVI",
-              "column3": "JAMKANDI"
-            },
-            {
-              "column1": "OCTOBER 19TH",
-              "column2": "KUDAL",
-              "column3": "BANDA",
-              "column4": ""
-            },
-            {
-              "column1": "OCTOBER 20TH",
-              "column2": "SAWANTWADI",
+              "column1": "OCTOBER  14TH",
+              "column2": "KOLHAPUR MAIN",
               "column3": ""
             },
             {
-              "column1": "OCTOBER  21ST",
-              "column2": "TASGAON",
-              "column3": "ICHALKARANJI"
+              "column1": "OCTOBER 15TH ",
+              "column2": "RABKAVIVASCO DA GAMA",
+              "column3": "PONDA "
             },
             {
-              "column1": "OCTOBER 23RD",
-              "column2": "GADAG MT",
-              "column3": "GADAG BETAGERI"
+              "column1": "OCTOBER 16TH",
+              "column2": "PONDA HT",
+              "column3": "MARGAO",
+              "column4": "SALCETTE GOA"
+            },
+            {
+              "column1": "OCTOBER 17TH",
+              "column2": "BICHOLIM",
+              "column3": "MAPUCA"
+            },
+            {
+              "column1": "OCTOBER 19TH ",
+              "column2": "KUDAL",
+              "column3": "SAWANTWADI"
+            },
+            {
+              "column1": "OCTOBER 20TH",
+              "column2": "BANDA",
+              "column3": "VENGURLA"
+            },
+            {
+              "column1": "OCTOBER 21ST",
+              "column2": "MHAPSA ELITE",
+              "column3": "CURCHOREM SANVORDEM"
+            },
+            {
+              "column1": "OCTOBER  23RD ",
+              "column2": "TASGAON",
+              "column3": "ICHALKARANJI",
+              "column4": ""
+            },
+            {
+              "column1": "OCTOBER 24TH",
+              "column2": "",
+              "column3": "SUPER NEW GEN HUBLI MT",
+              "column4": ""
+            },
+            {
+              "column1": "OCTOBER 25TH",
+              "column2": "GOKAK",
+              "column3": "RAMDURG",
+              "column4": ""
             },
             {
               "column1": "OCTOBER 26TH",
               "column2": "MUDDEBIHAL",
-              "column3": "BIJAPUR"
-            },
-            {
-              "column1": "OCTOBER 27TH",
-              "column2": "BILAGI",
-              "column3": "BAGALKOT",
+              "column3": "BIJAPUR",
               "column4": ""
-            },
-            {
-              "column1": "OCTOBER 28TH",
-              "column2": "GULEDGUDD",
-              "column3": "YUVIKA NEW GEN",
-              "column4": ""
-            },
-            {
-              "column1": "OCTOBER 29TH",
-              "column2": "GOKAK",
-              "column3": "GOKAK",
-              "column4": "MUNOLI"
             }
           ]
         }
@@ -4748,6 +4756,7 @@
       },
       {
         "pageNumber": "223",
+
         "component": "EmptyHTMLPage",
         "data": {
           "pageText": "<ul><li>Provide wheelchair, walkers, and artificial limbs to physically challenged peoples.</li><li>Visit schools of specially challenged children and distribute things they might need like learning and sport materials etc. Arrange cultural activities, sports etc. for the special schools in and around your place.</li><li>Conduct health checkup camps for the inmates of special schools.</li></ul><h5> FEBRUARY/MARCH</h5><h4>Action Goal</h4><h6>STREE SHAKTI MONTH</h6><h6>\"We are tough - We are ambitious - We are different\"</h6> <ul><li>To encourage more women to startup businesses and thrive, Inner Wheel is designing and entrepreneurial ecosystem to uplift and encourage the women entrepreneurs in the nation.</li><li>Develop financial literacy and save money coordinate with government officials, banks, MSME to inculcate the knowledge of various funds available and help the poor and needy women to start a small business.</li><li>Invest in income generating activity schemes, skilling projects to all level of women.</li><li>Women entrepreneurs to been courage to increase their online visibility, share experience, information and support each other to achieve success.</li></ul>"
