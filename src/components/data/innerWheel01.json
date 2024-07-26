@@ -7,14 +7,14 @@
     "pagebg": "images/innerwheel/pagebg.png",
     "data": [
       {
-        "pageNumber": "226",
+        "pageNumber": "227",
         "component": "ChapterTitle",
         "data": {
           "profileTitle": "CLUB OFFICIALS OF 2024-25"
         }
       },
       {
-        "pageNumber": "227",
+        "pageNumber": "228",
         "component": "Clubofficial",
         "data": {
           "name": "IWC ATHANI",
@@ -61,7 +61,7 @@
         }
       },
       {
-        "pageNumber": "228",
+        "pageNumber": "229",
         "component": "Clubofficial",
         "data": {
           "name": "IWC BAGALK0T",
@@ -108,7 +108,7 @@
         }
       },
       {
-        "pageNumber": "229",
+        "pageNumber": "230",
         "component": "Clubofficial",
         "data": {
           "name": "BAGALKOT NEW GEN YUVIKA",
@@ -155,7 +155,7 @@
         }
       },
       {
-        "pageNumber": "230",
+        "pageNumber": "231",
         "component": "Clubofficial",
         "data": {
           "name": "IWC BAILHONGAL",
@@ -205,7 +205,7 @@
         }
       },
       {
-        "pageNumber": "231",
+        "pageNumber": "232",
         "component": "Clubofficial",
         "data": {
           "name": "IWC BELGAUM",
@@ -252,7 +252,7 @@
         }
       },
       {
-        "pageNumber": "232",
+        "pageNumber": "233",
         "component": "Clubofficial",
         "data": {
           "name": "IWC BELGAUM NEW GEN SHEROES",
@@ -299,7 +299,7 @@
         }
       },
       {
-        "pageNumber": "233",
+        "pageNumber": "234",
         "component": "Clubofficial",
         "data": {
           "name": "IWC BICHOLIM GOA",
@@ -346,7 +346,7 @@
         }
       },
       {
-        "pageNumber": "234",
+        "pageNumber": "235",
         "component": "Clubofficial",
         "data": {
           "name": "IWC of BIJAPUR",
@@ -393,7 +393,7 @@
         }
       },
       {
-        "pageNumber": "235",
+        "pageNumber": "236",
         "component": "Clubofficial",
         "data": {
           "name": "IWC BIJAPUR NORTH ",
@@ -440,7 +440,7 @@
         }
       },
       {
-        "pageNumber": "236",
+        "pageNumber": "237",
         "component": "Clubofficial",
         "data": {
           "name": "IWC BIJAPUR WE CARE ",
@@ -487,7 +487,7 @@
         }
       },
       {
-        "pageNumber": "237",
+        "pageNumber": "238",
         "component": "Clubofficial",
         "data": {
           "name": "IWC BILAGI",
@@ -534,7 +534,7 @@
         }
       },
       {
-        "pageNumber": "238",
+        "pageNumber": "239",
         "component": "Clubofficial",
         "data": {
           "name": "IWC BANDA",
@@ -584,7 +584,7 @@
         }
       },
       {
-        "pageNumber": "239",
+        "pageNumber": "240",
         "component": "Clubofficial",
         "data": {
           "name": "IWC BYADGI",
@@ -634,7 +634,7 @@
         }
       },
       {
-        "pageNumber": "240",
+        "pageNumber": "241",
         "component": "Clubofficial",
         "data": {
           "name": "IWC CHIKODI",
@@ -681,7 +681,7 @@
         }
       },
       {
-        "pageNumber": "241",
+        "pageNumber": "242",
         "component": "Clubofficial",
         "data": {
           "name": "IWC CURCHOREM-SANVORDEM",
@@ -728,7 +728,7 @@
         }
       },
       {
-        "pageNumber": "242",
+        "pageNumber": "243",
         "component": "Clubofficial",
         "data": {
           "name": "IWC DANDELI",
@@ -775,7 +775,7 @@
         }
       },
       {
-        "pageNumber": "243",
+        "pageNumber": "244",
         "component": "Clubofficial",
         "data": {
           "name": "IWC DHARWAD ",
@@ -822,7 +822,7 @@
         }
       },
       {
-        "pageNumber": "244",
+        "pageNumber": "245",
         "component": "Clubofficial",
         "data": {
           "name": "IWC GADAG BETAGERI",
@@ -869,7 +869,7 @@
         }
       },
       {
-        "pageNumber": "245",
+        "pageNumber": "246",
         "component": "Clubofficial",
         "data": {
           "name": "IWC GADAG MIDTOWN",
@@ -916,7 +916,7 @@
         }
       },
       {
-        "pageNumber": "246",
+        "pageNumber": "247",
         "component": "Clubofficial",
         "data": {
           "name": "IWC GOKAK",
@@ -969,7 +969,7 @@
         }
       },
       {
-        "pageNumber": "247",
+        "pageNumber": "248",
         "component": "Clubofficial",
         "data": {
           "name": "IWC GULEDGUDD",
@@ -1016,7 +1016,7 @@
         }
       },
       {
-        "pageNumber": "248",
+        "pageNumber": "249",
         "component": "Clubofficial",
         "data": {
           "name": "IWC HAVERI",
@@ -1063,7 +1063,7 @@
         }
       },
       {
-        "pageNumber": "249",
+        "pageNumber": "250",
         "component": "Clubofficial",
         "data": {
           "name": "IWC HAVERI NEW GEN ADVITIYA",
@@ -1110,7 +1110,7 @@
         }
       },
       {
-        "pageNumber": "250",
+        "pageNumber": "251",
         "component": "Clubofficial",
         "data": {
           "name": "IWC HUBLI ",
@@ -1157,7 +1157,7 @@
         }
       },
       {
-        "pageNumber": "251",
+        "pageNumber": "252",
         "component": "Clubofficial",
         "data": {
           "name": "IWC HUBLI CITY",
@@ -1204,7 +1204,7 @@
         }
       },
       {
-        "pageNumber": "252",
+        "pageNumber": "253",
         "component": "Clubofficial",
         "data": {
           "name": "IWC HUBLI MIDTOWN",
@@ -1251,7 +1251,7 @@
         }
       },
       {
-        "pageNumber": "253",
+        "pageNumber": "254",
         "component": "Clubofficial",
         "data": {
           "name": "IWC SUPER NEW GEN HUBLI MID TOWN",
@@ -1299,7 +1299,7 @@
       },
 
       {
-        "pageNumber": "254",
+        "pageNumber": "255",
         "component": "Clubofficial",
         "data": {
           "name": "IWC HUBLI BLING  DE MIDTOWN",
@@ -1349,7 +1349,7 @@
         }
       },
       {
-        "pageNumber": "255",
+        "pageNumber": "256",
         "component": "Clubofficial",
         "data": {
           "name": "IWC HUBLI NAVANAGAR",
@@ -1396,7 +1396,7 @@
         }
       },
       {
-        "pageNumber": "256",
+        "pageNumber": "257",
         "component": "Clubofficial",
         "data": {
           "name": "IWC HUBLI NEW GEN ANGELS",
@@ -1443,7 +1443,7 @@
         }
       },
       {
-        "pageNumber": "257",
+        "pageNumber": "258",
         "component": "Clubofficial",
         "data": {
           "name": "IWC HUBLI NORTH",
@@ -1490,7 +1490,7 @@
         }
       },
       {
-        "pageNumber": "258",
+        "pageNumber": "259",
         "component": "Clubofficial",
         "data": {
           "name": "IWC HUBLI WEST",
@@ -1540,7 +1540,7 @@
         }
       },
       {
-        "pageNumber": "259",
+        "pageNumber": "260",
         "component": "Clubofficial",
         "data": {
           "name": "IWC ICHALKARANJI ",
@@ -1587,7 +1587,7 @@
         }
       },
       {
-        "pageNumber": "260",
+        "pageNumber": "261",
         "component": "Clubofficial",
         "data": {
           "name": "IWC OF ISLAMPUR",
@@ -1637,7 +1637,7 @@
         }
       },
       {
-        "pageNumber": "261",
+        "pageNumber": "262",
         "component": "Clubofficial",
         "data": {
           "name": " IWC JAMKHANDI",
@@ -1684,7 +1684,7 @@
         }
       },
       {
-        "pageNumber": "262",
+        "pageNumber": "263",
         "component": "Clubofficial",
         "data": {
           "name": "IWC JAYSINGPUR",
@@ -1731,7 +1731,7 @@
         }
       },
       {
-        "pageNumber": "263",
+        "pageNumber": "264",
         "component": "Clubofficial",
         "data": {
           "name": "IWC JAYSINGPUR HERITAGE",
@@ -1778,7 +1778,7 @@
         }
       },
       {
-        "pageNumber": "264",
+        "pageNumber": "265",
         "component": "Clubofficial",
         "data": {
           "name": "IWC OF KARWAR",
@@ -1825,7 +1825,7 @@
         }
       },
       {
-        "pageNumber": "265",
+        "pageNumber": "266",
         "component": "Clubofficial",
         "data": {
           "name": "IWC KHANAPUR",
@@ -1875,7 +1875,7 @@
         }
       },
       {
-        "pageNumber": "266",
+        "pageNumber": "267",
         "component": "Clubofficial",
         "data": {
           "name": "IWC KOLHAPUR",
@@ -1922,7 +1922,7 @@
         }
       },
       {
-        "pageNumber": "267",
+        "pageNumber": "268",
         "component": "Clubofficial",
         "data": {
           "name": "IWC KOLHAPUR MILLENIALS",
@@ -1969,7 +1969,7 @@
         }
       },
       {
-        "pageNumber": "268",
+        "pageNumber": "269",
         "component": "Clubofficial",
         "data": {
           "name": "IWC KOLHAPUR HERITAGE",
@@ -2016,7 +2016,7 @@
         }
       },
       {
-        "pageNumber": "269",
+        "pageNumber": "270",
         "component": "Clubofficial",
         "data": {
           "name": "IWC KOLHAPUR SUNRISE ",
@@ -2063,7 +2063,7 @@
         }
       },
       {
-        "pageNumber": "270",
+        "pageNumber": "271",
         "component": "Clubofficial",
         "data": {
           "name": " IWC KUDAL",
@@ -2113,7 +2113,7 @@
         }
       },
       {
-        "pageNumber": "271",
+        "pageNumber": "272",
         "component": "Clubofficial",
         "data": {
           "name": "IWC LAXMESHWAR",
@@ -2160,7 +2160,7 @@
         }
       },
       {
-        "pageNumber": "272",
+        "pageNumber": "273",
         "component": "Clubofficial",
         "data": {
           "name": "IWC LOTE",
@@ -2210,7 +2210,7 @@
         }
       },
       {
-        "pageNumber": "273",
+        "pageNumber": "274",
         "component": "Clubofficial",
         "data": {
           "name": "IWC MAPUCA",
@@ -2257,7 +2257,7 @@
         }
       },
       {
-        "pageNumber": "274",
+        "pageNumber": "275",
         "component": "Clubofficial",
         "data": {
           "name": "IWC MARGAO",
@@ -2304,7 +2304,7 @@
         }
       },
       {
-        "pageNumber": "275",
+        "pageNumber": "276",
         "component": "Clubofficial",
         "data": {
           "name": "IWC MHAPSA ELITE",
@@ -2351,7 +2351,7 @@
         }
       },
       {
-        "pageNumber": "276",
+        "pageNumber": "277",
         "component": "Clubofficial",
         "data": {
           "name": "IWC MIRAJ",
@@ -2398,7 +2398,7 @@
         }
       },
       {
-        "pageNumber": "277",
+        "pageNumber": "278",
         "component": "Clubofficial",
         "data": {
           "name": "IWC MUDDEBIHAL",
@@ -2446,7 +2446,7 @@
         }
       },
       {
-        "pageNumber": "278",
+        "pageNumber": "279",
         "component": "Clubofficial",
         "data": {
           "name": "IWC MUDHOL",
@@ -2494,7 +2494,7 @@
       },
 
       {
-        "pageNumber": "279",
+        "pageNumber": "280",
         "component": "Clubofficial",
         "data": {
           "name": "IWC MUNAVALLI",
@@ -2541,7 +2541,7 @@
         }
       },
       {
-        "pageNumber": "280",
+        "pageNumber": "281",
         "component": "Clubofficial",
         "data": {
           "name": "IWC MUNDGOD",
@@ -2588,7 +2588,7 @@
         }
       },
       {
-        "pageNumber": "281",
+        "pageNumber": "282",
         "component": "Clubofficial",
         "data": {
           "name": "IWC NARGUND",
@@ -2635,7 +2635,7 @@
         }
       },
       {
-        "pageNumber": "282",
+        "pageNumber": "283",
         "component": "Clubofficial",
         "data": {
           "name": "IWC NIPPANI",
@@ -2682,7 +2682,7 @@
         }
       },
       {
-        "pageNumber": "283",
+        "pageNumber": "284",
         "component": "Clubofficial",
         "data": {
           "name": "IWC NIPPANI NEW GEN GLORY ",
@@ -2729,7 +2729,7 @@
         }
       },
       {
-        "pageNumber": "284",
+        "pageNumber": "285",
         "component": "Clubofficial",
         "data": {
           "name": "IWC PANJIM",
@@ -2777,7 +2777,7 @@
         }
       },
       {
-        "pageNumber": "285",
+        "pageNumber": "286",
         "component": "Clubofficial",
         "data": {
           "name": "IWC PONDA",
@@ -2827,7 +2827,7 @@
         }
       },
       {
-        "pageNumber": "286",
+        "pageNumber": "287",
         "component": "Clubofficial",
         "data": {
           "name": "IWC PONDA HILLTOWN ",
@@ -2874,7 +2874,7 @@
         }
       },
       {
-        "pageNumber": "287",
+        "pageNumber": "288",
         "component": "Clubofficial",
         "data": {
           "name": "IWC RABAKAVI",
@@ -2924,7 +2924,7 @@
         }
       },
       {
-        "pageNumber": "288",
+        "pageNumber": "289",
         "component": "Clubofficial",
         "data": {
           "name": "IWC RAMDURG",
@@ -2974,7 +2974,7 @@
         }
       },
       {
-        "pageNumber": "289",
+        "pageNumber": "290",
         "component": "Clubofficial",
         "data": {
           "name": "IWC RANEBENNUR",
@@ -3021,7 +3021,7 @@
         }
       },
       {
-        "pageNumber": "290",
+        "pageNumber": "291",
         "component": "Clubofficial",
         "data": {
           "name": "IWC RATNAGIRI MID-TOWN",
@@ -3068,7 +3068,7 @@
         }
       },
       {
-        "pageNumber": "291",
+        "pageNumber": "292",
         "component": "Clubofficial",
         "data": {
           "name": "IWC SALCETTE-GOA",
@@ -3118,7 +3118,7 @@
         }
       },
       {
-        "pageNumber": "292",
+        "pageNumber": "293",
         "component": "Clubofficial",
         "data": {
           "name": "IWC SANGLI",
@@ -3165,7 +3165,7 @@
         }
       },
       {
-        "pageNumber": "293",
+        "pageNumber": "294",
         "component": "Clubofficial",
         "data": {
           "name": "IWC SANGLI MIDTOWN",
@@ -3215,7 +3215,7 @@
         }
       },
       {
-        "pageNumber": "294",
+        "pageNumber": "295",
         "component": "Clubofficial",
         "data": {
           "name": "IWC SANGLI MIDTOWN SUNRISE",
@@ -3262,7 +3262,7 @@
         }
       },
       {
-        "pageNumber": "295",
+        "pageNumber": "296",
         "component": "Clubofficial",
         "data": {
           "name": "IWC SANKESHWAR PRIDE",
@@ -3309,7 +3309,7 @@
         }
       },
       {
-        "pageNumber": "296",
+        "pageNumber": "297",
         "component": "Clubofficial",
         "data": {
           "name": "IWC SAWANTWADI",
@@ -3359,7 +3359,7 @@
         }
       },
       {
-        "pageNumber": "297",
+        "pageNumber": "298",
         "component": "Clubofficial",
         "data": {
           "name": "IWC SIRSI HERITAGE ",
@@ -3406,7 +3406,7 @@
         }
       },
       {
-        "pageNumber": "298",
+        "pageNumber": "299",
         "component": "Clubofficial",
         "data": {
           "name": "IWC TASGAON",
@@ -3453,7 +3453,7 @@
         }
       },
       {
-        "pageNumber": "299",
+        "pageNumber": "300",
         "component": "Clubofficial",
         "data": {
           "name": "IWC VASCO DA GAMA GOA",
@@ -3503,7 +3503,7 @@
         }
       },
       {
-        "pageNumber": "300",
+        "pageNumber": "301",
         "component": "Clubofficial",
         "data": {
           "name": "IWC VENGURLA",
