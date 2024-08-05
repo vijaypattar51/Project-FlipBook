@@ -39,9 +39,27 @@
       "showAds": true,
       "emailContent": {
         "subject": "Check out this Amogh RMC",
-        "body": "Experience the joy of discovery with Amogh RMC, brought to you by HappyNapu. Explore the wonder within every page, and share the magic with friends!"
+        "body": "Experience the joy of discovery with Amogh RMC, brought to you by HappyNenapu. Explore the wonder within every page, and share the magic with friends!"
       },
       "backToIndexLink": "/assets/amoghrmc#page-1"
+    },
+    {
+      "siteName": "Flings",
+      "routePath": "/assets/flings",
+      "objSeo": {
+        "title": "HappyNenapu-Flings",
+        "keywords": "RCC pipes, Solid blocks, Hollow Blocks, RMC, Construction, digital flipbook, happy nenapu, digital diary, memories",
+        "pathSlug": "/flings",
+        "description": "Provide highest quality chips and to exceed our customers expectation through excellent service and continuous improvements."
+      },
+      "jsonData": ["./components/data/flings.json"],
+      "showAds": false,
+      "emailContent": {
+        "subject": "Check out this Flings",
+        "body": "Experience the joy of discovery with Flings, brought to you by HappyNenapu. Explore the wonder within every page, and share the magic with friends!"
+      },
+      "backToIndexLink": "/assets/flings#page-1"
     }
+
   ]
 }

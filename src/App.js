@@ -5,6 +5,9 @@ import ListSites from "./components/modules/ListSites";
 import Seo from "./components/global/Seo";
 import SocialMedia from "./components/modules/SocialMedia";
 import GoogleAds from "./components/modules/GoogleAds";
+import ThreeImages from "./components/modules/ThreeImages";
+import data from './components/data/flings.json';
+import ImageComponent from './components/modules/ImageByText';
 import {
   BrowserRouter as Router,
   Routes,
@@ -87,8 +90,16 @@ const App = () => {
           ))}
         </Routes>
       </Router>
+      <ImageComponent />
+      
     </div>
   );
+  return (
+    <div>
+    <ThreeImages images={data.data.images} />
+  </div>
+  );
+
 };
 
 export default App;
