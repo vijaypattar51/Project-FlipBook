@@ -73,21 +73,48 @@
           "pageNumber": "4",
           "component": "ImageByText",
           "data": {
-            "imagesrc": "images/flings/farmer_image.png",
             "title": "Nurturing Agriculture, Empowering Farmers ",
-            "paragraph": "Agriculture is integral to India’s rhythm and economy. By sourcing raw materials like potatoes and bananas directly from local farmers, we foster a partnership that benefits both agriculture and industry. This collaboration not only supports farmers but also creates employment opportunities and contributes to India’s GDP."
+            "paragraph": "Agriculture is integral to India’s rhythm and economy. By sourcing raw materials like potatoes and bananas directly from local farmers, we foster a partnership that benefits both agriculture and industry. This collaboration not only supports farmers but also creates employment opportunities and contributes to India’s GDP.",
+            "imagesrc": "images/flings/farmer.png" 
+          }
+        },
+          {
+            "pageNumber": "5",
+            "component": "ImageBottom",
+            "data": {
+              "title": "About Shri Balaji Foods- Flings Elevating Farmers , Enriching Futures",
+              "paragraph": "At Shri Balaji Foods, we’re not just about chips and namkeens; we’re about forging meaningful connections between you, our valued customer, and the vibrant flavors of Northern Karnataka. As a proud participant in India’s agricultural legacy, our journey begins with a fundamental commitment to support local farmers and create a positive impact on our community.",
+              "imagesrc": "images/flings/farmer.png" 
+            }
+          
+        },
+        {
+          "pageNumber": "6",
+          "component": "ImageTop",
+          "data": {
+            "title": "A Local Hero",
+            "paragraph": "In our region, Flings stands alone as the beacon of change. No other enterprise engages with the fervor and dedication we bring to the table. By championing this cause, we empower our local community, uplift farmers, and provide much-needed employment to those seeking opportunities. With Flings, it’s not just about snacks; it’s about fostering prosperity at the grassroots level.",
+            "imagesrc": "images/flings/superman.png" 
+          } 
+        },
+        {
+          "pageNumber": "7",
+          "component": "ImageBottom",
+          "data": {
+            "title": "Crafted with Care: Quality Meets Customization",
+            "paragraph": "What sets Flings apart is our unwavering commitment to two essential pillars: quality and customization. Unlike the conventional approach of mass production or rigid standardization, we've etched our path by seamlessly blending top-notch quality with a personalized touch.",
+            "imagesrc": "images/flings/farmer.png" 
           }
         },
         {
-          "pageNumber": "5",
-          "component": "ImageByText",
+          "pageNumber": "6",
+          "component": "ImageTop",
           "data": {
-            "imagesrc": "images/flings/farmer_image.png",
-            "title": "Nurturing Agriculture, Empowering Farmers "
-           
-          }
+            "title": "Flings: The Connection that Sets Us Apart",
+            "paragraph": "In our region, Flings stands alone as the beacon of change. No other enterprise engages with the fervor and dedication we bring to the table. By championing this cause, we empower our local community, uplift farmers, and provide much-needed employment to those seeking opportunities. With Flings, it’s not just about snacks; it’s about fostering prosperity at the grassroots level.",
+            "imagesrc": "images/flings/connection1.gif" 
+          } 
         }
-        
       ]
     }
   ]

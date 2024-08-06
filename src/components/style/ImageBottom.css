@@ -1,0 +1,19 @@
+.border-custom {
+    border-width: 5px !important; /* Adjust this value to control the border width */
+    width: 280px;
+    height: 200px;
+    margin-top: 400px;
+  }
+  
+  .rounded-custom {
+    border-radius: 10px; /* Adjust this value to control the degree of rounding */
+    border-width: 10px;
+    
+  }
+  .Content Image{
+    margin-top: 450px;
+  }
+  
+
+  
+  

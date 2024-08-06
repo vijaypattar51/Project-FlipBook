@@ -1,0 +1,21 @@
+.container {
+    position: relative;
+    margin-top: -15px;
+    text-align: center;
+  }
+  
+  .img-fluid {
+    max-width: 85%;
+    display: block;
+    margin: 0 auto;
+    border: 2px solid var(--primary-color);
+  }
+  
+  .text-primary {
+    color: var(--primary-color);
+  }
+  
+  .text-center {
+    text-align: center;
+  }
+  
