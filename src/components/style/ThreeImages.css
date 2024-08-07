@@ -1,0 +1,89 @@
+.image-wrapper {
+  position: relative;
+  text-align: center;
+}
+
+.image-extra-wrapper {
+  z-index: 1; /* Ensure extra images are behind */
+}
+
+.image-top,
+.image-middle,
+.image-bottom {
+  z-index: 2; /* Ensure jeera papad images are in front */
+  position: absolute;
+  width: 200px;
+  height: 200px; 
+}
+
+.image-top {
+ 
+  top: -60px;
+  left: 230px;
+  margin-top: 50px;
+ 
+  
+}
+
+.image-middle {
+  
+  left: 0;
+  margin-top: 220px;
+  transform: translateY(-50%);
+   
+}
+
+.image-bottom {
+  
+  left: 230px;
+  margin-top: 240px;
+  margin-bottom: 85px;
+ 
+}
+
+.image-extra-top,
+.image-extra-middle,
+.image-extra-bottom{
+  position: absolute;
+  width: 200px;
+  height: 200px; 
+}
+
+.image-extra-top {
+  left: 213px;
+  margin-top: 110px;
+}
+
+.image-extra-middle {
+  left: 25px;
+  margin-top: 240px;
+  margin-left: -10px;
+  transform: rotateY(180deg); 
+}
+
+.image-extra-bottom {
+  left: 225px;
+  margin-top: 360px;
+  margin-left: -10px;
+}
+
+.image {
+  width: 100%;
+  height: auto;
+}
+
+.image-text {
+  margin-top: 30px;
+  width: 100%;
+}
+
+.image-container {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+}
+
+/* Add this CSS rule to rotate the "Extra Middle Left Image" */
+/* .rotated .image {
+  transform: rotate(10deg);
+} */
