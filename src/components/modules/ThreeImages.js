@@ -1,5 +1,8 @@
 import React from 'react';
-import '../style/ThreeImages.css'; 
+import '../style/ThreeImages.css';
+import '../style/Mybook.css';
+
+
 
 const ThreeImages = ({ images }) => {
   console.log(images);
@@ -41,6 +44,7 @@ const ThreeImages = ({ images }) => {
       {renderImages()}
     </div>
   );
+ 
 };
 
 export default ThreeImages;
