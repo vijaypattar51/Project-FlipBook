@@ -30,18 +30,14 @@ const Page = React.forwardRef((props, ref) => {
   return (
     <div className="page" ref={ref} style={pageStyle}>
       <div
-        className="page-content"
-        style={{ backgroundImage: `url(${pagebg})` }}
+      style={{ backgroundImage: `url(${pagebg})` }}
+        className="page-content"        
       >
         <div className="logo-container">
           <img className="logo" src={props.logo} alt="logo" />
         </div>
         <div
-          className={`${
-            props.subbgimg
-              ? props.subbgimg + " " + "page-main-content"
-              : "page-main-content"
-          }`}
+          className={ "page-main-content"}
         >
           {props.children}
         </div>
@@ -188,7 +184,7 @@ function MyBook(props) {
                 backgroundImage={page.backgroundImage}
                 key={index}
                 logo={props.pages.logo}
-                pagebg={props.pages.pagebg}
+                pagebg={!page.subbgimg?props.pages.pagebg:page.subbgimg}
               >
                 <div id={`page-${index}`}>
                   <React.Suspense fallback={<div>Loading...</div>}>

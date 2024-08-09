@@ -36,7 +36,6 @@
         {
           "pageNumber": "3",
           "component": "ThreeImages",
-          "subbgimg":"images/flings/jeera_Papad.png",
           "data": {
             "images": [
               {
@@ -81,6 +80,7 @@
           {
             "pageNumber": "5",
             "component": "ImageBottom",
+            "subbgimg":"images/flings/85.png",
             "data": {
               "title": "About Shri Balaji Foods- Flings Elevating Farmers , Enriching Futures",
               "paragraph": "At Shri Balaji Foods, we’re not just about chips and namkeens; we’re about forging meaningful connections between you, our valued customer, and the vibrant flavors of Northern Karnataka. As a proud participant in India’s agricultural legacy, our journey begins with a fundamental commitment to support local farmers and create a positive impact on our community.",
@@ -91,6 +91,7 @@
         {
           "pageNumber": "6",
           "component": "ImageTop",
+          "subbgimg":"images/flings/image.png",
           "data": {
             "title": "A Local Hero",
             "paragraph": "In our region, Flings stands alone as the beacon of change. No other enterprise engages with the fervor and dedication we bring to the table. By championing this cause, we empower our local community, uplift farmers, and provide much-needed employment to those seeking opportunities. With Flings, it’s not just about snacks; it’s about fostering prosperity at the grassroots level.",

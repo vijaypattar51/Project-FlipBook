@@ -94,12 +94,6 @@ const App = () => {
       
     </div>
   );
-  return (
-    <div>
-    <ThreeImages images={data.data.images} />
-  </div>
-  );
-
 };
 
 export default App;
