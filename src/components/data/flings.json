@@ -91,7 +91,7 @@
         {
           "pageNumber": "6",
           "component": "ImageTop",
-          "subbgimg":"images/flings/image.png",
+          "subbgimg":"images/flings/upperbg.png",
           "data": {
             "title": "A Local Hero",
             "paragraph": "In our region, Flings stands alone as the beacon of change. No other enterprise engages with the fervor and dedication we bring to the table. By championing this cause, we empower our local community, uplift farmers, and provide much-needed employment to those seeking opportunities. With Flings, it’s not just about snacks; it’s about fostering prosperity at the grassroots level.",
@@ -108,14 +108,33 @@
           }
         },
         {
-          "pageNumber": "6",
+          "pageNumber": "8",
           "component": "ImageTop",
           "data": {
             "title": "Flings: The Connection that Sets Us Apart",
             "paragraph": "In our region, Flings stands alone as the beacon of change. No other enterprise engages with the fervor and dedication we bring to the table. By championing this cause, we empower our local community, uplift farmers, and provide much-needed employment to those seeking opportunities. With Flings, it’s not just about snacks; it’s about fostering prosperity at the grassroots level.",
             "imagesrc": "images/flings/connection1.gif" 
           } 
+        },
+        {
+          "pageNumber": "9",
+          "component": "AnimatingSingleImage",
+          "subbgimg": "images/flings/soyabg.png",
+          "data": {
+            "title": "Soya Bliss A Taste You Can't Miss",
+            "paragraph": "In our region, Flings stands alone as the beacon of change. No other enterprise engages with the fervor and dedication we bring to the table. By championing this cause, we empower our local community, uplift farmers, and provide much-needed employment to those seeking opportunities. With Flings, it’s not just about snacks; it’s about fostering prosperity at the grassroots level.",
+            "imagesrc": "images/flings/soya_packet.png",
+            "stickImages": [
+              "images/flings/soya_stick.png",
+              "images/flings/soya_stick.png",
+              "images/flings/soya_stick.png",
+              "images/flings/soya_stick.png",
+              "images/flings/soya_stick.png",
+              "images/flings/soya_stick.png"
+            ]
+          }
         }
+        
       ]
     }
   ]
