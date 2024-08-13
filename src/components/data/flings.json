@@ -133,7 +133,41 @@
               "images/flings/soya_stick.png"
             ]
           }
+        },
+        {
+          "pageNumber": "10",
+          "component": "ContactUs",
+          "data": {
+            "heading": "Contact us",
+            "paragraph": "Shribalaji Foods, Sy No-1051A/1A, Plot No-53 & 54, KIADB Industrial Area, Mahalbagayat, Vijayapur-586104-Karnataka.",
+            "socialMedia": [
+              {
+                "platform": "Facebook",
+                "url": "https://www.facebook.com"
+              },
+              {
+                "platform": "Instagram",
+                "url": "https://www.instagram.com"
+              },
+              {
+                "platform": "Map", 
+                "url": "https://www.google.co.in/maps/place/Springevening+Private+Limited/@16.1776764,75.6930783,3346m/data=!3m1!1e3!4m6!3m5!1s0x3bc7795edd1836f7:0x2053f04172e39901!8m2!3d16.1776747!4d75.7018418!16s%2Fg%2F11t587j304?entry=ttu"
+              }
+            ],
+            "phoneNumber": "+91 9620118053",
+            "email": "Shribalajifoods.9@gmail.com",
+             "contactmapSrc": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3875.238112410995!2d77.5627767148268!3d13.011860090831033!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae167b6b3b85ab%3A0x1b5e53b3f0a7093c!2sShribalaji+Foods!5e0!3m2!1sen!2sin!4v1660902992247!5m2!1sen!2sin",
+            "contactimage": {
+              "src": "images/flings/telephone.png",
+              "alt": "Contact Image"
+            }
+
+          }
         }
+        
+        
+        
+        
         
       ]
     }
