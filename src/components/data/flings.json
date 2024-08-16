@@ -10,38 +10,54 @@
       "pagebg": "images/flings/pagebg.png",
       "data": [
         {
-          "pageNumber": "1",
-          "component": "TwoBy1Data",
+          "component": "EmptyHTMLPage",
+          "subbgimg": "images/flings/coverPageFlings.png",
           "data": {
-            "twoby1data": [
+            "pageText": ""
+          }
+        },
+
+        {
+          "pageNumber": "0",
+          "component": "Indexpage",
+          "data": {
+            "imagesrc": "images/innerwheel/Group 302.png",
+            "basepath": "flings",
+            "tableofcontent": [
               {
-                "profileTitle": "Local changes Project work",
-                "imagesrc": "images/flings/green_peas.png"
-              },
-              {
-                "profileTitle": "Solid Blocks",
-                "imagesrc": "images/flings/jeera_Papad.png"
+                
+                "subtitles": [
+                  {
+                    "subtitle": "Introduction",
+                    "pageNo": 1
+                  },
+                  {
+                    "subtitle": "Products",
+                    "pageNo": 2
+                  },
+                  {
+                    "subtitle": "About Us",
+                    "pageNo": 10
+                  },
+                  {
+                    "subtitle": "Contact Us",
+                    "pageNo": 15
+
+                  }
+                ]
               }
             ]
-          }
-        },
+            }
+          },
         {
           "pageNumber": "2",
-          "component": "EmptyHTMLPage",
-          "data": {
-            "pageTitle": "Why choose Us ",
-            "pageText": "<img src='images/flings/jeera_Papad.png' alt='A' style='display: block;height: 420px;width: 375px; background:gray;'/>"
-          }
-        },
-        {
-          "pageNumber": "3",
           "component": "ThreeImages",
           "data": {
             "images": [
               {
-                "imagesrc": "images/flings/jeera_Papad.png",
-                "alt": "Top Right Image",
-                "text": "Top Right Image"
+                "imagesrc": "images/flings/tryangle.png",
+                "alt": "Top Right Image"
+                
               },
               {
                 "imagesrc": "images/flings/jeera_Papad.png",
@@ -49,7 +65,7 @@
                
               },
               {
-                "imagesrc": "images/flings/jeera_Papad.png",
+                "imagesrc": "images/flings/potatochips.png",
                 "alt": "Bottom Right Image"
                
               },
@@ -69,55 +85,7 @@
           }
         },
         {
-          "pageNumber": "4",
-          "component": "ImageByText",
-          "data": {
-            "title": "Nurturing Agriculture, Empowering Farmers ",
-            "paragraph": "Agriculture is integral to India’s rhythm and economy. By sourcing raw materials like potatoes and bananas directly from local farmers, we foster a partnership that benefits both agriculture and industry. This collaboration not only supports farmers but also creates employment opportunities and contributes to India’s GDP.",
-            "imagesrc": "images/flings/farmer.png" 
-          }
-        },
-          {
-            "pageNumber": "5",
-            "component": "ImageBottom",
-            "subbgimg":"images/flings/85.png",
-            "data": {
-              "title": "About Shri Balaji Foods- Flings Elevating Farmers , Enriching Futures",
-              "paragraph": "At Shri Balaji Foods, we’re not just about chips and namkeens; we’re about forging meaningful connections between you, our valued customer, and the vibrant flavors of Northern Karnataka. As a proud participant in India’s agricultural legacy, our journey begins with a fundamental commitment to support local farmers and create a positive impact on our community.",
-              "imagesrc": "images/flings/farmer.png" 
-            }
-          
-        },
-        {
-          "pageNumber": "6",
-          "component": "ImageTop",
-          "subbgimg":"images/flings/upperbg.png",
-          "data": {
-            "title": "A Local Hero",
-            "paragraph": "In our region, Flings stands alone as the beacon of change. No other enterprise engages with the fervor and dedication we bring to the table. By championing this cause, we empower our local community, uplift farmers, and provide much-needed employment to those seeking opportunities. With Flings, it’s not just about snacks; it’s about fostering prosperity at the grassroots level.",
-            "imagesrc": "images/flings/superman.png" 
-          } 
-        },
-        {
-          "pageNumber": "7",
-          "component": "ImageBottom",
-          "data": {
-            "title": "Crafted with Care: Quality Meets Customization",
-            "paragraph": "What sets Flings apart is our unwavering commitment to two essential pillars: quality and customization. Unlike the conventional approach of mass production or rigid standardization, we've etched our path by seamlessly blending top-notch quality with a personalized touch.",
-            "imagesrc": "images/flings/farmer.png" 
-          }
-        },
-        {
-          "pageNumber": "8",
-          "component": "ImageTop",
-          "data": {
-            "title": "Flings: The Connection that Sets Us Apart",
-            "paragraph": "In our region, Flings stands alone as the beacon of change. No other enterprise engages with the fervor and dedication we bring to the table. By championing this cause, we empower our local community, uplift farmers, and provide much-needed employment to those seeking opportunities. With Flings, it’s not just about snacks; it’s about fostering prosperity at the grassroots level.",
-            "imagesrc": "images/flings/connection1.gif" 
-          } 
-        },
-        {
-          "pageNumber": "9",
+          "pageNumber": "3",
           "component": "AnimatingSingleImage",
           "subbgimg": "images/flings/soyabg.png",
           "data": {
@@ -135,7 +103,195 @@
           }
         },
         {
+          "pageNumber": "4",
+          "component": "AnimatingDoubleImage",
+          "subbgimg": "images/flings/bgfordoubleimage.png",
+          "data": {
+            "images": [
+              {
+                "src": "images/flings/Punjabi_Tadka.png",
+                "alt": "Normal Image",
+                "customClass": "normal-image"
+              },
+              {
+                "src": "images/flings/Punjabi_Tadka.png",
+                "alt": "Mirrored Image",
+                "customClass": "double-mirrored-image"
+              },
+              {
+                "src": "images/flings/pasta.png",
+                "alt": "Image with Shadow",
+                "customClass": "shadow-image"
+              }
+            ]
+          }
+          
+        },
+        {
+          "pageNumber": "5",
+          "component": "ThreeImages",
+          "data": {
+            "images": [
+              {
+                "imagesrc": "images/flings/Moon_Chips.png",
+                "alt": "Top Right Image"
+                
+              },
+              {
+                "imagesrc": "images/flings/noodles.png",
+                "alt": "Middle Left Image"
+               
+              },
+              {
+                "imagesrc": "images/flings/rocknroll.png",
+                "alt": "Bottom Right Image"
+               
+              },
+              {
+                "imagesrc":"images/flings/chip.png ", 
+                "alt": "Extra Top Right Image"
+              },
+              {
+                "imagesrc": "images/flings/chip.png",
+                "alt": "Extra Middle Left Image"
+              },
+              {
+                "imagesrc": "images/flings/chip.png",
+                "alt": "Extra Bottom Right Image"
+              }
+            ]
+          }
+        },
+        {
+          "pageNumber": "6",
+          "component": "AnimatingSingleImage",
+          "subbgimg": "images/flings/soyabg.png",
+          "data": {
+            "title": "Soya Bliss A Taste You Can't Miss",
+            "paragraph": "In our region, Flings stands alone as the beacon of change. No other enterprise engages with the fervor and dedication we bring to the table. By championing this cause, we empower our local community, uplift farmers, and provide much-needed employment to those seeking opportunities. With Flings, it’s not just about snacks; it’s about fostering prosperity at the grassroots level.",
+            "imagesrc": "images/flings/kurmuragreen.png",
+            "stickImages": [
+              "images/flings/kurkur.png",
+              "images/flings/kurkur.png",
+              "images/flings/kurkur.png",
+              "images/flings/kurkur.png",
+              "images/flings/kurkur.png",
+              "images/flings/kurkur.png"
+            ]
+          }
+        },
+        {
+          "pageNumber": "8",
+          "component": "AnimatingDoubleImage",
+          "subbgimg": "images/flings/bgfordoubleimage.png",
+          "data": {
+            "images": [
+              {
+                "src": "images/flings/hotWheels.png",
+                "alt": "Normal Image",
+                "customClass": "normal-image"
+              },
+              {
+                "src": "images/flings/hotWheels.png",
+                "alt": "Mirrored Image",
+                "customClass": "double-mirrored-image"
+              },
+              {
+                "src": "images/flings/Makai_Chivda.png",
+                "alt": "Image with Shadow",
+                "customClass": "shadow-image"
+              }
+            ]
+          }
+          
+        },
+        {
+          "pageNumber": "9",
+          "component": "ThreeImages",
+          "data": {
+            "images": [
+              {
+                "imagesrc": "images/flings/bhadang.png",
+                "alt": "Top Right Image"
+                
+              },
+              {
+                "imagesrc": "images/flings/green_peas.png",
+                "alt": "Middle Left Image"
+               
+              },
+              {
+                "imagesrc": "images/flings/kurmura.png",
+                "alt": "Bottom Right Image"
+               
+              },
+              {
+                "imagesrc":"images/flings/chip.png ", 
+                "alt": "Extra Top Right Image"
+              },
+              {
+                "imagesrc": "images/flings/chip.png",
+                "alt": "Extra Middle Left Image"
+              },
+              {
+                "imagesrc": "images/flings/chip.png",
+                "alt": "Extra Bottom Right Image"
+              }
+            ]
+          }
+        },
+      
+        {
           "pageNumber": "10",
+          "component": "ImageByText",
+          "data": {
+            "title": "Nurturing Agriculture, Empowering Farmers ",
+            "paragraph": "Agriculture is integral to India’s rhythm and economy. By sourcing raw materials like potatoes and bananas directly from local farmers, we foster a partnership that benefits both agriculture and industry. This collaboration not only supports farmers but also creates employment opportunities and contributes to India’s GDP.",
+            "imagesrc": "images/flings/farmer1.png" 
+          }
+        },
+          {
+            "pageNumber": "11",
+            "component": "ImageBottom",
+            "subbgimg":"images/flings/85.png",
+            "data": {
+              "title": "About Shri Balaji Foods- Flings Elevating Farmers , Enriching Futures",
+              "paragraph": "At Shri Balaji Foods, we’re not just about chips and namkeens; we’re about forging meaningful connections between you, our valued customer, and the vibrant flavors of Northern Karnataka. As a proud participant in India’s agricultural legacy, our journey begins with a fundamental commitment to support local farmers and create a positive impact on our community.",
+              "imagesrc": "images/flings/farmer.png" 
+            }
+          
+        },
+        {
+          "pageNumber": "12",
+          "component": "ImageTop",
+          "subbgimg":"images/flings/upperbg.png",
+          "data": {
+            "title": "A Local Hero",
+            "paragraph": "In our region, Flings stands alone as the beacon of change. No other enterprise engages with the fervor and dedication we bring to the table. By championing this cause, we empower our local community, uplift farmers, and provide much-needed employment to those seeking opportunities. With Flings, it’s not just about snacks; it’s about fostering prosperity at the grassroots level.",
+            "imagesrc": "images/flings/superman.png" 
+          } 
+        },
+        {
+          "pageNumber": "13",
+          "component": "ImageBottom",
+          "data": {
+            "title": "Crafted with Care: Quality Meets Customization",
+            "paragraph": "What sets Flings apart is our unwavering commitment to two essential pillars: quality and customization. Unlike the conventional approach of mass production or rigid standardization, we've etched our path by seamlessly blending top-notch quality with a personalized touch.",
+            "imagesrc": "images/flings/farmer.png" 
+          }
+        },
+        {
+          "pageNumber": "14",
+          "component": "ImageTop",
+          "data": {
+            "title": "Flings: The Connection that Sets Us Apart",
+            "paragraph": "In our region, Flings stands alone as the beacon of change. No other enterprise engages with the fervor and dedication we bring to the table. By championing this cause, we empower our local community, uplift farmers, and provide much-needed employment to those seeking opportunities. With Flings, it’s not just about snacks; it’s about fostering prosperity at the grassroots level.",
+            "imagesrc": "images/flings/connection1.gif" 
+          } 
+        },
+        
+        {
+          "pageNumber": "15",
           "component": "ContactUs",
           "data": {
             "heading": "Contact us",
@@ -164,7 +320,6 @@
 
           }
         }
-        
         
         
         

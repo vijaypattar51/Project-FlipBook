@@ -77,7 +77,60 @@
           "pageTitle": "Why choose Us ",
           "pageText": "<img src='images/amoghrmc/costest.png' alt='A' style='display: block;height: 420px;width: 375px; background:gray;'/>"
         }
+      },
+      {
+        "pageNumber": "10",
+        "component": "StaticTextWithCarousel",
+        "data": {
+          "title": "Nurturing Agriculture, Empowering Farmers",
+          "paragraph": "Agriculture is integral to India’s rhythm and economy. By sourcing raw materials like potatoes and bananas directly from local farmers, we foster a partnership that benefits both agriculture and industry. This collaboration not only supports farmers but also creates employment opportunities and contributes to India’s GDP.",
+          "images": [
+            {
+              "src": "images/amoghrmc/rmc1.jpeg",
+              "alt": "Farmer working in the field"
+            },
+            {
+              "src": "images/amoghrmc/rmc2.jpg",
+              "alt": "Community working together"
+            },
+            {
+              "src": "images/amoghrmc/rmc3.jpg",
+              "alt": "Graph showing GDP growth"
+            }, 
+            {
+              "src": "images/amoghrmc/rmc4.jpg",
+              "alt": "Graph showing GDP growth"
+            }
+          ]
+        }
+      },
+      {
+        "pageNumber": "11",
+        "component": "ImageTopStaticTextWithCarousel",
+        "data": {
+          "title": "Nurturing Agriculture, Empowering Farmers",
+          "paragraph": "Agriculture is integral to India’s rhythm and economy. By sourcing raw materials like potatoes and bananas directly from local farmers, we foster a partnership that benefits both agriculture and industry. This collaboration not only supports farmers but also creates employment opportunities and contributes to India’s GDP.",
+          "images": [
+            {
+              "src": "images/amoghrmc/rmc1.jpeg",
+              "alt": "Farmer working in the field"
+            },
+            {
+              "src": "images/amoghrmc/rmc2.jpg",
+              "alt": "Community working together"
+            },
+            {
+              "src": "images/amoghrmc/rmc3.jpg",
+              "alt": "Graph showing GDP growth"
+            }, 
+            {
+              "src": "images/amoghrmc/rmc4.jpg",
+              "alt": "Graph showing GDP growth"
+            }
+          ]
+        }
       }
+
     ]
   }
 ]

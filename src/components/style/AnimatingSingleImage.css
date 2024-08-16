@@ -6,6 +6,7 @@
 .image-wrapper {
     position: relative;
     display: inline-block;
+   
 }
 
 .original-image {
@@ -13,7 +14,7 @@
     width: 60%;
     height: 60%;
     margin-left: 85px;
-    margin-top: -18px;
+    margin-top: -30px;
 }
 
 .mirrored-image {
@@ -24,7 +25,10 @@
     position: absolute;
     top: 90%; /* Position the mirrored image directly below the original */
     margin-left: 85px;
+    margin-top: -4px;
 }
+
+
 
 .image-title {
     /* font-size: 24px; */
