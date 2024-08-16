@@ -6,6 +6,7 @@
 .image-wrapper {
     position: relative;
     display: inline-block;
+   
 }
 
 .original-image {
@@ -13,25 +14,28 @@
     width: 60%;
     height: 60%;
     margin-left: 85px;
-    margin-top: -18px;
+    margin-top: -30px;
 }
 
 .mirrored-image {
     display: block;
     width: 60%;
     transform: scaleY(-1); /* Flip the image vertically */
-    opacity: 0.4; /* Adjust the opacity for a reflection effect */
+    opacity: 0.3; /* Adjust the opacity for a reflection effect */
     position: absolute;
     top: 90%; /* Position the mirrored image directly below the original */
     margin-left: 85px;
+    margin-top: -4px;
 }
 
+
+
 .image-title {
-    font-size: 24px;
+    /* font-size: 24px; */
+    font-weight: bolder;
     margin-top: 20px;
-    color: black;
-    font-family: 'Arial', sans-serif;
-    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    color: black; /* Set the title color to full black */
+    font-family:cursive; /* Cursive font */
 }
 
 @keyframes rotateFrom0To90 {
@@ -59,7 +63,7 @@
 
 /* Different corner placements and transformations for each stick image */
 .stick-image-1 {
-    bottom: 220px;
+    bottom: 280px;
     left: -10px;
     width: 100px;
     height: 100px;
@@ -67,7 +71,7 @@
 }
 
 .stick-image-2 {
-    bottom: 180px;
+    bottom: 280px;
     right: -10px;
     width: 100px;
     height: 100px;
@@ -75,7 +79,7 @@
 }
 
 .stick-image-3 {
-    bottom: -40px;
+    bottom: 100px;
     left: -25px;
     width: 100px;
     height: 100px;
@@ -83,7 +87,7 @@
 }
 
 .stick-image-4 {
-    bottom: 230px;
+    bottom: 380px;
     right: 78px;
     transform: rotate(190deg); /* Initial rotation */
 }
@@ -92,14 +96,20 @@
     width: 70px;
     height: 70px;
     left: 30px;
-    margin-top: -150px;
+    margin-top: -280px;
     transform: scaleX(-1) translate(-50%, -50%); /* Flip horizontally */
 }
 
 .stick-image-6 {
-   bottom: 10px;
+   bottom: 160px;
    right: -20px;
    width: 100px;
    height: 100px;
    transform: rotate(145deg); /* Initial rotation */
 } 
+
+.AnimatingSize {
+    width: 200px;
+    height: 200px;
+    margin-left: 100px;
+}

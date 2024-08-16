@@ -1,0 +1,55 @@
+.image-gallery {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px; /* Adjust spacing as needed */
+  position: relative; /* Ensure proper layering of images */
+}
+
+/* Common styles for gallery images */
+.gallery-image {
+  max-width: 200px; /* Adjust as needed */
+  height: auto;
+  position: absolute; /* Ensure images overlap correctly */
+}
+
+/* Style for normal image */
+.normal-image {
+  margin-left: 180px;
+  margin-top: -250px;
+  width: 200px;
+  height: 240px;
+  z-index: 2; /* Ensure this image is above the mirrored image */
+}
+
+/* Style for mirrored image positioned at the top-right corner with reduced opacity */
+.double-mirrored-image {
+  transform: rotate(-20deg) scaleX(-1); /* Rotate counterclockwise and mirror */
+  margin-top: -230px; /* Adjust as needed */
+  width: 180px; /* Adjust as needed */
+  margin-left: -60px; /* Align to the right */
+  opacity: 0.2; /* Reduced opacity */
+  z-index: 1; /* Ensure this image is below the normal image */
+}
+
+/* Style for image with shadow effect */
+.shadow-image {
+  position: relative; /* Ensure proper positioning */
+  z-index: 3; /* Ensure this image is above both the mirrored and normal images */
+  margin-top: 240px;
+  transform: rotate(-10deg); /* Rotate the image (no mirroring) */
+  margin-left: -170px;
+  width: 200px;
+  height: 240px;
+  filter: drop-shadow(25px 25px 5px rgba(36, 35, 35, 0.3)); /* Apply shadow with color and opacity */
+  animation: moveDown 4s; /* Apply continuous animation */
+}
+
+@keyframes moveDown {
+  0% {
+    margin-top: -240px; /* Start position */
+  }
+  100% {
+    margin-top: 240px; /* End position */
+  }
+}

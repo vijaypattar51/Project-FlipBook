@@ -8,7 +8,7 @@ const AnimatingSingleImage = ({ imagesrc, title, stickImages }) => {
         <img className="original-image" src={imagesrc} alt={title} />
         <img className="mirrored-image" src={imagesrc} alt={`${title} mirrored`} />
       </div>
-      <h2 className="image-title">{title}</h2>
+      <div className="AnimatingSize"> <h1 className="image-title">{title}</h1></div>
       <div className="stick-images-container">
         {stickImages.map((src, index) => (
           <img
