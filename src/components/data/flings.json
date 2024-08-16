@@ -3,10 +3,10 @@
 
       "sitename": "Flings",
       "path": "/assets/config1.json",
-      "coverimage": "images/flings/pagebg.png",
+      "coverimage": "images/flings/flings-frontcover-page.png",
       "logo": "images/flings/flingslogo.png",
       "happylogo": "images/happynenapulogo.png",
-      "coverimgback": "images/innerwheel/lastcover.png",
+      "coverimgback": "images/flings/flings-backcover-page.png",
       "pagebg": "images/flings/pagebg.png",
       "data": [
         {

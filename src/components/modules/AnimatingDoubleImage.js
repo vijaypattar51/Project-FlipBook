@@ -3,7 +3,7 @@ import '../style/AnimatingDoubleImage.css'; // Make sure you create this CSS fil
 
 const AnimatingDoubleImage = ({ images }) => {
   return (
-    <div className="image-gallery">
+    <div className="animatingDoubleImage-image-gallery">
       {images && images.length > 0 ? (
         images.map((image, index) => (
           <img
