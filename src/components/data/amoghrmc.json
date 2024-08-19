@@ -9,54 +9,6 @@
     "pagebg": "images/amoghrmc/bg.jpg",
     "data": [
       {
-        "pageNumber": "1",
-        "component": "TwoBy1Data",
-        "data": {
-          "twoby1data": [
-            {
-              "profileTitle": "Local changes Project work",
-              "imagesrc": "images/amoghrmc/rmc1.jpeg"
-            },
-            {
-              "profileTitle": "Solid Blocks",
-              "imagesrc": "images/amoghrmc/rmc2.jpg"
-            }
-          ]
-        }
-      },
-      {
-        "pageNumber": "2",
-        "component": "TwoBy1Data",
-        "data": {
-          "twoby1data": [
-            {
-              "profileTitle": "Solid Blocks workstation",
-              "imagesrc": "images/amoghrmc/rmc3.jpg"
-            },
-            {
-              "profileTitle": "Yahvi Weighbridge",
-              "imagesrc": "images/amoghrmc/rmc4.jpg"
-            }
-          ]
-        }
-      },
-      {
-        "pageNumber": "3",
-        "component": "TwoBy1Data",
-        "data": {
-          "twoby1data": [
-            {
-              "profileTitle": "Work at Shirur Agasi",
-              "imagesrc": "images/amoghrmc/rmc5.jpeg"
-            },
-            {
-              "profileTitle": "Work in Progress",
-              "imagesrc": "images/amoghrmc/rmc6.jpg"
-            }
-          ]
-        }
-      },
-      {
         "pageNumber": "4",
         "component": "EmptyHTMLPage",
         "data": {
