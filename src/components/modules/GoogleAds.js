@@ -47,11 +47,9 @@ const GoogleAds = () => {
     <div className="ads-container">
       <ins
         className="adsbygoogle"
-        style={{ display: "block" }}
+        style={{ display: "inline-block", width: "728px", height: "90px" }}
         data-ad-client="ca-pub-1980288183789631"
         data-ad-slot="6934312420"
-        data-ad-format="auto"
-        data-full-width-responsive="true"
       ></ins>
     </div>
   );
