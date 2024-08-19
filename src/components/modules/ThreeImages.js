@@ -11,28 +11,28 @@ const ThreeImages = ({ images }) => {
     return images.map((image, index) => {
       let className;
       if (index === 0) {
-        className = 'image-top';
+        className = 'Three-image-top';
       } else if (index === 1) {
-        className = 'image-middle';
+        className = 'Three-image-middle';
       } else if (index === 2) {
-        className = 'image-bottom';
+        className = 'Three-image-bottom';
       } else if (index === 3) {
-        className = 'image-extra-top';
+        className = 'Three-image-extra-top';
       } else if (index === 4) {
-        className = 'image-extra-middle rotated';
+        className = 'Three-image-extra-middle rotated';
       } else {
-        className = 'image-extra-bottom';
+        className = 'Three-image-extra-bottom';
       }
 
       return (
-        <div key={index} className={`image-wrapper ${index >= 3 ? 'image-extra-wrapper' : ''}`}>
+        <div key={index} className={`Three-image-wrapper ${index >= 3 ? 'Three-image-extra-wrapper' : ''}`}>
           <div className={className}>
             <img
               src={image.imagesrc}
               alt={image.alt || `Image ${index + 1}`}
-              className="image"
+              className="Three-image"
             />
-            {image.text && <p className="image-text">{image.text}</p>}
+            {image.text && <p className="Three-image-text">{image.text}</p>}
           </div>
         </div>
       );
@@ -40,7 +40,7 @@ const ThreeImages = ({ images }) => {
   };
 
   return (
-    <div className="image-container">
+    <div className="Three-image-container">
       {renderImages()}
     </div>
   );

@@ -9,54 +9,6 @@
     "pagebg": "images/amoghrmc/bg.jpg",
     "data": [
       {
-        "pageNumber": "1",
-        "component": "TwoBy1Data",
-        "data": {
-          "twoby1data": [
-            {
-              "profileTitle": "Local changes Project work",
-              "imagesrc": "images/amoghrmc/rmc1.jpeg"
-            },
-            {
-              "profileTitle": "Solid Blocks",
-              "imagesrc": "images/amoghrmc/rmc2.jpg"
-            }
-          ]
-        }
-      },
-      {
-        "pageNumber": "2",
-        "component": "TwoBy1Data",
-        "data": {
-          "twoby1data": [
-            {
-              "profileTitle": "Solid Blocks workstation",
-              "imagesrc": "images/amoghrmc/rmc3.jpg"
-            },
-            {
-              "profileTitle": "Yahvi Weighbridge",
-              "imagesrc": "images/amoghrmc/rmc4.jpg"
-            }
-          ]
-        }
-      },
-      {
-        "pageNumber": "3",
-        "component": "TwoBy1Data",
-        "data": {
-          "twoby1data": [
-            {
-              "profileTitle": "Work at Shirur Agasi",
-              "imagesrc": "images/amoghrmc/rmc5.jpeg"
-            },
-            {
-              "profileTitle": "Work in Progress",
-              "imagesrc": "images/amoghrmc/rmc6.jpg"
-            }
-          ]
-        }
-      },
-      {
         "pageNumber": "4",
         "component": "EmptyHTMLPage",
         "data": {
@@ -82,54 +34,148 @@
         "pageNumber": "10",
         "component": "StaticTextWithCarousel",
         "data": {
-          "title": "Nurturing Agriculture, Empowering Farmers",
-          "paragraph": "Agriculture is integral to India’s rhythm and economy. By sourcing raw materials like potatoes and bananas directly from local farmers, we foster a partnership that benefits both agriculture and industry. This collaboration not only supports farmers but also creates employment opportunities and contributes to India’s GDP.",
+          "title": "Ready Mix Concrete",
+          "paragraph": "We operate a high-capacity, centrally located, and sophisticated batching plant, providing top-quality Ready Mix Concrete to our clients. Our state-of-the-art facility is designed to handle all grades of concrete, from M10 to M60, ensuring that we can meet the diverse needs of any project. With our advanced technology and experienced team, we are confident in our ability to consistently deliver concrete of the highest quality, tailored to the specific requirements of our clients. Whether it's for small-scale residential projects or large-scale commercial developments.",
           "images": [
             {
               "src": "images/amoghrmc/rmc1.jpeg",
               "alt": "Farmer working in the field"
             },
             {
-              "src": "images/amoghrmc/rmc2.jpg",
+              "src": "images/amoghrmc/concretepumps.jpg",
               "alt": "Community working together"
             },
             {
-              "src": "images/amoghrmc/rmc3.jpg",
+              "src": "images/amoghrmc/rmccapacity.jpg",
               "alt": "Graph showing GDP growth"
             }, 
             {
-              "src": "images/amoghrmc/rmc4.jpg",
-              "alt": "Graph showing GDP growth"
-            }
-          ]
-        }
-      },
-      {
-        "pageNumber": "11",
-        "component": "ImageTopStaticTextWithCarousel",
-        "data": {
-          "title": "Nurturing Agriculture, Empowering Farmers",
-          "paragraph": "Agriculture is integral to India’s rhythm and economy. By sourcing raw materials like potatoes and bananas directly from local farmers, we foster a partnership that benefits both agriculture and industry. This collaboration not only supports farmers but also creates employment opportunities and contributes to India’s GDP.",
-          "images": [
-            {
-              "src": "images/amoghrmc/rmc1.jpeg",
-              "alt": "Farmer working in the field"
-            },
-            {
-              "src": "images/amoghrmc/rmc2.jpg",
-              "alt": "Community working together"
-            },
-            {
-              "src": "images/amoghrmc/rmc3.jpg",
-              "alt": "Graph showing GDP growth"
-            }, 
-            {
-              "src": "images/amoghrmc/rmc4.jpg",
+              "src": "images/amoghrmc/transitmixer.jpg",
               "alt": "Graph showing GDP growth"
             }
           ]
         }
       }
+      ,
+      {
+        "pageNumber": "14",
+        "component": "ImageByText",
+        "data": {
+          "title": "Solid Blocks Collection",
+          "paragraph": "Our blocks are superior in every way: they are weather-proof, thanks to their low water absorption, ensuring long-lasting durability in all environmental conditions. Versatile and engineered to be three times stronger than conventional clay bricks, they provide unmatched structural integrity for any construction project. With zero wastage during transport, usage, and handling, you not only save on time but also significantly reduce costs. Their precision and quality make them an ideal choice for modern construction, offering both economic and environmental benefits",
+          "imagesrc": "images/amoghrmc/rmc2.jpg" 
+        } 
+      },
+      {
+        "pageNumber": "11",
+        "component": "ImageTopStaticTextWithCarousel",
+        "data": {
+          "title": "RCC Hume Pipes",
+          "paragraph": "Reinforced Cement Concrete (RCC) Hume Pipes generally used for water drainage, sewerage, culverts and irrigation. RCC Pipes are very much preferred for such usage because they are leak proof, easily repairable and are non-reactive to sewerage toxins. Concrete Pipe has been estimated to easily last around 100 years and as such they are fit and forget solution which is why they are preferred over other materials for such usage.",
+          "images": [
+            {
+              "src": "images/amoghrmc/cementPipes.jpg",
+              "alt": "Farmer working in the field"
+            },
+            {
+              "src": "images/amoghrmc/cementPipes2.jpg",
+              "alt": "Community working together"
+            },
+            {
+              "src": "images/amoghrmc/cementPipes3.jpg",
+              "alt": "Graph showing GDP growth"
+            }, 
+            {
+              "src": "images/amoghrmc/cementPipes4.jpg",
+              "alt": "Graph showing GDP growth"
+            }
+          ]
+        }
+      },{
+        "pageNumber": "12",
+        "component": "ImageByText",
+        "data": {
+          "title": "Yahvi Weighbridge",
+          "paragraph": "Our weighbridge boasts a robust 100-ton capacity, fully computerized to deliver precise and reliable measurements. Operational 24/7, it ensures seamless weighing services at any time, making it ideal for high-demand logistics and transportation needs. With advanced technology and round-the-clock availability, we provide accurate and efficient weighing solutions that keep your operations running smoothly and efficiently",
+          "imagesrc": "images/amoghrmc/rmc4.jpg" 
+        } 
+      },
+      {
+        "pageNumber": "12",
+        "component": "ImageByText",
+        "data": {
+          "title": "50th Anniversary",
+          "paragraph": "Shri Vijaya Cement Pipe factory was incorporated in 1974(earlier in the name of Shri Vijaya Concrete Works) in the Bagalkote, Karnataka as an SSI unit with Department of industries and commerce. We were pioneer in providing services related to supplying cement products. We are a privately held company with a focus on providing quality and value to our customers.",
+          "imagesrc": "images/amoghrmc/history.jpeg" 
+        } 
+      },
+      {
+        "pageNumber": "9",
+        "component": "ThreeImages",
+        "data": {
+          "images": [
+            {
+              "imagesrc": "images/amoghrmc/history.jpeg",
+              "alt": "Top Right Image"
+              
+            },
+            {
+              "imagesrc": "images/amoghrmc/history1.jpeg",
+              "alt": "Middle Left Image"
+             
+            },
+            {
+              "imagesrc": "images/amoghrmc/history2.jpeg",
+              "alt": "Bottom Right Image" 
+            }
+          ]
+        }
+      },
+      {
+        "pageNumber": "9",
+        "component": "ThreeImages",
+        "data": {
+          "images": [
+            {
+              "imagesrc": "images/amoghrmc/history3.jpeg",
+              "alt": "Top Right Image"
+              
+            },
+            {
+              "imagesrc": "images/amoghrmc/history4.jpeg",
+              "alt": "Middle Left Image"
+             
+            },
+            {
+              "imagesrc": "images/amoghrmc/history5.jpeg",
+              "alt": "Bottom Right Image" 
+            }
+          ]
+        }
+      },
+      {
+        "pageNumber": "9",
+        "component": "ThreeImages",
+        "data": {
+          "images": [
+            {
+              "imagesrc": "images/amoghrmc/history6.jpeg",
+              "alt": "Top Right Image"
+              
+            },
+            {
+              "imagesrc": "images/amoghrmc/history7.jpeg",
+              "alt": "Middle Left Image"
+             
+            },
+            {
+              "imagesrc": "images/amoghrmc/history8.jpeg",
+              "alt": "Bottom Right Image" 
+            }
+          ]
+        }
+      }
+
 
     ]
   }

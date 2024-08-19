@@ -39,7 +39,7 @@ const ContactUs = ({ heading, paragraph, socialMedia, phoneNumber, email, contac
 
       {contactimage ? (
         <div className="text-center">
-          <img src={contactimage.src} alt={contactimage.alt} className="img-fluid" />
+          <img src={contactimage.src} alt={contactimage.alt} className="contactus-img-fluid" />
         </div>
       ) : contactmapSrc ? (
         <div className="text-center">
