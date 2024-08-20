@@ -3,6 +3,7 @@ import "../style/GoogleAds.css";
 
 const GoogleAds = () => {
   const [showAds, setShowAds] = useState(false);
+  const [isMobile, setIsMobile] = useState(false);
 
   useEffect(() => {
     fetch("/assets/config.json")
@@ -13,6 +14,15 @@ const GoogleAds = () => {
       .catch((error) => {
         console.error("Failed to load the configuration:", error);
       });
+  }, []);
+
+  useEffect(() => {
+    const handleResize = () => {
+      setIsMobile(window.innerWidth <= 767);
+    };
+    handleResize();
+    window.addEventListener("resize", handleResize);
+    return () => window.removeEventListener("resize", handleResize);
   }, []);
 
   useEffect(() => {
@@ -44,12 +54,18 @@ const GoogleAds = () => {
   if (!showAds) return null;
 
   return (
-    <div className="ads-container">
+    <div className={`ads-container ${isMobile ? "mobile" : "desktop"}`}>
       <ins
         className="adsbygoogle"
-        style={{ display: "inline-block", width: "728px", height: "90px" }}
+        style={
+          isMobile
+            ? { display: "block", width: "120px", height: "90px" }
+            : { display: "inline-block", width: "120px", height: "240px" }
+        }
         data-ad-client="ca-pub-1980288183789631"
-        data-ad-slot="6934312420"
+        data-ad-slot={isMobile ? "1577804654" : "2057721770"}
+        data-ad-format={isMobile ? "auto" : ""}
+        data-full-width-responsive={isMobile ? "true" : "false"}
       ></ins>
     </div>
   );

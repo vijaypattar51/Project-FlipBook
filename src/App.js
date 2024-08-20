@@ -5,19 +5,9 @@ import ListSites from "./components/modules/ListSites";
 import Seo from "./components/global/Seo";
 import SocialMedia from "./components/modules/SocialMedia";
 import GoogleAds from "./components/modules/GoogleAds";
-import ThreeImages from "./components/modules/ThreeImages";
-import data from './components/data/flings.json';
-import ImageComponent from './components/modules/ImageByText';
-import {
-  BrowserRouter as Router,
-  Routes,
-  Route,
-  useLocation,
-} from "react-router-dom";
+import ImageComponent from "./components/modules/ImageByText";
+import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import Siteconfig from "./components/data/Siteconfig.json";
-
-// Mock GoogleAds component for demonstration
-// const GoogleAds = () => <div>Google Ads</div>;
 
 const App = () => {
   const [siteData, setSiteData] = useState([]);
@@ -76,12 +66,8 @@ const App = () => {
                 <>
                   <Seo data={site.objSeo} />
                   <div className="content-wrapper">
+                    {site.showAds && <GoogleAds />}
                     <MyBook pages={site.jsonData} />
-                    {site.showAds && (
-                      <div className="ads-container">
-                        <GoogleAds />
-                      </div>
-                    )}
                     <SocialMedia site={site} />
                   </div>
                 </>
@@ -91,7 +77,6 @@ const App = () => {
         </Routes>
       </Router>
       <ImageComponent />
-      
     </div>
   );
 };

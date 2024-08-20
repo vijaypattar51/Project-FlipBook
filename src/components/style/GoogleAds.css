@@ -1,20 +1,23 @@
 .ads-container {
-  display: flex;
-  justify-content: center;
-  align-items: center;
   position: fixed;
-  bottom: 0;
-  width: 728px;
-  height: 90px;
   z-index: 1000;
-  margin-left: 220px;
+  border: 2px solid #ccc; /* Border added */
+  padding: 10px; /* Padding added for spacing */
+  background-color: #fff; /* Background color for better visibility */
 }
 
-.ads-container.show {
-  display: flex;
+/* Desktop view: vertical format */
+.ads-container.desktop {
+  left: 20px;
+  top: 65%;
+  transform: translateY(-50%);
 }
 
-.adsbygoogle ins {
-  text-decoration: none;
-  color: inherit;
+/* Mobile view: horizontal format */
+.ads-container.mobile {
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  text-align: center;
 }
