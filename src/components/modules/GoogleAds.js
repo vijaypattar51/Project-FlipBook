@@ -4,6 +4,7 @@ import "../style/GoogleAds.css";
 const GoogleAds = () => {
   const [showAds, setShowAds] = useState(false);
   const [isMobile, setIsMobile] = useState(false);
+  const [isAdVisible, setIsAdVisible] = useState(true);
 
   useEffect(() => {
     fetch("/assets/config.json")
@@ -51,10 +52,17 @@ const GoogleAds = () => {
     };
   }, [showAds]);
 
-  if (!showAds) return null;
+  const handleCloseAd = () => {
+    setIsAdVisible(false);
+  };
+
+  if (!showAds || !isAdVisible) return null;
 
   return (
     <div className={`ads-container ${isMobile ? "mobile" : "desktop"}`}>
+      <button className="close-ad-button" onClick={handleCloseAd}>
+        &times;
+      </button>
       <ins
         className="adsbygoogle"
         style={
