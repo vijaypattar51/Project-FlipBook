@@ -9,21 +9,21 @@
     "pagebg": "images/amoghrmc/bg.jpg",
     "data": [
       {
-        "pageNumber": "4",
+        "pageNumber": "1",
         "component": "EmptyHTMLPage",
         "data": {
           "pageText": "<img src='images/amoghrmc/rmc.jpg'alt='t'style='height:250px;width:400px;'/><ul><style=text-align;centre><h2> About us</h2> Amogh RMC, Bagalkot is a leading provider of concrete solutions, dedicated to delivering the highest quality products and services to our valued customers, including local community businesses. We understand the importance of supporting and empowering our local community, and we are proud to serve businesses in the area. With a strong commitment to customer satisfaction, we strive to exceed expectations through excellent service and continuous improvements, catering to the unique needs of local enterprises.</ul>"
         }
       },
       {
-        "pageNumber": "5",
+        "pageNumber": "2",
         "component": "EmptyHTMLPage",
         "data": {
           "pageText": "<ul><h4>VISION</h4></li> To be most trusted provider of concrete solutions.<li><h4>MISSION</h4></li><td>Provide highest quality control and to exceed our customers expectation through excellent service and continuous imrovemnets.<li><h4>VALUES</h4+></li><li>Customer orientaion</li><li>Wealth creation</li><li>Employee empowerment</li><li> Systems and proceses</li><li>Teamwork and cooperation</li><li>Pro-activeness and innovation</li>"
         }
       },
       {
-        "pageNumber": "6",
+        "pageNumber": "3",
         "component": "EmptyHTMLPage",
         "data": {
           "pageTitle": "Why choose Us ",
@@ -31,7 +31,7 @@
         }
       },
       {
-        "pageNumber": "10",
+        "pageNumber": "4",
         "component": "StaticTextWithCarousel",
         "data": {
           "title": "Ready Mix Concrete",
@@ -58,7 +58,7 @@
       }
       ,
       {
-        "pageNumber": "14",
+        "pageNumber": "5",
         "component": "ImageByText",
         "data": {
           "title": "Solid Blocks Collection",
@@ -67,7 +67,7 @@
         } 
       },
       {
-        "pageNumber": "11",
+        "pageNumber": "6",
         "component": "ImageTopStaticTextWithCarousel",
         "data": {
           "title": "RCC Hume Pipes",
@@ -92,7 +92,7 @@
           ]
         }
       },{
-        "pageNumber": "12",
+        "pageNumber": "7",
         "component": "ImageByText",
         "data": {
           "title": "Yahvi Weighbridge",
@@ -101,7 +101,7 @@
         } 
       },
       {
-        "pageNumber": "12",
+        "pageNumber": "8",
         "component": "ImageByText",
         "data": {
           "title": "50th Anniversary",
@@ -132,7 +132,7 @@
         }
       },
       {
-        "pageNumber": "9",
+        "pageNumber": "10",
         "component": "ThreeImages",
         "data": {
           "images": [
@@ -154,7 +154,7 @@
         }
       },
       {
-        "pageNumber": "9",
+        "pageNumber": "11",
         "component": "ThreeImages",
         "data": {
           "images": [
