@@ -1,0 +1,21 @@
+.container-bottom-carousel {
+  margin: 20px auto;
+  max-width: 800px;
+}
+
+.carousel-bottom {
+  margin-bottom: 2rem;
+}
+
+.carousel-bottom-image {
+  max-height: 400px;
+  object-fit: cover;
+}
+
+.text-bottom-content {
+  text-align: center;
+}
+.carousel-control-prev,
+.carousel-control-next {
+  display: none;
+}
