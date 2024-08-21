@@ -5,7 +5,6 @@ import ListSites from "./components/modules/ListSites";
 import Seo from "./components/global/Seo";
 import SocialMedia from "./components/modules/SocialMedia";
 import GoogleAds from "./components/modules/GoogleAds";
-import ImageComponent from "./components/modules/ImageByText";
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import Siteconfig from "./components/data/Siteconfig.json";
 
@@ -76,7 +75,6 @@ const App = () => {
           ))}
         </Routes>
       </Router>
-      <ImageComponent />
     </div>
   );
 };
