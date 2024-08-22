@@ -37,6 +37,7 @@
       },
       "jsonData": ["./components/data/amoghrmc.json"],
       "showAds": true,
+      "scssPath": "./components/themes/amoghrmc.scss",
       "emailContent": {
         "subject": "Check out this Amogh RMC",
         "body": "Experience the joy of discovery with Amogh RMC, brought to you by HappyNenapu. Explore the wonder within every page, and share the magic with friends!"
@@ -54,6 +55,7 @@
       },
       "jsonData": ["./components/data/flings.json"],
       "showAds": true,
+      "scssPath": "./components/themes/flings.scss",
       "emailContent": {
         "subject": "Check out this Flings",
         "body": "Experience the joy of discovery with Flings, brought to you by HappyNenapu. Explore the wonder within every page, and share the magic with friends!"
