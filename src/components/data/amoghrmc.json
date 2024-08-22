@@ -48,23 +48,22 @@
             {
               "src": "images/amoghrmc/rmccapacity.jpg",
               "alt": "Graph showing GDP growth"
-            }, 
+            },
             {
               "src": "images/amoghrmc/transitmixer.jpg",
               "alt": "Graph showing GDP growth"
             }
           ]
         }
-      }
-      ,
+      },
       {
         "pageNumber": "5",
         "component": "ImageByText",
         "data": {
           "title": "Solid Blocks Collection",
           "paragraph": "Our blocks are superior in every way: they are weather-proof, thanks to their low water absorption, ensuring long-lasting durability in all environmental conditions. Versatile and engineered to be three times stronger than conventional clay bricks, they provide unmatched structural integrity for any construction project. With zero wastage during transport, usage, and handling, you not only save on time but also significantly reduce costs. Their precision and quality make them an ideal choice for modern construction, offering both economic and environmental benefits",
-          "imagesrc": "images/amoghrmc/rmc2.jpg" 
-        } 
+          "imagesrc": "images/amoghrmc/rmc2.jpg"
+        }
       },
       {
         "pageNumber": "6",
@@ -84,7 +83,7 @@
             {
               "src": "images/amoghrmc/cementPipes3.jpg",
               "alt": "Graph showing GDP growth"
-            }, 
+            },
             {
               "src": "images/amoghrmc/cementPipes4.jpg",
               "alt": "Graph showing GDP growth"
@@ -97,8 +96,8 @@
         "data": {
           "title": "Yahvi Weighbridge",
           "paragraph": "Our weighbridge boasts a robust 100-ton capacity, fully computerized to deliver precise and reliable measurements. Operational 24/7, it ensures seamless weighing services at any time, making it ideal for high-demand logistics and transportation needs. With advanced technology and round-the-clock availability, we provide accurate and efficient weighing solutions that keep your operations running smoothly and efficiently",
-          "imagesrc": "images/amoghrmc/rmc4.jpg" 
-        } 
+          "imagesrc": "images/amoghrmc/rmc4.jpg"
+        }
       },
       {
         "pageNumber": "8",
@@ -106,8 +105,8 @@
         "data": {
           "title": "50th Anniversary",
           "paragraph": "Shri Vijaya Cement Pipe factory was incorporated in 1974(earlier in the name of Shri Vijaya Concrete Works) in the Bagalkote, Karnataka as an SSI unit with Department of industries and commerce. We were pioneer in providing services related to supplying cement products. We are a privately held company with a focus on providing quality and value to our customers.",
-          "imagesrc": "images/amoghrmc/history.jpeg" 
-        } 
+          "imagesrc": "images/amoghrmc/history.jpeg"
+        }
       },
       {
         "pageNumber": "9",
@@ -117,16 +116,14 @@
             {
               "imagesrc": "images/amoghrmc/history.jpeg",
               "alt": "Top Right Image"
-              
             },
             {
               "imagesrc": "images/amoghrmc/history1.jpeg",
               "alt": "Middle Left Image"
-             
             },
             {
               "imagesrc": "images/amoghrmc/history2.jpeg",
-              "alt": "Bottom Right Image" 
+              "alt": "Bottom Right Image"
             }
           ]
         }
@@ -139,16 +136,14 @@
             {
               "imagesrc": "images/amoghrmc/history3.jpeg",
               "alt": "Top Right Image"
-              
             },
             {
               "imagesrc": "images/amoghrmc/history4.jpeg",
               "alt": "Middle Left Image"
-             
             },
             {
               "imagesrc": "images/amoghrmc/history5.jpeg",
-              "alt": "Bottom Right Image" 
+              "alt": "Bottom Right Image"
             }
           ]
         }
@@ -161,22 +156,18 @@
             {
               "imagesrc": "images/amoghrmc/history6.jpeg",
               "alt": "Top Right Image"
-              
             },
             {
               "imagesrc": "images/amoghrmc/history7.jpeg",
               "alt": "Middle Left Image"
-             
             },
             {
               "imagesrc": "images/amoghrmc/history8.jpeg",
-              "alt": "Bottom Right Image" 
+              "alt": "Bottom Right Image"
             }
           ]
         }
       }
-
-
     ]
   }
 ]

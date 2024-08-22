@@ -10,7 +10,6 @@ import Siteconfig from "./components/data/Siteconfig.json";
 
 const App = () => {
   const [siteData, setSiteData] = useState([]);
-
   useEffect(() => {
     const fetchSiteData = async () => {
       const sitesWithData = await Promise.all(
@@ -24,6 +23,9 @@ const App = () => {
                 return data.default;
               })
             );
+            // Dynamically import the SCSS file
+            const scssPath = site.scssPath || "./components/themes/custom.scss";
+            await import(/* webpackChunkName: "siteStyles" */ `${scssPath}`);
             return { ...site, jsonData: jsonData.flat() };
           }
         })
@@ -39,16 +41,13 @@ const App = () => {
               obj = { ...jd, data: [...data] };
             }
           });
-
           newArray.push({ ...ele, jsonData: obj });
         }
       });
       setSiteData(newArray);
     };
-
     fetchSiteData();
   }, []);
-
   return (
     <div className="app">
       <Router>
@@ -78,5 +77,4 @@ const App = () => {
     </div>
   );
 };
-
 export default App;

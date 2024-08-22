@@ -7,6 +7,7 @@ const GoogleAds = () => {
   const [isAdVisible, setIsAdVisible] = useState(true);
 
   useEffect(() => {
+    // Fetch the config to determine if ads should be shown
     fetch("/assets/config.json")
       .then((response) => response.json())
       .then((config) => {
@@ -18,6 +19,7 @@ const GoogleAds = () => {
   }, []);
 
   useEffect(() => {
+    // Set the isMobile state based on window width
     const handleResize = () => {
       setIsMobile(window.innerWidth <= 767);
     };
@@ -29,6 +31,7 @@ const GoogleAds = () => {
   useEffect(() => {
     if (!showAds) return;
 
+    // Load the AdSense script dynamically
     const script = document.createElement("script");
     script.src =
       "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1980288183789631";
@@ -63,18 +66,29 @@ const GoogleAds = () => {
       <button className="close-ad-button" onClick={handleCloseAd}>
         &times;
       </button>
-      <ins
-        className="adsbygoogle"
-        style={
-          isMobile
-            ? { display: "block", width: "120px", height: "90px" }
-            : { display: "inline-block", width: "120px", height: "240px" }
-        }
-        data-ad-client="ca-pub-1980288183789631"
-        data-ad-slot={isMobile ? "1577804654" : "2057721770"}
-        data-ad-format={isMobile ? "auto" : ""}
-        data-full-width-responsive={isMobile ? "true" : "false"}
-      ></ins>
+
+      {!isMobile && (
+        <ins
+          className="adsbygoogle"
+          style={{ display: "inline-block", width: "160px", height: "600px" }}
+          data-ad-client="ca-pub-1980288183789631"
+          data-ad-slot="2057721770"
+        ></ins>
+      )}
+
+      {isMobile && (
+        <ins
+          className="adsbygoogle"
+          style={{
+            display: "block",
+            width: "300px",
+            height: "50px",
+            verticalAlign: "bottom",
+          }}
+          data-ad-client="ca-pub-1980288183789631"
+          data-ad-slot="1577804654"
+        ></ins>
+      )}
     </div>
   );
 };
