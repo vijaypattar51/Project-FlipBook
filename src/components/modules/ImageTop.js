@@ -5,8 +5,8 @@ const ImageTop = ({ imagesrc, title, paragraph }) => {
    
     <div className="imagetopcontainer">
      {imagesrc && <img src={imagesrc} alt="Content-Image" className="img-fluid2"/>}
-    {title && <h5 className= "text-primary" dangerouslySetInnerHTML={{ __html: title }} />}
-    {paragraph && <p className="text-center" dangerouslySetInnerHTML={{ __html: paragraph }} />}
+    {title && <h3 className= "text-primary" dangerouslySetInnerHTML={{ __html: title }} />}
+    {paragraph && <p className="text-secondary" dangerouslySetInnerHTML={{ __html: paragraph }} />}
    
   </div>
   

@@ -6,32 +6,39 @@
     "logo": "images/amoghrmc/logo.png",
     "happylogo": "images/happynenapulogo.png",
     "coverimgback": "images/innerwheel/lastcover.png",
-    "pagebg": "images/amoghrmc/bg.jpg",
+    "pagebg": "images/amoghrmc/amoghrmc_page_bg.png",
     "data": [
       {
         "pageNumber": "1",
         "component": "EmptyHTMLPage",
         "data": {
-          "pageText": "<img src='images/amoghrmc/rmc.jpg'alt='t'style='height:250px;width:400px;'/><ul><style=text-align;centre><h2> About us</h2> Amogh RMC, Bagalkot is a leading provider of concrete solutions, dedicated to delivering the highest quality products and services to our valued customers, including local community businesses. We understand the importance of supporting and empowering our local community, and we are proud to serve businesses in the area. With a strong commitment to customer satisfaction, we strive to exceed expectations through excellent service and continuous improvements, catering to the unique needs of local enterprises.</ul>"
+          "pageText": "<img src='images/amoghrmc/rmcc.jpg'alt='t'style='height:250px;width:400px;'/><ul><style=text-align;centre><h2 class='text-primary'> About Us</h2> Amogh RMC, Bagalkot is a leading provider of concrete solutions, dedicated to delivering the highest quality products and services to our valued customers, including local community businesses. We understand the importance of supporting and empowering our local community, and we are proud to serve businesses in the area. With a strong commitment to customer satisfaction, we strive to exceed expectations through excellent service and continuous improvements, catering to the unique needs of local enterprises.</ul>"
         }
       },
       {
         "pageNumber": "2",
         "component": "EmptyHTMLPage",
         "data": {
-          "pageText": "<ul><h4>VISION</h4></li> To be most trusted provider of concrete solutions.<li><h4>MISSION</h4></li><td>Provide highest quality control and to exceed our customers expectation through excellent service and continuous imrovemnets.<li><h4>VALUES</h4+></li><li>Customer orientaion</li><li>Wealth creation</li><li>Employee empowerment</li><li> Systems and proceses</li><li>Teamwork and cooperation</li><li>Pro-activeness and innovation</li>"
+          "pageText": "<h4 class='text-primary'>VISION</h4><p>To be most trusted provider of concrete solutions.</p><h4 class='text-primary'>MISSION</h4><p>Provide highest quality control and to exceed our customers expectation through excellent service and continuous imrovemnets.</p><h4 class='text-primary'>VALUES</h4><li>Customer orientaion</li><li>Wealth creation</li><li>Employee empowerment</li><li> Systems and proceses</li><li>Teamwork and cooperation</li><li>Pro-activeness and innovation</li>"
         }
       },
       {
         "pageNumber": "3",
         "component": "EmptyHTMLPage",
         "data": {
-          "pageTitle": "Why choose Us ",
-          "pageText": "<img src='images/amoghrmc/costest.png' alt='A' style='display: block;height: 420px;width: 375px; background:gray;'/>"
+          "pageTitle": "Why choose Us",
+          "pageText": "<img src='images/amoghrmc/cost.png' alt='A' style='display: block;height: 420px;width: 375px;  background:gray;'/>"
         }
       },
       {
         "pageNumber": "4",
+        "component": "ChapterTitle",
+        "data": {
+          "profileTitle": "Our Products"
+        }
+      },
+      {
+        "pageNumber": "5",
         "component": "StaticTextWithCarousel",
         "data": {
           "title": "Ready Mix Concrete",
@@ -57,7 +64,7 @@
         }
       },
       {
-        "pageNumber": "5",
+        "pageNumber": "6",
         "component": "ImageByText",
         "data": {
           "title": "Solid Blocks Collection",
@@ -66,7 +73,7 @@
         }
       },
       {
-        "pageNumber": "6",
+        "pageNumber": "7",
         "component": "ImageTopStaticTextWithCarousel",
         "data": {
           "title": "RCC Hume Pipes",
@@ -91,7 +98,7 @@
           ]
         }
       },{
-        "pageNumber": "7",
+        "pageNumber": "8",
         "component": "ImageByText",
         "data": {
           "title": "Yahvi Weighbridge",
@@ -100,7 +107,14 @@
         }
       },
       {
-        "pageNumber": "8",
+        "pageNumber": "9",
+        "component": "ChapterTitle",
+        "data": {
+          "profileTitle": "History 50th Anniversary"
+        }
+      },
+      {
+        "pageNumber": "10",
         "component": "ImageByText",
         "data": {
           "title": "50th Anniversary",
@@ -109,7 +123,7 @@
         }
       },
       {
-        "pageNumber": "9",
+        "pageNumber": "11",
         "component": "ThreeImages",
         "data": {
           "images": [
@@ -129,7 +143,7 @@
         }
       },
       {
-        "pageNumber": "10",
+        "pageNumber": "12",
         "component": "ThreeImages",
         "data": {
           "images": [
@@ -149,7 +163,7 @@
         }
       },
       {
-        "pageNumber": "11",
+        "pageNumber": "13",
         "component": "ThreeImages",
         "data": {
           "images": [
@@ -164,6 +178,80 @@
             {
               "imagesrc": "images/amoghrmc/history8.jpeg",
               "alt": "Bottom Right Image"
+            }
+          ]
+        }
+      },
+      {
+        "pageNumber": "14",
+        "component": "Profilecard",
+        "data": {
+          "pageHeading": "Managing Director AMOGH RMC",
+          "profileTitle": "Shri Bheemsen Sedamkar (Sachin)<br> (MBA - Manipal, B.E-Bagalkot )",
+          "profileSubTitle": "“Our goal is to deliver high-quality cement products and ready-mix concrete with reliable, timely service tailored to our customers' needs.",
+          "imageSource": "images/amoghrmc/owner.jpeg",
+          "cardWidth": "320px",
+          "cardHeight": "450px",
+          "imageWidth": "250px",
+          "imageHeight": "240px"
+    
+        }
+      },
+      {
+        "pageNumber": "15",
+        "component": "ChapterTitle",
+        "data": {
+          "profileTitle": "Our Recent Projects"
+        }
+      },
+      {
+        "pageNumber": "16",
+        "component": "AnimatingDoubleImage",
+        
+        "data": {
+          "images": [
+            {
+              "src": "images/amoghrmc/work3.jpg",
+              "alt": "Normal Image",
+              "customClass": "normal-image"
+            },
+            {
+              "src": "images/amoghrmc/work5.png",
+              "alt": "Image with Shadow",
+              "customClass": "shadow-image"
+            }
+          ]
+        }
+        
+      }, {
+        "pageNumber": "17",
+        "component": "TwoBy1Data",
+        "data": {
+          "twoby1data": [
+            {
+              "profileTitle": "Dmart -Bagalkot",
+              "imagesrc": "images/amoghrmc/work1.jpg"
+            },
+            {
+              "profileTitle": "Navanagar-Project Work",
+              "imagesrc": "images/amoghrmc/work2.jpg"
+            }
+          ]
+        }
+      },
+
+      {
+        "pageNumber": "18",
+        "component": "TwoBy1Data",
+        "data": {
+          "twoby1data": [
+            {
+              "profileTitle": "Shirur Agasi Bagalkot",
+              "imagesrc": "images/amoghrmc/work6.jpeg"
+            },
+            {
+              "profileTitle": "RMC Slab Work",
+              "imagesrc": "images/amoghrmc/work7.jpeg"
             }
           ]
         }

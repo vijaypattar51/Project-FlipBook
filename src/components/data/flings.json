@@ -3,54 +3,21 @@
 
       "sitename": "Flings",
       "path": "/assets/config1.json",
-      "coverimage": "images/flings/flings-frontcover-page.png",
+      "coverimage": "images/flings/fling_coverimage.png",
       "logo": "images/flings/flingslogo.png",
       "happylogo": "images/happynenapulogo.png",
-      "coverimgback": "images/flings/flings-backcover-page.png",
+      "coverimgback": "images/flings/coverPageFlings.png",
       "pagebg": "images/flings/pagebg.png",
       "data": [
         {
           "component": "EmptyHTMLPage",
-          "subbgimg": "images/flings/coverPageFlings.png",
+          "subbgimg": "images/flings/flings-frontcover-page.png",
           "data": {
             "pageText": ""
           }
         },
-
         {
-          "pageNumber": "0",
-          "component": "Indexpage",
-          "data": {
-            "imagesrc": "images/innerwheel/Group 302.png",
-            "basepath": "flings",
-            "tableofcontent": [
-              {
-                
-                "subtitles": [
-                  {
-                    "subtitle": "Introduction",
-                    "pageNo": 1
-                  },
-                  {
-                    "subtitle": "Products",
-                    "pageNo": 2
-                  },
-                  {
-                    "subtitle": "About Us",
-                    "pageNo": 10
-                  },
-                  {
-                    "subtitle": "Contact Us",
-                    "pageNo": 15
-
-                  }
-                ]
-              }
-            ]
-            }
-          },
-        {
-          "pageNumber": "2",
+       
           "component": "ThreeImages",
           "data": {
             "images": [
@@ -85,11 +52,11 @@
           }
         },
         {
-          "pageNumber": "3",
+         
           "component": "AnimatingSingleImage",
           "subbgimg": "images/flings/soyabg.png",
           "data": {
-            "title": "Soya Bliss A Taste You Can't Miss",
+            "title": "\"Soya Bliss A Taste You Can't Miss\"",
             "paragraph": "In our region, Flings stands alone as the beacon of change. No other enterprise engages with the fervor and dedication we bring to the table. By championing this cause, we empower our local community, uplift farmers, and provide much-needed employment to those seeking opportunities. With Flings, it’s not just about snacks; it’s about fostering prosperity at the grassroots level.",
             "imagesrc": "images/flings/soya_packet.png",
             "stickImages": [
@@ -103,7 +70,7 @@
           }
         },
         {
-          "pageNumber": "4",
+          
           "component": "AnimatingDoubleImage",
           "subbgimg": "images/flings/bgfordoubleimage.png",
           "data": {
@@ -128,7 +95,7 @@
           
         },
         {
-          "pageNumber": "5",
+         
           "component": "ThreeImages",
           "data": {
             "images": [
@@ -163,11 +130,11 @@
           }
         },
         {
-          "pageNumber": "6",
+       
           "component": "AnimatingSingleImage",
           "subbgimg": "images/flings/soyabg.png",
           "data": {
-            "title": "Soya Bliss A Taste You Can't Miss",
+            "title": "",
             "paragraph": "In our region, Flings stands alone as the beacon of change. No other enterprise engages with the fervor and dedication we bring to the table. By championing this cause, we empower our local community, uplift farmers, and provide much-needed employment to those seeking opportunities. With Flings, it’s not just about snacks; it’s about fostering prosperity at the grassroots level.",
             "imagesrc": "images/flings/kurmuragreen.png",
             "stickImages": [
@@ -181,7 +148,7 @@
           }
         },
         {
-          "pageNumber": "8",
+         
           "component": "AnimatingDoubleImage",
           "subbgimg": "images/flings/bgfordoubleimage.png",
           "data": {
@@ -206,7 +173,7 @@
           
         },
         {
-          "pageNumber": "9",
+         
           "component": "ThreeImages",
           "data": {
             "images": [
@@ -242,7 +209,7 @@
         },
       
         {
-          "pageNumber": "10",
+          
           "component": "ImageByText",
           "data": {
             "title": "Nurturing Agriculture, Empowering Farmers ",
@@ -251,7 +218,7 @@
           }
         },
           {
-            "pageNumber": "11",
+         
             "component": "ImageBottom",
             "subbgimg":"images/flings/85.png",
             "data": {
@@ -262,7 +229,7 @@
           
         },
         {
-          "pageNumber": "12",
+         
           "component": "ImageTop",
           "subbgimg":"images/flings/upperbg.png",
           "data": {
@@ -272,7 +239,7 @@
           } 
         },
         {
-          "pageNumber": "13",
+        
           "component": "ImageBottom",
           "data": {
             "title": "Crafted with Care: Quality Meets Customization",
@@ -281,7 +248,7 @@
           }
         },
         {
-          "pageNumber": "14",
+        
           "component": "ImageTop",
           "data": {
             "title": "Flings: The Connection that Sets Us Apart",
@@ -291,7 +258,7 @@
         },
         
         {
-          "pageNumber": "15",
+        
           "component": "ContactUs",
           "data": {
             "heading": "Contact us",

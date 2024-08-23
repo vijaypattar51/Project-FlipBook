@@ -20,7 +20,7 @@ const ContactUs = ({
 }) => {
   return (
     <div className="contact-us-container">
-      <h4 className="custom-heading">{heading}</h4>
+      <h2 className="contactus text-primary">{heading}</h2>
       <p>{paragraph}</p>
 
       <div className="social-media-links">

@@ -18,7 +18,7 @@ const StaticTextWithCarousel = ({ title, paragraph, images }) => {
       </Carousel>
       <div className="text-bottom-content">
         <h1 className="title text-primary">{title}</h1>
-        <p className="paragraph">{paragraph}</p>
+        <p className="text-secondary">{paragraph}</p>
       </div>
     </div>
   );

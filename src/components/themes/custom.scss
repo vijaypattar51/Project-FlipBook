@@ -10,7 +10,7 @@ $theme-colors: (
   "secondary": #340068,
   "tertiary": #e9e3e3,
   "success": #ff6978,
-  "warning": #ed8892,
+  "warning": #008ed4,
   "danger": #000000,
 );
 
@@ -30,3 +30,48 @@ $body-font-size: "11px";
 // @import url("https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Dancing+Script&family=Nunito+Sans:opsz,wght@6..12,500&family=Open+Sans:ital,wght@0,500;1,400&family=Pacifico&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap");
 
 // @import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600&display=swap");
+
+// .page-footer {
+//   position: absolute;
+//   bottom: 0;
+//   left: 10px;
+//   right: 10px;
+//   width: calc(100% - 20px);
+//   height: 20px;
+//   display: flex;
+//   align-items: center;
+//   justify-content: center;
+//   overflow: hidden;
+//   margin-bottom: 15px;
+//   font-size: 28px;
+//   color: #fff;
+//   --r: 0.9em;
+//   padding-left: calc(var(--r) + 0.3em);
+//   padding-right: calc(var(--r) + 0.3em);
+//   clip-path: polygon(
+//     0 0,
+//     100% 0,
+//     calc(100% - var(--r)) 50%,
+//     100% 100%,
+//     0 100%,
+//     var(--r) 50%
+//   );
+//   background-color: rgba(0, 142, 212, 1);
+// }
+
+// .page-number-container {
+//   height: 17px;
+//   width: 25px;
+//   display: flex;
+//   align-items: center;
+//   justify-content: center;
+// }
+
+// .page-number {
+//   position: absolute;
+//   bottom: -17px;
+//   left: 50%;
+//   transform: translateX(-50%);
+//   color: #020202;
+//   font-size: 14px;
+// }
