@@ -33,6 +33,7 @@
   border-bottom: 5px;
   height: 95px;
   padding-top: 50px;
+ 
 }
 
 .profile-text-layout {
@@ -40,4 +41,7 @@
   flex-direction: column;
   justify-content: center;
   border-bottom: 10px;
+}
+.profile-heading{
+  margin-bottom: -50px;
 }

@@ -4,6 +4,7 @@ import "../style/Profilecard.css";
 
 const Profilecard = ({
   imageSource,
+  pageHeading,
   profileTitle,
   profileSubTitle,
   cardWidth,
@@ -17,29 +18,36 @@ const Profilecard = ({
   };
 
   const imageStyle = {
-    width: imageWidth || "100px", // Set the desired width or default to 100%
-    height: imageHeight || "100px", // Set the desired height or default to auto
+    width: imageWidth || "100px", // Set the desired width or default to 100px
+    height: imageHeight || "100px", // Set the desired height or default to 100px
   };
 
   return (
-    <Card className="profile-card mx-auto border-0" style={cardStyle}>
-      <Card.Img
-        variant="top"
-        src={imageSource}
-        style={imageStyle}
-        className="profile-pic bg-primary"
-      />
-      <Card.Body className="profile-text-layout bg-primary text-light">
-        {profileTitle && (
-          <Card.Title dangerouslySetInnerHTML={{ __html: profileTitle }} />
-        )}
-        {profileSubTitle && (
-          <Card.Subtitle
-            dangerouslySetInnerHTML={{ __html: profileSubTitle }}
-          />
-        )}
-      </Card.Body>
-    </Card>
+    <>
+      {pageHeading && (
+        <h1 className="profile-heading">
+          <b>{pageHeading}</b>
+        </h1>
+      )}
+      <Card className="profile-card mx-auto border-0" style={cardStyle}>
+        <Card.Img
+          variant="top"
+          src={imageSource}
+          style={imageStyle}
+          className="profile-pic bg-primary"
+        />
+        <Card.Body className="profile-text-layout bg-primary text-light">
+          {profileTitle && (
+            <Card.Title dangerouslySetInnerHTML={{ __html: profileTitle }} />
+          )}
+          {profileSubTitle && (
+            <Card.Subtitle
+              dangerouslySetInnerHTML={{ __html: profileSubTitle }}
+            />
+          )}
+        </Card.Body>
+      </Card>
+    </>
   );
 };
 

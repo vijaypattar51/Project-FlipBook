@@ -7,7 +7,7 @@ const ImageTopStaticTextWithCarousel = ({ title, paragraph, images }) => {
     <div className="container-top-carousel">
       <div className="text-top-content">
         <h1 className="title text-primary">{title}</h1>
-        <p className="paragraph-top-carousel">{paragraph}</p>
+        <p className="paragraph-top-carousel text-secondary">{paragraph}</p>
       </div>
       <Carousel className="carousel-top" interval={3000} indicators={false}>
         {images.map((image, index) => (
