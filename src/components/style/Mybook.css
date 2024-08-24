@@ -90,7 +90,7 @@
     0 100%,
     var(--r) 50%
   );
-  /* background-color: rgba(0, 142, 212, 1); */
+  background-color: rgba(0, 142, 212, 1);
 }
 
 .page-number-container {
@@ -148,7 +148,7 @@
   }
 
   .page-main-content {
-    padding: 5px 0px; 
+    padding: 5px 0px;
   }
 
   .logo-container {
@@ -164,6 +164,4 @@
     margin-top: 2px;
     margin-right: -4px;
   }
-  
-  
 }

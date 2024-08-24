@@ -1,17 +1,16 @@
-
-
 $theme-colors: (
-  "primary": #8b4513, 
+  "primary": #8b4513,
   "warning": #8b4513,
   "secondary": #483c32,
+  "success": #008ed4,
+  "tertiary": #8b4513,
 );
 $font-size-base: 0.6rem;
 $font-family-sans-serif: "Roboto", sans-serif;
 
-
 .album-web {
-      background-image: url("../../../public/images/amoghrmc/amoghrmc_website_bg.jpg");
-    }
+  background-image: url("../../../public/images/amoghrmc/amoghrmc_website_bg.jpg");
+}
 
 // @media (min-width: 791px) {
 //   .album-web {
@@ -19,12 +18,14 @@ $font-family-sans-serif: "Roboto", sans-serif;
 //   }
 // }
 
-.animatingSingleImage-mirrored-image{
-  display:none;
-
-}
-.gallery-image double-mirrored-image{
+.animatingSingleImage-mirrored-image {
   display: none;
+}
+.gallery-image double-mirrored-image {
+  display: none;
+}
+.page-footer {
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
 }
 
 @import "~bootstrap/scss/bootstrap";

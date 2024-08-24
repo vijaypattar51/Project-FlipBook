@@ -1,297 +1,265 @@
 [
-    {
-
-      "sitename": "Flings",
-      "path": "/assets/config1.json",
-      "coverimage": "images/flings/fling_coverimage.png",
-      "logo": "images/flings/flingslogo.png",
-      "happylogo": "images/happynenapulogo.png",
-      "coverimgback": "images/flings/coverPageFlings.png",
-      "pagebg": "images/flings/pagebg.png",
-      "data": [
-        {
-          "component": "EmptyHTMLPage",
-          "subbgimg": "images/flings/flings-frontcover-page.png",
-          "data": {
-            "pageText": ""
-          }
-        },
-        {
-       
-          "component": "ThreeImages",
-          "data": {
-            "images": [
-              {
-                "imagesrc": "images/flings/tryangle.png",
-                "alt": "Top Right Image"
-                
-              },
-              {
-                "imagesrc": "images/flings/Jeera_Papad.png",
-                "alt": "Middle Left Image"
-               
-              },
-              {
-                "imagesrc": "images/flings/potatochips.png",
-                "alt": "Bottom Right Image"
-               
-              },
-              {
-                "imagesrc":"images/flings/chip.png ", 
-                "alt": "Extra Top Right Image"
-              },
-              {
-                "imagesrc": "images/flings/chip.png",
-                "alt": "Extra Middle Left Image"
-              },
-              {
-                "imagesrc": "images/flings/chip.png",
-                "alt": "Extra Bottom Right Image"
-              }
-            ]
-          }
-        },
-        {
-         
-          "component": "AnimatingSingleImage",
-          "subbgimg": "images/flings/soyabg.png",
-          "data": {
-            "title": "\"Soya Bliss A Taste You Can't Miss\"",
-            "paragraph": "In our region, Flings stands alone as the beacon of change. No other enterprise engages with the fervor and dedication we bring to the table. By championing this cause, we empower our local community, uplift farmers, and provide much-needed employment to those seeking opportunities. With Flings, it’s not just about snacks; it’s about fostering prosperity at the grassroots level.",
-            "imagesrc": "images/flings/soya_packet.png",
-            "stickImages": [
-              "images/flings/soya_stick.png",
-              "images/flings/soya_stick.png",
-              "images/flings/soya_stick.png",
-              "images/flings/soya_stick.png",
-              "images/flings/soya_stick.png",
-              "images/flings/soya_stick.png"
-            ]
-          }
-        },
-        {
-          
-          "component": "AnimatingDoubleImage",
-          "subbgimg": "images/flings/bgfordoubleimage.png",
-          "data": {
-            "images": [
-              {
-                "src": "images/flings/Punjabi_Tadka.png",
-                "alt": "Normal Image",
-                "customClass": "normal-image"
-              },
-              {
-                "src": "images/flings/Punjabi_Tadka.png",
-                "alt": "Mirrored Image",
-                "customClass": "double-mirrored-image"
-              },
-              {
-                "src": "images/flings/pasta.png",
-                "alt": "Image with Shadow",
-                "customClass": "shadow-image"
-              }
-            ]
-          }
-          
-        },
-        {
-         
-          "component": "ThreeImages",
-          "data": {
-            "images": [
-              {
-                "imagesrc": "images/flings/Moon_Chips.png",
-                "alt": "Top Right Image"
-                
-              },
-              {
-                "imagesrc": "images/flings/noodles.png",
-                "alt": "Middle Left Image"
-               
-              },
-              {
-                "imagesrc": "images/flings/rocknroll.png",
-                "alt": "Bottom Right Image"
-               
-              },
-              {
-                "imagesrc":"images/flings/chip.png ", 
-                "alt": "Extra Top Right Image"
-              },
-              {
-                "imagesrc": "images/flings/chip.png",
-                "alt": "Extra Middle Left Image"
-              },
-              {
-                "imagesrc": "images/flings/chip.png",
-                "alt": "Extra Bottom Right Image"
-              }
-            ]
-          }
-        },
-        {
-       
-          "component": "AnimatingSingleImage",
-          "subbgimg": "images/flings/soyabg.png",
-          "data": {
-            "title": "",
-            "paragraph": "In our region, Flings stands alone as the beacon of change. No other enterprise engages with the fervor and dedication we bring to the table. By championing this cause, we empower our local community, uplift farmers, and provide much-needed employment to those seeking opportunities. With Flings, it’s not just about snacks; it’s about fostering prosperity at the grassroots level.",
-            "imagesrc": "images/flings/kurmuragreen.png",
-            "stickImages": [
-              "images/flings/kurkur.png",
-              "images/flings/kurkur.png",
-              "images/flings/kurkur.png",
-              "images/flings/kurkur.png",
-              "images/flings/kurkur.png",
-              "images/flings/kurkur.png"
-            ]
-          }
-        },
-        {
-         
-          "component": "AnimatingDoubleImage",
-          "subbgimg": "images/flings/bgfordoubleimage.png",
-          "data": {
-            "images": [
-              {
-                "src": "images/flings/hotWheels.png",
-                "alt": "Normal Image",
-                "customClass": "normal-image"
-              },
-              {
-                "src": "images/flings/hotWheels.png",
-                "alt": "Mirrored Image",
-                "customClass": "double-mirrored-image"
-              },
-              {
-                "src": "images/flings/Makai_Chivda.png",
-                "alt": "Image with Shadow",
-                "customClass": "shadow-image"
-              }
-            ]
-          }
-          
-        },
-        {
-         
-          "component": "ThreeImages",
-          "data": {
-            "images": [
-              {
-                "imagesrc": "images/flings/bhadang.png",
-                "alt": "Top Right Image"
-                
-              },
-              {
-                "imagesrc": "images/flings/green_peas.png",
-                "alt": "Middle Left Image"
-               
-              },
-              {
-                "imagesrc": "images/flings/kurmura.png",
-                "alt": "Bottom Right Image"
-               
-              },
-              {
-                "imagesrc":"images/flings/chip.png ", 
-                "alt": "Extra Top Right Image"
-              },
-              {
-                "imagesrc": "images/flings/chip.png",
-                "alt": "Extra Middle Left Image"
-              },
-              {
-                "imagesrc": "images/flings/chip.png",
-                "alt": "Extra Bottom Right Image"
-              }
-            ]
-          }
-        },
-      
-        {
-          
-          "component": "ImageByText",
-          "data": {
-            "title": "Nurturing Agriculture, Empowering Farmers ",
-            "paragraph": "Agriculture is integral to India’s rhythm and economy. By sourcing raw materials like potatoes and bananas directly from local farmers, we foster a partnership that benefits both agriculture and industry. This collaboration not only supports farmers but also creates employment opportunities and contributes to India’s GDP.",
-            "imagesrc": "images/flings/farmer1.png" 
-          }
-        },
-          {
-         
-            "component": "ImageBottom",
-            "subbgimg":"images/flings/85.png",
-            "data": {
-              "title": "About Shri Balaji Foods- Flings Elevating Farmers , Enriching Futures",
-              "paragraph": "At Shri Balaji Foods, we’re not just about chips and namkeens; we’re about forging meaningful connections between you, our valued customer, and the vibrant flavors of Northern Karnataka. As a proud participant in India’s agricultural legacy, our journey begins with a fundamental commitment to support local farmers and create a positive impact on our community.",
-              "imagesrc": "images/flings/farmer.png" 
+  {
+    "sitename": "Flings",
+    "path": "/assets/config1.json",
+    "coverimage": "images/flings/fling_coverimage.png",
+    "logo": "images/flings/flingslogo.png",
+    "happylogo": "images/happynenapulogo.png",
+    "coverimgback": "images/flings/coverPageFlings.png",
+    "pagebg": "images/flings/pagebg.png",
+    "data": [
+      {
+        "component": "EmptyHTMLPage",
+        "subbgimg": "images/flings/flings-frontcover-page.png",
+        "data": {
+          "pageText": ""
+        }
+      },
+      {
+        "component": "ThreeImages",
+        "data": {
+          "images": [
+            {
+              "imagesrc": "images/flings/tryangle.png",
+              "alt": "Top Right Image"
+            },
+            {
+              "imagesrc": "images/flings/Jeera_Papad.png",
+              "alt": "Middle Left Image"
+            },
+            {
+              "imagesrc": "images/flings/potatochips.png",
+              "alt": "Bottom Right Image"
+            },
+            {
+              "imagesrc": "images/flings/chip.png ",
+              "alt": "Extra Top Right Image"
+            },
+            {
+              "imagesrc": "images/flings/chip.png",
+              "alt": "Extra Middle Left Image"
+            },
+            {
+              "imagesrc": "images/flings/chip.png",
+              "alt": "Extra Bottom Right Image"
             }
-          
-        },
-        {
-         
-          "component": "ImageTop",
-          "subbgimg":"images/flings/upperbg.png",
-          "data": {
-            "title": "A Local Hero",
-            "paragraph": "In our region, Flings stands alone as the beacon of change. No other enterprise engages with the fervor and dedication we bring to the table. By championing this cause, we empower our local community, uplift farmers, and provide much-needed employment to those seeking opportunities. With Flings, it’s not just about snacks; it’s about fostering prosperity at the grassroots level.",
-            "imagesrc": "images/flings/superman.png" 
-          } 
-        },
-        {
-        
-          "component": "ImageBottom",
-          "data": {
-            "title": "Crafted with Care: Quality Meets Customization",
-            "paragraph": "What sets Flings apart is our unwavering commitment to two essential pillars: quality and customization. Unlike the conventional approach of mass production or rigid standardization, we've etched our path by seamlessly blending top-notch quality with a personalized touch.",
-            "imagesrc": "images/flings/farmer.png" 
-          }
-        },
-        {
-        
-          "component": "ImageTop",
-          "data": {
-            "title": "Flings: The Connection that Sets Us Apart",
-            "paragraph": "Our journey is defined by the fusion of authenticity, quality, and customization - a combination that forges an unbreakable connection with you. Flings isn't just a brand; it's a companion that understands, respects, and caters to your desires in a way that sets us apart from the crowd. Join us on this flavorful expedition through Northern Karnataka's finest, and let's celebrate the taste of togetherness.",
-            "imagesrc": "images/flings/connection1.gif" 
-          } 
-        },
-        
-        {
-        
-          "component": "ContactUs",
-          "data": {
-            "heading": "Contact us",
-            "paragraph": "Shribalaji Foods, Sy No-1051A/1A, Plot No-53 & 54, KIADB Industrial Area, Mahalbagayat, Vijayapur-586104-Karnataka.",
-            "socialMedia": [
-              {
-                "platform": "Facebook",
-                "url": "https://www.facebook.com"
-              },
-              {
-                "platform": "Instagram",
-                "url": "https://www.instagram.com"
-              },
-              {
-                "platform": "Map", 
-                "url": "https://www.google.co.in/maps/place/Springevening+Private+Limited/@16.1776764,75.6930783,3346m/data=!3m1!1e3!4m6!3m5!1s0x3bc7795edd1836f7:0x2053f04172e39901!8m2!3d16.1776747!4d75.7018418!16s%2Fg%2F11t587j304?entry=ttu"
-              }
-            ],
-            "phoneNumber": "+91 9620118053",
-            "email": "Shribalajifoods.9@gmail.com",
-             "contactmapSrc": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3875.238112410995!2d77.5627767148268!3d13.011860090831033!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae167b6b3b85ab%3A0x1b5e53b3f0a7093c!2sShribalaji+Foods!5e0!3m2!1sen!2sin!4v1660902992247!5m2!1sen!2sin",
-            "contactimage": {
-              "src": "images/flings/telephone.png",
-              "alt": "Contact Image"
+          ]
+        }
+      },
+      {
+        "component": "AnimatingSingleImage",
+        "subbgimg": "images/flings/soyabg.png",
+        "data": {
+          "title": "\"Soya Bliss A Taste You Can't Miss\"",
+          "paragraph": "In our region, Flings stands alone as the beacon of change. No other enterprise engages with the fervor and dedication we bring to the table. By championing this cause, we empower our local community, uplift farmers, and provide much-needed employment to those seeking opportunities. With Flings, it’s not just about snacks; it’s about fostering prosperity at the grassroots level.",
+          "imagesrc": "images/flings/soya_packet.png",
+          "stickImages": [
+            "images/flings/soya_stick.png",
+            "images/flings/soya_stick.png",
+            "images/flings/soya_stick.png",
+            "images/flings/soya_stick.png",
+            "images/flings/soya_stick.png",
+            "images/flings/soya_stick.png"
+          ]
+        }
+      },
+      {
+        "component": "AnimatingDoubleImage",
+        "subbgimg": "images/flings/bgfordoubleimage.png",
+        "data": {
+          "images": [
+            {
+              "src": "images/flings/Punjabi_Tadka.png",
+              "alt": "Normal Image",
+              "customClass": "normal-image"
+            },
+            {
+              "src": "images/flings/Punjabi_Tadka.png",
+              "alt": "Mirrored Image",
+              "customClass": "double-mirrored-image"
+            },
+            {
+              "src": "images/flings/pasta.png",
+              "alt": "Image with Shadow",
+              "customClass": "shadow-image"
             }
+          ]
+        }
+      },
+      {
+        "component": "ThreeImages",
+        "data": {
+          "images": [
+            {
+              "imagesrc": "images/flings/Moon_Chips.png",
+              "alt": "Top Right Image"
+            },
+            {
+              "imagesrc": "images/flings/noodles.png",
+              "alt": "Middle Left Image"
+            },
+            {
+              "imagesrc": "images/flings/rocknroll.png",
+              "alt": "Bottom Right Image"
+            },
+            {
+              "imagesrc": "images/flings/chip.png ",
+              "alt": "Extra Top Right Image"
+            },
+            {
+              "imagesrc": "images/flings/chip.png",
+              "alt": "Extra Middle Left Image"
+            },
+            {
+              "imagesrc": "images/flings/chip.png",
+              "alt": "Extra Bottom Right Image"
+            }
+          ]
+        }
+      },
+      {
+        "component": "AnimatingSingleImage",
+        "subbgimg": "images/flings/soyabg.png",
+        "data": {
+          "title": "",
+          "paragraph": "In our region, Flings stands alone as the beacon of change. No other enterprise engages with the fervor and dedication we bring to the table. By championing this cause, we empower our local community, uplift farmers, and provide much-needed employment to those seeking opportunities. With Flings, it’s not just about snacks; it’s about fostering prosperity at the grassroots level.",
+          "imagesrc": "images/flings/kurmuragreen.png",
+          "stickImages": [
+            "images/flings/kurkur.png",
+            "images/flings/kurkur.png",
+            "images/flings/kurkur.png",
+            "images/flings/kurkur.png",
+            "images/flings/kurkur.png",
+            "images/flings/kurkur.png"
+          ]
+        }
+      },
+      {
+        "component": "AnimatingDoubleImage",
+        "subbgimg": "images/flings/bgfordoubleimage.png",
+        "data": {
+          "images": [
+            {
+              "src": "images/flings/hotWheels.png",
+              "alt": "Normal Image",
+              "customClass": "normal-image"
+            },
+            {
+              "src": "images/flings/hotWheels.png",
+              "alt": "Mirrored Image",
+              "customClass": "double-mirrored-image"
+            },
+            {
+              "src": "images/flings/Makai_Chivda.png",
+              "alt": "Image with Shadow",
+              "customClass": "shadow-image"
+            }
+          ]
+        }
+      },
+      {
+        "component": "ThreeImages",
+        "data": {
+          "images": [
+            {
+              "imagesrc": "images/flings/bhadang.png",
+              "alt": "Top Right Image"
+            },
+            {
+              "imagesrc": "images/flings/green_peas.png",
+              "alt": "Middle Left Image"
+            },
+            {
+              "imagesrc": "images/flings/kurmura.png",
+              "alt": "Bottom Right Image"
+            },
+            {
+              "imagesrc": "images/flings/chip.png ",
+              "alt": "Extra Top Right Image"
+            },
+            {
+              "imagesrc": "images/flings/chip.png",
+              "alt": "Extra Middle Left Image"
+            },
+            {
+              "imagesrc": "images/flings/chip.png",
+              "alt": "Extra Bottom Right Image"
+            }
+          ]
+        }
+      },
 
+      {
+        "component": "ImageByText",
+        "data": {
+          "title": "Nurturing Agriculture, Empowering Farmers ",
+          "paragraph": "Agriculture is integral to India’s rhythm and economy. By sourcing raw materials like potatoes and bananas directly from local farmers, we foster a partnership that benefits both agriculture and industry. This collaboration not only supports farmers but also creates employment opportunities and contributes to India’s GDP.",
+          "imagesrc": "images/flings/farmer1.png"
+        }
+      },
+      {
+        "component": "ImageBottom",
+        "subbgimg": "images/flings/85.png",
+        "data": {
+          "title": "About Shri Balaji Foods- Flings Elevating Farmers , Enriching Futures",
+          "paragraph": "At Shri Balaji Foods, we’re not just about chips and namkeens; we’re about forging meaningful connections between you, our valued customer, and the vibrant flavors of Northern Karnataka. As a proud participant in India’s agricultural legacy, our journey begins with a fundamental commitment to support local farmers and create a positive impact on our community.",
+          "imagesrc": "images/flings/farmer.png"
+        }
+      },
+      {
+        "component": "ImageTop",
+        "subbgimg": "images/flings/upperbg.png",
+        "data": {
+          "title": "A Local Hero",
+          "paragraph": "In our region, Flings stands alone as the beacon of change. No other enterprise engages with the fervor and dedication we bring to the table. By championing this cause, we empower our local community, uplift farmers, and provide much-needed employment to those seeking opportunities. With Flings, it’s not just about snacks; it’s about fostering prosperity at the grassroots level.",
+          "imagesrc": "images/flings/superman.png"
+        }
+      },
+      {
+        "component": "ImageBottom",
+        "data": {
+          "title": "Crafted with Care: Quality Meets Customization",
+          "paragraph": "What sets Flings apart is our unwavering commitment to two essential pillars: quality and customization. Unlike the conventional approach of mass production or rigid standardization, we've etched our path by seamlessly blending top-notch quality with a personalized touch.",
+          "imagesrc": "images/flings/care.png"
+        }
+      },
+      {
+        "component": "ImageTop",
+        "data": {
+          "title": "Flings: The Connection that Sets Us Apart",
+          "paragraph": "Our journey is defined by the fusion of authenticity, quality, and customization - a combination that forges an unbreakable connection with you. Flings isn't just a brand; it's a companion that understands, respects, and caters to your desires in a way that sets us apart from the crowd. Join us on this flavorful expedition through Northern Karnataka's finest, and let's celebrate the taste of togetherness.",
+          "imagesrc": "images/flings/connection1.gif"
+        }
+      },
+
+      {
+        "component": "ContactUs",
+        "data": {
+          "heading": "Contact us",
+          "paragraph": "Shribalaji Foods, Sy No-1051A/1A, Plot No-53 & 54, KIADB Industrial Area, Mahalbagayat, Vijayapur-586104-Karnataka.",
+          "socialMedia": [
+            {
+              "platform": "Facebook",
+              "url": "https://www.facebook.com"
+            },
+            {
+              "platform": "Instagram",
+              "url": "https://www.instagram.com"
+            },
+            {
+              "platform": "Map",
+              "url": "https://www.google.co.in/maps/place/Springevening+Private+Limited/@16.1776764,75.6930783,3346m/data=!3m1!1e3!4m6!3m5!1s0x3bc7795edd1836f7:0x2053f04172e39901!8m2!3d16.1776747!4d75.7018418!16s%2Fg%2F11t587j304?entry=ttu"
+            }
+          ],
+          "phoneNumber": "+91 9620118053",
+          "email": "Shribalajifoods.9@gmail.com",
+          "contactmapSrc": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3875.238112410995!2d77.5627767148268!3d13.011860090831033!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae167b6b3b85ab%3A0x1b5e53b3f0a7093c!2sShribalaji+Foods!5e0!3m2!1sen!2sin!4v1660902992247!5m2!1sen!2sin",
+          "contactimage": {
+            "src": "images/flings/telephone.png",
+            "alt": "Contact Image"
           }
         }
-        
-        
-        
-        
-      ]
-    }
-  ]
-  
+      }
+    ]
+  }
+]

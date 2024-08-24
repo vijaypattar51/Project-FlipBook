@@ -97,7 +97,8 @@
             }
           ]
         }
-      },{
+      },
+      {
         "pageNumber": "8",
         "component": "ImageByText",
         "data": {
@@ -110,14 +111,14 @@
         "pageNumber": "9",
         "component": "ChapterTitle",
         "data": {
-          "profileTitle": "History 50th Anniversary"
+          "profileTitle": "Celebrating 50 Years of Excellence: Our Golden Journey"
         }
       },
       {
         "pageNumber": "10",
         "component": "ImageByText",
         "data": {
-          "title": "50th Anniversary",
+          "title": "A Legacy of 50 Years",
           "paragraph": "Shri Vijaya Cement Pipe factory was incorporated in 1974(earlier in the name of Shri Vijaya Concrete Works) in the Bagalkote, Karnataka as an SSI unit with Department of industries and commerce. We were pioneer in providing services related to supplying cement products. We are a privately held company with a focus on providing quality and value to our customers.",
           "imagesrc": "images/amoghrmc/history.jpeg"
         }
@@ -194,7 +195,6 @@
           "cardHeight": "450px",
           "imageWidth": "250px",
           "imageHeight": "240px"
-    
         }
       },
       {
@@ -207,7 +207,7 @@
       {
         "pageNumber": "16",
         "component": "AnimatingDoubleImage",
-        
+
         "data": {
           "images": [
             {
@@ -222,8 +222,8 @@
             }
           ]
         }
-        
-      }, {
+      },
+      {
         "pageNumber": "17",
         "component": "TwoBy1Data",
         "data": {

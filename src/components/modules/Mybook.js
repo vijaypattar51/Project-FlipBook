@@ -43,11 +43,9 @@ const Page = React.forwardRef((props, ref) => {
         <div className="logo-container">
           <img className="logo" src={props.logo} alt="logo" />
         </div>
-        <div className="page-main-content">
-          {props.children}
-        </div>
+        <div className="page-main-content">{props.children}</div>
       </div>
-      <div className="page-footer bg-warning">
+      <div className="page-footer bg-tertiary">
         {props.number > 0 && (
           <div className="page-number-container rounded-circle bg-light text-dark">
             <p className="page-number">{props.number}</p>
@@ -118,12 +116,12 @@ function MyBook(props) {
         const scssPath = props.pages.scssPath;
         if (scssPath) {
           const scssContent = await fetchSCSS(scssPath);
-          const styleElement = document.createElement('style');
+          const styleElement = document.createElement("style");
           styleElement.textContent = scssContent;
           document.head.appendChild(styleElement);
         }
       } catch (error) {
-        console.error('Failed to load SCSS file', error);
+        console.error("Failed to load SCSS file", error);
       }
     };
 
