@@ -45,7 +45,7 @@ const Page = React.forwardRef((props, ref) => {
         </div>
         <div className="page-main-content">{props.children}</div>
       </div>
-      <div className="page-footer bg-tertiary">
+      <div className="page-footer bg-danger">
         {props.number > 0 && (
           <div className="page-number-container rounded-circle bg-light text-dark">
             <p className="page-number">{props.number}</p>
