@@ -13,7 +13,7 @@
 }
 
 .ads-container.mobile {
-  bottom: 100px;
+  top: 75px;
   right: 60px;
   left: auto;
 }
