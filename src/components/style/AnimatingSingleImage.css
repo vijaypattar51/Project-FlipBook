@@ -1,115 +1,116 @@
 .animatingSingleImagemirror-image-container {
-    text-align: center;
-    margin: 20px;
+  text-align: center;
+  margin: 20px;
 }
 
 .animatingSingleImage-image-wrapper {
-    position: relative;
-    display: inline-block;
-   
+  position: relative;
+  display: inline-block;
 }
 
 .animatingSingleImage-original-image {
-    display: block;
-    width: 60%;
-    height: 60%;
-    margin-left: 85px;
-    margin-top: -9px;
+  display: block;
+  width: 60%;
+  height: 60%;
+  margin-left: 85px;
+  margin-top: -9px;
 }
 
 .animatingSingleImage-mirrored-image {
-    display: block;
-    width: 60%;
-    transform: scaleY(-1); /* Flip the image vertically */
-    opacity: 0.3; /* Adjust the opacity for a reflection effect */
-    position: absolute;
-    top: 90%; /* Position the mirrored image directly below the original */
-    margin-left: 85px;
-    margin-top: -4px;
+  display: block;
+  width: 60%;
+  transform: scaleY(-1); /* Flip the image vertically */
+  opacity: 0.2; /* Adjust the opacity for a reflection effect */
+  position: absolute;
+  top: 90%; /* Position the mirrored image directly below the original */
+  margin-left: 85px;
+  margin-top: -4px;
 }
 
-
-
 .animatingSingleImage-image-title {
-    /* font-size: 24px; */
-    font-weight: bolder;
-    margin-top: 20px;
-    color: black; /* Set the title color to full black */
-    font-family:cursive; /* Cursive font */
+  font-size: 37px;
+  font-weight: 900;
+  margin-top: 20px;
+  color: rgb(255, 255, 255); /* Set the title color to full black */
+  font-family: cursive~; /* Cursive font */
+  text-shadow: -1px -1px 0 #0f391b, 1px -1px 0 #0e3024, -1px 1px 0 #0f391b,
+    1px 1px 0 #0f391b;
 }
 
 @keyframes rotateFrom0To90 {
-    0% {
-        transform: rotate(90deg);
-    }
-    100% {
-        transform: rotate(110deg);
-    }
+  0% {
+    transform: rotate(90deg);
+  }
+  100% {
+    transform: rotate(110deg);
+  }
 }
 
 .animatingSingleImage-stick-images-container {
-    position: relative;
-    width: 100%;
-    height: 100%;
+  position: relative;
+  width: 100%;
+  height: 100%;
 }
 
 .stick-image {
-    position: absolute;
-    width: 50px; /* Adjust the size as needed */
-    height: auto;
-    filter: drop-shadow(-25px -25px 5px rgba(123, 122, 114, 0.2)); /* Opposite stick shadow effect */
-    animation: rotateFrom0To90 2s ease-in-out infinite alternate; /* Apply the rotation animation */
+  position: absolute;
+  width: 50px; /* Adjust the size as needed */
+  height: auto;
+  filter: drop-shadow(
+    -25px -25px 5px rgba(123, 122, 114, 0.2)
+  ); /* Opposite stick shadow effect */
+  animation: rotateFrom0To90 2s ease-in-out infinite alternate; /* Apply the rotation animation */
 }
 
 /* Different corner placements and transformations for each stick image */
 .stick-image-1 {
-    bottom: 280px;
-    left: -10px;
-    width: 100px;
-    height: 100px;
-    transform: rotate(145deg); /* Initial rotation */
+  bottom: 280px;
+  left: -10px;
+  width: 100px;
+  height: 100px;
+  transform: rotate(145deg); /* Initial rotation */
 }
 
 .stick-image-2 {
-    bottom: 280px;
-    right: -10px;
-    width: 100px;
-    height: 100px;
-    transform: rotate(135deg); /* Initial rotation */
+  bottom: 280px;
+  right: -10px;
+  width: 100px;
+  height: 100px;
+  transform: rotate(135deg); /* Initial rotation */
 }
 
 .stick-image-3 {
-    bottom: 100px;
-    left: -25px;
-    width: 100px;
-    height: 100px;
-    transform: rotate(145deg); /* Initial rotation */
+  bottom: 100px;
+  left: -25px;
+  width: 100px;
+  height: 100px;
+  transform: rotate(145deg); /* Initial rotation */
 }
 
 .stick-image-4 {
-    bottom: 380px;
-    right: 78px;
-    transform: rotate(190deg); /* Initial rotation */
+  bottom: 380px;
+  right: 78px;
+  transform: rotate(190deg); /* Initial rotation */
 }
 
 .stick-image-5 {
-    width: 70px;
-    height: 70px;
-    left: 30px;
-    margin-top: -280px;
-    transform: scaleX(-1) translate(-50%, -50%); /* Flip horizontally */
+  width: 70px;
+  height: 70px;
+  left: 30px;
+  margin-top: -280px;
+  transform: scaleX(-1) translate(-50%, -50%); /* Flip horizontally */
 }
 
 .stick-image-6 {
-   bottom: 160px;
-   right: -20px;
-   width: 100px;
-   height: 100px;
-   transform: rotate(145deg); /* Initial rotation */
-} 
+  bottom: 160px;
+  right: -20px;
+  width: 100px;
+  height: 100px;
+  transform: rotate(145deg); /* Initial rotation */
+}
 
 .animatingSingleImage-AnimatingSize {
-    width: 200px;
-    height: 200px;
-    margin-left: 100px;
+  width: 200px;
+  height: 200px;
+  margin-left: 100px;
 }
