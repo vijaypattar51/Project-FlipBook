@@ -32,7 +32,7 @@
   font-weight: 900;
   margin-top: 20px;
   color: rgb(255, 255, 255); /* Set the title color to full black */
-  font-family: cursive~; /* Cursive font */
+  font-family: cursive; /* Cursive font */
   text-shadow: -1px -1px 0 #0f391b, 1px -1px 0 #0e3024, -1px 1px 0 #0f391b,
     1px 1px 0 #0f391b;
 }
