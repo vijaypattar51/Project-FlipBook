@@ -118,10 +118,20 @@
         }
       },
       {
+        "component": "SingleImageComponent",
+        "data": {
+          "images": {
+            "imagesrc": "images/flings/cart.png",
+            "alt": "Middle Left Image"
+          }
+        }
+      },
+      {
         "component": "AnimatingSingleImage",
+        "title": "title",
         "subbgimg": "images/flings/soyabg.png",
         "data": {
-          "title": "",
+          "title": "\"Kurmura crunch A flavorful punch\"",
           "paragraph": "In our region, Flings stands alone as the beacon of change. No other enterprise engages with the fervor and dedication we bring to the table. By championing this cause, we empower our local community, uplift farmers, and provide much-needed employment to those seeking opportunities. With Flings, it’s not just about snacks; it’s about fostering prosperity at the grassroots level.",
           "imagesrc": "images/flings/kurmuragreen.png",
           "stickImages": [
@@ -220,7 +230,7 @@
         "data": {
           "title": "Crafted with Care: Quality Meets Customization",
           "paragraph": "What sets Flings apart is our unwavering commitment to two essential pillars: quality and customization. Unlike the conventional approach of mass production or rigid standardization, we've etched our path by seamlessly blending top-notch quality with a personalized touch.",
-          "imagesrc": "images/flings/care.png"
+          "imagesrc": "images/flings/farmer.png"
         }
       },
       {
