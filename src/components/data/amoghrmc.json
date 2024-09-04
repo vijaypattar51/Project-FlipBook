@@ -97,7 +97,8 @@
             }
           ]
         }
-      },{
+      },
+      {
         "pageNumber": "8",
         "component": "ImageByText",
         "data": {
@@ -110,14 +111,14 @@
         "pageNumber": "9",
         "component": "ChapterTitle",
         "data": {
-          "profileTitle": "History 50th Anniversary"
+          "profileTitle": "Celebrating 50 Years of Excellence: Our Golden Journey"
         }
       },
       {
         "pageNumber": "10",
         "component": "ImageByText",
         "data": {
-          "title": "50th Anniversary",
+          "title": "A Legacy of 50 Years",
           "paragraph": "Shri Vijaya Cement Pipe factory was incorporated in 1974(earlier in the name of Shri Vijaya Concrete Works) in the Bagalkote, Karnataka as an SSI unit with Department of industries and commerce. We were pioneer in providing services related to supplying cement products. We are a privately held company with a focus on providing quality and value to our customers.",
           "imagesrc": "images/amoghrmc/history.jpeg"
         }
@@ -194,20 +195,124 @@
           "cardHeight": "450px",
           "imageWidth": "250px",
           "imageHeight": "240px"
-    
         }
       },
       {
         "pageNumber": "15",
+        "component": "Profile3By3",
+        "data": {
+          "profileHeading": "Our Esteemed Clients",
+          "imageInfos": [
+            {
+              "imageSource": "images/amoghrmc/koyalogo.png",
+              "profileTitle": "<h4>Koya & company limited </h4>",
+              "address": "",
+              "district": "",
+              "contactNo": "",
+              "emailId": "",
+              "cardWidth": "8rem",
+              "cardHeight": "170px",
+              "imageWidth": "70px",
+              "imageHeight": "60px"
+            },
+            {
+              "imageSource": "images/amoghrmc/dmartlogo.jpeg",
+              "profileTitle": "<h4>Avenue supermarts  Ltd</h4>",
+              "address": "",
+              "district": "",
+              "contactNo": "",
+              "emailId": "",
+              "cardWidth": "8rem",
+              "cardHeight": "170px",
+              "imageWidth": "70px",
+              "imageHeight": "60px"
+            },
+            {
+              "imageSource": "images/amoghrmc/royallogo.png",
+              "profileTitle": "<h4>Royal infraconstru limited </h4>",
+              "address": "",
+              "district": "",
+              "contactNo": "",
+              "emailId": "",
+              "cardWidth": "8rem",
+              "cardHeight": "170px",
+              "imageWidth": "70px",
+              "imageHeight": "60px"
+            },
+            {
+              "imageSource": "images/amoghrmc/default.jpg",
+              "profileTitle": "<h4>CC Infratech private limited </h4>",
+              "address": "",
+              "district": "",
+              "contactNo": "",
+              "emailId": "",
+              "cardWidth": "8rem",
+              "cardHeight": "170px",
+              "imageWidth": "70px",
+              "imageHeight": "60px"
+            },
+            {
+              "imageSource": "images/amoghrmc/default.jpg",
+              "profileTitle": "<h4>Swarna Techno construction private limited </h4>",
+              "address": "",
+              "district": "",
+              "contactNo": "",
+              "emailId": "",
+              "cardWidth": "8rem",
+              "cardHeight": "170px",
+              "imageWidth": "70px",
+              "imageHeight": "60px"
+            },
+            {
+              "imageSource": "images/amoghrmc/dylogo.jpg",
+              "profileTitle": "<h4>D.Y.Uppar & Sons</h4>",
+              "address": "",
+              "district": "",
+              "contactNo": "",
+              "emailId": "",
+              "cardWidth": "8rem",
+              "cardHeight": "170px",
+              "imageWidth": "70px",
+              "imageHeight": "60px"
+            },
+            {
+              "imageSource": "images/amoghrmc/kprlogo.jpeg",
+              "profileTitle": "<h4>K.P.R Construction</h4>",
+              "address": "",
+              "district": "",
+              "contactNo": "",
+              "emailId": "",
+              "cardWidth": "8rem",
+              "cardHeight": "170px",
+              "imageWidth": "70px",
+              "imageHeight": "60px"
+            },
+            {
+              "imageSource": "images/amoghrmc/mehullogo.png",
+              "profileTitle": "<h4>Mehul Construction Company pvt ltd</h4>",
+              "address": "",
+              "district": "",
+              "contactNo": "",
+              "emailId": "",
+              "cardWidth": "8rem",
+              "cardHeight": "170px",
+              "imageWidth": "70px",
+              "imageHeight": "60px"
+            }
+          ]
+        }
+      },
+      {
+        "pageNumber": "16",
         "component": "ChapterTitle",
         "data": {
           "profileTitle": "Our Recent Projects"
         }
       },
       {
-        "pageNumber": "16",
+        "pageNumber": "17",
         "component": "AnimatingDoubleImage",
-        
+
         "data": {
           "images": [
             {
@@ -222,9 +327,9 @@
             }
           ]
         }
-        
-      }, {
-        "pageNumber": "17",
+      },
+      {
+        "pageNumber": "18",
         "component": "TwoBy1Data",
         "data": {
           "twoby1data": [
@@ -241,7 +346,7 @@
       },
 
       {
-        "pageNumber": "18",
+        "pageNumber": "19",
         "component": "TwoBy1Data",
         "data": {
           "twoby1data": [
