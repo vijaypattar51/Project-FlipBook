@@ -61,6 +61,24 @@
         "body": "Experience the joy of discovery with Flings, brought to you by HappyNenapu. Explore the wonder within every page, and share the magic with friends!"
       },
       "backToIndexLink": "/assets/flings#page-1"
+    },
+    {
+      "siteName": "akva",
+      "routePath": "/assets/akva",
+      "objSeo": {
+        "title": "HappyNenapu-akva",
+        "keywords": "Chips, flings, Bijapur, Vijayapura, small scale industry,support local farmers, digital flipbook, happy nenapu, digital diary, memories",
+        "pathSlug": "/akva",
+        "description": "Provide highest quality chips and to exceed our customers expectation through excellent service and continuous improvements."
+      },
+      "jsonData": ["./components/data/akva.json"],
+      "showAds": false,
+      "scssPath": "./components/themes/akva.scss",
+      "emailContent": {
+        "subject": "Check out this Flings",
+        "body": "Experience the joy of discovery with Flings, brought to you by HappyNenapu. Explore the wonder within every page, and share the magic with friends!"
+      },
+      "backToIndexLink": "/assets/akva#page-1"
     }
   ]
 }

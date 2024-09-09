@@ -1,0 +1,112 @@
+[
+  {
+    "sitename": "Akva",
+    "path": "/assets/config2.json",
+    "coverimage": "images/akva/akva_coverimage.png",
+    "logo": "images/akva/akva_logo.png",
+    "happylogo": "images/happy_akva_logo.png",
+    "coverimgback": "images/akva/coverPageAkva.png",
+    "pagebg": "images/akva/bgrd.png",
+    "data": [
+      {
+        "component": "EmptyHTMLPage",
+        "subbgimg": "images/akva/why.png",
+        "data": {
+          "pageText": ""
+        }
+      },
+
+      {
+        "pageNumber": "19",
+        "component": "FourBy1Data",
+        "data": {
+          "fourby1data": [
+            {
+              "imagesrc": "images/akva/d5.png",
+              "line1": "Uncompromising Quality",
+              "line2": "Our water is sourced from pure natural springs, and we employ state-of-the-art purification processes to ensure you get the cleanest, most refreshing water."
+            },
+            {
+              "imagesrc": "images/akva/d5.png",
+              "line1": "Affordability",
+              "line2": "We understand the importance of staying hydrated, and we're dedicated to keeping our prices low so that everyone in our community can enjoy the benefits of high-quality packaged drinking water without breaking the bank. "
+            },
+            {
+              "imagesrc": "images/akva/d5.png",
+              "line1": "Local Roots",
+              "line2": "We are proud to be a local business, deeply rooted in our community. When you choose flings pure, you're supporting a business that cares about the well-being of our neighbors. "
+            },
+            {
+              "imagesrc": "images/akva/d5.png",
+              "line1": "Eco-Friendly",
+              "line2": "We are committed to sustainability and minimizing our environmental footprint. Our packaging is designed with the environment in mind, and we encourage recycling to reduce waste."
+            }
+          ]
+        }
+      },
+
+      {
+        "component": "AnimatingSingleImage",
+        "subbgimg": "images/akva/bgrd.png",
+        "data": {
+          "title": "\"its puuuure\"",
+          "imagesrc": "images/akva/btl1.png",
+          "stickImages": [
+            "images/akva/d5.png",
+            "images/akva/d5.png",
+            "images/akva/d5.png",
+            "images/akva/d5.png"
+          ]
+        }
+      },
+      {
+        "component": "AnimatingDoubleImage",
+        "subbgimg": "images/akva/bgrd.png",
+        "data": {
+          "images": [
+            {
+              "src": "images/akva/btl1.png",
+              "alt": "Normal Image",
+              "customClass": "normal-image"
+            },
+            {
+              "src": "images/akva/btl1.png",
+              "alt": "Mirrored Image",
+              "customClass": "double-mirrored-image"
+            },
+            {
+              "src": "images/akva/btl1.png",
+              "alt": "Image with Shadow",
+              "customClass": "shadow-image"
+            }
+          ]
+        }
+      },
+
+      {
+        "component": "ContactUs",
+        "data": {
+          "heading": "Contact Us",
+          "paragraph": "Akva's contact details...",
+          "socialMedia": [
+            {
+              "platform": "Facebook",
+              "url": "https://www.facebook.com/akva"
+            },
+            {
+              "platform": "Instagram",
+              "url": "https://www.instagram.com/akva"
+            },
+            {
+              "platform": "Map",
+              "url": "https://www.google.com/maps/place/Akva+Location"
+            }
+          ],
+          "phoneNumber": "+91 1234567890",
+          "email": "contact@akva.com",
+          "contactmapSrc": "https://www.google.com/maps/embed?pb=..."
+        }
+      }
+    ]
+  }
+]
