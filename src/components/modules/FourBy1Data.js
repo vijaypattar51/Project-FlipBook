@@ -2,9 +2,9 @@ import { Container, Row } from "react-bootstrap";
 import React, { useEffect } from "react";
 import "../style/FourBy1.css";
 
-const FourBy1Data = ({ fourby1data, pageTitle, item }) => {
+const FourBy1Data = ({ fourby1data, pageTitle, isAkva }) => {
   useEffect(() => {
-    console.log("FourImageGalary", { fourby1data, pageTitle, item });
+    console.log("FourImageGalary", { fourby1data, pageTitle, isAkva });
   }, []);
   return (
     <>
@@ -32,7 +32,11 @@ const FourBy1Data = ({ fourby1data, pageTitle, item }) => {
                     {item.line1}
                   </p>
                   <p
-                    className="fw-bold p-0 m-0 text-light"
+                    className={`${
+                      isAkva
+                        ? "fw-bold p-0 m-0 text-dark"
+                        : "fw-bold p-0 m-0 text-light"
+                    }`}
                     style={{ fontSize: "11px" }}
                   >
                     {item.line2}

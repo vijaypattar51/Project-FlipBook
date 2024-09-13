@@ -15,7 +15,6 @@
           "pageText": ""
         }
       },
-
       {
         "pageNumber": "19",
         "component": "FourBy1Data",
@@ -46,13 +45,20 @@
       },
 
       {
+        "component": "EmptyHTMLPage",
+        "subbgimg": "images/akva/page3.png",
+        "data": {
+          "pageText": ""
+        }
+      },
+
+      {
         "component": "AnimatingSingleImage",
         "subbgimg": "images/akva/bgrd.png",
         "data": {
           "title": "\"its puuuure\"",
-          "imagesrc": "images/akva/btl1.png",
+          "imagesrc": "images/akva/btl2.png",
           "stickImages": [
-            "images/akva/d5.png",
             "images/akva/d5.png",
             "images/akva/d5.png",
             "images/akva/d5.png"
