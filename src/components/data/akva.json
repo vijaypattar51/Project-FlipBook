@@ -3,11 +3,18 @@
     "sitename": "Akva",
     "path": "/assets/config2.json",
     "coverimage": "images/akva/CoverPage1.png",
-    "logo": "images/akva/akva_logo.png",
+    "logo": "images/akva/logoakva.png",
     "happylogo": "images/happy_akva_logo.png",
-    "coverimgback": "images/akva/coverPageAkva.png",
+    "coverimgback": "images/akva/backcoverimg.png",
     "pagebg": "images/akva/bgrd.png",
     "data": [
+      {
+        "component": "EmptyHTMLPage",
+        "subbgimg": "images/akva/page11.png",
+        "data": {
+          "pageText": ""
+        }
+      },
       {
         "component": "EmptyHTMLPage",
         "subbgimg": "images/akva/why.png",
@@ -43,49 +50,28 @@
           ]
         }
       },
+      {
+        "component": "ImageBottom",
 
+        "data": {
+          "title": "About Akva- Elevating Hydration with Every Drop",
+          "paragraph": "At Flings Akva, we are committed to providing you with the purest, most refreshing packaged water with added minerals at a price that won't break the bank. Our journey began with a simple mission: to make high-quality mineral water accessible to everyone in our community. We believe that staying hydrated should be a right, not a privilege. That's why we've dedicated ourselves to delivering pristine, low-cost packaged water to your doorstep. We take great pride in our commitment to quality, and every bottle of flings pure packaged drinking water undergoes rigorous testing to ensure it meets the highest standards of purity and taste.",
+          "imagesrc": "images/akva/abt.png"
+        }
+      },
       {
         "component": "EmptyHTMLPage",
-        "subbgimg": "images/akva/page3.png",
+        "subbgimg": "images/akva/varies.png",
         "data": {
           "pageText": ""
         }
       },
 
       {
-        "component": "AnimatingSingleImage",
-        "subbgimg": "images/akva/bgrd.png",
+        "component": "EmptyHTMLPage",
+        "subbgimg": "images/akva/page3.png",
         "data": {
-          "title": "\"its puuuure\"",
-          "imagesrc": "images/akva/btl2.png",
-          "stickImages": [
-            "images/akva/d5.png",
-            "images/akva/d5.png",
-            "images/akva/d5.png"
-          ]
-        }
-      },
-      {
-        "component": "AnimatingDoubleImage",
-        "subbgimg": "images/akva/bgrd.png",
-        "data": {
-          "images": [
-            {
-              "src": "images/akva/btl1.png",
-              "alt": "Normal Image",
-              "customClass": "normal-image"
-            },
-            {
-              "src": "images/akva/btl1.png",
-              "alt": "Mirrored Image",
-              "customClass": "double-mirrored-image"
-            },
-            {
-              "src": "images/akva/btl1.png",
-              "alt": "Image with Shadow",
-              "customClass": "shadow-image"
-            }
-          ]
+          "pageText": ""
         }
       },
 
@@ -108,9 +94,9 @@
               "url": "https://www.google.com/maps/place/Akva+Location"
             }
           ],
-          "phoneNumber": "+91 1234567890",
-          "email": "contact@akva.com",
-          "contactmapSrc": "https://www.google.com/maps/embed?pb=..."
+          "phoneNumber": "+91 6363178767",
+          "email": " ganeshfoods22@gmail.com",
+          "contactmapSrc": "SHRE GANESH FOODS Survey No.: 13L/6,7,8 (Part of IT) NH-13, Rambapur Cross Vijayapur 586 104 (Karnataka)"
         }
       }
     ]
