@@ -17,12 +17,18 @@ const ContactUs = ({
   email,
   contactimage,
   contactmapSrc,
+  isAkva,
 }) => {
   return (
     <div className="contact-us-container">
-      <h2 className="contactus text-primary">{heading}</h2>
-      <p>{paragraph}</p>
-
+      <h2
+        className={`${
+          isAkva ? "contactus text-secondary " : "contactus text-primary"
+        }`}
+      >
+        {heading}
+      </h2>
+      <p>{paragraph}</p>1
       <div className="social-media-links">
         {socialMedia.map((social, index) => {
           const iconMap = {
@@ -44,7 +50,6 @@ const ContactUs = ({
           );
         })}
       </div>
-
       <div className="contact-info">
         <p>
           <strong>
@@ -59,7 +64,6 @@ const ContactUs = ({
           <a href={`mailto:${email}`}>{email}</a>
         </p>
       </div>
-
       {contactimage ? (
         <div className="contact-image">
           <img

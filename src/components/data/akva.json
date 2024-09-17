@@ -47,14 +47,15 @@
               "line1": "Eco-Friendly",
               "line2": "We are committed to sustainability and minimizing our environmental footprint. Our packaging is designed with the environment in mind, and we encourage recycling to reduce waste."
             }
-          ]
+          ],
+          "isAkva": "true"
         }
       },
       {
         "component": "ImageBottom",
 
         "data": {
-          "title": "About Akva- Elevating Hydration with Every Drop",
+          "title": "<div class='text-secondary'>About Akva- Elevating Hydration with Every Drop</div>",
           "paragraph": "At Flings Akva, we are committed to providing you with the purest, most refreshing packaged water with added minerals at a price that won't break the bank. Our journey began with a simple mission: to make high-quality mineral water accessible to everyone in our community. We believe that staying hydrated should be a right, not a privilege. That's why we've dedicated ourselves to delivering pristine, low-cost packaged water to your doorstep. We take great pride in our commitment to quality, and every bottle of flings pure packaged drinking water undergoes rigorous testing to ensure it meets the highest standards of purity and taste.",
           "imagesrc": "images/akva/abt.png"
         }
@@ -69,7 +70,7 @@
 
       {
         "component": "EmptyHTMLPage",
-        "subbgimg": "images/akva/page3.png",
+        "subbgimg": "images/akva/3l.png",
         "data": {
           "pageText": ""
         }
@@ -83,20 +84,25 @@
           "socialMedia": [
             {
               "platform": "Facebook",
-              "url": "https://www.facebook.com/akva"
+              "url": "https://www.facebook.com"
             },
             {
               "platform": "Instagram",
-              "url": "https://www.instagram.com/akva"
+              "url": "https://www.instagram.com"
             },
             {
               "platform": "Map",
-              "url": "https://www.google.com/maps/place/Akva+Location"
+              "url": "https://www.google.co.in/maps/place/Springevening+Private+Limited/@16.1776764,75.6930783,3346m/data=!3m1!1e3!4m6!3m5!1s0x3bc7795edd1836f7:0x2053f04172e39901!8m2!3d16.1776747!4d75.7018418!16s%2Fg%2F11t587j304?entry=ttu"
             }
           ],
           "phoneNumber": "+91 6363178767",
           "email": " ganeshfoods22@gmail.com",
-          "contactmapSrc": "SHRE GANESH FOODS Survey No.: 13L/6,7,8 (Part of IT) NH-13, Rambapur Cross Vijayapur 586 104 (Karnataka)"
+          "contactmapSrc": "SHRE GANESH FOODS Survey No.: 13L/6,7,8 (Part of IT) NH-13, Rambapur Cross Vijayapur 586 104 (Karnataka)",
+          "contactimage": {
+            "src": "images/akva/call.png",
+            "alt": "Contact Image"
+          },
+          "isAkva": "true"
         }
       }
     ]
