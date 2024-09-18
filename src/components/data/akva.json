@@ -80,7 +80,7 @@
         "component": "ContactUs",
         "data": {
           "heading": "Contact Us",
-          "paragraph": "Akva's contact details...",
+          "paragraph": "Akva's contact details",
           "socialMedia": [
             {
               "platform": "Facebook",
