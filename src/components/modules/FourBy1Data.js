@@ -2,9 +2,9 @@ import { Container, Row } from "react-bootstrap";
 import React, { useEffect } from "react";
 import "../style/FourBy1.css";
 
-const FourBy1Data = ({ fourby1data, pageTitle, item }) => {
+const FourBy1Data = ({ fourby1data, pageTitle, isAkva }) => {
   useEffect(() => {
-    console.log("FourImageGalary", { fourby1data, pageTitle, item });
+    console.log("FourImageGalary", { fourby1data, pageTitle, isAkva });
   }, []);
   return (
     <>
@@ -26,14 +26,24 @@ const FourBy1Data = ({ fourby1data, pageTitle, item }) => {
               >
                 <div className="flipbooktext">
                   <p
-                    className="fw-bold pt-1 px-0 pb-0 m-0 text-dark"
-                    style={{ fontSize: "12px" }}
+                    className={`${
+                      isAkva
+                        ? "fw-bold pt-1 px-0 pb-0 m-0 "
+                        : "fw-bold pt-1 px-0 pb-0 m-0 text-dark"
+                    }`}
+                    style={{
+                      fontSize: !isAkva ? "12px" : "12px",
+                      color: isAkva ? "#1A3D6B" : "",
+                    }}
                   >
                     {item.line1}
                   </p>
+
                   <p
-                    className="fw-bold p-0 m-0 text-light"
-                    style={{ fontSize: "11px" }}
+                    className={`${
+                      isAkva ? "fw-bold p-0 m-0" : "fw-bold p-0 m-0 text-light"
+                    }`}
+                    style={{ fontSize: "11px", color: isAkva ? "#333333" : "" }}
                   >
                     {item.line2}
                   </p>
