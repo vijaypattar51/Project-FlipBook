@@ -28,7 +28,7 @@ const ContactUs = ({
       >
         {heading}
       </h2>
-      <p>{paragraph}</p>1
+      <p>{paragraph}</p>
       <div className="social-media-links">
         {socialMedia.map((social, index) => {
           const iconMap = {

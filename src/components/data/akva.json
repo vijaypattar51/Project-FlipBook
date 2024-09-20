@@ -30,7 +30,7 @@
             {
               "imagesrc": "images/akva/d5.png",
               "line1": "Uncompromising Quality",
-              "line2": "Our water is sourced from pure natural springs, and we employ state-of-the-art purification processes to ensure you get the cleanest, most refreshing water."
+              "line2": "Our water is sourced from akva natural springs, and we employ state-of-the-art purification processes to ensure you get the cleanest, most refreshing water."
             },
             {
               "imagesrc": "images/akva/d5.png",
@@ -40,7 +40,7 @@
             {
               "imagesrc": "images/akva/d5.png",
               "line1": "Local Roots",
-              "line2": "We are proud to be a local business, deeply rooted in our community. When you choose flings pure, you're supporting a business that cares about the well-being of our neighbors. "
+              "line2": "We are proud to be a local business, deeply rooted in our community. When you choose flings akva, you're supporting a business that cares about the well-being of our neighbors. "
             },
             {
               "imagesrc": "images/akva/d5.png",
@@ -56,7 +56,7 @@
 
         "data": {
           "title": "<div class='text-secondary'>About Akva- Elevating Hydration with Every Drop</div>",
-          "paragraph": "At Flings Akva, we are committed to providing you with the purest, most refreshing packaged water with added minerals at a price that won't break the bank. Our journey began with a simple mission: to make high-quality mineral water accessible to everyone in our community. We believe that staying hydrated should be a right, not a privilege. That's why we've dedicated ourselves to delivering pristine, low-cost packaged water to your doorstep. We take great pride in our commitment to quality, and every bottle of flings pure packaged drinking water undergoes rigorous testing to ensure it meets the highest standards of purity and taste.",
+          "paragraph": "At Flings Akva, we are committed to providing you with the purest, most refreshing packaged water with added minerals at a price that won't break the bank. Our journey began with a simple mission: to make high-quality mineral water accessible to everyone in our community. We believe that staying hydrated should be a right, not a privilege. That's why we've dedicated ourselves to delivering pristine, low-cost packaged water to your doorstep. We take great pride in our commitment to quality, and every bottle of flings akva packaged drinking water undergoes rigorous testing to ensure it meets the highest standards of purity and taste.",
           "imagesrc": "images/akva/abt.png"
         }
       },
@@ -70,7 +70,7 @@
 
       {
         "component": "EmptyHTMLPage",
-        "subbgimg": "images/akva/3l.png",
+        "subbgimg": "images/akva/singleimg.png",
         "data": {
           "pageText": ""
         }
