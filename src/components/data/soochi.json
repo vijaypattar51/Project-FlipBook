@@ -1,0 +1,34 @@
+[
+  {
+    "sitename": "Soochi",
+    "path": "/assets/config2.json",
+    "coverimage": "",
+    "logo": "soochi",
+    "happylogo": "images/happy_akva_logo.png",
+    "coverimgback": "",
+    "pagebg": "images/soochi/leftPageBackground.png",
+    "data": [
+      {
+        "component": "EmptyHTMLPage",
+
+        "data": {
+          "pageText": ""
+        }
+      },
+      {
+        "component": "EmptyHTMLPage",
+        "subbgimg": "images/soochi/rightPageBackground.png",
+        "data": {
+          "pageText": ""
+        }
+      },
+      {
+        "component": "EmptyHTMLPage",
+        "subbgimg": "",
+        "data": {
+          "pageText": ""
+        }
+      }
+    ]
+  }
+]

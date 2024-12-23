@@ -79,6 +79,24 @@
         "body": "Experience the joy of discovery with Flings, brought to you by HappyNenapu. Explore the wonder within every page, and share the magic with friends!"
       },
       "backToIndexLink": "/assets/akva#page-1"
+    },
+    {
+      "siteName": "soochi",
+      "routePath": "/assets/soochi",
+      "objSeo": {
+        "title": "HappyNenapu-soochi",
+        "keywords": "soochi,expensetracker,invoice genaration, simplified business way,business,revenue, growth, sales, digital flipbook, happy nenapu, digital diary, memories",
+        "pathSlug": "/soochi",
+        "description": "Provide highest quality chips and to exceed our customers expectation through excellent service and continuous improvements."
+      },
+      "jsonData": ["./components/data/soochi.json"],
+      "showAds": false,
+      "scssPath": "./components/themes/soochi.scss",
+      "emailContent": {
+        "subject": "Check out this Soochi",
+        "body": "Experience the joy of discovery with soochi, brought to you by HappyNenapu. Explore the wonder within every page, and share the magic with friends!"
+      },
+      "backToIndexLink": "/assets/soochi#page-1"
     }
   ]
 }
