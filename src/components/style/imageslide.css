@@ -1,0 +1,55 @@
+/* General Spacing for Titles */
+.pagetitlespacing {
+    margin-top: 15px;
+  }
+  
+  /* Adjust Spacing for Lists */
+  .li-spacing {
+    margin-top: 10px;
+  }
+  
+  /* Responsive Design for Smaller Screens */
+  @media (max-width: 767px) {
+    .li-spacing {
+      margin-top: 10px;
+    }
+  
+    .pagetitlespacing {
+      margin-top: 10px;
+    }
+  }
+  
+  /* First letter styling for prayer page content */
+  .prayerpage-container > div::first-letter {
+    font-size: 100%;
+    color: blue;
+    margin-bottom: 0px !important;
+  }
+  
+  /* Flex layout for prayer content */
+  .prayer-container > div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 100%;
+    margin-bottom: 0px !important;
+  }
+  
+  /* Specific adjustments for mobile */
+  @media (max-width: 767px) {
+    .image-text-container {
+      flex-direction: column; /* Stack image and text vertically on mobile */
+      align-items: center;
+    }
+  
+    .carousel-image {
+      width: 100%; /* Make images full-width on mobile */
+      height: auto;
+    }
+  
+    .text-container {
+      padding-left: 0; /* Reset padding for smaller screens */
+      margin-top: 10px; /* Add some space between text and image */
+    }
+  }
+  
