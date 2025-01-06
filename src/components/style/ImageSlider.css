@@ -1,0 +1,65 @@
+/* Header Styling */
+.soochipage07-header {
+  text-align: center;
+  padding: 0px;
+  background-color: #1060b0;
+  color: #fff;
+}
+
+/* Title */
+.page-title {
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin: 0;
+}
+
+/* Page Container */
+
+/* Page Text */
+.page-text {
+  margin-bottom: 5px;
+  font-size: 0.90rem;
+  color: #333;
+  text-align: justify;
+  line-height: 1.6;
+}
+
+/* Image Slider */
+.image-slider {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.carousel-image {
+  width: 200%;
+  max-width: 300px;
+  height: 200px;
+  object-fit: contain;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+
+/* Footer */
+.soochi-footer {
+  background-color: #1060b0;
+  color: #fff;
+  text-align: center;
+  padding: 10px 20px;
+  margin-top: 20px;
+}
+
+.soochi-footer p {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.footer-links a {
+  color: #fff;
+  margin: 0 10px;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}

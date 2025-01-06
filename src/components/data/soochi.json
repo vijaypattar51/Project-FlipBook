@@ -2,33 +2,28 @@
   {
     "sitename": "Soochi",
     "path": "/assets/config2.json",
-    "coverimage": "",
-    "logo": "soochi",
+    "coverimage": "images/Soochi/logo512.png",
+    "logo": "images/Soochi/logo512.png",
     "happylogo": "images/happy_akva_logo.png",
     "coverimgback": "",
-    "pagebg": "images/soochi/leftPageBackground.png",
+    "pagebg": "",
     "data": [
       {
-        "component": "EmptyHTMLPage",
-
-        "data": {
-          "pageText": ""
-        }
-      },
-      {
-        "component": "EmptyHTMLPage",
-        "subbgimg": "images/soochi/rightPageBackground.png",
-        "data": {
-          "pageText": ""
-        }
-      },
-      {
-        "component": "EmptyHTMLPage",
+        "pageNumber": "7",
+        "component": "ImageSlider",
         "subbgimg": "",
         "data": {
-          "pageText": ""
+          "pageTitle": "Other Features and Benefits",
+          "pageText": "1. Invoices: Quickly generate and send invoices.<br>2. Customer Management: Track customer interactions and history.<br>3. Employee Management: Manage roles and salaries.<br>4. Expense Tracking: Keep tabs on daily and monthly expenses.<br>5. Daily Sales Records: Simple entry and tracking of sales data.<br>6. Reports: Generate insightful reports for business decisions."
         }
       }
-    ]
+    ],
+    "footer": {
+      "text": "© 2025 Soochi. All rights reserved.",
+      "links": [
+        { "name": "Privacy Policy", "url": "/privacy-policy" },
+        { "name": "Terms of Service", "url": "/terms-of-service" }
+      ]
+    }
   }
 ]
