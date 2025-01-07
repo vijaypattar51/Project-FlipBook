@@ -2,11 +2,11 @@
   {
     "sitename": "Soochi",
     "path": "/assets/config2.json",
-    "coverimage": "",
-    "logo": "soochi",
+    "coverimage": "images/Soochi/logo512.png",
+    "logo": "images/Soochi/logo512.png",
     "happylogo": "images/happy_akva_logo.png",
     "coverimgback": "",
-    "pagebg": "images/soochi/leftPageBackground.png",
+    "pagebg": "",
     "data": [
       {
         "component": "EmptyHTMLPage",
@@ -41,6 +41,12 @@
         "data": {
           "pageTitle": "What sets us apart",
           "pageText": "Not only can data entry be performed, but the admin or CEO or manager of the company can also access data simply by sending WhatsApp messages."
+        "pageNumber": "7",
+        "component": "ImageSlider",
+        "subbgimg": "",
+        "data": {
+          "pageTitle": "Other Features and Benefits",
+          "pageText": "<h2><ol><li>Invoices: Quickly generate and send invoices.</li><li>Customer Management: Track customer interactions and history.</li><li>Employee Management: Manage roles and salaries.</li><li>Expense Tracking: Keep tabs on daily and monthly expenses.</li><li>Daily Sales Records: Simple entry and tracking of sales data.</li><li>Reports: Generate insightful reports for business decisions.</li></ol></h2>"
         }
       }
     ]

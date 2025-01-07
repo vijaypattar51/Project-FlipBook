@@ -30,3 +30,28 @@
 
   margin-bottom: 0px !important;
 }
+
+/* New Styles for Image and Animation */
+.image-container {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.page-image {
+  width: 200px;
+  height: auto;
+  display: inline-block;
+  animation: pop 0.3s ease-in-out;
+}
+
+@keyframes pop {
+  0% {
+    transform: scale(0.9);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
