@@ -14,16 +14,9 @@
         "subbgimg": "",
         "data": {
           "pageTitle": "Other Features and Benefits",
-          "pageText": "1. Invoices: Quickly generate and send invoices.<br>2. Customer Management: Track customer interactions and history.<br>3. Employee Management: Manage roles and salaries.<br>4. Expense Tracking: Keep tabs on daily and monthly expenses.<br>5. Daily Sales Records: Simple entry and tracking of sales data.<br>6. Reports: Generate insightful reports for business decisions."
+          "pageText": "<h2><ol><li>Invoices: Quickly generate and send invoices.</li><li>Customer Management: Track customer interactions and history.</li><li>Employee Management: Manage roles and salaries.</li><li>Expense Tracking: Keep tabs on daily and monthly expenses.</li><li>Daily Sales Records: Simple entry and tracking of sales data.</li><li>Reports: Generate insightful reports for business decisions.</li></ol></h2>"
         }
       }
-    ],
-    "footer": {
-      "text": "© 2025 Soochi. All rights reserved.",
-      "links": [
-        { "name": "Privacy Policy", "url": "/privacy-policy" },
-        { "name": "Terms of Service", "url": "/terms-of-service" }
-      ]
-    }
+    ]
   }
 ]

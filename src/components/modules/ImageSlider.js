@@ -10,7 +10,7 @@ const ImageSlider = (props) => {
   const addGapBetweenListItems = (text) => {
     return text.replace(
       /<li[^>]*>/g,
-      '<div style="padding-bottom: 5px;"></div><li>'
+      '<li style="padding-bottom: 5px;">' // Apply gap directly to <li>
     );
   };
 
@@ -26,59 +26,48 @@ const ImageSlider = (props) => {
   useEffect(() => {
     const interval = setInterval(() => {
       setCurrentImageIndex((prevIndex) => (prevIndex + 1) % images.length);
-    }, 2000);
+    }, 5000); // Image change interval (5 seconds)
 
     return () => clearInterval(interval);
   }, [images.length]);
 
-  const footerText = footer && footer.text ? footer.text : "SOOCHI";
-const footerLinks = footer && footer.links ? footer.links : [];
-
-
-  return React.createElement(
-    "div",
-    null,
-    React.createElement(
-      "header",
-      { className: "soochipage07-header" },
-      React.createElement("h2", { className: "page-title" }, pageTitle)
-    ),
-    React.createElement(
-      "div",
-      { className: "page-container" },
-      React.createElement("div", {
-        className: "page-text",
-        dangerouslySetInnerHTML: {
-          __html: addGapBetweenListItems(pageText),
-        },
-        style: { paddingBottom: paddingBottom },
-      }),
-      React.createElement(
-        "div",
-        { className: "image-slider" },
-        React.createElement("img", {
-          src: images[currentImageIndex],
-          alt: `Slide ${currentImageIndex + 1}`,
-          className: "carousel-image",
-        })
-      )
-    ),
-    React.createElement(
-      "footer",
-      { className: "soochi-footer" },
-      React.createElement("p", null, footerText),
-      React.createElement(
-        "div",
-        { className: "footer-links" },
-        footerLinks.map((link, index) =>
-          React.createElement(
-            "a",
-            { key: index, href: link.url },
-            link.name
-          )
-        )
-      )
-    )
+  return (
+    <div>
+      <header className="soochipage07-header">
+        <h2 className="page-title">{pageTitle}</h2>
+      </header>
+      <div className="page-container">
+        <div
+          className="page-text"
+          dangerouslySetInnerHTML={{
+            __html: addGapBetweenListItems(pageText),
+          }}
+          style={{ paddingBottom }}
+        />
+        <div className="image-slider">
+          {images.map((image, index) => (
+            <img
+              key={index}
+              src={image}
+              alt={`Slide ${index + 1}`}
+              className={`carousel-image ${currentImageIndex === index ? "active" : ""}`}
+            />
+          ))}
+        </div>
+      </div>
+      {footer && (
+        <footer>
+          <p>{footer.text}</p>
+          <ul>
+            {footer.links.map((link, index) => (
+              <li key={index}>
+                <a href={link.href}>{link.text}</a>
+              </li>
+            ))}
+          </ul>
+        </footer>
+      )}
+    </div>
   );
 };
 
