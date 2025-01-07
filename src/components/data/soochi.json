@@ -22,9 +22,11 @@
         "component": "EmptyHTMLPage",
         "subbgimg": "images/soochi/rightPageBackground.png",
         "data": {
-          "pageText": ""
+          "pageTitle": "COmpetative",
+
+          "pageText": "<h2>CODE GOES HERE</h2>"
         }
-      },
+      }
     ]
   }
 ]
