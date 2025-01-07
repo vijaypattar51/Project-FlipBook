@@ -1,6 +1,6 @@
 import React from "react";
 import { Container } from "react-bootstrap";
-import "../style/EmptyHTMLPage.css";
+import "../style/ImageSlider.css";
 
 const EmptyHTMLPage = ({ pageText, pageTitle, pageSubtitle }) => {
   const hasListItems = /<li[^>]*>/.test(pageText); // Check if <li> tags are present
