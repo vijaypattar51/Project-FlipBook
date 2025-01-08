@@ -1,11 +1,14 @@
 import React, { useState, useEffect } from "react";
 import { Container } from "react-bootstrap";
-import "../style/imageslide.css";
+import "../style/Slidess.css"; // Ensure styles are in place
 
-const ImageSlide = ({ pageText, pageTitle, pageSubtitle }) => {
-  const hasListItems = /<li[^>]*>/.test(pageText); // Check if <li> tags are present
+// Slidess Component
+const Slidess = ({ pageText, pageTitle, pageSubtitle }) => {
+  // Check if there are <li> elements in pageText
+  const hasListItems = /<li[^>]*>/.test(pageText); 
   const paddingBottom = hasListItems ? "20px" : "0";
 
+  // Function to add a gap between list items
   const addGapBetweenListItems = (text) => {
     return text.replace(
       /<li[^>]*>/g,
@@ -16,7 +19,7 @@ const ImageSlide = ({ pageText, pageTitle, pageSubtitle }) => {
   // State to track the current image index
   const [currentImageIndex, setCurrentImageIndex] = useState(0);
 
-  // Image array (you can replace the src with actual paths)
+  // Static array of images to cycle through
   const images = [
     "images/soochi/For_Admin_1-removebg-preview.png",
     "images/soochi/For_Admin_2-removebg-preview.png",
@@ -32,7 +35,7 @@ const ImageSlide = ({ pageText, pageTitle, pageSubtitle }) => {
       setCurrentImageIndex((prevIndex) => (prevIndex + 1) % images.length);
     }, 2000);
 
-    // Clean up interval on component unmount
+    // Cleanup interval on component unmount
     return () => clearInterval(interval);
   }, [images.length]);
 
@@ -44,15 +47,20 @@ const ImageSlide = ({ pageText, pageTitle, pageSubtitle }) => {
         <h6 className="pagesubtitlespacing">{pageSubtitle}</h6>
       )}
 
-      {/* Image below Title and to the Left */}
+      {/* Image and Text Layout */}
       <div className="image-text-container" style={{ display: "flex", alignItems: "flex-start", marginBottom: "20px" }}>
+        
         {/* Image on the Left */}
         <div className="image-container" style={{ marginRight: "20px" }}>
           <img
             src={images[currentImageIndex]}
             alt={`Image ${currentImageIndex + 1}`}
-            className="carousel-image"
-            style={{ width: "200px", height: "300px" }}
+            className="c-image"
+            style={{
+              width: "200px",
+              height: "300px",
+              transition: "transform 0.5s ease-in-out", // Adding transition for smooth effect
+            }}
           />
         </div>
 
@@ -60,7 +68,7 @@ const ImageSlide = ({ pageText, pageTitle, pageSubtitle }) => {
         <div className="text-container" style={{ flex: 1 }}>
           <div
             dangerouslySetInnerHTML={{
-              __html: addGapBetweenListItems(pageText),
+              __html: addGapBetweenListItems(pageText), // Inject the page text with added spacing between <li> elements
             }}
             style={{ textAlign: "justify", paddingBottom: paddingBottom }}
           />
@@ -70,4 +78,11 @@ const ImageSlide = ({ pageText, pageTitle, pageSubtitle }) => {
   );
 };
 
-export default ImageSlide;
+// Default props in case some are missing
+Slidess.defaultProps = {
+  pageText: "Not only can data entry be performed, but the admin or CEO or manager of the company can also access data simply by sending WhatsApp messages.",
+  pageTitle: "What sets us apart",
+  pageSubtitle: ""
+};
+
+export default Slidess;

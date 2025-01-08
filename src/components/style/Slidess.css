@@ -42,7 +42,7 @@
       align-items: center;
     }
   
-    .carousel-image {
+    .c-image {
       width: 100%; /* Make images full-width on mobile */
       height: auto;
     }
