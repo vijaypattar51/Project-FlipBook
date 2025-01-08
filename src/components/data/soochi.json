@@ -41,7 +41,10 @@
         "data": {
           "pageTitle": "What sets us apart",
           "pageText": "Not only can data entry be performed, but the admin or CEO or manager of the company can also access data simply by sending WhatsApp messages."
-        "pageNumber": "7",
+        }
+      },
+        {
+         "pageNumber": "7",
         "component": "ImageSlider",
         "subbgimg": "",
         "data": {
