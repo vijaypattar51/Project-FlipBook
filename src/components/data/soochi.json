@@ -16,7 +16,38 @@
           "pageTitle": "Other Features and Benefits",
           "pageText": "<h2><ol><li>Invoices: Quickly generate and send invoices.</li><li>Customer Management: Track customer interactions and history.</li><li>Employee Management: Manage roles and salaries.</li><li>Expense Tracking: Keep tabs on daily and monthly expenses.</li><li>Daily Sales Records: Simple entry and tracking of sales data.</li><li>Reports: Generate insightful reports for business decisions.</li></ol></h2>"
         }
+      },
+      {
+        "pageNumber": "11",
+        "component": "ContactUs",
+        "data": {
+          "pageTitle": "Thank you for your time",
+          
+          "paragraph": "Soochi's contact details",
+          "socialMedia": [
+            {
+              "platform": "Facebook",
+              "url": ""
+            },
+            {
+              "platform": "Instagram",
+              "url": ""
+            },
+            {
+              "platform": "Map",
+              "url": ""
+            }
+          ],
+          "phoneNumber": "+91 7019018677",
+          "email": " excel@springeveningpl.com",
+          "contactmapSrc": "",
+          "contactimage": {
+            "src":"images/flings/telephone.png",
+            "alt": "Contact Image"
+          },
+          "issoochi": "true"
+        }
       }
     ]
-  }
+}
 ]

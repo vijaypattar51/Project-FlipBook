@@ -10,6 +10,7 @@ import {
 import "../style/ContactUs.css"; // Import your custom CSS file
 
 const ContactUs = ({
+  pageTitle,
   heading,
   paragraph,
   socialMedia,
@@ -25,7 +26,7 @@ const ContactUs = ({
         className={`${
           isAkva ? "contactus text-secondary " : "contactus text-primary"
         }`}
-      >
+      >{pageTitle}
         {heading}
       </h2>
       <p>{paragraph}</p>
