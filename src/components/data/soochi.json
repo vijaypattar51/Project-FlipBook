@@ -83,12 +83,12 @@
           "pageText": "<h2><ol><li>Invoices: Quickly generate and send invoices.</li><li>Customer Management: Track customer interactions and history.</li><li>Employee Management: Manage roles and salaries.</li><li>Expense Tracking: Keep tabs on daily and monthly expenses.</li><li>Daily Sales Records: Simple entry and tracking of sales data.</li><li>Reports: Generate insightful reports for business decisions.</li></ol></h2>"
         }
       },
-      {
-        "pageNumber": "11",
+      {"pageNumber": "11",
         "component": "EmptyHTMLPage",
         "subbgimg": "images/soochi/rightPageBackground.png",
         "data": {
-          "pageText": ""
+          "pageTitle": "Thank you for your time",
+          "pageText": "<div style=\"display: flex; flex-direction: column; align-items: center; text-align: center; padding: 20px;\">\n            <h2>Contact Us</h2>\n            <p style=\"font-size: 18px;\">For more information, feel free to reach out to us:</p>\n            <p style=\"font-size: 18px; margin: 10px 0;\"><strong>Phone:</strong> +91 7019018677</p>\n            <p style=\"font-size: 18px; margin: 10px 0;\"><strong>Email:</strong> <a href=\"mailto:excel@springeveningpl.com\">excel@springeveningpl.com</a></p>\n            <p style=\"font-size: 18px; margin: 10px 0;\"><strong>Website:</strong> <a href=\"https://www.springeveningpl.com\">https://www.springeveningpl.com</a></p>\n          </div>"
         }
       }
     ]
