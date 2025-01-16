@@ -46,8 +46,8 @@ const Slidess = ({ pageText, pageTitle, pageSubtitle, images, subbgimg }) => {
               alt={`Image ${currentImageIndex + 1}`}
               className="c-image"
               style={{
-                width: "200px",
-                height: "300px",
+                width: "250px",
+                height: "380px",
                 transition: "transform 0.5s ease-in-out", // Adding transition for smooth effect
               }}
             />
