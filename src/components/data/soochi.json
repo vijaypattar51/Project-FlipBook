@@ -2,11 +2,11 @@
   {
     "sitename": "Soochi",
     "path": "/assets/config2.json",
-    "coverimage": "",
+    "coverimage": "images/soochi/soochiCoverPage2.png",
     "logo": "images/soochi/Logo1.png",
     "happylogo": "images/happynenapulogo.png",
     "coverimgback": "",
-    "pagebg": "",
+    "pagebg": "images/soochi/leftPageBackground.png",
     "data": [
       {
         "component": "EmptyHTMLPage",
