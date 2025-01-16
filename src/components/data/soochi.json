@@ -85,34 +85,10 @@
       },
       {
         "pageNumber": "11",
-        "component": "ContactUs",
+        "component": "EmptyHTMLPage",
         "subbgimg": "images/soochi/rightPageBackground.png",
         "data": {
-          "pageTitle": "Thank you for your time",
-          
-          "paragraph": "Soochi's contact details",
-          "socialMedia": [
-            {
-              "platform": "Facebook",
-              "url": ""
-            },
-            {
-              "platform": "Instagram",
-              "url": ""
-            },
-            {
-              "platform": "Map",
-              "url": ""
-            }
-          ],
-          "phoneNumber": "+91 7019018677",
-          "email": " excel@springeveningpl.com",
-          "contactmapSrc": "",
-          "contactimage": {
-            "src":"images/flings/telephone.png",
-            "alt": "Contact Image"
-          },
-          "issoochi": "true"
+          "pageText": ""
         }
       }
     ]
