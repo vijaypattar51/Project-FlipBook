@@ -9,13 +9,17 @@
     "pagebg": "images/soochi/leftPageBackground.png",
     "data": [
       {
+        "pageNumber":"1",
         "component": "EmptyHTMLPage",
 
         "data": {
-          "pageText": ""
+          "pageTitle": "",
+          "pageText":" "
+  
         }
       },
       {
+
         "component": "EmptyHTMLPage",
         "subbgimg": "images/soochi/rightPageBackground.png",
         "data": {
@@ -23,10 +27,12 @@
         }
       },
       {
+        "pageNumber":"3",
         "component": "EmptyHTMLPage",
-        "subbgimg": "",
+      
         "data": {
-          "pageText": ""
+          "pageTitle": "Problem Stetment",
+          "pageText": " <p> Challenges Faced Small Business in Tier 2 and 3 markets</p> <h2> Problem 1</h2><p> Small business often find existing ERP system too expensive or complex to implemenrt</p><h2> Problem 2</h2><p> Many business Owners and employes in tier 2 and 3 marks lack the technical skills to operater trasitional ERP software.Manual lead to inconsistent keeping errors.and data loss</p> <h2>Problem 3</h2><p>Without reliable tools, businesses struggle to track key metrics, leading to missed opportunities for optimization and growth.</p>  <img src='images/soochi/image.png'alt='t' style='height:150px;width:400px;'/>"
         }
       }
     ]
