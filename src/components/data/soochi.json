@@ -2,23 +2,76 @@
   {
     "sitename": "Soochi",
     "path": "/assets/config2.json",
-    "coverimage": "",
+    "coverimage": "images/soochi/soochiCoverPage2.png",
     "logo": "images/soochi/Logo1.png",
     "happylogo": "images/happynenapulogo.png",
-    "coverimgback": "",
-    "pagebg": "",
+    "coverimgback": "images/soochi/soochiCoverPage2.png",
+    "pagebg": "images/soochi/leftPageBackground.png",
     "data": [
       {
+        "pageNumber": "1",
         "component": "EmptyHTMLPage",
         "data": {
           "pageText": ""
         }
       },
       {
+        "pageNumber": "2",
         "component": "EmptyHTMLPage",
         "subbgimg": "images/soochi/rightPageBackground.png",
         "data": {
           "pageText": ""
+        }
+      },
+      {
+        "pageNumber": "2",
+        "component": "EmptyHTMLPage",
+        "subbgimg": "images/soochi/rightPageBackground.png",
+        "data": {
+          "pageText": ""
+        }
+      },
+      {
+        "pageNumber": "3",
+        "component": "EmptyHTMLPage",
+        "subbgimg": "",
+        "data": {
+          "pageTitle": "Problem Statement",
+          "src": "images/soochi/problem.jpg",
+          "pageText": "<h6> Challenges Faced by Small Businesses in Tier 2 and 3 markets</h6> <p> <h6> Problem 1 </h6>  <p>Small businesses often find existing ERP systems too expensive or complex to implement.<h6> Problem 2 </h6> <p> Many business owners and employees in tier 2 and 3 markets lack the technical skills to operate traditional ERP software.Manual processes lead to inconsistent record-keeping, errors, and data loss </p> <h6> Problem 3 </h6><p> Without reliable tools, businesses struggle to track key metrics, leading to missed opportunities for optimization and growth.<img src=\"images/soochi/problem.jpg\" alt=\"problem\" style=\"height:200px;width:300px;\"/>"
+        }
+      },
+      {
+        "pageNumber": "4",
+        "component": "EmptyHTMLPage",
+        "subbgimg": "images/soochi/rightPageBackground.png",
+        "data": {
+          "pageText": ""
+        }
+      },
+      {
+        "pageNumber": "5",
+        "component": "EmptyHTMLPage",
+        "subbgimg": "images/soochi/rightPageBackground.png",
+        "data": {
+          "pageText": ""
+        }
+      },
+      {
+        "pageNumber": "6",
+        "component": "Slidess",
+        "subbgimg": "images/soochi/rightPageBackground.png",
+        "data": {
+          "pageTitle": "What sets us apart",
+          "pageText": "Not only can data entry be performed, but the admin or CEO or manager of the company can also access data simply by sending WhatsApp messages.",
+          "images": [
+            "images/soochi/For_Admin_1-removebg-preview.png",
+            "images/soochi/For_Admin_2-removebg-preview.png",
+            "images/soochi/For_Admin_3-removebg-preview.png",
+            "images/soochi/For_Admin_4-removebg-preview.png",
+            "images/soochi/For_Admin_5-removebg-preview.png",
+            "images/soochi/For_Admin_6-removebg-preview.png"
+          ]
         }
       },
       {

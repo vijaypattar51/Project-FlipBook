@@ -4,8 +4,8 @@ $navbar-light-color: #f8f8f8;
 $font-size-base: 0.6rem;
 
 $theme-colors: (
-    "primary": rgb(237, 219, 22),
-    "warning": rgb(236, 15, 15),
+  "primary": rgb(237, 219, 22),
+  "warning": rgb(236, 15, 15),
 );
 
 // $font-family: "ui-monospace";
@@ -14,22 +14,22 @@ $font-weight: 400;
 $body-font-size: "11px";
 
 .text-center {
-    text-align: center;
-    color: rgba(87, 96, 91, 1);
+  text-align: center;
+  color: rgba(87, 96, 91, 1);
 }
 
 p {
-    font-size: 12px;
+  font-size: 12px;
 }
 
-// .album-web {
-//     background-image: url("../../../public/images/akva/relax-ice.png");
-// }
+.album-web {
+  background-image: url("../../../public/images/soochi/soochiBackground.png");
+}
 
 @import "~bootstrap/scss/bootstrap";
 
-@import url("https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Dancing+Script&family=Nunito+Sans:opsz,wght@6..12,500&family=Open+Sans:ital,wght@0,500;1,400&family=Pacifico&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap");
+// @import url("https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Dancing+Script&family=Nunito+Sans:opsz,wght@6..12,500&family=Open+Sans:ital,wght@0,500;1,400&family=Pacifico&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap");
 
 .page-footer {
-    margin-bottom: 0px;
+  margin-bottom: 0px;
 }
