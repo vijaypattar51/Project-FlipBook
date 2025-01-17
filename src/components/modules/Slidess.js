@@ -36,7 +36,12 @@ const Slidess = ({ pageText, pageTitle, pageSubtitle, images, subbgimg }) => {
       {pageSubtitle && <h6 className="pagesubtitlespacing">{pageSubtitle}</h6>}
 
       {/* Image and Text Layout */}
-      <div className="image-text-container" style={{ display: "flex", alignItems: "flex-start", marginBottom: "20px" }}>
+      <div className="image-text-container" style={{
+        display: "flex",
+        alignItems: "center", // Center the items vertically
+        justifyContent: "space-between", // Space between the image and text
+        marginBottom: "20px"
+      }}>
         
         {/* Image on the Left */}
         <div className="image-container" style={{ marginRight: "20px" }}>
@@ -55,12 +60,11 @@ const Slidess = ({ pageText, pageTitle, pageSubtitle, images, subbgimg }) => {
         </div>
 
         {/* Text on the Right */}
-        <div className="text-container" style={{ flex: 1 }}>
+        <div className="text-container" style={{ flex: 1, textAlign: "match-parent", paddingBottom: paddingBottom }}>
           <div
             dangerouslySetInnerHTML={{
               __html: addGapBetweenListItems(pageText),
             }}
-            style={{ textAlign: "justify", paddingBottom: paddingBottom }}
           />
         </div>
       </div>
