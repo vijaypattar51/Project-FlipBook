@@ -1,4 +1,4 @@
-[
+ [
   {
     "sitename": "Soochi",
     "path": "/assets/config2.json",
@@ -16,17 +16,17 @@
           "pageTitle": "Other Features and Benefits",
           "pageText": "<h2><ol><li>Invoices: Quickly generate and send invoices.</li><li>Customer Management: Track customer interactions and history.</li><li>Employee Management: Manage roles and salaries.</li><li>Expense Tracking: Keep tabs on daily and monthly expenses.</li><li>Daily Sales Records: Simple entry and tracking of sales data.</li><li>Reports: Generate insightful reports for business decisions.</li></ol></h2>"
         }
+
       },
       {
         "pageNumber": "8",
         "component": "EmptyHTMLPage",
         "subbgimg": "images/soochi/rightPageBackground.png",
         "data": {
-          "pageTitle": "COmpetative",
-
-          "pageText": "<h2>CODE GOES HERE</h2>"
+         "pageText": "<style>.soochiPage8Div { width: 150px; height: 100px; background: linear-gradient(to bottom, #D35A47 50%, #F1A065 50%); display: flex; justify-content: center; align-items: center; margin: 20px auto 5px auto; clip-path: polygon(0 0, 100% 0, 100% 20%, 100% 80%, 100% 100%, 0 100%, 0% 80%, 0% 20%); color: white; font-weight: bold; font-size: 1.2em; text-align: center; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); }</style><div class='soochiPage8Div'>Competitive Advantages</div><h2>WhatsApp Integration</h2><p>Simplifies data entry for non-technical users like laborers, a feature unavailable in most competing solutions.</p><h2>Affordability and Localization</h2><p>Tailored for tier 2 and tier 3 markets with localized support, making it accessible and practical for SMEs.</p><h2>All-in-One Solution</h2><p>Combines accounting, inventory, customer tracking, and reporting, whereas indirect competitors usually provide modular or specialized solutions.</p>"
+         }
         }
-      }
+             
     ]
   }
 ]
