@@ -46,7 +46,8 @@
         "component": "EmptyHTMLPage",
         "subbgimg": "images/soochi/rightPageBackground.png",
         "data": {
-          "pageText": ""
+          "pageTitle": "The Solution",
+          "pageText": "<p>Soochi ERP Simplifying Operations for Small Businesses</p><div class='soochiPage4Div '><h1>Why <br/> SOOCHI ?</h1></div><p>Easy-to-use modules for invoices, customer and employee management, daily sales records, expenses, and reporting.<br><br>Unique WhatsApp integration for simple data recording by non-technical users, including laborers or entry-level staff.<br><br>Affordable and tailored for businesses in tier 3 markets.<style>.soochiPage4Div { width: 250px; height: 150px; background-color: #d35a47; display: flex; justify-content: center; align-items: center; margin-left: 15%; margin-bottom:5px; clip-path: polygon(75% 0%, 100% 50%, 75% 100%, 0% 100%, 25% 50%, 0% 0%); color: white;</style></p>"
         }
       },
       {
