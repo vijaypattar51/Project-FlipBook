@@ -92,11 +92,12 @@
         }
       },
       {
-        "pageNumber": "9",
+        "pageNumber":"9",
         "component": "EmptyHTMLPage",
-        "subbgimg": "images/soochi/rightPageBackground.png",
+        "subbgimg": "",
         "data": {
-          "pageText": ""
+          "pageTitle": "Size the market",
+          "pageText":"<h3>The overall ERP software market in India is growing significantly, with an expected market size of approximately USD 9.6 billion by 2030</h3> <h4>63 million</h4><h3>Total AvailableMarket (TAM) 60% of SMEs in tier 2 and tier 3 cities inclined to move to digital solutions</h3><h4>70% of SMEs</h4><h3>Expected to adopt ERP solutions by 2025</h3><h4>CAGR of 13.3%</h4><h3> India expected to grow between 2021 to 2027</h3>"
         }
       },
       {
