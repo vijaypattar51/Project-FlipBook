@@ -4,7 +4,7 @@ import "../style/Slidess.css"; // Ensure styles are in place
 
 // Slidess Component
 const Slidess = ({ pageText, pageTitle, pageSubtitle, images, subbgimg }) => {
-  const hasListItems = /<li[^>]*>/.test(pageText); 
+  const hasListItems = /<li[^>]*>/.test(pageText);
   const paddingBottom = hasListItems ? "20px" : "0";
 
   // Function to add a gap between list items
@@ -30,19 +30,24 @@ const Slidess = ({ pageText, pageTitle, pageSubtitle, images, subbgimg }) => {
   }, [images]);
 
   return (
-    <Container className={`li-spacing ${hasListItems ? "pb-1" : ""}`} style={{ backgroundImage: `url(${subbgimg})`, backgroundSize: 'cover' }}>
+    <Container
+      className={`li-spacing ${hasListItems ? "pb-1" : ""}`}
+      style={{ backgroundImage: `url(${subbgimg})`, backgroundSize: "cover" }}
+    >
       {/* Title and Subtitle */}
       <h5 className="pagetitlespacing">{pageTitle}</h5>
       {pageSubtitle && <h6 className="pagesubtitlespacing">{pageSubtitle}</h6>}
 
       {/* Image and Text Layout */}
-      <div className="image-text-container" style={{
-        display: "flex",
-        alignItems: "center", // Center the items vertically
-        justifyContent: "space-between", // Space between the image and text
-        marginBottom: "20px"
-      }}>
-        
+      <div
+        className="image-text-container"
+        style={{
+          display: "flex",
+          alignItems: "center", // Center the items vertically
+          justifyContent: "space-between", // Space between the image and text
+          marginBottom: "20px",
+        }}
+      >
         {/* Image on the Left */}
         <div className="image-container" style={{ marginRight: "20px" }}>
           {images && images.length > 0 && (
@@ -60,8 +65,12 @@ const Slidess = ({ pageText, pageTitle, pageSubtitle, images, subbgimg }) => {
         </div>
 
         {/* Text on the Right */}
-        <div className="text-container" style={{ flex: 1, textAlign: "match-parent", paddingBottom: paddingBottom }}>
+        <div
+          className="text-container"
+          style={{ flex: 1, textAlign: "match-parent", paddingBottom: paddingBottom }}
+        >
           <div
+            className="page-text" // Add this class for the text styling
             dangerouslySetInnerHTML={{
               __html: addGapBetweenListItems(pageText),
             }}
@@ -73,11 +82,12 @@ const Slidess = ({ pageText, pageTitle, pageSubtitle, images, subbgimg }) => {
 };
 
 Slidess.defaultProps = {
-  pageText: "Not only can data entry be performed, but the admin or CEO or manager of the company can also access data simply by sending WhatsApp messages.",
+  pageText:
+    "Not only can data entry be performed, but the admin or CEO or manager of the company can also access data simply by sending WhatsApp messages.",
   pageTitle: "What sets us apart",
   pageSubtitle: "",
   images: [],
-  subbgimg: ""
+  subbgimg: "",
 };
 
 export default Slidess;
