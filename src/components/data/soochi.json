@@ -2,16 +2,15 @@
   {
     "sitename": "Soochi",
     "path": "/assets/config2.json",
-    "coverimage": "",
-    "logo": "soochi",
-    "happylogo": "images/happy_akva_logo.png",
-    "coverimgback": "",
+    "coverimage": "images/soochi/soochiCoverPage2.png",
+    "logo": "images/soochi/Logo1.png",
+    "happylogo": "images/happynenapulogo.png",
+    "coverimgback": "images/soochi/soochiCoverPage2.png",
     "pagebg": "images/soochi/leftPageBackground.png",
     "data": [
       {
-        "pageNumber":"1",
+        "pageNumber": "1",
         "component": "EmptyHTMLPage",
-
         "data": {
           "pageTitle": "",
           "pageText":" "
@@ -19,7 +18,7 @@
         }
       },
       {
-
+        "pageNumber": "2",
         "component": "EmptyHTMLPage",
         "subbgimg": "images/soochi/rightPageBackground.png",
         "data": {
@@ -27,12 +26,95 @@
         }
       },
       {
-        "pageNumber":"3",
+        "pageNumber": "2",
+        "component": "EmptyHTMLPage",
+        "subbgimg": "images/soochi/rightPageBackground.png",
+        "data": {
+          "pageText": ""
+        }
+      },
+      {
+        "pageNumber": "3",
         "component": "EmptyHTMLPage",
       
         "data": {
-          "pageTitle": "Problem Stetment",
-          "pageText": " <p> Challenges Faced Small Business in Tier 2 and 3 markets</p> <h2> Problem 1</h2><p> Small business often find existing ERP system too expensive or complex to implemenrt</p><h2> Problem 2</h2><p> Many business Owners and employes in tier 2 and 3 marks lack the technical skills to operater trasitional ERP software.Manual lead to inconsistent keeping errors.and data loss</p> <h2>Problem 3</h2><p>Without reliable tools, businesses struggle to track key metrics, leading to missed opportunities for optimization and growth.</p>  <img src='images/soochi/image.png'alt='t' style='height:150px;width:400px;'/>"
+          "pageTitle": "problem statement",
+          "src": "images/soochi/image.png",
+          "pageText": " <p><i> Challenges Faced Small Business in Tier 2 and 3 markets</i></p> <h2> Problem 1</h2><p> Small business often find existing ERP system too expensive or complex to implemenrt</p><h2> Problem 2</h2><p> Many business Owners and employes in tier 2 and 3 marks lack the technical skills to operater trasitional ERP software.Manual lead to inconsistent keeping errors.and data loss</p> <h2>Problem 3</h2><p>Without reliable tools, businesses struggle to track key metrics, leading to missed opportunities for optimization and growth.</p>  <img src='images/soochi/image.png'alt='t' style='height:150px;width:400px;'/>"
+        }
+      },
+      {
+        "pageNumber": "4",
+        "component": "EmptyHTMLPage",
+        "subbgimg": "images/soochi/rightPageBackground.png",
+        "data": {
+          "pageText": ""
+        }
+      },
+      {
+        "pageNumber": "5",
+        "component": "EmptyHTMLPage",
+        "subbgimg": "images/soochi/rightPageBackground.png",
+        "data": {
+          "pageText": ""
+        }
+      },
+      {
+        "pageNumber": "6",
+        "component": "Slidess",
+        "subbgimg": "images/soochi/rightPageBackground.png",
+        "data": {
+          "pageTitle": "What sets us apart",
+          "pageText": "Not only can data entry be performed, but the admin or CEO or manager of the company can also access data simply by sending WhatsApp messages.",
+          "images": [
+            "images/soochi/For_Admin_1-removebg-preview.png",
+            "images/soochi/For_Admin_2-removebg-preview.png",
+            "images/soochi/For_Admin_3-removebg-preview.png",
+            "images/soochi/For_Admin_4-removebg-preview.png",
+            "images/soochi/For_Admin_5-removebg-preview.png",
+            "images/soochi/For_Admin_6-removebg-preview.png"
+          ]
+        }
+      },
+      {
+        "pageNumber": "7",
+        "component": "ImageSlider",
+        "subbgimg": "images/soochi/rightPageBackground.png",
+        "data": {
+          "pageTitle": "Other Features and Benefits",
+          "pageText": "<h2><ol><li>Invoices: Quickly generate and send invoices.</li><li>Customer Management: Track customer interactions and history.</li><li>Employee Management: Manage roles and salaries.</li><li>Expense Tracking: Keep tabs on daily and monthly expenses.</li><li>Daily Sales Records: Simple entry and tracking of sales data.</li><li>Reports: Generate insightful reports for business decisions.</li></ol></h2>"
+        }
+      },
+      {
+        "pageNumber": "8",
+        "component": "EmptyHTMLPage",
+        "subbgimg": "images/soochi/rightPageBackground.png",
+        "data": {
+          "pageText": ""
+        }
+      },
+      {
+        "pageNumber": "9",
+        "component": "EmptyHTMLPage",
+        "subbgimg": "images/soochi/rightPageBackground.png",
+        "data": {
+          "pageText": ""
+        }
+      },
+      {
+        "pageNumber": "10",
+        "component": "EmptyHTMLPage",
+        "subbgimg": "images/soochi/rightPageBackground.png",
+        "data": {
+          "pageText": ""
+        }
+      },
+      {
+        "pageNumber": "11",
+        "component": "EmptyHTMLPage",
+        "subbgimg": "images/soochi/rightPageBackground.png",
+        "data": {
+          "pageText": ""
         }
       }
     ]
