@@ -1,3 +1,4 @@
+
 .pagetitlespacing {
   margin-top: 20px;
 }
@@ -42,6 +43,15 @@
   height: auto;
   display: inline-block;
   animation: pop 0.3s ease-in-out;
+}
+
+.contact-info a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.contact-info a:hover {
+  text-decoration: underline;
 }
 
 @keyframes pop {

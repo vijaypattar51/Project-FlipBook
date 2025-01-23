@@ -83,14 +83,17 @@
           "pageText": "<h2><ol><li>Invoices: Quickly generate and send invoices.</li><li>Customer Management: Track customer interactions and history.</li><li>Employee Management: Manage roles and salaries.</li><li>Expense Tracking: Keep tabs on daily and monthly expenses.</li><li>Daily Sales Records: Simple entry and tracking of sales data.</li><li>Reports: Generate insightful reports for business decisions.</li></ol></h2>"
         }
       },
-      {"pageNumber": "11",
+      {
+        "pageNumber": "11",
         "component": "EmptyHTMLPage",
         "subbgimg": "images/soochi/rightPageBackground.png",
         "data": {
           "pageTitle": "Thank you for your time",
-          "pageText": "<div style=\"display: flex; flex-direction: column; align-items: center; text-align: center; padding: 20px;\">\n            <h2>Contact Us</h2>\n            <p style=\"font-size: 18px;\">For more information, feel free to reach out to us:</p>\n            <p style=\"font-size: 18px; margin: 10px 0;\"><strong>Phone:</strong> +91 7019018677</p>\n            <p style=\"font-size: 18px; margin: 10px 0;\"><strong>Email:</strong> <a href=\"mailto:excel@springeveningpl.com\">excel@springeveningpl.com</a></p>\n            <p style=\"font-size: 18px; margin: 10px 0;\"><strong>Website:</strong> <a href=\"https://www.springeveningpl.com\">https://www.springeveningpl.com</a></p>\n          </div>"
+          "pageText": "<div style='display: flex; flex-direction: column; align-items: center; text-align: center; padding: 0px; font-family: Arial, sans-serif;'>  <h2 style='font-size: 24px; color: #333; margin-bottom: 1px;'>Contact Us</h2> <p style='font-size: 15px; color: #555; margin-bottom: 0px;'>For more information, feel free to reach out to us:</p> <p style='font-size: 18px; color: #555; margin-bottom: 0px;'><strong>Phone:</strong> +91 7019018677</p> <p style='font-size: 18px; color: #555; margin-bottom: 0px;'><strong>Email:</strong> <a href='mailto:excel@springeveningpl.com' style='color: #007BFF; text-decoration: none;'>excel@springeveningpl.com</a></p> <p style='font-size: 18px; color: #555; margin-bottom: 0px;'><strong>Website:</strong> <a href='https://www.springeveningpl.com' style='color: #007BFF; text-decoration: none;'>https://www.springeveningpl.com</a></p> <div style='width: 350px; margin: auto; background: url(\"images/soochi/Login.png\") no-repeat center center / cover; clip-path: polygon(0 0, 50% 18%, 100% 0, 100% 100%, 100% 100%, 49% 81%, 0 100%, 0 0);; height: 200px;'></div> <div style='margin-top: 20px; display: flex; flex-direction: column; align-items: center;'>  <div style='width: 150px; height: 150px; background: url(\"images/soochi/Vision.png\") no-repeat center center / cover; clip-path: polygon(50% 0%, 100% 25%, 75% 100%, 25% 100%, 0% 25%); margin-top: 10px;'></div> </div> </div>"
         }
       }
+
+      
     ]
 }
 ]
