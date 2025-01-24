@@ -12,7 +12,9 @@
         "pageNumber": "1",
         "component": "EmptyHTMLPage",
         "data": {
-          "pageText": ""
+          "pageTitle": "",
+          "pageText":" "
+  
         }
       },
       {
@@ -34,11 +36,11 @@
       {
         "pageNumber": "3",
         "component": "EmptyHTMLPage",
-        "subbgimg": "",
+      
         "data": {
-          "pageTitle": "Problem Statement",
-          "src": "images/soochi/problem.jpg",
-          "pageText": "<h6> Challenges Faced by Small Businesses in Tier 2 and 3 markets</h6> <p> <h6> Problem 1 </h6>  <p>Small businesses often find existing ERP systems too expensive or complex to implement.<h6> Problem 2 </h6> <p> Many business owners and employees in tier 2 and 3 markets lack the technical skills to operate traditional ERP software.Manual processes lead to inconsistent record-keeping, errors, and data loss </p> <h6> Problem 3 </h6><p> Without reliable tools, businesses struggle to track key metrics, leading to missed opportunities for optimization and growth.<img src=\"images/soochi/problem.jpg\" alt=\"problem\" style=\"height:200px;width:300px;\"/>"
+          "pageTitle": "problem statement",
+          "src": "images/soochi/image.png",
+          "pageText": " <p><i> Challenges Faced Small Business in Tier 2 and 3 markets</i></p> <h2> Problem 1</h2><p> Small business often find existing ERP system too expensive or complex to implemenrt</p><h2> Problem 2</h2><p> Many business Owners and employes in tier 2 and 3 marks lack the technical skills to operater trasitional ERP software.Manual lead to inconsistent keeping errors.and data loss</p> <h2>Problem 3</h2><p>Without reliable tools, businesses struggle to track key metrics, leading to missed opportunities for optimization and growth.</p>  <img src='images/soochi/image.png'alt='t' style='height:150px;width:400px;'/>"
         }
       },
       {
