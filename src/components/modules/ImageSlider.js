@@ -17,10 +17,10 @@ const ImageSlider = (props) => {
   const [currentImageIndex, setCurrentImageIndex] = useState(0);
 
   const images = [
-    "images/soochi/addPoints.png",
-    "images/soochi/invoice.jpg",
-    "images/soochi/Login.png",
-    "images/soochi/soochi2.png",
+    "/images/soochi/addPoints.png",
+    "/images/soochi/invoice.jpg",
+    "/images/soochi/Login.png",
+    "/images/soochi/soochi2.png",
   ];
 
   useEffect(() => {
