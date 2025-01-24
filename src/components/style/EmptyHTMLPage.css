@@ -1,3 +1,4 @@
+
 .pagetitlespacing {
   margin-top: 20px;
 }
@@ -43,6 +44,8 @@
   display: inline-block;
   animation: pop 0.3s ease-in-out;
 }
+
+
 
 @keyframes pop {
   0% {
