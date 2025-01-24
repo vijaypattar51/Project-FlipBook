@@ -64,14 +64,14 @@
         "subbgimg": "images/soochi/rightPageBackground.png",
         "data": {
           "pageTitle": "What sets us apart",
-          "pageText": "Not only can data entry be performed, but the admin or CEO or manager of the company can also access data simply by sending WhatsApp messages.",
+          "pageText": "<p>Not only can data entry be performed, but the admin or CEO or manager of the company can also access data simply by sending WhatsApp messages.",
           "images": [
-            "images/soochi/For_Admin_1-removebg-preview.png",
-            "images/soochi/For_Admin_2-removebg-preview.png",
-            "images/soochi/For_Admin_3-removebg-preview.png",
-            "images/soochi/For_Admin_4-removebg-preview.png",
-            "images/soochi/For_Admin_5-removebg-preview.png",
-            "images/soochi/For_Admin_6-removebg-preview.png"
+            "images/soochi/For_Admin_1-removebg-preview (1).png",
+            "images/soochi/For_Admin_2-removebg-preview (1).png",
+            "images/soochi/For_Admin_3-removebg-preview (1).png",
+            "images/soochi/For_Admin_4-removebg-preview (1).png",
+            "images/soochi/For_Admin_5-removebg-preview (1).png",
+            "images/soochi/For_Admin_6-removebg-preview (1).png"
           ]
         }
       },
