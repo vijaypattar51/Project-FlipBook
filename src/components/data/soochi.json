@@ -85,6 +85,30 @@
         }
       },
       {
+        "pageNumber": "8",
+        "component": "EmptyHTMLPage",
+        "subbgimg": "images/soochi/rightPageBackground.png",
+        "data": {
+          "pageText": ""
+        }
+      },
+      {
+        "pageNumber": "9",
+        "component": "EmptyHTMLPage",
+        "subbgimg": "images/soochi/rightPageBackground.png",
+        "data": {
+          "pageText": ""
+        }
+      },
+      {
+        "pageNumber": "10",
+        "component": "EmptyHTMLPage",
+        "subbgimg": "images/soochi/rightPageBackground.png",
+        "data": {
+          "pageText": ""
+        }
+      },
+      {
         "pageNumber": "11",
         "component": "EmptyHTMLPage",
         "subbgimg": "images/soochi/rightPageBackground.png",
