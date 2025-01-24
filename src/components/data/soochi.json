@@ -105,7 +105,8 @@
         "component": "EmptyHTMLPage",
         "subbgimg": "images/soochi/rightPageBackground.png",
         "data": {
-          "pageText": ""
+          "pageTitle": "Business Model",
+          "pageText": "<div style='font-family: Arial, sans-serif; color: #333; line-height: 1.8; font-size: 1.5em; width: 100%;'><h6 style='color: #007BFF; font-size: 1.2em; margin-bottom: 20px;'>Subscription Model</h6><p style='font-size: 1em; color: #555; margin-bottom: 20px;'>Monthly or annual pricing plans based on the size of the business or number of users.</p> <h6 style='color: #007BFF; font-size: 1.2em; margin-top: 30px; margin-bottom: 20px;'>One-Time Setup Fee</h6> <p style='font-size: 1em; color: #555; margin-bottom: 20px;'>For initial deployment and customization.</p><h6 style='color: #007BFF; font-size: 1.2em; margin-top: 30px; margin-bottom: 20px;'>Add-On Services, Training, and Support</h6>  <p style='font-size: 1.2em; color: #555; margin-bottom: 20px;'>Paid workshops and priority support plans for businesses.</p></div>"
         }
       },
       {
