@@ -34,7 +34,7 @@ const ImageSlider = (props) => {
   return (
     <div>
       <header className="soochipage07-header">
-        <h2 className="page-title">{pageTitle}</h2>
+        <h5 className="page-title">{pageTitle}</h5>
       </header>
       <div className="page-container">
         <div
