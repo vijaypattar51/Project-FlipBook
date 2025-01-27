@@ -2,31 +2,122 @@
   {
     "sitename": "Soochi",
     "path": "/assets/config2.json",
-    "coverimage": "images/Soochi/logo512.png",
-    "logo": "images/Soochi/logo512.png",
-    "happylogo": "images/happy_akva_logo.png",
-    "coverimgback": "",
-    "pagebg": "",
+    "coverimage": "images/soochi/soochiCoverPage2.png",
+    "logo": "images/soochi/Logo1.png",
+    "happylogo": "images/happynenapulogo.png",
+    "coverimgback": "images/soochi/soochiCoverPage2.png",
+    "pagebg": "images/soochi/leftPageBackground.png",
     "data": [
+      {
+        "pageNumber": "1",
+        "component": "EmptyHTMLPage",
+        "data": {
+          "pageText": ""
+        }
+      },
+      {
+        "pageNumber": "2",
+        "component": "EmptyHTMLPage",
+        "subbgimg": "images/soochi/rightPageBackground.png",
+        "data": {
+          "pageText": ""
+        }
+      },
+      {
+        "pageNumber": "2",
+        "component": "EmptyHTMLPage",
+        "subbgimg": "images/soochi/rightPageBackground.png",
+        "data": {
+          "pageText": ""
+        }
+      },
+      {
+        "pageNumber": "3",
+        "component": "EmptyHTMLPage",
+        "subbgimg": "",
+        "data": {
+          "pageTitle": "Problem Statement",
+          "src": "images/soochi/problem.jpg",
+          "pageText": "<h6> Challenges Faced by Small Businesses in Tier 2 and 3 markets</h6> <p> <h6> Problem 1 </h6>  <p>Small businesses often find existing ERP systems too expensive or complex to implement.<h6> Problem 2 </h6> <p> Many business owners and employees in tier 2 and 3 markets lack the technical skills to operate traditional ERP software.Manual processes lead to inconsistent record-keeping, errors, and data loss </p> <h6> Problem 3 </h6><p> Without reliable tools, businesses struggle to track key metrics, leading to missed opportunities for optimization and growth.<img src=\"images/soochi/problem.jpg\" alt=\"problem\" style=\"height:200px;width:300px;\"/>"
+        }
+      },
+      
+      {
+        "pageNumber": "4",
+        "component": "EmptyHTMLPage",
+        "subbgimg": "images/soochi/rightPageBackground.png",
+        "data": {
+          "pageText": ""
+        }
+      },
+      {
+        "pageNumber": "5",
+        "component": "EmptyHTMLPage",
+        "subbgimg": "images/soochi/rightPageBackground.png",
+        "data": {
+          "pageText": ""
+        }
+      },
+      {
+        "pageNumber": "6",
+        "component": "Slidess",
+        "subbgimg": "images/soochi/rightPageBackground.png",
+        "data": {
+          "pageTitle": "What sets us apart",
+          "pageText": "Not only can data entry be performed, but the admin or CEO or manager of the company can also access data simply by sending WhatsApp messages.",
+          "images": [
+            "images/soochi/For_Admin_1-removebg-preview.png",
+            "images/soochi/For_Admin_2-removebg-preview.png",
+            "images/soochi/For_Admin_3-removebg-preview.png",
+            "images/soochi/For_Admin_4-removebg-preview.png",
+            "images/soochi/For_Admin_5-removebg-preview.png",
+            "images/soochi/For_Admin_6-removebg-preview.png"
+          ]
+        }
+      },
       {
         "pageNumber": "7",
         "component": "ImageSlider",
-        "subbgimg": "",
+        "subbgimg": "images/soochi/rightPageBackground.png",
         "data": {
           "pageTitle": "Other Features and Benefits",
           "pageText": "<h2><ol><li>Invoices: Quickly generate and send invoices.</li><li>Customer Management: Track customer interactions and history.</li><li>Employee Management: Manage roles and salaries.</li><li>Expense Tracking: Keep tabs on daily and monthly expenses.</li><li>Daily Sales Records: Simple entry and tracking of sales data.</li><li>Reports: Generate insightful reports for business decisions.</li></ol></h2>"
         }
-
       },
       {
         "pageNumber": "8",
         "component": "EmptyHTMLPage",
         "subbgimg": "images/soochi/rightPageBackground.png",
         "data": {
-         "pageText": "<style>.soochiPage8Div { width: 150px; height: 100px; background: linear-gradient(to bottom, #D35A47 50%, #F1A065 50%); display: flex; justify-content: center; align-items: center; margin: 20px auto 5px auto; clip-path: polygon(0 0, 100% 0, 100% 20%, 100% 80%, 100% 100%, 0 100%, 0% 80%, 0% 20%); color: white; font-weight: bold; font-size: 1.2em; text-align: center; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); }</style><div class='soochiPage8Div'>Competitive Advantages</div><h2>WhatsApp Integration</h2><p>Simplifies data entry for non-technical users like laborers, a feature unavailable in most competing solutions.</p><h2>Affordability and Localization</h2><p>Tailored for tier 2 and tier 3 markets with localized support, making it accessible and practical for SMEs.</p><h2>All-in-One Solution</h2><p>Combines accounting, inventory, customer tracking, and reporting, whereas indirect competitors usually provide modular or specialized solutions.</p>"
+         "pageText":"<style>.soochiPage8Div { width: 250px; height: 150px; background-color: #D35A47; display: flex; justify-content: center; align-items: center; margin-left: 15%; margin-bottom:5px; clip-path: polygon(75% 0%, 100% 50%, 75% 100%, 0% 100%, 25% 50%, 0% 0%); color: white; font-size:14px;</style><div class='soochiPage8Div'>&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Competitive Advantages</div><h2>WhatsApp Integration</h2><p>Simplifies data entry for non-technical users like laborers, a feature unavailable in most competing solutions.</p><h2>Affordability and Localization</h2><p>Tailored for tier 2 and tier 3 markets with localized support, making it accessible and practical for SMEs.</p><h2>All-in-One Solution</h2><p>Combines accounting, inventory, customer tracking, and reporting, whereas indirect competitors usually provide modular or specialized solutions.</p>" 
          }
+        },
+         
+
+      {
+        "pageNumber": "9",
+        "component": "EmptyHTMLPage",
+        "subbgimg": "images/soochi/rightPageBackground.png",
+        "data": {
+          "pageText": ""
         }
-             
+      },
+      {
+        "pageNumber": "10",
+        "component": "EmptyHTMLPage",
+        "subbgimg": "images/soochi/rightPageBackground.png",
+        "data": {
+          "pageText": ""
+        }
+      },
+      {
+        "pageNumber": "11",
+        "component": "EmptyHTMLPage",
+        "subbgimg": "images/soochi/rightPageBackground.png",
+        "data": {
+          "pageText": ""
+        }
+      }
     ]
   }
 ]
