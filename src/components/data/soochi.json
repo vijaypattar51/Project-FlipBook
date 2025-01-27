@@ -26,14 +26,6 @@
         }
       },
       {
-        "pageNumber": "2",
-        "component": "EmptyHTMLPage",
-        "subbgimg": "images/soochi/rightPageBackground.png",
-        "data": {
-          "pageText": ""
-        }
-      },
-      {
         "pageNumber": "3",
         "component": "EmptyHTMLPage",
       
