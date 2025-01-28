@@ -1,4 +1,4 @@
-[
+ [
   {
     "sitename": "Soochi",
     "path": "/assets/config2.json",
@@ -35,6 +35,7 @@
           "pageText": " <p><i> Challenges Faced Small Business in Tier 2 and 3 markets</i></p> <h2> Problem 1</h2><p> Small business often find existing ERP system too expensive or complex to implemenrt</p><h2> Problem 2</h2><p> Many business Owners and employes in tier 2 and 3 marks lack the technical skills to operater trasitional ERP software.Manual lead to inconsistent keeping errors.and data loss</p> <h2>Problem 3</h2><p>Without reliable tools, businesses struggle to track key metrics, leading to missed opportunities for optimization and growth.</p>  <img src='images/soochi/image.png'alt='t' style='height:150px;width:400px;'/>"
         }
       },
+      
       {
         "pageNumber": "4",
         "component": "EmptyHTMLPage",
@@ -83,9 +84,11 @@
         "component": "EmptyHTMLPage",
         "subbgimg": "images/soochi/rightPageBackground.png",
         "data": {
-          "pageText": ""
-        }
-      },
+         "pageText":"<style>.soochiPage8Div { width: 250px; height: 150px; background-color: #D35A47; display: flex; justify-content: center; align-items: center; margin-left: 15%; margin-bottom:5px; clip-path: polygon(75% 0%, 100% 50%, 75% 100%, 0% 100%, 25% 50%, 0% 0%); color: white; font-size:14px;</style><div class='soochiPage8Div'>&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Competitive Advantages</div><h2>WhatsApp Integration</h2><p>Simplifies data entry for non-technical users like laborers, a feature unavailable in most competing solutions.</p><h2>Affordability and Localization</h2><p>Tailored for tier 2 and tier 3 markets with localized support, making it accessible and practical for SMEs.</p><h2>All-in-One Solution</h2><p>Combines accounting, inventory, customer tracking, and reporting, whereas indirect competitors usually provide modular or specialized solutions.</p>" 
+         }
+        },
+         
+
       {
         "pageNumber":"9",
         "component": "EmptyHTMLPage",
