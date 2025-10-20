@@ -1,0 +1,220 @@
+[
+    {
+      "sitename": "Yahvi",
+      "path": "/assets/config2.json",
+      "coverimage": "images/yahvi/yahvicover.png",
+      "logo": "images/happynenapulogo.png",
+      "happylogo": "images/happynenapulogo.png",
+      "coverimgback": "images/yahvi/backcover.png",
+      "pagebg": "images/akva/bgrd.png",
+      "data": [
+        {
+          "component": "EmptyHTMLPage",
+          "subbgimg": "images/yahvi/1.jpg",
+          "data": {
+            "pageText": ""
+          }
+        },
+        {
+            "component": "ThreeImages",
+            "subbgimg": "images/flings/upperbg.png",
+            "data": {
+              "images": [
+                {
+                  "imagesrc": "images/yahvi/2.jpg",
+                  "alt": "Top Right Image"
+                },
+                {
+                  "imagesrc": "images/yahvi/3.jpg",
+                  "alt": "Middle Left Image"
+                },
+                {
+                  "imagesrc": "images/yahvi/4.jpg",
+                  "alt": "Bottom Right Image"
+                }
+              ]
+            }
+          },
+          {
+            "component": "AnimatingDoubleImage",
+            "subbgimg": "images/flings/bgfordoubleimage.png",
+            "data": {
+              "images": [
+                {
+                  "src": "images/yahvi/page3-1.jpg",
+                  "alt": "Normal Image",
+                  "customClass": "normal-image"
+                },
+                {
+                  "src": "images/yahvi/page3-3.jpg",
+                  "alt": "Mirrored Image",
+                  "customClass": "double-mirrored-image"
+                },
+                {
+                  "src": "images/yahvi/page3-2.jpg",
+                  "alt": "Image with Shadow",
+                  "customClass": "shadow-image"
+                }
+              ]
+            }
+          },
+          {
+            "pageNumber": " ",
+            "component": "TwoBy1Data",
+            "subbgimg": "images/flings/bgfordoubleimage.png",
+            "data": {
+              "twoby1data": [
+                {
+                  "profileTitle": "Birthday celebration with friends",
+                  "imagesrc": "images/yahvi/page4-1.jpg"
+                },
+                {
+                  "profileTitle": "Brother and Sister",
+                  "imagesrc": "images/yahvi/page4-2.jpg"
+                }
+              ]
+            }
+          },
+     
+        {
+            "component": "FlipbookVideo",
+            
+            "data": {
+                "isActive": true,
+            "src": "images/yahvi/page5-1.mp4",
+              "pageText": ""
+            }
+          },
+        {
+            
+            "component": "Profile3By3",
+            "data": {
+              "profileHeading": "Phases of life",
+              "imageInfos": [
+                {
+                  "imageSource": "images/yahvi/birthday/2016.jpg",
+                  "profileTitle": "<h3><b>1st Year</b></h3>",
+              "address": "",
+              "district": "<b></b>",
+              "contactNo": "",
+              "emailId": "",
+                  "cardWidth": "8rem",
+                  "cardHeight": "170px",
+                  "imageWidth": "110px",
+                    "imageHeight": "90px"
+                },
+                {
+                    "imageSource": "images/yahvi/birthday/2017.jpg",
+                    "profileTitle": "<h3><b>2nd Year</b></h3>",
+                    "address": "",
+              "district": "<b></b>",
+              "contactNo": "",
+              "emailId": " ",
+                    "cardWidth": "8rem",
+                    "cardHeight": "170px",
+                    "imageWidth": "110px",
+                    "imageHeight": "90px"
+                  },
+                  {
+                    "imageSource": "images/yahvi/birthday/2018.jpg",
+                    "profileTitle": "<h3><b>3rd Year</b></h3>",
+                    "address": "",
+              "district": "<b></b>",
+              "contactNo": "",
+              "emailId": "",
+                    "cardWidth": "8rem",
+                    "cardHeight": "170px",
+                    "imageWidth": "110px",
+                    "imageHeight": "90px"
+                  },
+                  {
+                    "imageSource": "images/yahvi/birthday/2019.jpg",
+                    "profileTitle": "<h3><b>4th Year</b></h3>",
+                    "address": "",
+              "district": "<b></b>",
+              "contactNo": "",
+              "emailId": "",
+                    "cardWidth": "8rem",
+                    "cardHeight": "170px",
+                    "imageWidth": "110px",
+                    "imageHeight": "90px"
+                  },
+                  {
+                      "imageSource": "images/yahvi/birthday/2020.jpg",
+                      "profileTitle": "<h3><b>5th Year</b></h3>",
+                      "address": "",
+              "district": "<b></b>",
+              "contactNo": "",
+              "emailId": "",
+                      "cardWidth": "8rem",
+                      "cardHeight": "170px",
+                      "imageWidth": "110px",
+                    "imageHeight": "90px"
+                    },
+                    {
+                      "imageSource": "images/yahvi/birthday/2021.PNG",
+                      "profileTitle": "<h3><b>6th Year</b></h3>",
+                      "address": "",
+              "district": "<b></b>",
+              "contactNo": "",
+              "emailId": "",
+                      "cardWidth": "8rem",
+                      "cardHeight": "170px",
+                      "imageWidth": "110px",
+                    "imageHeight": "90px"
+                    },
+                    {
+                        "imageSource": "images/yahvi/birthday/2022.HEIC",
+                        "profileTitle": "<h3><b>7th Year</b></h3>",
+                        "address": "",
+              "district": "<b></b>",
+              "contactNo": "",
+              "emailId": "",
+                        "cardWidth": "8rem",
+                        "cardHeight": "170px",
+                        "imageWidth": "110px",
+                    "imageHeight": "90px"
+                      },
+                      {
+                          "imageSource": "images/yahvi/birthday/2023.jpg",
+                          "profileTitle": "<h3><b>8th Year</b></h3>",
+                          "address": "",
+              "district": "<b></b>",
+              "contactNo": "",
+              "emailId": "",
+                          "cardWidth": "8rem",
+                          "cardHeight": "170px",
+                          "imageWidth": "110px",
+                    "imageHeight": "90px"
+                        },
+                        {
+                            "imageSource": "images/yahvi/birthday/2024.jpg",
+                            "profileTitle": "<h3><b>9th Year</b></h3>",
+                            "address": "",
+              "district": "<b></b>",
+              "contactNo": "",
+              "emailId": "",
+                          "cardWidth": "8rem",
+                          "cardHeight": "170px",
+                          "imageWidth": "110px",
+                    "imageHeight": "90px"
+                        }
+              ]
+            }
+          },
+        
+        {
+          "component": "ImageBottom",
+  
+          "data": {
+            "title": "<div class='h1 text-primary'>Thank you Bye bye</div>",
+            "imagesrc": "images/yahvi/pagelastbye.gif"
+          }
+        }
+        
+  
+        
+      ]
+    }
+  ]
+  

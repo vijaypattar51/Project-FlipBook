@@ -7,6 +7,7 @@ import SocialMedia from "./components/modules/SocialMedia";
 import GoogleAds from "./components/modules/GoogleAds";
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import Siteconfig from "./components/data/Siteconfig.json";
+import BackgroundAudioPlayer from "./components/modules/Backgroundmusic";
 
 const App = () => {
   const [siteData, setSiteData] = useState([]);
@@ -50,6 +51,7 @@ const App = () => {
   }, []);
   return (
     <div className="app">
+
       <Router>
         <Routes>
           <Route
@@ -66,7 +68,10 @@ const App = () => {
                   <div className="content-wrapper">
                     {site.showAds && <GoogleAds />}
                     <MyBook pages={site.jsonData} />
+                    {/* <BackgroundAudioPlayer src="images/yahvi/audio.mp3"></BackgroundAudioPlayer> */}
                     <SocialMedia site={site} />
+                    
+
                   </div>
                 </>
               }
