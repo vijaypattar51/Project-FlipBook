@@ -18,6 +18,7 @@
       "jsonData": ["./components/data/yahvihappy.json"],
 
       "showAds": false,
+      "scssPath": "./components/themes/yahvihappy.scss",
       "emailContent": {
         "subject": "Check out this Yahvi 10 year journey",
         "body": "Experience the joy of discovery of Yahvi's 10 year journey, brought to you by HappyNenapu. Explore the wonder within every page, and share the magic with friends!"
