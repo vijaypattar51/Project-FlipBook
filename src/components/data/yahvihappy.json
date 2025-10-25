@@ -517,11 +517,11 @@
       {
         "component": "Profile3By3",
         "data": {
-          "profileHeading": "Phases of life",
+          "profileHeading": "From one to nine — every year a story.",
           "imageInfos": [
             {
               "imageSource": "images/yahvi/birthday/2016.jpg",
-              "profileTitle": "<h3><b>1st Year</b></h3>",
+              "profileTitle": "<h4><b>1st Year</b></h3>",
               "address": "",
               "district": "<b></b>",
               "contactNo": "",
@@ -529,11 +529,11 @@
               "cardWidth": "8rem",
               "cardHeight": "170px",
               "imageWidth": "110px",
-              "imageHeight": "90px"
+              "imageHeight": "110px"
             },
             {
               "imageSource": "images/yahvi/birthday/2017.jpg",
-              "profileTitle": "<h3><b>2nd Year</b></h3>",
+              "profileTitle": "<h4><b>2nd Year</b></h4>",
               "address": "",
               "district": "<b></b>",
               "contactNo": "",
@@ -541,11 +541,11 @@
               "cardWidth": "8rem",
               "cardHeight": "170px",
               "imageWidth": "110px",
-              "imageHeight": "90px"
+              "imageHeight": "110px"
             },
             {
               "imageSource": "images/yahvi/birthday/2018.jpg",
-              "profileTitle": "<h3><b>3rd Year</b></h3>",
+              "profileTitle": "<h4><b>3rd Year</b></h4>",
               "address": "",
               "district": "<b></b>",
               "contactNo": "",
@@ -553,11 +553,11 @@
               "cardWidth": "8rem",
               "cardHeight": "170px",
               "imageWidth": "110px",
-              "imageHeight": "90px"
+              "imageHeight": "110px"
             },
             {
               "imageSource": "images/yahvi/birthday/2019.jpg",
-              "profileTitle": "<h3><b>4th Year</b></h3>",
+              "profileTitle": "<h4><b>4th Year</b></h4>",
               "address": "",
               "district": "<b></b>",
               "contactNo": "",
@@ -565,11 +565,11 @@
               "cardWidth": "8rem",
               "cardHeight": "170px",
               "imageWidth": "110px",
-              "imageHeight": "90px"
+              "imageHeight": "110px"
             },
             {
               "imageSource": "images/yahvi/birthday/2020.jpg",
-              "profileTitle": "<h3><b>5th Year</b></h3>",
+              "profileTitle": "<h4><b>5th Year</b></h4>",
               "address": "",
               "district": "<b></b>",
               "contactNo": "",
@@ -577,11 +577,11 @@
               "cardWidth": "8rem",
               "cardHeight": "170px",
               "imageWidth": "110px",
-              "imageHeight": "90px"
+              "imageHeight": "110px"
             },
             {
               "imageSource": "images/yahvi/birthday/2021.PNG",
-              "profileTitle": "<h3><b>6th Year</b></h3>",
+              "profileTitle": "<h4><b>6th Year</b></h4>",
               "address": "",
               "district": "<b></b>",
               "contactNo": "",
@@ -589,11 +589,11 @@
               "cardWidth": "8rem",
               "cardHeight": "170px",
               "imageWidth": "110px",
-              "imageHeight": "90px"
+              "imageHeight": "110px"
             },
             {
               "imageSource": "images/yahvi/birthday/2022.HEIC",
-              "profileTitle": "<h3><b>7th Year</b></h3>",
+              "profileTitle": "<h4><b>7th Year</b></h4>",
               "address": "",
               "district": "<b></b>",
               "contactNo": "",
@@ -601,11 +601,11 @@
               "cardWidth": "8rem",
               "cardHeight": "170px",
               "imageWidth": "110px",
-              "imageHeight": "90px"
+              "imageHeight": "110px"
             },
             {
               "imageSource": "images/yahvi/birthday/2023.jpg",
-              "profileTitle": "<h3><b>8th Year</b></h3>",
+              "profileTitle": "<h4><b>8th Year</b></h4>",
               "address": "",
               "district": "<b></b>",
               "contactNo": "",
@@ -613,11 +613,11 @@
               "cardWidth": "8rem",
               "cardHeight": "170px",
               "imageWidth": "110px",
-              "imageHeight": "90px"
+              "imageHeight": "110px"
             },
             {
               "imageSource": "images/yahvi/birthday/2024.jpg",
-              "profileTitle": "<h3><b>9th Year</b></h3>",
+              "profileTitle": "<h4><b>9th Year</b></h4>",
               "address": "",
               "district": "<b></b>",
               "contactNo": "",
@@ -625,7 +625,7 @@
               "cardWidth": "8rem",
               "cardHeight": "170px",
               "imageWidth": "110px",
-              "imageHeight": "90px"
+              "imageHeight": "110px"
             }
           ]
         }
