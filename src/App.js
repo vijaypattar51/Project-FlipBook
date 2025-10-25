@@ -68,7 +68,7 @@ const App = () => {
                   <div className="content-wrapper">
                     {site.showAds && <GoogleAds />}
                     <MyBook pages={site.jsonData} />
-                    {/* <BackgroundAudioPlayer src="images/yahvi/audio.mp3"></BackgroundAudioPlayer> */}
+                    <BackgroundAudioPlayer src="images/yahvi/audio.mp3"></BackgroundAudioPlayer>
                     <SocialMedia site={site} />
                     
 

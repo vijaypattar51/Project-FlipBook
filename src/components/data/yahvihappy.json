@@ -9,6 +9,7 @@
     "pagebg": "images/flings/pagebg.png",
     "data": [
       {
+        "pageNumber": "1",
         "component": "EmptyHTMLPage",
         "subbgimg": "images/yahvi/1.jpg",
         "data": {
@@ -16,32 +17,34 @@
         }
       },
       {
+        "pageNumber": "2",
         "component": "ThreeImages",
         "subbgimg": "images/flings/upperbg.png",
         "data": {
           "images": [
             {
-              "imagesrc": "images/yahvi/2.jpg",
+              "imagesrc": "images/yahvi/page2-1.png",
               "alt": "Top Right Image"
             },
             {
-              "imagesrc": "images/yahvi/3.jpg",
+              "imagesrc": "images/yahvi/page2-2.jpg",
               "alt": "Middle Left Image"
             },
             {
-              "imagesrc": "images/yahvi/4.jpg",
+              "imagesrc": "data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=",
               "alt": "Bottom Right Image"
             }
           ]
         }
       },
       {
+        "pageNumber": "3",
         "component": "AnimatingDoubleImage",
         "subbgimg": "images/flings/bgfordoubleimage.png",
         "data": {
           "images": [
             {
-              "src": "images/yahvi/page3-1.jpg",
+              "src": "images/yahvi/page3-3.jpg",
               "alt": "Normal Image",
               "customClass": "normal-image"
             },
@@ -59,12 +62,13 @@
         }
       },
       {
+        "pageNumber": "4",
         "component": "AnimatingSingleImage",
         "subbgimg": "images/flings/soyabg.png",
         "data": {
-          "title": "\"Princess \"",
+          "title": "\"Sparkle like a princess\"",
           "paragraph": "",
-          "imagesrc": "images/yahvi/page6-1.jpg",
+          "imagesrc": "images/yahvi/page4-1.jpg",
           "stickImages": [
             "images/yahvi/ballon.png",
             "images/yahvi/ballon.png",
@@ -76,52 +80,426 @@
         }
       },
       {
-        "pageNumber": " ",
+        
+        "pageNumber": "5",
         "component": "TwoBy1Data",
         "subbgimg": "images/flings/bgfordoubleimage.png",
         "data": {
           "twoby1data": [
             {
-              "profileTitle": "Birthday celebration with friends",
-              "imagesrc": "images/yahvi/page4-1.jpg"
+              "profileTitle": "",
+              "imagesrc": "images/yahvi/page5-1.jpg"
             },
             {
-              "profileTitle": "Brother and Sister",
-              "imagesrc": "images/yahvi/page4-2.jpg"
+              "profileTitle": "",
+              "imagesrc": "images/yahvi/page5-2.jpg"
             }
           ]
         }
       },
       {
-        "pageNumber": " ",
+        "pageNumber": "6",
         "component": "TwoBy1Data",
         "subbgimg": "images/flings/bgfordoubleimage.png",
         "data": {
           "twoby1data": [
             {
-              "profileTitle": "Birthday celebration with friends",
-              "imagesrc": "images/yahvi/page4-1.jpg"
+              "profileTitle": "",
+              "imagesrc": "images/yahvi/page6-1.jpg"
             },
             {
-              "profileTitle": "Brother and Sister",
-              "imagesrc": "images/yahvi/page4-2.jpg"
+              "profileTitle": "",
+              "imagesrc": "images/yahvi/page6-2.jpg"
             }
           ]
         }
       },
       {
-        "pageNumber": " ",
+        "pageNumber": "20",
+        "component": "FlipbookVideo",
+
+        "data": {
+          "isActive": true,
+          "src": "images/yahvi/page20-1.mov",
+          "pageText": ""
+        }
+      },
+      {
+        "pageNumber": "7",
+        "component": "ThreeImages",
+        "subbgimg": "images/flings/upperbg.png",
+        "data": {
+          "images": [
+            {
+              "imagesrc": "images/yahvi/page7-1.jpg",
+              "alt": "Top Right Image"
+            },
+            {
+              "imagesrc": "images/yahvi/page7-2.jpg",
+              "alt": "Middle Left Image"
+            },
+            {
+              "imagesrc": "data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=",
+              "alt": "Bottom Right Image"
+            }
+          ]
+        }
+      },
+      {
+        "pageNumber": "8",
+        "component": "TwoBy1Data",
+        "subbgimg": "images/yahvi/multiback.jpg",
+        "data": {
+          "twoby1data": [
+            {
+              "profileTitle": "",
+              "imagesrc": "images/yahvi/page8-1.jpg"
+            },
+            {
+              "profileTitle": "",
+              "imagesrc": "images/yahvi/page8-2.jpg"
+            }
+          ]
+        }
+      },
+      {
+        "pageNumber": "9",
         "component": "TwoBy1Data",
         "subbgimg": "images/flings/bgfordoubleimage.png",
         "data": {
           "twoby1data": [
             {
-              "profileTitle": "Birthday celebration with friends",
-              "imagesrc": "images/yahvi/page4-1.jpg"
+              "profileTitle": "",
+              "imagesrc": "images/yahvi/page9-1.jpg"
             },
             {
-              "profileTitle": "Brother and Sister",
-              "imagesrc": "images/yahvi/page4-2.jpg"
+              "profileTitle": "",
+              "imagesrc": "images/yahvi/page9-2.jpg"
+            }
+          ]
+        }
+      },
+      {
+        "pageNumber": "10",
+        "component": "ThreeImages",
+        "subbgimg": "images/yahvi/snowback.jpg",
+        "data": {
+          "images": [
+            {
+              "imagesrc": "images/yahvi/page10-3.jpg",
+              "alt": "Top Right Image"
+            },
+            {
+              "imagesrc": "images/yahvi/page10-1.jpg",
+              "alt": "Middle Left Image"
+            },
+            {
+              "imagesrc": "data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=",
+              "alt": "Bottom Right Image"
+            }
+          ]
+        }
+      },
+      {
+        "pageNumber": "12",
+        "component": "ThreeImages",
+        "subbgimg": "images/yahvi/snowback.jpg",
+        "data": {
+          "images": [
+            {
+              "imagesrc": "images/yahvi/page12-1.jpg",
+              "alt": "Top Right Image"
+            },
+            {
+              "imagesrc": "images/yahvi/page12-2.jpg",
+              "alt": "Middle Left Image"
+            },
+            {
+              "imagesrc": "data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=",
+              "alt": "Bottom Right Image"
+            }
+          ]
+        }
+      },
+      {
+        "pageNumber": "13",
+        "component": "Profile2By3",
+        "data": {
+          "profileHeading": "",
+          "imageInfos": [
+            {
+              "imageSource": "images/yahvi/page13-1.jpg",
+              "profileTitle": "",
+              "address": " ",
+              "district": "",
+              "contactNo": "",
+              "emailId": "",
+              "cardWidth": "8rem",
+              "cardHeight": "215px",
+              "imageWidth": "120px",
+              "imageHeight": "150px"
+            },
+            {
+              "imageSource": "images/yahvi/page13-2.jpg",
+              "profileTitle": "",
+              "address": " ",
+              "district": "",
+              "contactNo": "",
+              "emailId": "",
+              "cardWidth": "8rem",
+              "cardHeight": "215px",
+              "imageWidth": "120px",
+              "imageHeight": "150px"
+            },
+            {
+              "imageSource": "images/yahvi/page13-3.jpg",
+              "profileTitle": "",
+              "address": " ",
+              "district": "",
+              "contactNo": "",
+              "emailId": "",
+              "cardWidth": "8rem",
+              "cardHeight": "215px",
+              "imageWidth": "120px",
+              "imageHeight": "150px"
+            },
+            {
+              "imageSource": "images/yahvi/page13-4.jpg",
+              "profileTitle": "",
+              "address": " ",
+              "district": "",
+              "contactNo": "",
+              "emailId": "",
+              "cardWidth": "8rem",
+              "cardHeight": "215px",
+              "imageWidth": "120px",
+              "imageHeight": "150px"
+            },
+            {
+              "imageSource": "images/yahvi/page13-5.jpg",
+              "profileTitle": "",
+              "address": " ",
+              "district": "",
+              "contactNo": "",
+              "emailId": "",
+              "cardWidth": "8rem",
+              "cardHeight": "215px",
+              "imageWidth": "120px",
+              "imageHeight": "150px"
+            },
+            {
+              "imageSource": "images/yahvi/page13-6.jpg",
+              "profileTitle": "",
+              "address": " ",
+              "district": "",
+              "contactNo": "",
+              "emailId": "",
+              "cardWidth": "8rem",
+              "cardHeight": "215px",
+              "imageWidth": "120px",
+              "imageHeight": "150px"
+            }
+          ]
+        }
+      },
+      {
+        "pageNumber": "11",
+        "component": "AnimatingDoubleImage",
+        "subbgimg": "images/yahvi/multiback.jpg",
+        "data": {
+          "images": [
+            {
+              "src": "images/yahvi/page11-1.jpg",
+              "alt": "Normal Image",
+              "customClass": "normal-image"
+            },
+            {
+              "src": "images/yahvi/page11-1.jpg",
+              "alt": "Mirrored Image",
+              "customClass": "double-mirrored-image"
+            },
+            {
+              "src": "images/yahvi/page11-2.jpg",
+              "alt": "Image with Shadow",
+              "customClass": "shadow-image"
+            }
+          ]
+        }
+      },
+      {
+        "pageNumber": "17",
+        "component": "ThreeImages",
+        "subbgimg": "images/yahvi/multiback.jpg",
+        "data": {
+          "images": [
+            {
+              "imagesrc": "images/yahvi/page17-1.jpg",
+              "alt": "Top Right Image"
+            },
+            {
+              "imagesrc": "images/yahvi/page17-2.jpg",
+              "alt": "Middle Left Image"
+            },
+            {
+              "imagesrc": "data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=",
+              "alt": "Bottom Right Image"
+            }
+          ]
+        }
+      },
+      {
+        "pageNumber": "18",
+        "component": "Profile2By3",
+        "data": {
+          "profileHeading": "",
+          "imageInfos": [
+            {
+              "imageSource": "images/yahvi/page18-1.jpg",
+              "profileTitle": "",
+              "address": " ",
+              "district": "",
+              "contactNo": "",
+              "emailId": "",
+              "cardWidth": "8rem",
+              "cardHeight": "215px",
+              "imageWidth": "120px",
+              "imageHeight": "150px"
+            },
+            {
+              "imageSource": "images/yahvi/page18-2.jpg",
+              "profileTitle": "",
+              "address": " ",
+              "district": "",
+              "contactNo": "",
+              "emailId": "",
+              "cardWidth": "8rem",
+              "cardHeight": "215px",
+              "imageWidth": "120px",
+              "imageHeight": "150px"
+            },
+            {
+              "imageSource": "images/yahvi/page18-3.jpg",
+              "profileTitle": "",
+              "address": " ",
+              "district": "",
+              "contactNo": "",
+              "emailId": "",
+              "cardWidth": "8rem",
+              "cardHeight": "215px",
+              "imageWidth": "120px",
+              "imageHeight": "150px"
+            },
+            {
+              "imageSource": "images/yahvi/page18-4.jpg",
+              "profileTitle": "",
+              "address": " ",
+              "district": "",
+              "contactNo": "",
+              "emailId": "",
+              "cardWidth": "8rem",
+              "cardHeight": "215px",
+              "imageWidth": "120px",
+              "imageHeight": "150px"
+            },
+            {
+              "imageSource": "images/yahvi/page18-5.jpg",
+              "profileTitle": "",
+              "address": " ",
+              "district": "",
+              "contactNo": "",
+              "emailId": "",
+              "cardWidth": "8rem",
+              "cardHeight": "215px",
+              "imageWidth": "120px",
+              "imageHeight": "150px"
+            },
+            {
+              "imageSource": "images/yahvi/page18-6.jpg",
+              "profileTitle": "",
+              "address": " ",
+              "district": "",
+              "contactNo": "",
+              "emailId": "",
+              "cardWidth": "8rem",
+              "cardHeight": "215px",
+              "imageWidth": "120px",
+              "imageHeight": "150px"
+            }
+          ]
+        }
+      },
+      
+      {
+        "pageNumber": "14",
+        "component": "TwoBy1Data",
+        "subbgimg": "images/flings/bgfordoubleimage.png",
+        "data": {
+          "twoby1data": [
+            {
+              "profileTitle": " ",
+              "imagesrc": "images/yahvi/page14-1.jpg"
+            },
+            {
+              "profileTitle": " ",
+              "imagesrc": "images/yahvi/page14-2.jpg"
+            }
+          ]
+        }
+      },
+      {
+        "pageNumber": "15",
+        "component": "TwoBy1Data",
+        "subbgimg": "images/yahvi/multiback.jpg",
+        "data": {
+          "twoby1data": [
+            {
+              "profileTitle": " ",
+              "imagesrc": "images/yahvi/page15-1.jpg"
+            },
+            {
+              "profileTitle": " ",
+              "imagesrc": "images/yahvi/page15-2.jpg"
+            }
+          ]
+        }
+      },
+      {
+        "pageNumber": "21",
+        "component": "AnimatingDoubleImage",
+        "subbgimg": "images/yahvi/multiback.jpg",
+        "data": {
+          "images": [
+            {
+              "src": "images/yahvi/page21-1.jpg",
+              "alt": "Normal Image",
+              "customClass": "normal-image"
+            },
+            {
+              "src": "images/yahvi/page21-2.jpg",
+              "alt": "Mirrored Image",
+              "customClass": "double-mirrored-image"
+            },
+            {
+              "src": "images/yahvi/page21-3.jpg",
+              "alt": "Image with Shadow",
+              "customClass": "shadow-image"
+            }
+          ]
+        }
+      },
+      {
+        "pageNumber": "16",
+        "component": "TwoBy1Data",
+        "subbgimg": "images/yahvi/multiback.jpg",
+        "data": {
+          "twoby1data": [
+            {
+              "profileTitle": " ",
+              "imagesrc": "images/yahvi/page16-1.jpg"
+            },
+            {
+              "profileTitle": " ",
+              "imagesrc": "images/yahvi/page16-2.jpg"
             }
           ]
         }
@@ -252,12 +630,11 @@
           ]
         }
       },
-
       {
         "component": "ImageBottom",
 
         "data": {
-          "title": "<div class='h1 text-primary'>Thank you Bye bye</div>",
+          "title": "<div class='h4 text-primary'>Thank you for being part of my 10th birthday journey. Bye-bye with love!</div>",
           "imagesrc": "images/yahvi/pagelastbye.gif"
         }
       }
