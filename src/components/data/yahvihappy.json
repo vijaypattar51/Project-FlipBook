@@ -1,6 +1,6 @@
 [
   {
-    "sitename": "Yahvi",
+    "sitename": "Yahvi diary",
     "path": "/assets/config2.json",
     "coverimage": "images/yahvi/yahvicover.png",
     "logo": "images/happynenapulogo.png",
@@ -11,7 +11,7 @@
       {
         "pageNumber": "1",
         "component": "EmptyHTMLPage",
-        "subbgimg": "images/yahvi/1.jpg",
+        "subbgimg": "images/yahvi/page1-1.jpg",
         "data": {
           "pageText": ""
         }
@@ -120,7 +120,7 @@
 
         "data": {
           "isActive": true,
-          "src": "images/yahvi/page20-1.mov",
+          "src": "images/yahvi/page20-1.mp4",
           "pageText": ""
         }
       },
@@ -506,8 +506,8 @@
       },
 
       {
+        "pageNumber": "19",
         "component": "FlipbookVideo",
-
         "data": {
           "isActive": true,
           "src": "images/yahvi/page5-1.mp4",
@@ -515,6 +515,7 @@
         }
       },
       {
+        "pageNumber": "22",
         "component": "Profile3By3",
         "data": {
           "profileHeading": "From one to nine — every year a story.",
@@ -580,7 +581,7 @@
               "imageHeight": "110px"
             },
             {
-              "imageSource": "images/yahvi/birthday/2021.PNG",
+              "imageSource": "images/yahvi/birthday/2021.png",
               "profileTitle": "<h4><b>6th Year</b></h4>",
               "address": "",
               "district": "<b></b>",
@@ -592,7 +593,7 @@
               "imageHeight": "110px"
             },
             {
-              "imageSource": "images/yahvi/birthday/2022.HEIC",
+              "imageSource": "images/yahvi/birthday/2022.jpg",
               "profileTitle": "<h4><b>7th Year</b></h4>",
               "address": "",
               "district": "<b></b>",
@@ -631,8 +632,8 @@
         }
       },
       {
+        "pageNumber": "23",
         "component": "ImageBottom",
-
         "data": {
           "title": "<div class='h4 text-primary'>Thank you for being part of my 10th birthday journey. Bye-bye with love!</div>",
           "imagesrc": "images/yahvi/pagelastbye.gif"
