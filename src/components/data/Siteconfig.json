@@ -97,6 +97,24 @@
         "body": "Experience the joy of discovery with soochi, brought to you by HappyNenapu. Explore the wonder within every page, and share the magic with friends!"
       },
       "backToIndexLink": "/assets/soochi#page-1"
+    },
+    {
+      "siteName": "Nkta",
+      "routePath": "/assets/nkta",
+      "objSeo": {
+        "title": "HappyNenapu-Nkta",
+        "keywords": "Nkta, association, digital flipbook, happy nenapu, digital diary, memories",
+        "pathSlug": "/nkta",
+        "description": "Nkta is an association that brings together like-minded individuals to foster growth, collaboration, and community engagement."
+      },
+      "jsonData": ["./components/data/nkta.json"],
+      "showAds": false,
+      "scssPath": "./components/themes/nkta.scss",
+      "emailContent": {
+        "subject": "Check out this Nkta",
+        "body": "Experience the joy of discovery with Nkta, brought to you by HappyNenapu. Explore the wonder within every page, and share the magic with friends!"
+      },
+      "backToIndexLink": "/assets/nkta#page-1"
     }
   ]
 }
