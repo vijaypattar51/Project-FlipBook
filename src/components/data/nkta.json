@@ -1,0 +1,21 @@
+[
+  {
+    "sitename": "Nkta",
+    "path": "/assets/config2.json",
+    "coverimage": "images/akva/CoverPage1.png",
+    "logo": "images/akva/logoakva.png",
+    "happylogo": "images/happy_akva_logo.png",
+    "coverimgback": "images/akva/backcoverimg.png",
+    "pagebg": "images/akva/bgrd.png",
+    "data": [
+      {
+        "component": "EmptyHTMLPage",
+        "subbgimg": "images/akva/page11.png",
+        "data": {
+          "pageText": ""
+        }
+      }
+    
+            ]
+  }
+]
