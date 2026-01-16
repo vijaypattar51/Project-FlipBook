@@ -9,12 +9,21 @@
     "pagebg": "images/akva/bgrd.png",
     "data": [
       {
+        "pageNumber": "1",
         "component": "EmptyHTMLPage",
         "subbgimg": "images/akva/page11.png",
         "data": {
           "pageText": ""
         }
+      },
+      {
+        "pageNumber": "2",
+        "component": "EmptyHTMLPage",
+        "data": {
+          "pageText": "<img src='images/nkta/clubs.png' alt='NKTA Clubs' style='height:250px;width:400px;display:block;margin:0 auto;'/><h2 style='text-align:center;'>WHO WE ARE</h2><p style='text-align:center;font-style:italic;'>The North Karnataka Tennis Association is a non-profit organization dedicated to the growth and development of tennis across the region.</p><p style='text-align:center;'>We unite players from private, semi-private, and department-run tennis clubs throughout North Karnataka, fostering collaboration and inclusivity. Our mission is to build a unified, well-structured, and sustainable tennis ecosystem that supports players at every level.</p><img src='images/nkta/tennis.png' alt='Tennis Players' style='height:220px;width:420px;display:block;margin:20px auto;'/>"
+        }
       }
+
     
             ]
   }
