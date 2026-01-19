@@ -22,7 +22,15 @@
         "data": {
           "pageText":"<style>@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&display=swap');@keyframes fadeUp{from{opacity:0;transform:translateY(20px);}to{opacity:1;transform:translateY(0);}}@keyframes zoomIn{from{opacity:0;transform:scale(0.95);}to{opacity:1;transform:scale(1);}}</style><h1 style='text-align:center;font-family:\"Playfair Display\",serif;color:#2c5f73;margin:0;padding-top:5px;'>Who We Are?</h1><p style='text-align:center;font-style:italic;color:#3a6f86;margin:4px 0 10px 0;'>North Karnataka Tennis Association is a non-profit organisation.</p><img src='images/nkta/clubs.png' alt='NKTA Ecosystem' style='display:block;width:60%;max-width:320px;height:auto;margin:10px auto 15px auto;border-radius:10px;animation:fadeUp 1s ease-out forwards;' /><p style='text-align:center;font-style:italic;color:#3a6f86;margin:10px 20px;'>We bring together players from private, semi-private, and department-run tennis clubs across the North Karnataka region.</p><hr style='width:65%;margin:12px auto;border:1px solid #3a6f86;' /><img src='images/nkta/goal.png' alt='Future of Tennis' style='display:block;width:80%;max-width:800px;height:auto;margin:20px auto 0 auto;animation:zoomIn 1.2s ease-out forwards;' />"
         }
+      },
+      {
+        "pageNumber": "3",
+        "component": "EmptyHTMLPage",
+        "data": {
+          "pageText":"<div style='display:flex;width:100%;min-height:100vh;box-sizing:border-box;'><div style='width:50%;background:#5f7385;color:#ffffff;padding:22px 20px;box-sizing:border-box;text-align:left;'><h2 style='margin:0;font-size:17px;letter-spacing:1px;line-height:1.05;'>WHY NKTA EXISTS</h2><div style='width:34px;height:2px;background:#ffffff;margin:6px 0 8px 0;'></div><h1 style='margin:0 0 8px 0;font-size:21px;font-weight:600;line-height:1.1;'>The Reality: A Gap in Structure</h1><p style='margin:0;font-size:13.5px;line-height:1.05;white-space:normal;'>- Tennis talent exists across North Karnataka.</p><p style='margin:0;font-size:13.5px;line-height:1.05;white-space:normal;'>- A structured system was missing.</p><p style='margin:0;font-size:13.5px;line-height:1.05;white-space:normal;'>- Players lacked a clear and transparent ranking path.</p><p style='margin:0;font-size:13.5px;line-height:1.05;white-space:normal;'>- Events lacked standardized processes.</p><p style='margin:0;font-size:13.5px;line-height:1.05;white-space:normal;'>- Parents lacked reliable and verified information.</p></div><div style='width:50%;min-height:100vh;position:relative;overflow:hidden;'><img src='images/nkta/why_nkta.jpg' style='width:100%;height:100%;object-fit:cover;display:block;' /><div style='position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);color:#ffffff;font-size:32px;font-weight:800;text-align:center;line-height:1.05;text-shadow:0 4px 12px rgba(0,0,0,0.8);'>NKTA was formed<br/>to fix this.</div></div></div>"
+        }
       }
+
 
     
             ]
