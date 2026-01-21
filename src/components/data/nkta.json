@@ -27,21 +27,21 @@
         "pageNumber": "3",
         "component": "EmptyHTMLPage",
         "data": {
-          "pageText":"<div style='display:flex;width:100%;min-height:100vh;box-sizing:border-box;'><div style='width:50%;background:#5f7385;color:#ffffff;padding:22px 20px;box-sizing:border-box;text-align:left;'><h2 style='margin:0;font-size:25px;font-weight:700;letter-spacing:1px;line-height:1.05;color:#ffffff;'>WHY NKTA EXISTS?</h2><div style='width:34px;height:2px;background:#ffffff;margin:6px 0 10px 0;'></div><h1 style='margin:0 0 12px 0;font-size:17px;font-weight:600;line-height:1.1;color:#ffffff;'>The Reality: A Gap in Structure</h1><br><p style='margin:6px 0;font-style:italic;font-size:13.5px;line-height:1.2;'>- Tennis talent existed, structure did not.</p><br><p style='margin:6px 0;font-style:italic;font-size:13.5px;line-height:1.2;'>- No unified system was in place.</p><br><p style='margin:6px 0;font-style:italic;font-size:13.5px;line-height:1.2;'>- Ranking pathways were unclear.</p><br><p style='margin:6px 0;font-style:italic;font-size:13.5px;line-height:1.2;'>- Events lacked standardization.</p><br><p style='margin:6px 0;font-style:italic;font-size:13.5px;line-height:1.2;'>- Parents lacked reliable information.</p></div><div style='width:50%;min-height:100vh;position:relative;overflow:hidden;'><img src='images/nkta/why_nkta.jpg' style='width:100%;height:70%;object-fit:cover;display:block;' /><div style='position:absolute;top:50%;right:20px;color:#ffffff;font-size:25px;font-weight:700;font-family:Montserrat,Arial,sans-serif;text-align:right;letter-spacing:2px;line-height:1.15;text-transform:uppercase;text-shadow:0 4px 12px rgba(0,0,0,0.9);'>NKTA WAS <br>FORMED<br/>TO FIX <br>THIS.</div></div></div>"
+          "pageText":"<div style='display:flex;width:100%;min-height:100vh;box-sizing:border-box;'><div style='width:50%;background:#5f7385;color:#ffffff;padding:22px 20px;box-sizing:border-box;text-align:left;'><h2 style='margin:0;font-size:25px;font-weight:700;letter-spacing:1px;line-height:1.05;color:#ffffff;'>WHY NKTA EXISTS?</h2><div style='width:34px;height:2px;background:#ffffff;margin:6px 0 10px 0;'></div><h1 style='margin:0 0 12px 0;font-size:17px;font-weight:600;line-height:1.1;color:#ffffff;'>The Reality: A Gap in Structure</h1><br><p style='margin:6px 0;font-style:italic;font-size:13.5px;line-height:1.2;'>- Tennis talent existed, structure did not.</p><br><p style='margin:6px 0;font-style:italic;font-size:13.5px;line-height:1.2;'>- No unified system was in place.</p><br><p style='margin:6px 0;font-style:italic;font-size:13.5px;line-height:1.2;'>Ranking pathways were unclear.</p><br><p style='margin:6px 0;font-style:italic;font-size:13.5px;line-height:1.2;'>- Events lacked standardization.</p><br><p style='margin:6px 0;font-style:italic;font-size:13.5px;line-height:1.2;'>- Parents lacked reliable information.</p></div><div style='width:50%;min-height:100vh;position:relative;overflow:hidden;'><img src='images/nkta/why_nkta.jpg' style='width:100%;height:70%;object-fit:cover;display:block;' /><div style='position:absolute;top:50%;right:20px;color:#ffffff;font-size:25px;font-weight:700;font-family:Montserrat,Arial,sans-serif;text-align:right;letter-spacing:2px;line-height:1.15;text-transform:uppercase;text-shadow:0 4px 12px rgba(0,0,0,0.9);'>NKTA WAS <br>FORMED<br/>TO FIX <br>THIS.</div></div></div>"
         }
       },
       {
         "pageNumber": "4",
         "component": "EmptyHTMLPage",
         "data": {
-        "pageText":""
+          "pageText": "<div style='font-family: Georgia, serif; padding: 10px 10px; background: #333333; height: 100%; box-sizing: border-box;' margin-top: -10px;><h4 style='text-align: center; font-size: 20px; font-weight: normal; letter-spacing: 2px; margin-bottom: 20px; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 6px; color: white;'>OUR VISIONS</h4><div style='display: flex; align-items: center; gap: 15px; margin-bottom: 15px; padding: 10px; background: white; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08); border-radius: 8px;'><div style='flex-shrink: 0; width: 70px; height: 70px; background: #f0f0f0; border-radius: 10px; overflow: hidden; display: flex; align-items: center; justify-content: center;'><img src='images/nkta/image1.avif' alt='Vision 1' style='width: 100%; height: 100%; object-fit: cover;'></div><p style='flex: 1; font-size: 11px; line-height: 1.5; color: #2c3e50; margin: 0;'>We aim to build a strong, fair tennis ecosystem in North Karnataka by supporting players and nurturing talent with integrity.</p></div><div style='display: flex; align-items: center; gap: 15px; margin-bottom: 15px; padding: 10px; background: white; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08); border-radius: 8px;'><div style='flex-shrink: 0; width: 70px; height: 70px; background: #f0f0f0; border-radius: 10px; overflow: hidden; display: flex; align-items: center; justify-content: center;'><img src='images/nkta/image2.webp' alt='Vision 2' style='width: 100%; height: 100%; object-fit: cover;'></div><p style='flex: 1; font-size: 11px; line-height: 1.5; color: #2c3e50; margin: 0;'>We empower players with <strong>clear progress insights</strong>, helping them understand where they stand and how to improve.</p></div><div style='display: flex; align-items: center; gap: 15px; margin-bottom: 15px; padding: 10px; background: white; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08); border-radius: 8px;'><div style='flex-shrink: 0; width: 70px; height: 70px; background: #f0f0f0; border-radius: 10px; overflow: hidden; display: flex; align-items: center; justify-content: center;'><img src='images/nkta/image3.png' alt='Vision 3' style='width: 100%; height: 100%; object-fit: cover;'></div><p style='flex: 1; font-size: 11px; line-height: 1.5; color: #2c3e50; margin: 0;'>Motivation drives growth, and our vision is to inspire players through an environment of encouragement, opportunity, and recognition.</p></div><div style='display: flex; align-items: center; gap: 15px; margin-bottom: 15px; padding: 10px; background: white; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08); border-radius: 8px;'><div style='flex-shrink: 0; width: 70px; height: 70px; background: #f0f0f0; border-radius: 10px; overflow: hidden; display: flex; align-items: center; justify-content: center;'><img src='images/nkta/image4.webp' alt='Vision 4' style='width: 100%; height: 100%; object-fit: cover;'></div><p style='flex: 1; font-size: 11px; line-height: 1.5; color: #2c3e50; margin: 0;'>We aim to build a tennis culture in North Karnataka that fosters excellence,discipline,and sportsmanship.</p></div></div>"
         }
       },
       {
         "pageNumber": "5",
         "component": "EmptyHTMLPage",
         "data": {
-        "pageText":""
+          "pageText": "<div style='font-family: Georgia, serif; padding: -10px -10px; background: #333333; height: 100%; box-sizing: border-box; margin-top: 10px'><h4 style='text-align: center; font-size: 20px; font-weight: normal; letter-spacing: 2px; margin-bottom: 10px; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 6px; color: white;'>OUR SHORT TERM GOALS</h4><div style='display: grid; grid-template-columns: 1fr 1fr; gap: 15px 20px; margin-bottom: -10px;'><div style='background: white; padding: 10px 8px; text-align: center; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); border-radius: 6px; margin-left: 10px;'><div style='height: 40px; display: flex; align-items: center; justify-content: center; margin-bottom: 8px;'><img src='images/nkta/player.png' alt='Icon 1' style='width: 35px; height: 35px; object-fit: contain;'></div><p style='font-size: 11px; line-height: 1.4; color: #2c3e50;'>Promoting tennis to our region's youth.</p></div><div style='background: white; padding: 10px 8px; text-align: center; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); border-radius: 6px; margin-right: 10px;'><div style='height: 40px; display: flex; align-items: center; justify-content: center; margin-bottom: 8px; margin-left: 10px;'><img src='images/nkta/tennis.png' alt='Icon 2' style='width: 35px; height: 35px; object-fit: contain;'></div><p style='font-size: 11px; line-height: 1.4; color: #2c3e50;'>Short-term tennis coaching across north Karnataka.</p></div><div style='background: white; padding: 10px 8px; text-align: center; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); border-radius: 6px; margin-left: 10px;'><div style='height: 40px; display: flex; align-items: center; justify-content: center; margin-bottom: 8px;'><img src='images/nkta/ranking.png' alt='Icon 3' style='width: 35px; height: 35px; object-fit: contain;'></div><p style='font-size: 11px; line-height: 1.4; color: #2c3e50;'>Ranking system for North Karnataka tennis.</p></div><div style='background: white; padding: 10px 8px; text-align: center; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); border-radius: 6px; margin-right: 10px;'><div style='height: 40px; display: flex; align-items: center; justify-content: center; margin-bottom: 8px;'><img src='images/nkta/info.png' alt='Icon 4' style='width: 35px; height: 35px; object-fit: contain;'></div><p style='font-size: 11px; line-height: 1.4; color: #2c3e50;'>Clear, accessible NKTA event and player info.</p></div></div><div style='padding: 20px; border-radius: 8px; display: flex; justify-content: center; align-items: center; margin-top: 20px;'><img src='images/nkta/nktaImage.png' alt='NKTA Logo' style='width: 280px; height: auto; object-fit: contain; margin-top: -10px;'></div></div>"
         }
       },
       {
@@ -62,14 +62,62 @@
         "pageNumber": "8",
         "component": "EmptyHTMLPage",
         "data": {
-        "pageText":""
+          "pageText": "<div style='font-family: Georgia, serif; padding: 10px 10px; background: #333333; height: 100%; box-sizing: border-box; margin-top: -20px;'><h4 style='text-align: center; font-size: 20px; font-weight: normal; letter-spacing: 2px; margin-bottom: 20px; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 6px; color: white'>COACHING & OUTREACH</h4><div style='display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 15px; margin-bottom: 20px;'><div style='background: #87CEEB; padding: 20px 15px; text-align: center; border-radius: 8px; box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);'><h3 style='color: white; font-size: 13px; font-weight: bold; margin-bottom: 5px;'>WHERE</h3><div style='height: 50px; display: flex; align-items: center; justify-content: center; margin-bottom: 10px;'><img src='images/nkta/map.png' alt='Where Icon' style='width: 40px; height: 40px; object-fit: contain;'></div><p style='color: white; font-size: 10px; line-height: 1.4; margin: 0; font-weight: 600;'>Short-term programs across all North Kantaaka districts</p></div><div style='background: white; padding: 20px 15px; text-align: center; border-radius: 8px; box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15); border: 2px solid #ccc;'><h3 style='color: #1e3a5f; font-size: 13px; font-weight: bold; margin-bottom: 5px;'>WHAT</h3><div style='height: 50px; display: flex; align-items: center; justify-content: center; margin-bottom: 10px;'><img src='images/nkta/tennisrocket.png' alt='What Icon' style='width: 40px; height: 40px; object-fit: contain;'></div><p style='color: #2c3e50; font-size: 10px; line-height: 1.4; margin: 0; font-weight: 600;'>Deep dive into fundamentals, discipline, and early development</p></div><div style='background: #1e3a5f; padding: 20px 15px; text-align: center; border-radius: 8px; box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);'><h3 style='color: white; font-size: 13px; font-weight: bold; margin-bottom: 5px;'>WHY</h3><div style='height: 50px; display: flex; align-items: center; justify-content: center; margin-bottom: 10px;'><img src='images/nkta/ball.png' alt='Why Icon' style='width: 40px; height: 40px; object-fit: contain;'></div><p style='color: white; font-size: 10px; line-height: 1.4; margin: 0; font-weight: 600;'>To support early development and grow tennis at the grassroots level.</p></div></div><div style='width: 100%; border-radius: 8px; overflow: hidden;'><img src='images/nkta/Page8bottom.jpg' alt='Coaching Image' style='width: 100%; height: 200px; margin-bottom: 10px; object-fit: cover;'></div></div>"
         }
       },
       {
         "pageNumber": "9",
-        "component": "EmptyHTMLPage",
+        "component": "OnebyFourProfile",
         "data": {
-        "pageText":""
+          "pageHeader": "<div style='font-size: 20px; color: purple'>North Karnataka Tennis Association</div>",
+          "pageSubHeader": "<div style='font-size: 20px;'>Core Executive Committee</div>",
+          "imageSource": "images/nkta/profile.avif",
+          "profileTitle": "[Name]",
+          "address": "[address]",
+          "district": "<b>[NKTA]</b>",
+          "contactNo": "[phoneno]",
+          "emailId": "[email]",
+          "cardWidth": "300px",
+          "cardHeight": "255px",
+          "profileData": [
+            {
+              "imageSource": "images/nkta/profile.avif",
+              "profileTitle": "<div style='font-size: 10px;'>[Name]</div>",
+              "profileSubTitle": "<p  class='text-light' style='font-size: 8px; margin:1px;'>NKTA</p><p  class='text-light' style='font-size: 8px; margin:1px;'>[phoneno]</p>",
+              "cardWidth": "6rem",
+              "cardHeight": "180px",
+              "imageWidth": "80px",
+              "imageHeight": "80px"
+            },
+
+            {
+              "imageSource": "images/nkta/profile.avif",
+              "profileTitle": "<div style='font-size: 10px;'>[Name]</div>",
+              "profileSubTitle": "<p  class='text-light' style='font-size: 8px; margin:1px;'>[NKTA]</p><p  class='text-light' style='font-size: 8px; margin:1px;'>[phoneno]</p>",
+              "cardWidth": "6rem",
+              "cardHeight": "180px",
+              "imageWidth": "80px",
+              "imageHeight": "80px"
+            },
+            {
+              "imageSource": "images/nkta/profile.avif",
+              "profileTitle": "<div style='font-size: 9px;'>[Name]</div>",
+              "profileSubTitle": "<p  class='text-light' style='font-size: 8px; margin:1px;'>[NKTA]</p><p  class='text-light' style='font-size: 7px; margin:1px;'>[phoneno]</p>",
+              "cardWidth": "6rem",
+              "cardHeight": "180px",
+              "imageWidth": "80px",
+              "imageHeight": "80px"
+            },
+            {
+              "imageSource": "images/nkta/profile.avif",
+              "profileTitle": "<div style='font-size: 9px;'>[Name]</div>",
+              "profileSubTitle": "<p  class='text-light' style='font-size: 7px; margin:2px;'>[NKTA]</p><p class='text-light' style='font-size: 7px; margin:2px;'>[phoneno]</p>",
+              "cardWidth": "6rem",
+              "cardHeight": "180px",
+              "imageWidth": "80px",
+              "imageHeight": "77px"
+            }
+          ]
         }
       },
       {
@@ -114,12 +162,6 @@
         "pageText":""
         }
       }
-
-      
-      
-
-
-    
-            ]
+     ]
   }
 ]
