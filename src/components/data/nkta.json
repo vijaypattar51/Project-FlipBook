@@ -10,7 +10,7 @@
     "data": [
       {
   "pageNumber": "1",
-  "component": "Indexpage",
+  "component": "nktaindexpage",
   "data": {
     "imagesrc": "images/nkta/index-cover.png",
     "basepath": "nkta",
