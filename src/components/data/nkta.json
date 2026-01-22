@@ -9,25 +9,95 @@
     "pagebg": "images/akva/bgrd.png",
     "data": [
       {
-        "pageNumber": "1",
-        "component": "EmptyHTMLPage",
-        "subbgimg": "images/akva/page11.png",
-        "data": {
-          "pageText": ""
-        }
+  "pageNumber": "1",
+  "component": "Indexpage",
+  "data": {
+    "imagesrc": "images/nkta/index-cover.png",
+    "basepath": "nkta",
+    "tableofcontent": [
+      {
+        "title": "ABOUT NKTA",
+        "subtitles": [
+          {
+            "subtitle": "Who We Are",
+            "pageNo": 2
+          },
+          {
+            "subtitle": "Why NKTA Exists",
+            "pageNo": 3
+          },
+          {
+            "subtitle": "Our Vision",
+            "pageNo": 4
+          }
+        ]
       },
+      {
+        "title": "PROGRAMS & INITIATIVES",
+        "subtitles": [
+          {
+            "subtitle": "Short Term Goals",
+            "pageNo": 5
+          },
+          {
+            "subtitle": "Tournament Support",
+            "pageNo": 6
+          },
+          {
+            "subtitle": "Player Ranking System",
+            "pageNo": 7
+          },
+          {
+            "subtitle": "Coaching & Outreach",
+            "pageNo": 8
+          }
+        ]
+      },
+      {
+        "title": "LEADERSHIP & DEVELOPMENT",
+        "subtitles": [
+          {
+            "subtitle": "Core Executive Committee",
+            "pageNo": 9
+          },
+          {
+            "subtitle": "Supporting Talent",
+            "pageNo": 10
+          },
+          {
+            "subtitle": "Year-Round Camps",
+            "pageNo": 11
+          }
+        ]
+      },
+      {
+        "title": "FUTURE DIRECTION",
+        "subtitles": [
+          {
+            "subtitle": "Long Term Goals",
+            "pageNo": 12
+          },
+          {
+            "subtitle": "Call To Action",
+            "pageNo": 13
+          }
+        ]
+      }
+    ]
+  }
+},
       {
         "pageNumber": "2",
         "component": "EmptyHTMLPage",
         "data": {
-          "pageText":"<div style='background:#5f7385;min-height:100vh;padding:12px 10px;box-sizing:border-box;font-family:Arial,Helvetica,sans-serif;'><h1 style='text-align:center;color:#ffffff;margin:0;padding-top:4px;font-size:25px;font-weight:700;'>WHO WE ARE?</h1><p style='text-align:center;font-style:italic;color:#e6eef2;margin:3px 0 8px 0;font-size:13.5px;'>North Karnataka Tennis Association (NKTA) is a non-profit organisation.</p><img src='images/nkta/clubs.jpg' alt='NKTA Ecosystem' style='display:block;width:56%;max-width:300px;height:auto;margin:8px auto 12px auto;border-radius:10px;background:#ffffff;padding:8px;animation:fadeUp 1s ease-out forwards;' /><p style='text-align:center;font-style:italic;color:#e6eef2;margin:8px 18px;font-size:13.5px;line-height:1.25;'>We bring together players from private, semi-private, and department-run tennis clubs across the North Karnataka region.</p><hr style='width:60%;margin:10px auto;border:1px solid rgba(230,238,242,0.6);' /><img src='images/nkta/goal.jpg' alt='Future of Tennis' style='display:block;width:78%;max-width:760px;height:auto;margin:14px auto 0 auto;border-radius:14px;overflow:hidden;animation:zoomIn 1.2s ease-out forwards;' /></div>"
+          "pageText":"<div style='background:#1E3A5F;min-height:100vh;padding:12px 10px;box-sizing:border-box;font-family:Arial,Helvetica,sans-serif;'><h1 style='text-align:center;color:#ffffff;margin:0;padding-top:4px;font-size:25px;font-weight:700;'>WHO WE ARE?</h1><p style='text-align:center;font-style:italic;color:#e6eef2;margin:3px 0 8px 0;font-size:13.5px;'>North Karnataka Tennis Association (NKTA) is a non-profit organisation.</p><img src='images/nkta/clubs.jpg' alt='NKTA Ecosystem' style='display:block;width:56%;max-width:300px;height:auto;margin:8px auto 12px auto;border-radius:10px;background:#ffffff;padding:8px;animation:fadeUp 1s ease-out forwards;' /><p style='text-align:center;font-style:italic;color:#e6eef2;margin:8px 18px;font-size:13.5px;line-height:1.25;'>We bring together players from private, semi-private, and department-run tennis clubs across the North Karnataka region.</p><hr style='width:60%;margin:10px auto;border:1px solid rgba(230,238,242,0.6);' /><img src='images/nkta/goal.jpg' alt='Future of Tennis' style='display:block;width:78%;max-width:760px;height:auto;margin:14px auto 0 auto;border-radius:14px;overflow:hidden;animation:zoomIn 1.2s ease-out forwards;' /></div>"
         }
       },
       {
         "pageNumber": "3",
         "component": "EmptyHTMLPage",
         "data": {
-          "pageText":"<div style='display:flex;width:100%;min-height:100vh;box-sizing:border-box;'><div style='width:50%;background:#5f7385;color:#ffffff;padding:22px 20px;box-sizing:border-box;text-align:left;'><h2 style='margin:0;font-size:25px;font-weight:700;letter-spacing:1px;line-height:1.05;color:#ffffff;'>WHY NKTA EXISTS?</h2><div style='width:34px;height:2px;background:#ffffff;margin:6px 0 10px 0;'></div><h1 style='margin:0 0 12px 0;font-size:17px;font-weight:600;line-height:1.1;color:#ffffff;'>The Reality: A Gap in Structure</h1><br><p style='margin:6px 0;font-style:italic;font-size:13.5px;line-height:1.2;'>- Tennis talent existed, structure did not.</p><br><p style='margin:6px 0;font-style:italic;font-size:13.5px;line-height:1.2;'>- No unified system was in place.</p><br><p style='margin:6px 0;font-style:italic;font-size:13.5px;line-height:1.2;'>- Ranking pathways were unclear.</p><br><p style='margin:6px 0;font-style:italic;font-size:13.5px;line-height:1.2;'>- Events lacked standardization.</p><br><p style='margin:6px 0;font-style:italic;font-size:13.5px;line-height:1.2;'>- Parents lacked reliable information.</p></div><div style='width:50%;min-height:100vh;position:relative;overflow:hidden;'><img src='images/nkta/why_nkta.jpg' style='width:100%;height:70%;object-fit:cover;display:block;' /><div style='position:absolute;top:50%;right:20px;color:#ffffff;font-size:25px;font-weight:700;font-family:Montserrat,Arial,sans-serif;text-align:right;letter-spacing:2px;line-height:1.15;text-transform:uppercase;text-shadow:0 4px 12px rgba(0,0,0,0.9);'>NKTA WAS <br>FORMED<br/>TO FIX <br>THIS.</div></div></div>"
+          "pageText":"<div style='display:flex;width:100%;min-height:100vh;box-sizing:border-box;'><div style='width:50%;background:#1E3A5F;color:#ffffff;padding:22px 20px;box-sizing:border-box;text-align:left;'><h2 style='margin:0;font-size:25px;font-weight:700;letter-spacing:1px;line-height:1.05;color:#ffffff;'>WHY NKTA EXISTS?</h2><div style='width:34px;height:2px;background:#ffffff;margin:6px 0 10px 0;'></div><h1 style='margin:0 0 12px 0;font-size:17px;font-weight:600;line-height:1.1;color:#ffffff;'>The Reality: A Gap in Structure</h1><br><p style='margin:6px 0;font-style:italic;font-size:13.5px;line-height:1.2;'>- Tennis talent existed, structure did not.</p><br><p style='margin:6px 0;font-style:italic;font-size:13.5px;line-height:1.2;'>- No unified system was in place.</p><br><p style='margin:6px 0;font-style:italic;font-size:13.5px;line-height:1.2;'>- Ranking pathways were unclear.</p><br><p style='margin:6px 0;font-style:italic;font-size:13.5px;line-height:1.2;'>- Events lacked standardization.</p><br><p style='margin:6px 0;font-style:italic;font-size:13.5px;line-height:1.2;'>- Parents lacked reliable information.</p></div><div style='width:50%;min-height:100vh;position:relative;overflow:hidden;'><img src='images/nkta/why_nkta.jpg' style='width:100%;height:70%;object-fit:cover;display:block;' /><div style='position:absolute;top:50%;right:20px;color:#ffffff;font-size:25px;font-weight:700;font-family:Montserrat,Arial,sans-serif;text-align:right;letter-spacing:2px;line-height:1.15;text-transform:uppercase;text-shadow:0 4px 12px rgba(0,0,0,0.9);'>NKTA WAS <br>FORMED<br/>TO FIX <br>THIS.</div></div></div>"
         }
       },
       {
@@ -48,14 +118,14 @@
         "pageNumber": "6",
         "component": "EmptyHTMLPage",
         "data": {
-          "pageText":"<div style='background:#5f7385;min-height:100vh;padding:26px 22px;box-sizing:border-box;font-family:Arial,Helvetica,sans-serif;'><h2 style='margin:0;text-align:center;font-size:25px;font-weight:700;letter-spacing:1px;line-height:1.05;color:#ffffff;'>TOURNAMENT SUPPORT</h1><p style=\"text-align:center;color:#d9e3ea;margin:0 0 20px 0;font-size:13px;\">NKTA supports tournaments conducted under its banner by:</p><div style=\"display:grid;grid-template-columns:repeat(2,1fr);gap:18px;max-width:660px;margin:0 auto;\"><div style=\"background:#253c52;border-radius:14px;padding:16px 14px;text-align:center;box-shadow:0 4px 10px rgba(0,0,0,0.22);\"><img src='images/nkta/support1.png' style='width:58px;height:58px;margin-bottom:8px;' /><h3 style='color:#f2b65c;margin:0;font-size:14.5px;font-weight:700;'>Financial Aid</h3><p style='color:#d9e3ea;margin:5px 0 0 0;font-size:12px;line-height:1.25;'>Financial assistance where possible</p></div><div style=\"background:#253c52;border-radius:14px;padding:16px 14px;text-align:center;box-shadow:0 4px 10px rgba(0,0,0,0.22);\"><img src='images/nkta/support2.png' style='width:58px;height:58px;margin-bottom:8px;' /><h3 style='color:#f2b65c;margin:0;font-size:14.5px;font-weight:700;'>Fair Draws</h3><p style='color:#d9e3ea;margin:5px 0 0 0;font-size:12px;line-height:1.25;'>Fair draws and standard categories</p></div><div style=\"background:#253c52;border-radius:14px;padding:16px 14px;text-align:center;box-shadow:0 4px 10px rgba(0,0,0,0.22);\"><img src='images/nkta/support3.png' style='width:58px;height:58px;margin-bottom:8px;' /><h3 style='color:#f2b65c;margin:0;font-size:14.5px;font-weight:700;'>Score Management</h3><p style='color:#d9e3ea;margin:5px 0 0 0;font-size:12px;line-height:1.25;'>Accurate and systematic score records</p></div><div style=\"background:#253c52;border-radius:14px;padding:16px 14px;text-align:center;box-shadow:0 4px 10px rgba(0,0,0,0.22);\"><img src='images/nkta/support4.png' style='width:58px;height:58px;margin-bottom:8px;' /><h3 style='color:#f2b65c;margin:0;font-size:14.5px;font-weight:700;'>Dynamic Data</h3><p style='color:#d9e3ea;margin:5px 0 0 0;font-size:12px;line-height:1.25;'>Live match data updates</p></div></div></div>"
+          "pageText":"<div style='background:#1E3A5F;min-height:100vh;padding:26px 22px;box-sizing:border-box;font-family:Arial,Helvetica,sans-serif;'><h2 style='margin:0;text-align:center;font-size:25px;font-weight:700;letter-spacing:1px;line-height:1.05;color:#ffffff;'>TOURNAMENT SUPPORT</h1><p style=\"text-align:center;color:#d9e3ea;margin:0 0 20px 0;font-size:13px;\">NKTA supports tournaments conducted under its banner by:</p><div style=\"display:grid;grid-template-columns:repeat(2,1fr);gap:18px;max-width:660px;margin:0 auto;\"><div style=\"background:#ffffff;border-radius:14px;padding:16px 14px;text-align:center;box-shadow:0 4px 10px rgba(0,0,0,0.22);\"><img src='images/nkta/support1.png' style='width:58px;height:58px;margin-bottom:8px;' /><h3 style='color:#f2b65c;margin:0;font-size:14.5px;font-weight:700;'>Financial Aid</h3><p style='color:#1E3A5F;margin:5px 0 0 0;font-size:12px;line-height:1.25;'>Financial assistance where possible</p></div><div style=\"background:#ffffff;border-radius:14px;padding:16px 14px;text-align:center;box-shadow:0 4px 10px rgba(0,0,0,0.22);\"><img src='images/nkta/support2.png' style='width:58px;height:58px;margin-bottom:8px;' /><h3 style='color:#f2b65c;margin:0;font-size:14.5px;font-weight:700;'>Fair Draws</h3><p style='color:#1E3A5F;margin:5px 0 0 0;font-size:12px;line-height:1.25;'>Fair draws and standard categories</p></div><div style=\"background:#ffffff;border-radius:14px;padding:16px 14px;text-align:center;box-shadow:0 4px 10px rgba(0,0,0,0.22);\"><img src='images/nkta/support3.png' style='width:58px;height:58px;margin-bottom:8px;' /><h3 style='color:#f2b65c;margin:0;font-size:14.5px;font-weight:700;'>Score Management</h3><p style='color:#1E3A5F;margin:5px 0 0 0;font-size:12px;line-height:1.25;'>Accurate and systematic score records</p></div><div style=\"background:#ffffff;border-radius:14px;padding:16px 14px;text-align:center;box-shadow:0 4px 10px rgba(0,0,0,0.22);\"><img src='images/nkta/support4.png' style='width:58px;height:58px;margin-bottom:8px;' /><h3 style='color:#f2b65c;margin:0;font-size:14.5px;font-weight:700;'>Dynamic Data</h3><p style='color:#1E3A5F;margin:5px 0 0 0;font-size:12px;line-height:1.25;'>Live match data updates</p></div></div></div>"
         }
       },
       {
         "pageNumber": "7",
         "component": "EmptyHTMLPage",
         "data": {
-          "pageText":"<div style='background:#5f7385;min-height:100vh;padding:24px 20px;box-sizing:border-box;font-family:Arial,Helvetica,sans-serif;'><h2 style='margin:0;text-align:center;font-size:24px;font-weight:700;line-height:1.05;color:#ffffff;'>PLAYER RANKING SYSTEM</h2><p style='text-align:center;color:#d9e3ea;margin:6px 0 18px 0;font-size:13px;letter-spacing:1px;'>THE PATH TO THE TOP</p><div style='display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:780px;margin:0 auto 20px auto;'><div style='background:#ffffff;border-radius:12px;padding:14px 12px;text-align:center;box-shadow:0 5px 14px rgba(0,0,0,0.08);'><img src='images/nkta/players-rank-1.png' style='width:52px;height:52px;margin-bottom:8px;' /><h3 style='color:#2f5f73;margin:0;font-size:14px;font-weight:700;'>Growth</h3><p style='color:#6b6b6b;margin:4px 0 0 0;font-size:11.5px;line-height:1.3;'><br><br><b>Track progress and improvement</b></p></div><div style='background:#ffffff;border-radius:12px;padding:14px 12px;text-align:center;box-shadow:0 5px 14px rgba(0,0,0,0.08);'><img src='images/nkta/players-rank-2.png' style='width:52px;height:52px;margin-bottom:8px;' /><h3 style='color:#2f5f73;margin:0;font-size:14px;font-weight:700;'>Performance</h3><p style='color:#6b6b6b;margin:4px 0 0 0;font-size:11.5px;line-height:1.3;'><br><br><b>Points earned from match results</b></p></div><div style='background:#ffffff;border-radius:12px;padding:14px 12px;text-align:center;box-shadow:0 5px 14px rgba(0,0,0,0.08);'><img src='images/nkta/players-rank-3.png' style='width:52px;height:52px;margin-bottom:8px;' /><h3 style='color:#2f5f73;margin:0;font-size:14px;font-weight:700;'>Healthy Competition</h3><p style='color:#6b6b6b;margin:4px 0 0 0;font-size:11.5px;line-height:1.3;'><br><b>Consistency and fair challenge</b></p></div></div><img src='images/nkta/rank.png' style='display:block;width:68%;max-width:880px;height:auto;margin:0 auto;' /></div>"
+          "pageText":"<div style='background:#1E3A5F;min-height:100vh;padding:24px 20px;box-sizing:border-box;font-family:Arial,Helvetica,sans-serif;'><h2 style='margin:0;text-align:center;font-size:24px;font-weight:700;line-height:1.05;color:#ffffff;'>PLAYER RANKING SYSTEM</h2><p style='text-align:center;color:#d9e3ea;margin:6px 0 18px 0;font-size:13px;letter-spacing:1px;'>THE PATH TO THE TOP</p><div style='display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:780px;margin:0 auto 20px auto;'><div style='background:#ffffff;border-radius:12px;padding:14px 12px;text-align:center;box-shadow:0 5px 14px rgba(0,0,0,0.08);'><img src='images/nkta/players-rank-1.png' style='width:52px;height:52px;margin-bottom:8px;' /><h3 style='color:#2f5f73;margin:0;font-size:14px;font-weight:700;'>Growth</h3><p style='color:#6b6b6b;margin:4px 0 0 0;font-size:11.5px;line-height:1.3;'><br><br><b>Track progress and improvement</b></p></div><div style='background:#ffffff;border-radius:12px;padding:14px 12px;text-align:center;box-shadow:0 5px 14px rgba(0,0,0,0.08);'><img src='images/nkta/players-rank-2.png' style='width:52px;height:52px;margin-bottom:8px;' /><h3 style='color:#2f5f73;margin:0;font-size:14px;font-weight:700;'>Performance</h3><p style='color:#6b6b6b;margin:4px 0 0 0;font-size:11.5px;line-height:1.3;'><br><br><b>Points earned from match results</b></p></div><div style='background:#ffffff;border-radius:12px;padding:14px 12px;text-align:center;box-shadow:0 5px 14px rgba(0,0,0,0.08);'><img src='images/nkta/players-rank-3.png' style='width:52px;height:52px;margin-bottom:8px;' /><h3 style='color:#2f5f73;margin:0;font-size:14px;font-weight:700;'>Healthy Competition</h3><p style='color:#6b6b6b;margin:4px 0 0 0;font-size:11.5px;line-height:1.3;'><br><b>Consistency and fair challenge</b></p></div></div><img src='images/nkta/rank.png' style='display:block;width:68%;max-width:880px;height:auto;margin:0 auto;' /></div>"
         }
       },   
       {
@@ -76,14 +146,14 @@
         "pageNumber": "10",
         "component": "EmptyHTMLPage",
         "data": {
-        "pageText":""
+          "pageText":"<div style='position:relative;background:#1E3A5F;width:100%;height:100vh;overflow:hidden;font-family:Arial,Helvetica,sans-serif;'><div style='position:absolute;right:0;top:0;width:45%;height:100%;background:linear-gradient(to left,#d9eef9 0%,#eaf6fc 45%,transparent 80%);display:flex;align-items:flex-end;justify-content:center;'><img src='images/nkta/player.png' style='height:100%;width:310%;object-fit:contain;display:block;filter:drop-shadow(0 20px 35px rgba(0,0,0,0.35));' /></div><div style='position:relative;z-index:2;width:55%;padding:28px 28px 0 28px;'><h1 style='margin:0 0 12px 0;font-size:25px;line-height:1.1;color:#ffffff;font-weight:700;'>SUPPORTING<br/>EXCEPTIONAL TALENT</h1><br><div style='border:2px solid #9fc1d6;border-radius:12px;padding:12px 14px;max-width:340px;background:rgba(255,255,255,0.96);'><p style='margin:0;font-size:13px;line-height:1.35;color:#1f4f66;'>★ NKTA aims to identify exceptional players.</p><p style='margin:4px 0 0 0;font-size:13px;line-height:1.35;color:#1f4f66;'>★ Deserving talent will be supported and sponsored.</p><p style='margin:4px 0 0 0;font-size:13px;line-height:1.35;color:#1f4f66;'>★ We help players move closer to professional goals.</p></div></div></div>"
         }
       },
       {
         "pageNumber": "11",
         "component": "EmptyHTMLPage",
         "data": {
-        "pageText":""
+          "pageText":"<div style='width:100%;height:100vh;background:#1E3A5F;box-sizing:border-box;font-family:Arial,Helvetica,sans-serif;padding:24px;display:flex;flex-direction:column;align-items:center;'><h1 style='margin:0 0 6px 0;text-align:center;font-size:25px;color:#ffffff;font-weight:700;'>YEAR-ROUND CAMPS</h1><h2 style='margin:0 0 18px 0;text-align:center;font-size:16px;color:#ffffff;font-weight:600;'>Tennis Camps All Year</h2><img src='images/nkta/year-round-camps.jpg' style='width:80%;max-width:480px;height:auto;border-radius:10px;margin-bottom:8px;display:block;' /><ul style='margin:0;padding-left:18px;max-width:520px;font-size:14px;line-height:1;color:#ffffff;'><li>Year-round tennis camps across districts.</li><li>Structured training for all age groups.</li><li>Focus on skill, fitness, and mindset.</li></ul><div style='width:60%;height:2px;background:#ffffff;opacity:0.4;margin:22px 0;'></div><div style='text-align:center;font-size:15px;font-weight:800;color:#ffffff;'>More children. 🎾<br> More participation. 🎾<br> More growth. 🎾</div></div>"
         }
       },
       {
