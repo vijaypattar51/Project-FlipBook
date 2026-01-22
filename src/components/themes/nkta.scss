@@ -26,6 +26,14 @@ p {
   background-image: url("../../../public/images/akva/relax-ice.png");
 }
 
+.page-content{
+  background-repeat: no-repeat !important;
+  background-position: center center !important;
+  background-size: 100% 100% !important;
+}
+
+
+
 @import "~bootstrap/scss/bootstrap";
 
 @import url("https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Dancing+Script&family=Nunito+Sans:opsz,wght@6..12,500&family=Open+Sans:ital,wght@0,500;1,400&family=Pacifico&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap");
