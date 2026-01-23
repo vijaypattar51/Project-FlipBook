@@ -222,6 +222,16 @@
         }
       },
       {
+        "pageNumber": "22",
+        "component": "FlipbookVideo",
+
+        "data": {
+          "isActive": true,
+          "src": "images/yahvi/page22-1.mp4",
+          "pageText": ""
+        }
+      },
+      {
         "pageNumber": "13",
         "component": "Profile2By3",
         "data": {

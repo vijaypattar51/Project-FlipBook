@@ -28,13 +28,9 @@ function FlipbookVideo({ src, isActive }) {
         ref={videoRef}
         controls
         style={{
-          width: "100%",
-          height: "450px",
-          background:
-            "linear-gradient(135deg, rgba(20,20,20,0.8), rgba(40,40,40,0.8))",
-          borderRadius: "16px",
+          width: "85%",
+          height: "400px",
           overflow: "hidden",
-          boxShadow: "0 8px 20px rgba(0,0,0,0.25)",
         }}
       >
         <source src={src} type="video/mp4" />
