@@ -317,7 +317,6 @@
       {
         "pageNumber": "13",
         "subbgimg": "images/nkta/lt.png",
-        "subbgimg": "images/nkta/lt.png",
         "component": "EmptyHTMLPage",
         "data": {
         "pageText":""
