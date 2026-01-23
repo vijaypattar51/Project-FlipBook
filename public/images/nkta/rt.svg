@@ -1,0 +1,21 @@
+<svg width="595" height="841" viewBox="0 0 595 841" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_811_779)">
+<rect width="595" height="841" fill="#3E5BAB"/>
+<rect x="2" y="82" width="591" height="641" fill="#3E5BAB" stroke="white" stroke-width="4"/>
+<mask id="path-2-inside-1_811_779" fill="white">
+<path d="M0 0H595V85H0V0Z"/>
+</mask>
+<path d="M0 0H595V85H0V0Z" fill="#3E5BAB"/>
+<path d="M595 0H599V-4H595V0ZM595 85V89H599V85H595ZM0 0V4H595V0V-4H0V0ZM595 0H591V85H595H599V0H595ZM595 85V81H0V85V89H595V85Z" fill="white" mask="url(#path-2-inside-1_811_779)"/>
+<mask id="path-4-inside-2_811_779" fill="white">
+<path d="M0 720H595V842H0V720Z"/>
+</mask>
+<path d="M0 720H595V842H0V720Z" fill="#3E5BAB"/>
+<path d="M595 720H599V716H595V720ZM595 842V846H599V842H595ZM0 720V724H595V720V716H0V720ZM595 720H591V842H595H599V720H595ZM595 842V838H0V842V846H595V842Z" fill="white" mask="url(#path-4-inside-2_811_779)"/>
+</g>
+<defs>
+<clipPath id="clip0_811_779">
+<rect width="595" height="841" fill="white"/>
+</clipPath>
+</defs>
+</svg>

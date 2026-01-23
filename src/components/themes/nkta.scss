@@ -1,15 +1,15 @@
 // $white: #ffffff;
-$body-bg: #e3dddd;
+// $body-bg: #05c505;
 $navbar-light-color: #f8f8f8;
 $font-size-base: 0.6rem;
 
 $theme-colors: (
-  "primary": rgba(193, 225, 255, 1),
-  "warning": rgba(51, 51, 51, 1),
+  "primary": #1E3A5F,
+  "warning": #333333,
 );
 
 // $font-family: "ui-monospace";
-$font-family-sans-serif: "Roboto", sans-serif;
+$font-family-sans-serif: "Georgia", sans-serif ;
 $font-weight: 400;
 $body-font-size: "11px";
 
@@ -23,7 +23,8 @@ p {
 }
 
 .album-web {
-  background-image: url("../../../public/images/akva/relax-ice.png");
+  // $body-bg: #05c505;
+  background-image: url("../../../public/images/nkta/green.avif");
 }
 
 .page-content{
@@ -40,4 +41,32 @@ p {
 
 .page-footer {
   display: none;
+}
+.social-icon:hover{
+  color: #FFFF00 !important;
+}
+.contact-info a {
+  color: #FFFF00 !important;
+  text-decoration: none;
+}
+
+.contact-info p {
+  font-size: 1rem;
+  color: #FFFF00 !important;
+  margin: 5px 0;
+}
+
+.custom-heading {
+  color: white; /* Adjust color as needed */
+  text-align: center;
+}
+
+.contact-us-container {
+  padding: 20px;
+  max-width: 800px;
+  margin: 20px !important;
+}
+
+.contactus{
+  color: #FFFF00 !important;
 }
