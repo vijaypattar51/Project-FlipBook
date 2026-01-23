@@ -41,6 +41,8 @@
   flex-direction: column;
   justify-content: center;
   border-bottom: 10px;
+  border: 2px solid #ccc;
+  margin-bottom: 5px;
 }
 .profile-heading{
   margin-bottom: -50px;
