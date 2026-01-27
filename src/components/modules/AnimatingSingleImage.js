@@ -24,6 +24,7 @@ const AnimatingSingleImage = ({ imagesrc, title, stickImages }) => {
               src={src}
               alt={`Stick ${index + 1}`}
             />
+            
           ))}
         </div>
       )}

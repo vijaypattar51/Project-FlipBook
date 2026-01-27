@@ -63,11 +63,11 @@
           },
           {
             "subtitle": "Supporting Talent",
-            "pageNo": 10
+            "pageNo": 12
           },
           {
             "subtitle": "Year-Round Camps",
-            "pageNo": 11
+            "pageNo": 13
           }
         ]
       },
@@ -76,11 +76,20 @@
         "subtitles": [
           {
             "subtitle": "Long Term Goals",
-            "pageNo": 12
+            "pageNo": 14
           },
           {
             "subtitle": "Call To Action",
-            "pageNo": 13
+            "pageNo": 22
+          }
+        ]
+      },
+      {
+        "title": "NKTA GALLERY",
+        "subtitles": [
+          {
+            "subtitle": "Moments, People & Passion Behind NKTA",
+            "pageNo": 15
           }
         ]
       }
@@ -293,25 +302,10 @@
         }
       },
       {
-        "pageNumber": "10",
-        "component": "EmptyHTMLPage",
-        "data": {
-          "pageText":"<div style='display:flex;width:100%;height:100%;box-sizing:border-box;overflow:hidden;'><div style='width:55%;color:#ffffff;padding:22px 22px;box-sizing:border-box;text-align:left;'><h2 style='margin:0;font-size:26px;font-weight:700;letter-spacing:1px;line-height:1.05;color:#FFFF00;'>SUPPORTING<br/>EXCEPTIONAL TALENT</h2><br><div style='width:34px;height:2px;background:#ffffff;margin:8px 0 14px 0;'></div><br><br><div style='border:2px solid #9fc1d6;border-radius:14px;padding:14px 16px;max-width:360px;background:rgba(255,255,255,0.96);'><p style='margin:0;font-size:13.5px;line-height:1.35;color:#1f4f66;'>★ NKTA aims to identify exceptional players.</p><p style='margin:6px 0 0 0;font-size:13.5px;line-height:1.35;color:#1f4f66;'>★ Deserving talent will be supported and sponsored.</p><p style='margin:6px 0 0 0;font-size:13.5px;line-height:1.35;color:#1f4f66;'>★ We help players move closer to professional goals.</p></div></div><div style='width:45%;position:relative;overflow:hidden;'><img src='images/nkta/player.png' style='width:100%;height:130%;object-fit:cover;display:block;' /><div style='position:absolute;bottom:18px;right:18px;color:#ffffff;font-size:20px;font-weight:700;font-family:Montserrat,Arial,sans-serif;text-align:right;letter-spacing:1.5px;line-height:1.15;text-transform:uppercase;text-shadow:0 4px 12px rgba(0,0,0,0.85);'>BUILDING<br/>THE NEXT<br/>GENERATION</div></div></div>"
-        }
-      },
-      {
-        "pageNumber": "11",
-        "subbgimg": "images/nkta/lt.png",
-        "component": "EmptyHTMLPage",
-        "data": {
-          "pageText":"<div style='width:100%;height:100%;box-sizing:border-box;font-family:Arial,Helvetica,sans-serif;padding:12px 24px 24px 24px;display:flex;flex-direction:column;align-items:center;overflow:hidden;'><h1 style='margin:0 0 4px 0;text-align:center;font-size:20px;color:#FFFF00;font-family: Georgia, serif;'><b>YEAR-ROUND CAMPS<b></h1><h2 style='margin:0 0 12px 0;text-align:center;font-size:15px;color:#ffffff;font-weight:600;'>Tennis Camps All Year</h2><img src='images/nkta/year-round-camps.jpg' style='width:80%;max-width:480px;height:auto;border-radius:10px;margin-bottom:8px;display:block; margin-left: 40px' /><ul style='margin:0;padding-left:18px;max-width:520px;font-size:14px;line-height:1.15;color:#ffffff; margin-left: 40px;'><li>Year-round tennis camps across districts.</li><li>Structured training for all age groups.</li><li>Focus on skill, fitness, and mindset.</li></ul><br><div style='text-align:center;font-size:15px;font-weight:800;color:#ffffff;'>More children. 🎾<br>More participation. 🎾<br>More growth. 🎾</div></div>"
-        }
-      },
-      {
         "pageNumber": "12",
         "component": "EmptyHTMLPage",
         "data": {
-          "pageText": "<div style=' padding: 10px 10px; height: 100%; box-sizing: border-box; margin-top: -10px;' ><h4 style='text-align: center; font-size: 20px; font-weight: normal; letter-spacing: 2px; margin-bottom: 20px; text-decoration-thickness: 1px; text-underline-offset: 6px; color: #FFFF00;'><b>OUR LONG-TERM GOALS<b></h4><div style='display: flex; flex-direction: column; gap: 15px;'><div style='background: #1e3a5f; padding: 15px; text-align: center; border: 2px solid #ccc; border-radius: 15px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); margin-top:-12px;'><div style='height: 50px; display: flex; align-items: center; justify-content: center; margin-bottom: 8px;'><img src='images/nkta/12academy.png' alt='Academy Icon' style='width: 50px; height: 50px; object-fit: contain;'></div><p style='color: white; font-size: 13px; line-height: 1.4; margin: 0;'>Establish a self-sustainable professional tennis academy.</p></div><div style='background: #1e3a5f; padding: 15px; text-align: center; border: 2px solid #ccc; border-radius: 15px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);'><div style='height: 50px; display: flex; align-items: center; justify-content: center; margin-bottom: 8px;'><img src='images/nkta/12ecosystem.png' alt='Ecosystem Icon' style='width: 50px; height: 50px; object-fit: contain;'></div><p style='color: white; font-size: 13px; line-height: 1.4; margin: 0;'>Build a strong training ecosystem in North Karnataka.</p></div><div style='background: #1e3a5f; padding: 15px; text-align: center; border: 2px solid #ccc; border-radius: 15px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);'><div style='height: 50px; display: flex; align-items: center; justify-content: center; margin-bottom: 8px;'><img src='images/nkta/12opportunity.png' alt='Opportunity Icon' style='width: 50px; height: 50px; object-fit: contain;'></div><p style='color: white; font-size: 13px; line-height: 1.4; margin: 0;'>Create long-term opportunities for aspiring players.</p></div></div></div>"
+          "pageText":"<div style='display:flex;width:100%;height:100%;box-sizing:border-box;overflow:hidden;'><div style='width:55%;color:#ffffff;padding:22px 22px;box-sizing:border-box;text-align:left;'><h2 style='margin:0;font-size:26px;font-weight:700;letter-spacing:1px;line-height:1.05;color:#FFFF00;'>SUPPORTING<br/>EXCEPTIONAL TALENT</h2><br><div style='width:34px;height:2px;background:#ffffff;margin:8px 0 14px 0;'></div><br><br><div style='border:2px solid #9fc1d6;border-radius:14px;padding:14px 16px;max-width:360px;background:rgba(255,255,255,0.96);'><p style='margin:0;font-size:13.5px;line-height:1.35;color:#1f4f66;'>★ NKTA aims to identify exceptional players.</p><p style='margin:6px 0 0 0;font-size:13.5px;line-height:1.35;color:#1f4f66;'>★ Deserving talent will be supported and sponsored.</p><p style='margin:6px 0 0 0;font-size:13.5px;line-height:1.35;color:#1f4f66;'>★ We help players move closer to professional goals.</p></div></div><div style='width:45%;position:relative;overflow:hidden;'><img src='images/nkta/player.png' style='width:100%;height:130%;object-fit:cover;display:block;' /><div style='position:absolute;bottom:18px;right:18px;color:#ffffff;font-size:20px;font-weight:700;font-family:Montserrat,Arial,sans-serif;text-align:right;letter-spacing:1.5px;line-height:1.15;text-transform:uppercase;text-shadow:0 4px 12px rgba(0,0,0,0.85);'>BUILDING<br/>THE NEXT<br/>GENERATION</div></div></div>"
         }
       },
       {
@@ -319,34 +313,153 @@
         "subbgimg": "images/nkta/lt.png",
         "component": "EmptyHTMLPage",
         "data": {
-        "pageText":""
+          "pageText":"<div style='width:100%;height:100%;box-sizing:border-box;font-family:Arial,Helvetica,sans-serif;padding:12px 24px 24px 24px;display:flex;flex-direction:column;align-items:center;overflow:hidden;'><h1 style='margin:0 0 4px 0;text-align:center;font-size:20px;color:#FFFF00;font-family: Georgia, serif;'><b>YEAR-ROUND CAMPS<b></h1><h2 style='margin:0 0 12px 0;text-align:center;font-size:15px;color:#ffffff;font-weight:600;'>Tennis Camps All Year</h2><img src='images/nkta/kids.jpg' style='width:80%;max-width:480px;height:auto;border-radius:10px;margin-bottom:8px;display:block; margin-left: 40px' /><ul style='margin:0;padding-left:18px;max-width:520px;font-size:14px;line-height:1.15;color:#ffffff; margin-left: 40px;'><li>Year-round tennis camps across districts.</li><li>Structured training for all age groups.</li><li>Focus on skill, fitness, and mindset.</li></ul><br><div style='text-align:center;font-size:15px;font-weight:800;color:#ffffff;'>More children. 🎾<br>More participation. 🎾<br>More growth. 🎾</div></div>"
         }
       },
       {
         "pageNumber": "14",
         "component": "EmptyHTMLPage",
         "data": {
-        "pageText":""
+          "pageText": "<div style=' padding: 10px 10px; height: 100%; box-sizing: border-box; margin-top: -10px;' ><h4 style='text-align: center; font-size: 20px; font-weight: normal; letter-spacing: 2px; margin-bottom: 20px; text-decoration-thickness: 1px; text-underline-offset: 6px; color: #FFFF00;'><b>OUR LONG-TERM GOALS<b></h4><div style='display: flex; flex-direction: column; gap: 15px;'><div style='background: #1e3a5f; padding: 15px; text-align: center; border: 2px solid #ccc; border-radius: 15px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); margin-top:-12px;'><div style='height: 50px; display: flex; align-items: center; justify-content: center; margin-bottom: 8px;'><img src='images/nkta/12academy.png' alt='Academy Icon' style='width: 50px; height: 50px; object-fit: contain;'></div><p style='color: white; font-size: 13px; line-height: 1.4; margin: 0;'>Establish a self-sustainable professional tennis academy.</p></div><div style='background: #1e3a5f; padding: 15px; text-align: center; border: 2px solid #ccc; border-radius: 15px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);'><div style='height: 50px; display: flex; align-items: center; justify-content: center; margin-bottom: 8px;'><img src='images/nkta/12ecosystem.png' alt='Ecosystem Icon' style='width: 50px; height: 50px; object-fit: contain;'></div><p style='color: white; font-size: 13px; line-height: 1.4; margin: 0;'>Build a strong training ecosystem in North Karnataka.</p></div><div style='background: #1e3a5f; padding: 15px; text-align: center; border: 2px solid #ccc; border-radius: 15px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);'><div style='height: 50px; display: flex; align-items: center; justify-content: center; margin-bottom: 8px;'><img src='images/nkta/12opportunity.png' alt='Opportunity Icon' style='width: 50px; height: 50px; object-fit: contain;'></div><p style='color: white; font-size: 13px; line-height: 1.4; margin: 0;'>Create long-term opportunities for aspiring players.</p></div></div></div>"
         }
       },
       {
-        "pageNumber":"15",
+        "pageNumber": "15",
         "subbgimg": "images/nkta/lt.png",
+        "component": "ImageTop",
+        "data": {
+          "title": "<br><h1 style='margin:0 0 4px 0;text-align:center;font-size:20px;color:#FFFF00;font-family: Georgia, serif;'><b>PRESIDENT OF NKTA<b></h1>" ,
+          "paragraph": "<p style='text-align:center;color:#e6eef2;margin:0 0 8px 0;font-size:13px;'>Playing Tennis. </p>",
+          "imagesrc": "images/nkta/nkta-president.gif"
+        }
+      },
+      {
+        "component": "AnimatingSingleImage",
+        "data": {
+          "title": "\"NKTA GALLERY\"",
+          "paragraph": "",
+          "imagesrc": "images/nkta/gallery6.jpeg",
+          "stickImages": [
+            "images/nkta/tennis-racket.png",
+            "images/nkta/tennis-racket.png",
+            "images/nkta/tennis-racket.png",
+            "images/nkta/tennis-racket.png",
+            "images/nkta/tennis-racket.png",
+            "images/nkta/tennis-racket.png"
+          ]
+        }
+      },
+      {
+        "component": "TwoBy1Data",
+        "subbgimg": "images/nkta/lt.png" ,
+        "data": {
+          "twoby1data": [
+            {
+              "profileTitle": "",
+              "imagesrc": "images/nkta/gallery1.jpeg"
+            },
+            {
+              "profileTitle": "",
+              "imagesrc": "images/nkta/gallery2.jpeg"
+            }
+          ]
+        }
+      },
+      
+      {
+        "component": "AnimatingDoubleImage",
+        "data": {
+          "images": [
+            {
+              "src": "images/nkta/gallery4.jpeg",
+              "alt": "Normal Image",
+              "customClass": "normal-image"
+            },
+            {
+              "src": "images/nkta/gallery4.jpeg",
+              "alt": "Mirrored Image",
+              "customClass": "double-mirrored-image"
+            },
+            {
+              "src": "images/nkta/gallery5.jpeg",
+              "alt": "Image with Shadow",
+              "customClass": "shadow-image"
+            }
+          ]
+        }
+      },
+      {
+        "component": "AnimatingDoubleImage",
+        "subbgimg": "images/nkta/lt.png",
+        "data": {
+          "images": [
+            {
+              "src": "images/nkta/gallery3.jpeg",
+              "alt": "Normal Image",
+              "customClass": "normal-image"
+            },
+            {
+              "src": "images/nkta/gallery3.jpeg",
+              "alt": "Mirrored Image",
+              "customClass": "double-mirrored-image"
+            },
+            {
+              "src": "images/nkta/gallery7.jpeg",
+              "alt": "Image with Shadow",
+              "customClass": "shadow-image"
+            }
+          ]
+        }
+      },
+      {
+        "component": "AnimatingDoubleImage",
+        "data": {
+          "images": [
+            {
+              "src": "images/nkta/gallery8.jpeg",
+              "alt": "Normal Image",
+              "customClass": "normal-image"
+            },
+            {
+              "src": "images/nkta/gallery8.jpeg",
+              "alt": "Mirrored Image",
+              "customClass": "double-mirrored-image"
+            },
+            {
+              "src": "images/nkta/gallery9.jpeg",
+              "alt": "Image with Shadow",
+              "customClass": "shadow-image"
+            }
+          ]
+        }
+      },
+      {
+        "component": "AnimatingSingleImage",
+        "subbgimg": "images/nkta/lt.png",
+        "data": {
+          "title": "",
+          "paragraph": "",
+          "imagesrc": "images/nkta/gallery10.jpeg",
+          "stickImages": [
+            "images/nkta/trophy.png",
+            "images/nkta/trophy.png",
+            "images/nkta/trophy.png",
+            "images/nkta/trophy.png",
+            "images/nkta/trophy.png",
+            "images/nkta/trophy.png"
+          ]
+        }
+      },
+      {
+        "pageNumber":"22",
         "component": "ContactUs",
         "data": {
           "heading": "Join the NKTA Movement",
           "socialMedia": [
-            {
-              "platform": "Facebook",
-              "url": "https://www.facebook.com"
-            },
-            {
-              "platform": "Instagram",
-              "url": "https://www.instagram.com"
-            },
+
             {
               "platform": "Map",
-              "url": "https://www.google.co.in/maps/place/Springevening+Private+Limited/@16.1776764,75.6930783,3346m/data=!3m1!1e3!4m6!3m5!1s0x3bc7795edd1836f7:0x2053f04172e39901!8m2!3d16.1776747!4d75.7018418!16s%2Fg%2F11t587j304?entry=ttu"
+              "url": "https://share.google/GVcV84IkZiiQE9j92"
             }
           ],
           "phoneNumber": "[phoneNumber]",

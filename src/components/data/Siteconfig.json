@@ -108,7 +108,7 @@
         "description": "Nkta is an association that brings together like-minded individuals to foster growth, collaboration, and community engagement."
       },
       "jsonData": ["./components/data/nkta.json"],
-      "showAds": false,
+      "showAds": true,
       "scssPath": "./components/themes/nkta.scss",
       "emailContent": {
         "subject": "Check out this Nkta",
