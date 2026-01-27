@@ -328,8 +328,8 @@
         "subbgimg": "images/nkta/lt.png",
         "component": "ImageTop",
         "data": {
-          "title": "<br><h1 style='margin:0 0 4px 0;text-align:center;font-size:20px;color:#FFFF00;font-family: Georgia, serif;'><b>PRESIDENT OF NKTA<b></h1>" ,
-          "paragraph": "<p style='text-align:center;color:#e6eef2;margin:0 0 8px 0;font-size:13px;'>Playing Tennis. </p>",
+          "title": "<br><h1 style='margin:0 0 4px 0;text-align:center;font-size:20px;color:#FFFF00;font-family: Georgia, serif;'><b>LEADING BY EXAMPLE<b></h1>",
+          "paragraph": "<p style='text-align:center;color:#e6eef2;margin:0 0 8px 0;font-size:16px;'>With decades of experience and unwavering commitment, our President C T Patil sir continues to actively contribute to the sport as a player and a leader.</p>",
           "imagesrc": "images/nkta/nkta-president.gif"
         }
       },
