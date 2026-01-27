@@ -13,7 +13,7 @@
   width: 60%;
   height: 60%;
   margin-left: 85px;
-  margin-top: -9px;
+  margin-top: 10px
 }
 
 .animatingSingleImage-mirrored-image {
@@ -114,3 +114,5 @@
   height: 200px;
   margin-left: 100px;
 }
+
+
