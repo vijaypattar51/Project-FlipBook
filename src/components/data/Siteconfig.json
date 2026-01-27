@@ -7,6 +7,25 @@
   ],
   "sites": [
     {
+      "siteName": "Yahvi 10 year old",
+      "routePath": "/assets/yahvidiary",
+      "objSeo": {
+        "title": "HappyNenapu - Yahvi 10 year old",
+        "keywords": "digital flipbook, happy nenapu, digital diary, memories, birthday, Yahvi, 10 year old",
+        "pathSlug": "/yahvidiary",
+        "description": " Yahvi's 10th birthday celebration"
+      },
+      "jsonData": ["./components/data/yahvihappy.json"],
+      "audio": true,
+      "showAds": false,
+      "scssPath": "./components/themes/yahvihappy.scss",
+      "emailContent": {
+        "subject": "Check out this Yahvi 10 year journey",
+        "body": "Experience the joy of discovery of Yahvi's 10 year journey, brought to you by HappyNenapu. Explore the wonder within every page, and share the magic with friends!"
+      },
+      "backToIndexLink": "/assets/yahvidiary#page-6"
+    },
+    {
       "siteName": "Inner Wheel District 317",
       "routePath": "/assets/innerwheeldistrict317",
       "objSeo": {

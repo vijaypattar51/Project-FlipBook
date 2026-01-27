@@ -149,176 +149,54 @@
         }
       },
       {
-        "pageNumber": "9",
+        "pageNumber": "",
+        "component": "EmptyHTMLPage",
         "subbgimg": "images/nkta/lt.png",
-        "component": "OnebyFourProfile",
         "data": {
-          "pageSubHeader": "<div style='font-size: 20px; color: #FFFF00; margin-top:20px;'><b>COMMITTEE MEMBERS<b></div>",
-          "imageSource": "images/nkta/9top1.png",
-          "profileTitle": "C. T. PATIL",
-          "address": "PRESIDENT",
-          "cardWidth": "210px",
-          "cardHeight": "200px",
-          "profileData": [
-            {
-              "imageSource": "images/nkta/9bottom.webp",
-              "profileTitle": "<div style='font-size: 9px;'>Shrishail Teli</div>",
-              "profileSubTitle": "<p  class='text-light' style='font-size: 8px; margin:1px;'>Vice President</p>",
-              "cardWidth": "6rem",
-              "cardHeight": "180px",
-              "imageWidth": "80px",
-              "imageHeight": "80px"
-            },
-            {
-              "imageSource": "images/nkta/9bottom.webp",
-              "profileTitle": "<div style='font-size: 9px;'>Srinivas Badi</div>",
-              "profileSubTitle": "<p  class='text-light' style='font-size: 8px; margin:1px;'>Vice President</p>",
-              "cardWidth": "6rem",
-              "cardHeight": "180px",
-              "imageWidth": "80px",
-              "imageHeight": "80px"
-            },
-            {
-              "imageSource": "images/nkta/9bottom.webp",
-              "profileTitle": "<div style='font-size: 9px;'>Dr Rajashekar</div>",
-              "profileSubTitle": "<p  class='text-light' style='font-size: 8px; margin:1px;'>Vice President</p>",
-              "cardWidth": "6rem",
-              "cardHeight": "180px",
-              "imageWidth": "80px",
-              "imageHeight": "80px"
-            },
-            {
-              "imageSource": "images/nkta/9bottom.webp",
-              "profileTitle": "<div style='font-size: 9px;'>Vishwanath.G</div>",
-              "profileSubTitle": "<p  class='text-light' style='font-size: 7px; margin:2px;'>Vice President</p>",
-              "cardWidth": "6rem",
-              "cardHeight": "180px",
-              "imageWidth": "80px",
-              "imageHeight": "77px"
-            }
-          ]
+          "pageText": "<div style='padding: 15px; height: 100%; box-sizing: border-box; '><h2 style='text-align: center; font-size: 18px; font-weight: 500; margin-bottom: 50px; margin-top: -10px; color: #FFFF00; '><b>COMMITTEE MEMBERS<b></h2><div style='display: flex; justify-content: center; margin-bottom: 30px;'><div style='background: #1E3A5F; border: 2px solid #ccc; width: 240px; text-align: center; padding: 50px 18px 18px; position: relative; box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);'><div style='position: absolute; top: -40px; left: 50%; transform: translateX(-50%); width: 80px; height: 80px; border-radius: 50%; overflow: hidden; background: #ddd;'><img src='images/nkta/9top1.png' style='width: 100%; height: 100%; object-fit: cover;' /></div><p style='margin: 0; font-size: 12px; line-height: 1.5; color: white;'>C T PATIL<br/>PRESIDENT</P></div></div><div style='display: grid; grid-template-columns: 1fr 1fr; gap: 28px; max-width: 620px; margin: 0 auto;'><div style='background: #1E3A5F; border: 2px solid #ccc; padding: 20px; text-align: center; box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);'><p style='margin: 0; font-size: 12px; line-height: 1.5; color: white;'>Shrishail Teli<br/>Vice President</p></div><div style='background: #1E3A5F; border: 2px solid #ccc; padding: 20px; text-align: center; box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);'><p style='margin: 0; font-size: 12px; line-height: 1.5; color: white;'>Srinivas Badi<br/>Vice President</p></div><div style='background: #1E3A5F; border: 2px solid #ccc; padding: 20px; text-align: center; box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);'><p style='margin: 0; font-size: 12px; line-height: 1.5; color: white;'>Suryaprakash<br/>Vice President</p></div><div style='background: #1E3A5F; border: 2px solid #ccc; padding: 20px; text-align: center; box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);'><p style='margin: 0; font-size: 12px; line-height: 1.5; color: white;'>Vishwanath Goudappanavar<br />Vice President</p></div></div></div>"
         }
       },
       {
         "pageNumber": "",
-        "subbgimg": "images/nkta/rt.png",
-        "component": "OnebyFourProfile",
+        "component": "EmptyHTMLPage",
         "data": {
-          "pageSubHeader": "<div style='font-size: 20px; color: #FFFF00; margin-top:20px;'><b>COMMITTEE MEMBERS<b></div>",
-          "imageSource": "images/nkta/top2.png",
-          "profileTitle": "SACHIN SEDAMKAR",
-          "address": "SECRETARY",
-          "cardWidth": "210px",
-          "cardHeight": "200px",
-          "profileData": [
-            {
-              "imageSource": "images/nkta/9bottom.webp",
-              "profileTitle": "<div style='font-size: 9px;'>Apparao.K</div>",
-              "profileSubTitle": "<p  class='text-light' style='font-size: 8px; margin:1px;'>Joint Secretary</p>",
-              "cardWidth": "6rem",
-              "cardHeight": "180px",
-              "imageWidth": "80px",
-              "imageHeight": "80px"
-            },
-            {
-              "imageSource": "images/nkta/9bottom.webp",
-              "profileTitle": "<div style='font-size: 9px;'>Nandagopal</div>",
-              "profileSubTitle": "<p  class='text-light' style='font-size: 8px; margin:1px;'>Joint Secretary</p>",
-              "cardWidth": "6rem",
-              "cardHeight": "180px",
-              "imageWidth": "80px",
-              "imageHeight": "80px"
-            },
-            {
-              "imageSource": "images/nkta/9bottom.webp",
-              "profileTitle": "<div style='font-size: 9px;'>Jagadish.Y</div>",
-              "profileSubTitle": "<p  class='text-light' style='font-size: 8px; margin:1px;'>Joint Secretary</p>",
-              "cardWidth": "6rem",
-              "cardHeight": "180px",
-              "imageWidth": "80px",
-              "imageHeight": "80px"
-            },
-            {
-              "imageSource": "images/nkta/9bottom.webp",
-              "profileTitle": "<div style='font-size: 9px;'>Sunil.T</div>",
-              "profileSubTitle": "<p  class='text-light' style='font-size: 7px; margin:2px;'>Joint Secretary</p>",
-              "cardWidth": "6rem",
-              "cardHeight": "180px",
-              "imageWidth": "80px",
-              "imageHeight": "77px"
-            }
-          ]
+          "pageText": "<div style='padding: 15px; height: 100%; box-sizing: border-box; '><h2 style='text-align: center; font-size: 18px; font-weight: 500; margin-bottom: 50px; margin-top: -10px; color: #FFFF00; '><b>COMMITTEE MEMBERS<b></h2><div style='display: flex; justify-content: center; margin-bottom: 30px;'><div style='background: #1E3A5F; border: 2px solid #ccc; width: 240px; text-align: center; padding: 50px 18px 18px; position: relative; box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);'><div style='position: absolute; top: -40px; left: 50%; transform: translateX(-50%); width: 80px; height: 80px; border-radius: 50%; overflow: hidden; background: #ddd;'><img src='images/nkta/9top1.png' style='width: 100%; height: 100%; object-fit: cover;' /></div><p style='margin: 0; font-size: 12px; line-height: 1.5; color: white;'>SACHIN SEDAMKAR<br/>SECRETARY</P></div></div><div style='display: grid; grid-template-columns: 1fr 1fr; gap: 28px; max-width: 620px; margin: 0 auto;'><div style='background: #1E3A5F; border: 2px solid #ccc; padding: 20px; text-align: center; box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);'><p style='margin: 0; font-size: 12px; line-height: 1.5; color: white;'>Apparao Kulkarni<br/>Joint Secretary</p></div><div style='background: #1E3A5F; border: 2px solid #ccc; padding: 20px; text-align: center; box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);'><p style='margin: 0; font-size: 12px; line-height: 1.5; color: white;'>Nandagopal<br/>Joint Secretary</p></div><div style='background: #1E3A5F; border: 2px solid #ccc; padding: 20px; text-align: center; box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);'><p style='margin: 0; font-size: 12px; line-height: 1.5; color: white;'>Jagadish Yendi<br/>Joint Secretary</p></div><div style='background: #1E3A5F; border: 2px solid #ccc; padding: 20px; text-align: center; box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);'><p style='margin: 0; font-size: 12px; line-height: 1.5; color: white;'>Sunil T<br />Joint Secretary</p></div></div></div>"
         }
       },
       {
         "pageNumber": "",
+        "component": "EmptyHTMLPage",
         "subbgimg": "images/nkta/lt.png",
-        "component": "OnebyFourProfile",
         "data": {
-          "pageSubHeader": "<div style='font-size: 20px; color: #FFFF00; margin-top:20px;'><b>COMMITTEE MEMBERS<b></div>",
-          "imageSource": "images/nkta/top3.png",
-          "profileTitle": "PRAMOD.K.K",
-          "address": "TRESURER",
-          "cardWidth": "210px",
-          "cardHeight": "200px",
-          "profileData": [
-            {
-              "imageSource": "images/nkta/9bottom.webp",
-              "profileTitle": "<div style='font-size: 9px;'>Shivakumar</div>",
-              "profileSubTitle": "<p  class='text-light' style='font-size: 8px; margin:1px;'>Joint tresurer</p>",
-              "cardWidth": "6rem",
-              "cardHeight": "180px",
-              "imageWidth": "80px",
-              "imageHeight": "80px"
-            },
-            {
-              "imageSource": "images/nkta/9bottom.webp",
-              "profileTitle": "<div style='font-size: 9px;'>Dr.Satish</div>",
-              "profileSubTitle": "<p  class='text-light' style='font-size: 8px; margin:1px;'>Joint tresurer</p>",
-              "cardWidth": "6rem",
-              "cardHeight": "180px",
-              "imageWidth": "80px",
-              "imageHeight": "80px"
-            },
-            {
-              "imageSource": "images/nkta/9bottom.webp",
-              "profileTitle": "<div style='font-size: 9px;'>Dr.Siddu.H</div>",
-              "profileSubTitle": "<p  class='text-light' style='font-size: 8px; margin:1px;'>Executive Member</p>",
-              "cardWidth": "6rem",
-              "cardHeight": "180px",
-              "imageWidth": "80px",
-              "imageHeight": "80px"
-            },
-            {
-              "imageSource": "images/nkta/9bottom.webp",
-              "profileTitle": "<div style='font-size: 9px;'>Vidyashar.S</div>",
-              "profileSubTitle": "<p  class='text-light' style='font-size: 7px; margin:2px;'>Executive Member</p>",
-              "cardWidth": "6rem",
-              "cardHeight": "180px",
-              "imageWidth": "80px",
-              "imageHeight": "77px"
-            }
-          ]
+          "pageText": "<div style='padding: 15px; height: 100%; box-sizing: border-box; '><h2 style='text-align: center; font-size: 18px; font-weight: 500; margin-bottom: 60px; margin-top: 40px; color: #FFFF00; '><b>COMMITTEE MEMBERS<b></h2><div style='display: flex; justify-content: center; margin-bottom: 30px;'><div style='background: #1E3A5F; border: 2px solid #ccc; width: 240px; text-align: center; padding: 50px 18px 18px; position: relative; box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);'><div style='position: absolute; top: -40px; left: 50%; transform: translateX(-50%); width: 80px; height: 80px; border-radius: 50%; overflow: hidden; background: #ddd;'><img src='images/nkta/9top1.png' style='width: 100%; height: 100%; object-fit: cover;' /></div><p style='margin: 0; font-size: 12px; line-height: 1.5; color: white;'>PRAMOD KUMAR KULKARNI<br/>TRESURER</P></div></div><div style='display: grid; grid-template-columns: 1fr 1fr; gap: 28px; max-width: 620px; margin: 0 auto;'><div style='background: #1E3A5F; border: 2px solid #ccc; padding: 20px; text-align: center; box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);'><p style='margin: 0; font-size: 12px; line-height: 1.5; color: white;'>Shivakumar Patil<br/>Joint Tresurer</p></div><div style='background: #1E3A5F; border: 2px solid #ccc; padding: 20px; text-align: center; box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);'><p style='margin: 0; font-size: 12px; line-height: 1.5; color: white;'>Dr Satish<br/>Joint Tresurer</p></div></div></div>"
         }
       },
       {
         "pageNumber": "12",
         "component": "EmptyHTMLPage",
         "data": {
-          "pageText":"<div style='display:flex;width:100%;height:100%;box-sizing:border-box;overflow:hidden;'><div style='width:55%;color:#ffffff;padding:22px 22px;box-sizing:border-box;text-align:left;'><h2 style='margin:0;font-size:26px;font-weight:700;letter-spacing:1px;line-height:1.05;color:#FFFF00;'>SUPPORTING<br/>EXCEPTIONAL TALENT</h2><br><div style='width:34px;height:2px;background:#ffffff;margin:8px 0 14px 0;'></div><br><br><div style='border:2px solid #9fc1d6;border-radius:14px;padding:14px 16px;max-width:360px;background:rgba(255,255,255,0.96);'><p style='margin:0;font-size:13.5px;line-height:1.35;color:#1f4f66;'>★ NKTA aims to identify exceptional players.</p><p style='margin:6px 0 0 0;font-size:13.5px;line-height:1.35;color:#1f4f66;'>★ Deserving talent will be supported and sponsored.</p><p style='margin:6px 0 0 0;font-size:13.5px;line-height:1.35;color:#1f4f66;'>★ We help players move closer to professional goals.</p></div></div><div style='width:45%;position:relative;overflow:hidden;'><img src='images/nkta/player.png' style='width:100%;height:130%;object-fit:cover;display:block;' /><div style='position:absolute;bottom:18px;right:18px;color:#ffffff;font-size:20px;font-weight:700;font-family:Montserrat,Arial,sans-serif;text-align:right;letter-spacing:1.5px;line-height:1.15;text-transform:uppercase;text-shadow:0 4px 12px rgba(0,0,0,0.85);'>BUILDING<br/>THE NEXT<br/>GENERATION</div></div></div>"
+          "pageText": "<style>table { border-collapse: collapse; width: 100%; margin-bottom: 14px; margin-top: -10px; table-layout: fixed; } caption { color: #FFFF00; font-weight: bold; padding: 5px; text-align: center; caption-side: top; } th, td { border: 1px solid black; padding: 3px; padding-left: 6px; color: white; font-size: 10px; } th { background-color: #1e3a5f; } .sno-col { width: 10%; } .name-col { width: 50%; } .country-col { width: 40%; }</style><table><caption style='font-size: 12px;'>EXECUTIVE MEMBERS</caption><tr><th class='sno-col'>S.No</th><th class='name-col'>Name</th><th class='country-col'>Position</th></tr><tr><td>1</td><td>Dr Siddu Hullolli</td><td>Executive Member</td></tr><tr><td>2</td><td>Vidyadhar Savadi</td><td>Executive Member</td></tr><tr><td>3</td><td>Laxmikant Reddy</td><td>Executive Member</td></tr><tr><td>4</td><td>Dr Sanjay Naik</td><td>Executive Member</td></tr><tr><td>5</td><td>Pramod Patil</td><td>Executive Member</td></tr></table><table><caption style='font-size: 12px;'>BOARD OF MEMBERS</caption><tr><th class='sno-col'>S.No</th><th class='name-col'>Name</th><th class='country-col'>Position</th></tr><tr><td>1</td><td>Sanjay Nagarahalli</td><td>Board of Members</td></tr><tr><td>2</td><td>Nandakumar</td><td>Board of Members</td></tr><tr><td>3</td><td>Sridhar Pande</td><td>Board of Members</td></tr><tr><td>4</td><td>Manjoor</td><td>Board of Members</td></tr><tr><td>5</td><td>Dr Ashok</td><td>Board of Members</td></tr><tr><td>6</td><td>Ujwal Sakri</td><td>Board of Members</td></tr><tr><td>7</td><td>Dr Amit Shah</td><td>Board of Members</td></tr><tr><td>8</td><td>Anand Prasad</td><td>Board of Members</td></tr><tr><td>9</td><td>Manohar</td><td>Board of Members</td></tr><tr><td>10</td><td>Rajiv Doddamani</td><td>Board of Members</td></tr><tr><td>11</td><td>Nagaraj Mahantshettar</td><td>Board of Members</td></tr></table>"
         }
       },
       {
         "pageNumber": "13",
+        "component": "EmptyHTMLPage",
         "subbgimg": "images/nkta/lt.png",
+        "data": {
+          "pageText":"<div style='display:flex;width:100%;height:100%;box-sizing:border-box;overflow:hidden;'><div style='width:55%;color:#ffffff;padding:22px 22px;box-sizing:border-box;text-align:left;'><h2 style='margin:0;font-size:26px;font-weight:700;letter-spacing:1px;line-height:1.05;color:#FFFF00;'>SUPPORTING<br/>EXCEPTIONAL TALENT</h2><br><div style='width:34px;height:2px;background:#ffffff;margin:8px 0 14px 0;'></div><br><br><div style='border:2px solid #9fc1d6;border-radius:14px;padding:14px 16px;max-width:360px;background:rgba(255,255,255,0.96);'><p style='margin:0;font-size:13.5px;line-height:1.35;color:#1f4f66;'>★ NKTA aims to identify exceptional players.</p><p style='margin:6px 0 0 0;font-size:13.5px;line-height:1.35;color:#1f4f66;'>★ Deserving talent will be supported and sponsored.</p><p style='margin:6px 0 0 0;font-size:13.5px;line-height:1.35;color:#1f4f66;'>★ We help players move closer to professional goals.</p></div></div><div style='width:45%;position:relative;overflow:hidden;'><img src='images/nkta/player.png' style='width:100%;height:130%;object-fit:cover;display:block;' /><div style='position:absolute;bottom:18px;right:18px;color:#ffffff;font-size:20px;font-weight:700;font-family:Montserrat,Arial,sans-serif;text-align:right;letter-spacing:1.5px;line-height:1.15;text-transform:uppercase;text-shadow:0 4px 12px rgba(0,0,0,0.85);'>BUILDING<br/>THE NEXT<br/>GENERATION</div></div></div>"
+        }
+      },
+      {
+        "pageNumber": "14",
         "component": "EmptyHTMLPage",
         "data": {
           "pageText":"<div style='width:100%;height:100%;box-sizing:border-box;font-family:Arial,Helvetica,sans-serif;padding:12px 24px 24px 24px;display:flex;flex-direction:column;align-items:center;overflow:hidden;'><h1 style='margin:0 0 4px 0;text-align:center;font-size:20px;color:#FFFF00;font-family: Georgia, serif;'><b>YEAR-ROUND CAMPS<b></h1><h2 style='margin:0 0 12px 0;text-align:center;font-size:15px;color:#ffffff;font-weight:600;'>Tennis Camps All Year</h2><img src='images/nkta/kids.jpg' style='width:80%;max-width:480px;height:auto;border-radius:10px;margin-bottom:8px;display:block; margin-left: 40px' /><ul style='margin:0;padding-left:18px;max-width:520px;font-size:14px;line-height:1.15;color:#ffffff; margin-left: 40px;'><li>Year-round tennis camps across districts.</li><li>Structured training for all age groups.</li><li>Focus on skill, fitness, and mindset.</li></ul><br><div style='text-align:center;font-size:15px;font-weight:800;color:#ffffff;'>More children. 🎾<br>More participation. 🎾<br>More growth. 🎾</div></div>"
         }
       },
       {
-        "pageNumber": "14",
+        "pageNumber": "15",
         "component": "EmptyHTMLPage",
+        "subbgimg": "images/nkta/lt.png",
         "data": {
           "pageText": "<div style=' padding: 10px 10px; height: 100%; box-sizing: border-box; margin-top: -10px;' ><h4 style='text-align: center; font-size: 20px; font-weight: normal; letter-spacing: 2px; margin-bottom: 20px; text-decoration-thickness: 1px; text-underline-offset: 6px; color: #FFFF00;'><b>OUR LONG-TERM GOALS<b></h4><div style='display: flex; flex-direction: column; gap: 15px;'><div style='background: #1e3a5f; padding: 15px; text-align: center; border: 2px solid #ccc; border-radius: 15px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); margin-top:-12px;'><div style='height: 50px; display: flex; align-items: center; justify-content: center; margin-bottom: 8px;'><img src='images/nkta/12academy.png' alt='Academy Icon' style='width: 50px; height: 50px; object-fit: contain;'></div><p style='color: white; font-size: 13px; line-height: 1.4; margin: 0;'>Establish a self-sustainable professional tennis academy.</p></div><div style='background: #1e3a5f; padding: 15px; text-align: center; border: 2px solid #ccc; border-radius: 15px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);'><div style='height: 50px; display: flex; align-items: center; justify-content: center; margin-bottom: 8px;'><img src='images/nkta/12ecosystem.png' alt='Ecosystem Icon' style='width: 50px; height: 50px; object-fit: contain;'></div><p style='color: white; font-size: 13px; line-height: 1.4; margin: 0;'>Build a strong training ecosystem in North Karnataka.</p></div><div style='background: #1e3a5f; padding: 15px; text-align: center; border: 2px solid #ccc; border-radius: 15px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);'><div style='height: 50px; display: flex; align-items: center; justify-content: center; margin-bottom: 8px;'><img src='images/nkta/12opportunity.png' alt='Opportunity Icon' style='width: 50px; height: 50px; object-fit: contain;'></div><p style='color: white; font-size: 13px; line-height: 1.4; margin: 0;'>Create long-term opportunities for aspiring players.</p></div></div></div>"
         }

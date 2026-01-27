@@ -175,6 +175,7 @@ function MyBook(props) {
       </div>
       <div className="album-web">
         <Zoom zoomLevel={zoomLevel} setZoomLevel={setZoomLevel} />
+        
         <HTMLFlipBook
           width={450}
           height={585}
