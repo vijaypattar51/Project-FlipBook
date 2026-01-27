@@ -1,11 +1,15 @@
-/* CONTAINER */
+/* ===============================
+   CONTAINER (KEEP ORIGINAL)
+================================ */
 .indexpage-container {
   position: relative;
-  height: 500px;
+  height: 500px;          /* keep fixed for layout */
   width: 100%;
 }
 
-/* BACKGROUND IMAGE */
+/* ===============================
+   BACKGROUND IMAGE
+================================ */
 .index-bgimg {
   position: absolute;
   top: 0;
@@ -13,17 +17,21 @@
   width: 100%;
 }
 
-/* CONTENT */
+/* ===============================
+   CONTENT
+================================ */
 .indexpage-content {
   position: relative;
   z-index: 10;
-  top: 6%;              /* reduced */
+  top: 6%;
   left: 15%;
   width: 70%;
   font-family: Arial, Helvetica, sans-serif;
 }
 
-/* FORCE INDEX TITLE CENTER (override bootstrap spacing) */
+/* ===============================
+   INDEX TITLE
+================================ */
 .indexpage-content h5,
 .indexpage-content h5 > div {
   margin: 0 !important;
@@ -31,61 +39,76 @@
   text-align: center;
 }
 
-/* INDEX TITLE */
 .indexpage-content h5 div {
-  font-size: 13px;       /* reduced */
+  font-size: 12px;
   font-weight: 800;
   color: #4a2c8a;
-  margin-bottom: 6px;    /* reduced */
+  margin-bottom: 6px;
 }
 
-/* SECTION TITLES */
+/* ===============================
+   SECTION TITLES
+================================ */
 .indexpage-content strong {
   display: block;
-  margin: 6px 0 2px 0;   /* reduced */
-  font-size: 12px;       /* reduced */
+  margin-top: 10px;
+  margin-bottom: 10px;   /* extra breathing space */
+  font-size: 9.5px;      /* slightly reduced */
   font-weight: 800;
   color: #4a2c8a;
+  line-height: 1.2;
 }
 
-/* TABLE */
+/* ===============================
+   TABLE
+================================ */
 .indexpage-content table {
   width: 100%;
   border-collapse: collapse;
-  margin-bottom: 4px;    /* reduced */
+  margin-bottom: 4px;
   border: 1px solid #6c8fa8;
 }
 
-/* ROWS */
+/* ===============================
+   ROWS (NO FIXED HEIGHT)
+================================ */
 .indexpage-content tr {
-  height: 18px;          /* reduced */
   border-bottom: 1px solid #6c8fa8;
 }
 
-/* LEFT TEXT */
-.indexpage-content td:first-child {
-  width: 90%;
-  padding-left: 6px;
-  font-size: 11px;       /* reduced */
-  line-height: 1.2;      /* tighter */
+/* ===============================
+   CELLS (MAIN FIX AREA)
+================================ */
+.indexpage-content td {
+  padding: 3px 6px;      /* reduced vertical padding */
+  font-size: 10px;       /* reduced from 11px */
+  line-height: 1.35;
+  vertical-align: middle;
+  white-space: normal;
   color: #000;
 }
 
-/* PAGE NUMBER */
+/* LEFT COLUMN */
+.indexpage-content td:first-child {
+  width: 90%;
+}
+
+/* PAGE NUMBER COLUMN */
 .indexpage-content td:last-child {
   width: 10%;
   text-align: center;
   font-weight: 600;
-  font-size: 11px;       /* reduced */
-  color: #000;
+  font-size: 10px;
   border-left: 1px solid #6c8fa8;
 }
 
-/* LINKS */
+/* ===============================
+   LINKS
+================================ */
 .indexpage-content a {
   text-decoration: none;
   color: #000;
-  line-height: 1.2;
+  display: inline-block;
 }
 
 .indexpage-content a:hover {
